@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2611.33089v1
 doi: null
-title: 'Anharmonic enhancement of thermal conductivity in amorphous Ge$_2$Sb$_2$Te$_5$:
-  A consistent picture from molecular dynamics and Wigner transport'
+title: 'Anharmonic enhancement of thermal conductivity in amorphous Ge$_2$Sb$_2$Te$_5$: A consistent picture
+  from molecular dynamics and Wigner transport'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-11-24'
@@ -28,6 +28,77 @@ id: CAND-20261125-0057
 harvested_date: '2026-11-25'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-29'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For the 1998-atom system with nominal volume V = (40 Å)3, the thermal conductivity calculated
+      using the Green–Kubo method is 0.181 ± 0.005 W m−1 K−1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 0.181 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - For the 1998-atom system with nominal volume V = (40 ˚A)3, we obtain κGK = 0.181 ± 0.005 W m−1 K−1
+    - κGK = 0.181 ± 0.005 W m−1 K−1
+    - For the 1998-atom system with nominal volume V = (40 ˚A)3
+    - We begin by determining the LTC of aGST at T = 300 K with the Green–Kubo integral and the equivalent
+      Helfand–Einstein expression.
+  - statement: For the 1998-atom system with nominal volume V = (40 Å)3, the Helfand–Einstein method yields
+      a thermal conductivity of 0.178 ± 0.005 W m−1 K−1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''κHE = 0.178
+      ± 0.005 W m−1 K−1.'''
+    quotes:
+    - κHE = 0.178 ± 0.005 W m−1 K−1.
+    - For the 1998-atom system with nominal volume V = (40 ˚A)3
+    - We begin by determining the LTC of aGST at T = 300 K with the Green–Kubo integral and the equivalent
+      Helfand–Einstein expression.
+  - statement: The thermal conductivity calculated with the RNEMD method at T = 300 K for the 1998-atom
+      cell is 0.180 ± 0.005 W m−1 K−1.
+    reason: the value 0.18 does not appear in any of the claim's quotes
+    quotes:
+    - In this case, we obtain κRNEMD = 0.180 ± 0.005 W m−1 K−1
+    - κRNEMD = 0.180 ± 0.005 W m−1 K−1
+    - FIG. 3. Lattice thermal conductivity of aGST computed with the reverse nonequilibrium molecular
+      dynamics method at T = 300 K as a function of length.
+    - Each sample length was obtained by replicating the 1998-atom cell along the heat flux direction
+      up to 12 times.
+  - statement: The lattice thermal conductivity computed with the HNEMD method for the largest cell with
+      1998 atoms at T = 300 K is 0.171 ± 0.002 W m−1 K−1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 0.171 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - For the largest cell, with 1998 atoms, we obtain κHNEMD = 0.171 ± 0.002 W m−1 K−1
+    - κHNEMD = 0.171 ± 0.002 W m−1 K−1
+    - FIG. 4. Average running lattice thermal conductivity of aGST computed with HNEMD for 3 system sizes
+      at T = 300 K.
+  - statement: The Allen–Feldman lattice thermal conductivity at T = 300 K for the 216-atom cell is 0.152
+      W m−1 K−1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 0.152 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - κAF(N = 216, ℏη = 0.5 cm−1) = 0.152 W m−1 K−1
+    - N = 216
+    - ℏη = 0.5 cm−1
+    - Figure 5 shows the dependence of κAF on the broadening parameter η for three system sizes computed
+      at q=0 and on a 3×3×3 q-mesh at T = 300 K.
+  - statement: The regularized WTE lattice thermal conductivity at T = 300 K for the 216-atom cell is
+      0.168 W m−1 K−1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''rWTE – 0.168'''
+    quotes:
+    - TABLE I. Lattice thermal conductivity of aGST at T = 300 K computed with MD- and LD-based methods,
+      using NEP. MD results are for the 1998-atom cell, while LD (Allen–Feldman and rWTE) results are
+      for the 216-atom cell.
+    - rWTE – 0.168
+    - Lattice thermal conductivity of aGST at T = 300 K computed with MD- and LD-based methods, using
+      NEP.
+    - while LD (Allen–Feldman and rWTE) results are for the 216-atom cell.
+  tokens:
+    input: 18509
+    output: 3044
+  fetched_chars: 57039

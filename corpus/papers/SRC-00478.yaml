@@ -1,0 +1,85 @@
+id: SRC-00478
+title: Mixing and Preserving Properties of Non-van der Waals 2D Materials in Sandwich-like Heterostructures
+doi: null
+arxiv_id: 2611.32723v1
+url: https://arxiv.org/abs/2611.32723v1
+venue_id: arxiv_api
+authors:
+- name: Anastasiia Nihei
+  affiliation: null
+  corresponding: null
+- name: Rico Friedrich
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-24'
+retrieved_date: '2026-11-29'
+access: full_text
+read_scope: Automated reading. The full PDF text (48,563 characters, 13 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.32723v1 on
+  2026-11-29. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Gr/Fe2O3 van der Waals 2.57 −57”
+
+  “For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure
+  and density of states (DOS) are performed.”
+
+  “MoS2/Fe2O3 van der Waals 2.47 −58”
+
+  “In the fully magnetic trilayer (Cr2O3/Fe2O3/Cr2O3), the coupling energy is substantial reaching a value
+  of −137 meV per unit cell”
+
+  “reaching −0.6 meV for Cr2O3/Ga2O3/Cr2O3”'
+method_summary: '“Employing ab initio density functional theory (DFT), we investigate two classes of such
+  trilayer HSs: purely non-vdW assemblies and hybrid vdW/non-vdW/vdW stacks.”
+
+  “The computations for the exchange-correlation functionals SCAN+rVV10 [65– 67] for relaxation and PBE+U
+  [76–80] for electronic properties are executed with AFLOW [81, 82] commanding the Vienna Ab-initio Simulation
+  Package (VASP) [83, 84] with settings according to the AFLOW standard [85] and internal VASP precision
+  set to ACCURATE.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18142
+    output: 2245
+  claims_accepted: 4
+  claims_rejected: 3
+  rejected:
+  - statement: The binding energy per unit area for the Cr2O3/Fe2O3/Cr2O3 sandwich heterostructure is
+      calculated to be -379 meV/Å2.
+    reason: 'unit conversion refused: resistance: cannot convert -379.0 meV/Å2 to ohm - Cannot convert
+      from ''millielectron_volt / angstrom ** 2'' ([mass] / [time] ** 2) to ''ohm'' ([mass] * [length]
+      **'
+    quotes:
+    - Cr2O3/Fe2O3 Covalent/Ionic 1.44, 1.47 −379
+    - For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure
+      and density of states (DOS) are performed.
+    - subsequently relaxed using the SCAN-rVV10 functional [65–67]
+  - statement: The binding energy per unit area for the Gr/Fe2O3/Gr hybrid heterostructure is calculated
+      to be -57 meV/Å2.
+    reason: 'unit conversion refused: resistance: cannot convert -57.0 meV/Å2 to ohm - Cannot convert
+      from ''millielectron_volt / angstrom ** 2'' ([mass] / [time] ** 2) to ''ohm'' ([mass] * [length]
+      ** '
+    quotes:
+    - Gr/Fe2O3 van der Waals 2.57 −57
+    - For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure
+      and density of states (DOS) are performed.
+    - subsequently relaxed using the SCAN-rVV10 functional [65–67]
+  - statement: The binding energy per unit area for the MoS2/Fe2O3/MoS2 hybrid heterostructure is calculated
+      to be -58 meV/Å2.
+    reason: 'unit conversion refused: resistance: cannot convert -58.0 meV/Å2 to ohm - Cannot convert
+      from ''millielectron_volt / angstrom ** 2'' ([mass] / [time] ** 2) to ''ohm'' ([mass] * [length]
+      ** '
+    quotes:
+    - MoS2/Fe2O3 van der Waals 2.47 −58
+    - For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure
+      and density of states (DOS) are performed.
+    - subsequently relaxed using the SCAN-rVV10 functional [65–67]
+corrections: []

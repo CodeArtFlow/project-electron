@@ -24,6 +24,77 @@ id: CAND-20261125-0091
 harvested_date: '2026-11-25'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-29'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For SingleBOOM, Scissors recovers the key using 12,000 traces.
+    reason: the value 12000 does not appear in any of the claim's quotes
+    quotes:
+    - For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared
+      with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method),
+      while improving correct-key correlation by 2
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  - statement: For SingleBOOM under the unpartitioned baseline, key recovery requires 49,000 traces.
+    reason: the value 49000 does not appear in any of the claim's quotes
+    quotes:
+    - For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared
+      with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method),
+      while improving correct-key correlation by 2
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  - statement: For SingleBOOM using TritonPart partitioning, key recovery requires 43,000 traces.
+    reason: the value 43000 does not appear in any of the claim's quotes
+    quotes:
+    - For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared
+      with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method),
+      while improving correct-key correlation by 2
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  - statement: For QuadBOOM, Scissors reduces the required traces from 111,000 for TritonPart to 66,000.
+    reason: the value 66000 does not appear in any of the claim's quotes
+    quotes:
+    - For a quad-core processor (QuadBOOM), which exceeds the capacity of the CW340 single-FPGA platform,
+      Scissors reduces the required traces from 111,000 to 66,000 and improves correlation by 1.48× over
+      TritonPart.
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  - statement: Scissors achieves a 9.25x speedup for QuadBOOM RTL-to-bitstream generation compared to
+      TritonPart.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''×'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - Scissors also reduces QuadBOOM RTL-to-bitstream generation from 61 h 39 min to 6 h 40 min, a 9.25×
+      speedup.
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  - statement: RTL ablation shows that 68 to 71 high-SVF signals dominate the key recovery process.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''signals'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a'
+    quotes:
+    - RTL ablation shows that only 68–71 high-SVF signals dominate key recovery process.
+  - statement: XeonBOOM preprocessing time is reduced from 16 h 48 min to 2 h 59 min, providing a 5.61x
+      speedup.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''×'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - Compared with TritonPart, Scissors reduces QuadBOOM RTL-to-bitstream time from 61 h 39 min to 6
+      h 40 min (9.25×) and XeonBOOM preprocessing time from 16 h 48 min to 2 h 59 min (5.61×), while reducing
+      the XeonBOOM partition interface from 18
+    - We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed,
+      using frequency-domain CPA with a Hamming-weight leakage model.
+  tokens:
+    input: 23394
+    output: 3431
+  fetched_chars: 73558

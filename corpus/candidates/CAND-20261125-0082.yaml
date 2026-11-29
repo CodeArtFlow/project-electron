@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2611.32704v1
 doi: null
-title: AI-Assisted Topological High-Harmonic Spectroscopy for Characterizing Crystal
-  Symmetries and Nonlinear Responses
+title: AI-Assisted Topological High-Harmonic Spectroscopy for Characterizing Crystal Symmetries and Nonlinear
+  Responses
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-11-24'
@@ -29,6 +29,70 @@ id: CAND-20261125-0082
 harvested_date: '2026-11-25'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-29'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For single-layer graphene with a sixfold-symmetric response under microscopic high-harmonic-generation
+      simulation, the predicted Fourier coefficient amplitude f
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - SLG 0.777 0.768 0.716 0.878 0.824 0.817 -2.803 -2.871
+    - The true and retrieved Fourier coefficients for each case are compared in Table II.
+    - SLG
+    - N = 6
+  - statement: For AA-stacked bilayer graphene under microscopic high-harmonic-generation simulation,
+      the predicted Fourier coefficient amplitude for the s = 1 term of the nin
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - AA-BLG 1.991 2.035 1.341 1.323 1.562 1.796 -1.373 -1.349
+    - The true and retrieved Fourier coefficients for each case are compared in Table II.
+    - AA-BLG
+    - N = 6
+  - statement: For AB-stacked bilayer graphene under microscopic high-harmonic-generation simulation,
+      the predicted Fourier coefficient amplitude for the s = 1 term of the nin
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - AB-BLG 4.448 4.394 1.527 1.555 4.106 4.310 -1.239 -1.201
+    - The true and retrieved Fourier coefficients for each case are compared in Table II.
+    - AB-BLG
+    - N = 6
+  - statement: For monolayer hBN under microscopic high-harmonic-generation simulation, the predicted
+      Fourier coefficient amplitude for the s = 1 term of the ninth harmonic co
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - 3 0.963 0.977 1.691 1.793 0.929 0.926 2.211 2.367
+    - The true and retrieved Fourier coefficients for each symmetry are compared in Table III.
+    - monolayer hBN
+    - '3'
+  - statement: 'For single-layer graphene driven by a LPVB50 1 flat-top beam under macroscopic high-harmonic-generation
+      simulation, the predicted Fourier coefficient amplitude '
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - LPVB50 1 0.777 0.653 0.716 0.909 0.824 0.642 -2.803 -2.671
+    - The true and retrieved Fourier coefficients for the N = 6 response of SLG obtained for each driving
+      beam are compared in Table IV.
+    - SLG
+    - LPVB50 1
+  - statement: For single-layer graphene driven by a LPVB1 1 Laguerre-Gaussian beam under macroscopic
+      high-harmonic-generation simulation, the predicted Fourier coefficient am
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''arb. u.'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a'
+    quotes:
+    - LPVB1 1 0.777 0.695 0.716 1.643 0.824 0.766 -2.803 -2.420
+    - The true and retrieved Fourier coefficients for the N = 6 response of SLG obtained for each driving
+      beam are compared in Table IV.
+    - SLG
+    - LPVB1 1
+  tokens:
+    input: 20814
+    output: 3249
+  fetched_chars: 64238

@@ -1,0 +1,84 @@
+id: SRC-00480
+title: 'Native vacancy energetics and association in TiN and CrN: chemical potential dependence, clustering,
+  and surface effects'
+doi: null
+arxiv_id: 2611.33060v1
+url: https://arxiv.org/abs/2611.33060v1
+venue_id: arxiv_api
+authors:
+- name: Barsha Bhattacharjee
+  affiliation: null
+  corresponding: null
+- name: Emilia Olsson
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-24'
+retrieved_date: '2026-11-29'
+access: full_text
+read_scope: Automated reading. The full PDF text (103,486 characters, 40 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.33060v1 on
+  2026-11-29. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On the contrary, all six mixed VCr-VN pairs have positive association energies ranging from
+  +0.906 to +1.483 eV, with a mean of +1.053 eV.”
+
+  “The CrN association energies plotted in Figure 2(d) show a much larger separation between the pair
+  families.”
+
+  “Mean bulk association energies for mixed metal-nitrogen pairs are +0.132 eV in TiN and +1.053 eV in
+  CrN.”
+
+  “All calculations were performed using density functional theory (DFT) as implemented in the CP2K package,
+  version 2024.3 [28].”
+
+  “The compact 2VTi + 2VN cluster in TiN has favourable association in bulk (+0.217 eV per vacancy) but
+  unfavourable association at the surface (−0.346 eV per vacancy).”
+
+  “By contrast, 2VCr + 2VN in CrN remains stabilised, with its association energy decreasing from +1.188
+  to +0.431 eV per vacancy.”
+
+  “The volume-equivalent pseudo-cubic lattice parameter is apc = 4.157 ˚A, and the nearest-neighbour Cr-N
+  distances range from 2.074 to 2.084 ˚A.”
+
+  “The relaxed Corliss-AFM CrN structure retained the rocksalt connectivity with the characteristic low-temperature
+  shear distortion.”'
+method_summary: “All calculations were performed using density functional theory (DFT) as implemented
+  in the CP2K package, version 2024.3 [28].”
+limitations: “Brillouin-zone sampling was restricted to the Γ point for all calculations.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 32173
+    output: 3435
+  claims_accepted: 6
+  claims_rejected: 2
+  rejected:
+  - statement: In bulk TiN, the average association energy for 1NN-6NN mixed VTi-VN pairs is +0.132 eV.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - All sampled mixed VTi-VN pairs have positive association energies, ranging from +0.009 to +0.251
+      eV, with a mean of +0.132 eV.
+    - All calculations were performed using density functional theory (DFT) as implemented in the CP2K
+      package, version 2024.3 [28].
+    - In TiN, the relative stability of VN and VTi changes substantially with the chemical environment.
+    - Mean bulk association energies for mixed metal-nitrogen pairs are +0.132 eV in TiN and +1.053 eV
+      in CrN.
+  - statement: The bulk equilibrium lattice parameter of pristine TiN obtained after DFT relaxation is
+      4.247 Å.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The relaxed
+      TiN reference structure retained the cubic rocksalt geomet'''
+    quotes:
+    - The relaxed TiN reference structure retained the cubic rocksalt geometry, with a lattice parameter
+      of a = 4.247 ˚A and a nearest-neighbour Ti-N bond length of 2.124 ˚A.
+    - All calculations were performed using density functional theory (DFT) as implemented in the CP2K
+      package, version 2024.3 [28].
+    - The equilibrium lattice parameters of pristine TiN and CrN were obtained by fully relaxing both
+      the cell vectors and the internal atomic positions.
+corrections: []

@@ -1,0 +1,60 @@
+{
+  "arxiv_id": "2611.32662v1",
+  "claims": {
+    "CLM-ARCH-0296": {
+      "evidence_spans": [
+        "AGR OpenWoud 87046 24761 143 112 0 Vitis 180974 109229 191 404 16",
+        "TABLE III: OpenWoud resource utilization report Kria.",
+        "AGR OpenWoud 87046 24761 143 112 0 Vitis 180974 109229 191 404 16",
+        "SET MODEL 6LUT (117120) DFF (234240) DSP (1248) BRAM (144) URAM (64)",
+        "TABLE III: OpenWoud resource utilization report Kria."
+      ],
+      "statement": "OpenWoud synthesized on Kria for AGRAWAL dataset requires 87046 6LUTs.",
+      "terms": [
+        "AGRAWAL",
+        "LUTs"
+      ]
+    },
+    "CLM-ARCH-0297": {
+      "evidence_spans": [
+        "AGR T64 13,691 29,704 14,292 14,292 297 128 170",
+        "TABLE IV: OpenWoud resource utilization report PolarFire.",
+        "AGR T64 13,691 29,704 14,292 14,292 297 128 170",
+        "AGR T64 13,691 29,704 14,292 14,292 297 128 170",
+        "SET MODEL Fab\n4LUT\nFab\nDFF\nIntf\n4LUT\nIntf\nDFF\nMath uSRAM LSRAM",
+        "TABLE IV: OpenWoud resource utilization report PolarFire."
+      ],
+      "statement": "OpenWoud synthesized on PolarFire SoC for AGRAWAL dataset with 64 trees requires 13,691 Fab 4LUTs.",
+      "terms": [
+        "SoC",
+        "AGRAWAL",
+        "LUTs"
+      ]
+    },
+    "CLM-ARCH-0298": {
+      "evidence_spans": [
+        "All FPGA experiments run with a system clock of 100MHz.",
+        "All FPGA experiments run with a system clock of 100MHz.",
+        "All FPGA experiments run with a system clock of 100MHz."
+      ],
+      "statement": "All FPGA experiments run with a system clock frequency of 100MHz.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "OpenWoud is synthesized for the low-end Xilinx/AMD Kria KV260 System on Chip (SoC) (Vivado 2022.2), used for on-target inference and Microsemi PolarFire SoC (Libero 2022.1) for cross-vendor validation.",
+    "Benchmark tests are performed using two synthetic datasets called AGRAWAL by Agrawal et al [24] and LED by Breiman et al [11] (each contains abrupt, gradual and mixed drift) and, two real datasets: Forest cover type (COVTYPE) by Blackard et al [25], and KDD Cup 1999 (KDD-99) for network intrusion detection by Hettich et al [26].",
+    "In this work, the considered models are restricted to T = 64 trees with a depth of D = 9, as the smallest target (Kria) has limited LUTs and BRAM depth respectively.",
+    "Both the CPU baseline and hardware accelerators use the binary attribute optimization, as the latter only accept binary attributes."
+  ],
+  "generated": "2026-11-29",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00477",
+  "text_chars": 37021,
+  "text_sha256": "8cd574780b3ad413671aa6fc5ee499ec716587dc8a96087af8ad00b0e6dfba3b"
+}

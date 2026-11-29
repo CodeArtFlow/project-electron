@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2611.32789v1
 doi: null
-title: 'Packing the Bragg sphere: complete three-dimensional photonic band gaps at
-  the refractive index of polymers (1.55)'
+title: 'Packing the Bragg sphere: complete three-dimensional photonic band gaps at the refractive index
+  of polymers (1.55)'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-11-24'
@@ -22,6 +22,71 @@ id: CAND-20261125-0071
 harvested_date: '2026-11-25'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-29'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: A bcc 136 polyhedral design after two rounds of perturbed restarts achieves a complete
+      3D photonic band gap at a refractive index contrast of 1.547 (correspondi
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - bcc 136 polyh., 2 rounds 2.3925 (1.547) 0.252 / 0.279 / 0.301 / 0.308 0.326
+    - Its gap at index contrast 1.547 is 0.25 % on the refined band edges and grows to 0.31 % at resolution
+      80 (Fig. 2)
+    - 'A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure,
+      on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave
+      extremal set, refinement of the ba'
+    - bcc 136 polyh., 2 rounds
+  - statement: The bcc 136 polyhedral design at a dielectric permittivity contrast c of 2.3925 has an
+      extrapolated (res -> infinity) relative gap width of 0.326%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - bcc 136 polyh., 2 rounds 2.3925 (1.547) 0.252 / 0.279 / 0.301 / 0.308 0.326
+    - 'A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure,
+      on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave
+      extremal set, refinement of the ba'
+    - bcc 136 polyh., 2 rounds
+    - 2.3925 (1.547)
+  - statement: An MPB simulation of a bcc 136 Riesz design at a permittivity contrast of 2.7343 (refractive
+      index 1.654) yields a gap width of 0.475% at resolution 80.
+    reason: the statement contains the number 80, which none of its quotes contain
+    quotes:
+    - bcc 136 Riesz 2.7343 (1.654) 0.428 / 0.449 / 0.464 / 0.475 0.488
+    - 'A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure,
+      on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave
+      extremal set, refinement of the ba'
+    - bcc 136 Riesz
+    - 2.7343 (1.654)
+  - statement: An MPB simulation of an fcc 118 Riesz design after two rounds of perturbed restarts at
+      a dielectric contrast of 2.8108 (refractive index 1.677) produces a gap w
+    reason: the statement contains the number 80, which none of its quotes contain
+    quotes:
+    - fcc 118 Riesz, 2 rounds 2.8108 (1.677) 0.409 / 0.436 / 0.465 / 0.479 0.503
+    - 'A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure,
+      on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave
+      extremal set, refinement of the ba'
+    - fcc 118 Riesz, 2 rounds
+    - 2.8108 (1.677)
+  - statement: An MPB calculation for a sc 88 polyhedral design after 1 round of perturbed restarts at
+      a contrast of 2.8272 (refractive index 1.681) yields a gap width of 0.49
+    reason: the statement contains the number 80, which none of its quotes contain
+    quotes:
+    - sc 88 polyh., 1 round 2.8272 (1.681) 0.424 / 0.448 / 0.478 / 0.491 0.515
+    - 'A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure,
+      on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave
+      extremal set, refinement of the ba'
+    - sc 88 polyh., 1 round
+    - 2.8272 (1.681)
+  tokens:
+    input: 41774
+    output: 3014
+  fetched_chars: 107079

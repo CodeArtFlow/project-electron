@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2611.32664v1
 doi: null
-title: A library-based approach for inverse reconstruction of cavity depth using angle-resolved
-  cathodoluminescence
+title: A library-based approach for inverse reconstruction of cavity depth using angle-resolved cathodoluminescence
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-11-24'
@@ -25,6 +24,48 @@ id: CAND-20261125-0087
 harvested_date: '2026-11-25'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-29'
+  reason: the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Evaluating the simulation-trained ResNet-18 neural network on test simulated AR-CL images
+      yields a root-mean-square error of 37.38 nm for depth reconstruction a
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Combining
+      bias and residual spread yields a root-mean-square-error (RM'''
+    quotes:
+    - Combining bias and residual spread yields a root-mean-square-error (RMSE = b2 + σ2) of 37.38 nm,
+      quantifying the overall reconstruction performance of this network analysis.
+    - The comparison between depth predictions and the ground truth input of the simulations for one trained
+      network is plotted in Figure 3b.
+    - To assess the reconstruction performance, we repeat the training using 20 different random seeds
+      to initialize the training setup.
+    - We train a ResNet-18 neural network [23] on the training data and track its convergence over a course
+      of 50 epochs using the validation data
+  - statement: The ResNet-18 neural network depth reconstruction on experimental AR-CL data yields an
+      overall root-mean-square error of 132 nm relative to tilted-SEM reference
+    reason: the statement contains the number 18, which none of its quotes contain
+    quotes:
+    - Using tilted SEM as reference, we find a bias (mean residual) of 96 nm and an overall standard deviation
+      of 90 nm, yielding an RMSE of 132 nm.
+    - Next, we test the simulation-trained model on an experimentally measured dataset composed of 16
+      AR-CL measurements taken on 4 different cavities with depths between 0.9 and 2.5 µm, each for 4
+      different e-beam positions on the vertical symme
+  - statement: 'The ResNet-18 neural network depth reconstruction on experimental AR-CL data yields an
+      overall root-mean-square error of 130 nm relative to AFM reference depth '
+    reason: the statement contains the number 18, which none of its quotes contain
+    quotes:
+    - Using AFM as reference, these values become -84 nm, 99 nm and 130 nm respectively.
+    - Next, we test the simulation-trained model on an experimentally measured dataset composed of 16
+      AR-CL measurements taken on 4 different cavities with depths between 0.9 and 2.5 µm, each for 4
+      different e-beam positions on the vertical symme
+  tokens:
+    input: 21050
+    output: 1654
+  fetched_chars: 70383

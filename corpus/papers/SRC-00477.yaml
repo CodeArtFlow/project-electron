@@ -1,0 +1,104 @@
+id: SRC-00477
+title: 'OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator'
+doi: null
+arxiv_id: 2611.32662v1
+url: https://arxiv.org/abs/2611.32662v1
+venue_id: arxiv_api
+authors:
+- name: Ewout van Nimwegen
+  affiliation: null
+  corresponding: null
+- name: Elijah Seth Cishugi
+  affiliation: null
+  corresponding: null
+- name: Hendrik Folmer
+  affiliation: null
+  corresponding: null
+- name: Marco Ottavi
+  affiliation: null
+  corresponding: null
+- name: Kuan-Hsun Chen
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-24'
+retrieved_date: '2026-11-29'
+access: full_text
+read_scope: Automated reading. The full PDF text (37,021 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.32662v1 on
+  2026-11-29. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“AGR OpenWoud 87046 24761 143 112 0 Vitis 180974 109229 191 404 16”
+
+  “TABLE III: OpenWoud resource utilization report Kria.”
+
+  “SET MODEL 6LUT (117120) DFF (234240) DSP (1248) BRAM (144) URAM (64)”
+
+  “AGR T64 13,691 29,704 14,292 14,292 297 128 170”
+
+  “TABLE IV: OpenWoud resource utilization report PolarFire.”
+
+  “SET MODEL Fab 4LUT Fab DFF Intf 4LUT Intf DFF Math uSRAM LSRAM”
+
+  “All FPGA experiments run with a system clock of 100MHz.”'
+method_summary: '“OpenWoud is synthesized for the low-end Xilinx/AMD Kria KV260 System on Chip (SoC) (Vivado
+  2022.2), used for on-target inference and Microsemi PolarFire SoC (Libero 2022.1) for cross-vendor validation.”
+
+  “Benchmark tests are performed using two synthetic datasets called AGRAWAL by Agrawal et al [24] and
+  LED by Breiman et al [11] (each contains abrupt, gradual and mixed drift) and, two real datasets: Forest
+  cover type (COVTYPE) by Blackard et al [25], and KDD Cup 1999 (KDD-99) for network intrusion detection
+  by Hettich et al [26].”'
+limitations: '“In this work, the considered models are restricted to T = 64 trees with a depth of D =
+  9, as the smallest target (Kria) has limited LUTs and BRAM depth respectively.”
+
+  “Both the CPU baseline and hardware accelerators use the binary attribute optimization, as the latter
+  only accept binary attributes.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13554
+    output: 3104
+  claims_accepted: 3
+  claims_rejected: 4
+  rejected:
+  - statement: OpenWoud achieves an accuracy of 86.69% on the AGRAWAL dataset with 2 concepts and drift
+      width w1.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - 2 1 86.45 ± 0.26 79.04 ± 1.84 83.21 ± 0.06 86.69 ± 0.46 16.11s 9.1s 25.9s 0.6 0.4
+    - We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal,
+      till the DMA-finished interrupt on the hard-processor.
+    - AGRAWAL
+    - OpenWoud (FPGA)
+  - statement: OpenWoud achieves an inference time of 25.9 s on the AGRAWAL dataset with 2 concepts and
+      drift width w1.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - 2 1 86.45 ± 0.26 79.04 ± 1.84 83.21 ± 0.06 86.69 ± 0.46 16.11s 9.1s 25.9s 0.6 0.4
+    - We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal,
+      till the DMA-finished interrupt on the hard-processor.
+    - AGRAWAL
+    - OpenWoud (FPGA)
+  - statement: OpenWoud achieves an accuracy of 69.87% on the COVTYPE dataset.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - COVTYPE - - 72.8 56.98 62.56 69.87 12.71s 6.78s 25.24s 0.5 0.3
+    - We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal,
+      till the DMA-finished interrupt on the hard-processor.
+    - OpenWoud (FPGA)
+  - statement: OpenWoud achieves an inference time of 25.24 s on the COVTYPE dataset.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - COVTYPE - - 72.8 56.98 62.56 69.87 12.71s 6.78s 25.24s 0.5 0.3
+    - We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal,
+      till the DMA-finished interrupt on the hard-processor.
+    - OpenWoud (FPGA)
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  2). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

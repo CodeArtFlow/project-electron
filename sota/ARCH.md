@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-11-28.
+Topic code `ARCH`. Last reviewed 2026-11-29.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -155,6 +155,10 @@ Topic code `ARCH`. Last reviewed 2026-11-28.
   - `CLM-ARCH-0279` · device GateMate M1A1 FPGA, limitation_cause controller designed into FPGA for the W5500 Ethernet · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00455
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.1 GHz** — All FPGA experiments run with a system clock frequency of 100MHz.
+  - `CLM-ARCH-0298` · clock_type system clock · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00477
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -754,6 +758,14 @@ Topic code `ARCH`. Last reviewed 2026-11-28.
   - `CLM-ARCH-0278` · benchmark ImageNet-1K, process 7-nm ASAP7 PDK, t_clk 2,000 ps · grade B · credibility unknown · simulated · as of 2026-11-24
   - sources: SRC-00450
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- OpenWoud synthesized on Kria for AGRAWAL dataset requires 87046 6LUTs.
+  - `CLM-ARCH-0296` · platform Kria, dataset AGR, resource_type 6LUT · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00477
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- OpenWoud synthesized on PolarFire SoC for AGRAWAL dataset with 64 trees requires 13,691 Fab 4LUTs.
+  - `CLM-ARCH-0297` · platform PolarFire, dataset AGR, trees T64, resource_type Fab 4LUT · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00477
+  - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
 - Split-Comm achieves a 1.45x speedup for partial-prefill when N=512.
   - `CLM-ARCH-0287` · stage partial-prefill · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00458
@@ -1328,6 +1340,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 295
-- grades: {'B': 295}
-- distinct sources: 105
+- claims: 298
+- grades: {'B': 298}
+- distinct sources: 106

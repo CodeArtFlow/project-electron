@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**35872 pair(s)** as of 2026-11-28.
+**36835 pair(s)** as of 2026-11-29.
 
 ## `area_die` (37 pair(s))
 
@@ -95,7 +95,7 @@ Pairs of claims that measure the same quantity in the same unit and disagree num
 
 _and 17 more_
 
-## `energy` (3464 pair(s))
+## `energy` (4013 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -103,6 +103,7 @@ _and 17 more_
 | `CLM-MAT-0275` = 995 meV | `CLM-MAT-0413` = -1000 meV | 200% | desorption_state=molecular | system=square lattice |
 | `CLM-MAT-0409` = -91.5 meV | `CLM-PROC-0031` = 91 meV | 199% | direction=In-plane | error_metric=root-mean-square deviation per formula unit |
 | `CLM-MAT-0086` = 52.4 meV | `CLM-MAT-0405` = -51.9 meV | 199% | material=CrGeCN4, method=PBE+SOC | direction=In-plane |
+| `CLM-MAT-0472` = 135 meV | `CLM-MAT-0486` = -137 meV | 199% | excitation=lowest-energy bright exciton | heterostructure_type=Cr2O3/Fe2O3/Cr2O3 |
 | `CLM-MAT-0113` = 15.9 meV | `CLM-MAT-0408` = -15.65 meV | 198% | method=three-band nearest-neighbor exciton-geometric calculation | direction=Out-of-plane |
 | `CLM-MAT-0306` = 89.9 meV | `CLM-MAT-0409` = -91.5 meV | 198% | polarization_state=P↑ | direction=In-plane |
 | `CLM-MAT-0085` = 53.3 meV | `CLM-MAT-0405` = -51.9 meV | 197% | material=CrSiCN4, method=PBE+SOC | direction=In-plane |
@@ -113,7 +114,10 @@ _and 17 more_
 | `CLM-MAT-0078` = 4810 meV | `CLM-MAT-0453` = -4640 meV | 196% | defect_complex=VAl(ON)3, model=DFT | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0291` = 2800 meV | `CLM-MAT-0414` = -2700 meV | 196% | trap_type=isolated bi-Ed | system=graphene |
 | `CLM-MAT-0408` = -15.65 meV | `CLM-MAT-0471` = 15 meV | 196% | direction=Out-of-plane | orbital=Nb p orbitals |
+| `CLM-MAT-0413` = -1000 meV | `CLM-MAT-0488` = 1053 meV | 195% | system=square lattice | material=CrN, defect_type=mixed VCr-VN pairs, location=bulk |
+| `CLM-MAT-0313` = 130 meV | `CLM-MAT-0486` = -137 meV | 195% | material=SmNiO3 | heterostructure_type=Cr2O3/Fe2O3/Cr2O3 |
 | `CLM-MAT-0078` = 4810 meV | `CLM-MAT-0172` = -5090 meV | 194% | defect_complex=VAl(ON)3, model=DFT | material=MLBP |
+| `CLM-MAT-0201` = 370 meV | `CLM-MAT-0490` = -346 meV | 194% | band=2.3 eV emission, impurity_content=<0.1 ppm | material=TiN, defect_type=compact 2VTi + 2VN cluster, location=surface |
 | `CLM-MAT-0077` = 4330 meV | `CLM-MAT-0453` = -4640 meV | 193% | defect_complex=VAl(ON)3 | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0456` = 195 meV | `CLM-MEM-0040` = -180 meV | 192% | ligand_class=halogen-free phosphonate ligands, transition=alkyl to alkenyl, evaluation_method=MLIP-calculated | method=DFT |
 | `CLM-MAT-0001` = 59.8 meV | `CLM-MAT-0407` = -65.9 meV | 191% | mechanism=surface polar phonon, substrate=SiO2 | direction=In-plane |
@@ -135,12 +139,8 @@ _and 17 more_
 | `CLM-MAT-0394` = 1160 meV | `CLM-MAT-0413` = -1000 meV | 186% | functional=PBE | system=square lattice |
 | `CLM-MAT-0172` = -5090 meV | `CLM-MAT-0274` = 5922 meV | 186% | material=MLBP | desorption_state=atomic |
 | `CLM-MAT-0077` = 4330 meV | `CLM-MAT-0172` = -5090 meV | 185% | defect_complex=VAl(ON)3 | material=MLBP |
-| `CLM-MAT-0086` = 52.4 meV | `CLM-MAT-0406` = -61.8 meV | 185% | material=CrGeCN4, method=PBE+SOC | direction=In-plane |
-| `CLM-MAT-0290` = 3000 meV | `CLM-MAT-0452` = -3590 meV | 184% | trap_type=isolated bi-Si3 | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
-| `CLM-MAT-0276` = 2994 meV | `CLM-MAT-0452` = -3590 meV | 183% | desorption_state=molecular | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
-| `CLM-MAT-0077` = 4330 meV | `CLM-MAT-0452` = -3590 meV | 183% | defect_complex=VAl(ON)3 | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
 
-_and 3424 more_
+_and 3973 more_
 
 ## `energy_advantage_ratio` (19 pair(s))
 
@@ -166,7 +166,7 @@ _and 3424 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (1343 pair(s))
+## `frequency` (1397 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -211,9 +211,9 @@ _and 3424 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0061` = 7.48 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | corner_radius=1.4 mm |
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0125` = 6 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | pump_detuning=27 MHz |
 
-_and 1303 more_
+_and 1357 more_
 
-## `length_device` (7767 pair(s))
+## `length_device` (8127 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -258,7 +258,7 @@ _and 1303 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0143` = 1.136 nm | 100% | component=fiber delay line | structure=hydrogen-passivated zigzag graphene nanoribbon with six zigzag chains |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0151` = 2200 nm | 100% | component=fiber delay line | laser_fluence=5 mJ/cm2, location=center of the laser track, direction=Y-direction |
 
-_and 7727 more_
+_and 8087 more_
 
 ## `power` (570 pair(s))
 

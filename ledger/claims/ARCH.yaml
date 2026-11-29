@@ -8452,3 +8452,78 @@ claims:
       unit: percent
     conditions:
       baseline: gem5
+- id: CLM-ARCH-0296
+  topic: ARCH
+  statement: OpenWoud synthesized on Kria for AGRAWAL dataset requires 87046 6LUTs.
+  sources:
+  - SRC-00477
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-24'
+  created: '2026-11-29'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    platform: Kria
+    dataset: AGR
+    resource_type: 6LUT
+- id: CLM-ARCH-0297
+  topic: ARCH
+  statement: OpenWoud synthesized on PolarFire SoC for AGRAWAL dataset with 64 trees requires 13,691 Fab
+    4LUTs.
+  sources:
+  - SRC-00477
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-24'
+  created: '2026-11-29'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 6
+  conditions:
+    platform: PolarFire
+    dataset: AGR
+    trees: T64
+    resource_type: Fab 4LUT
+- id: CLM-ARCH-0298
+  topic: ARCH
+  statement: All FPGA experiments run with a system clock frequency of 100MHz.
+  sources:
+  - SRC-00477
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-11-24'
+  created: '2026-11-29'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    clock_type: system clock
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: false
+    as_published:
+      value: 100.0
+      unit: MHz
+    si_base:
+      value: 100000000.0
+      unit: Hz
+    display:
+      value: 0.1
+      unit: GHz
+    conditions:
+      clock_type: system clock

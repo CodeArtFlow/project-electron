@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-11-28.
+Topic code `PHOT`. Last reviewed 2026-11-29.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -614,6 +614,22 @@ Topic code `PHOT`. Last reviewed 2026-11-28.
   - `CLM-PHOT-0200` · implementation_type four-channel wavelength division multiplexing implementation, dataset four-class Fashion-MNIST task · grade B · credibility unknown · measured · as of 2026-11-23
   - sources: SRC-00443
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The optical power measured at the tapered fiber was approximately 20 mW.
+  - `CLM-PHOT-0211` · measurement_location tapered fiber · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00479
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Total power measured leaving the resonator is 2.58 nW under the specified experimental spectrum measurement.
+  - `CLM-PHOT-0212` · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00479
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- A linear fit of the mean fluorescence emitted photon energy as a function of substrate temperature gives a slope of 8.23 µeV °C⁻¹.
+  - `CLM-PHOT-0213` · pump_wavelength 1565 nm · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00479
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The theoretical model predicts an optimum pump wavelength of 1562.65 nm for the spectral figure of merit.
+  - `CLM-PHOT-0214` · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00479
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 - The constructed cavity achieves a finesse of approximately 17.
   - `CLM-PHOT-0207` · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00471
@@ -941,6 +957,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 210
-- grades: {'B': 203, 'A': 7}
-- distinct sources: 72
+- claims: 214
+- grades: {'B': 207, 'A': 7}
+- distinct sources: 73

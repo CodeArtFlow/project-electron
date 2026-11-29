@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-11-28.
+Topic code `MAT`. Last reviewed 2026-11-29.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -274,6 +274,36 @@ Topic code `MAT`. Last reviewed 2026-11-28.
   - `CLM-MAT-0449` · carrier_type electron · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00453
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **-2.19498e-05 fJ** — The magnetic coupling energy per unit cell in the fully magnetic Cr2O3/Fe2O3/Cr2O3 trilayer is -137 meV.
+  - `CLM-MAT-0486` · heterostructure_type Cr2O3/Fe2O3/Cr2O3 · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00478
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **-9.61306e-08 fJ** — The interlayer magnetic coupling energy per unit cell for Cr2O3/Ga2O3/Cr2O3 is -0.6 meV.
+  - `CLM-MAT-0487` · heterostructure_type Cr2O3/Ga2O3/Cr2O3 · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00478
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.000168709 fJ** — In bulk CrN, the mean association energy for mixed VCr-VN pairs is +1.053 eV.
+  - `CLM-MAT-0488` · material CrN, defect_type mixed VCr-VN pairs, location bulk · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **3.47672e-05 fJ** — The compact 2VTi + 2VN cluster in bulk TiN has an association energy of +0.217 eV per vacancy.
+  - `CLM-MAT-0489` · material TiN, defect_type compact 2VTi + 2VN cluster, location bulk · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **-5.54353e-05 fJ** — The compact 2VTi + 2VN cluster at the TiN surface has an association energy of -0.346 eV per vacancy.
+  - `CLM-MAT-0490` · material TiN, defect_type compact 2VTi + 2VN cluster, location surface · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.000190339 fJ** — In bulk CrN, the association energy for the compact 2VCr + 2VN cluster is +1.188 eV per vacancy.
+  - `CLM-MAT-0491` · material CrN, defect_type 2VCr + 2VN · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0182 — see the open register
+- **6.90538e-05 fJ** — At the CrN surface, the association energy of the compact 2VCr + 2VN cluster is +0.431 eV per vacancy.
+  - `CLM-MAT-0492` · material CrN, defect_type 2VCr + 2VN · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0182 — see the open register
 - **-0.000575181 fJ** — PerovAgent achieved a mean campaign-best binding energy of -3.59 eV after the initial iteration.
   - `CLM-MAT-0452` · metric mean campaign-best binding energy, evaluation_method pretrained MLIP with dispersion corrections · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00462
@@ -653,6 +683,18 @@ Topic code `MAT`. Last reviewed 2026-11-28.
   - `CLM-MAT-0446` · material MAPbI3 · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00453
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.257 nm** — The interlayer distance for the Gr/Fe2O3/Gr hybrid heterostructure is 2.57 Å.
+  - `CLM-MAT-0484` · heterostructure_type Gr/Fe2O3 · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00478
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.247 nm** — The interlayer distance for the MoS2/Fe2O3/MoS2 hybrid heterostructure is 2.47 Å.
+  - `CLM-MAT-0485` · heterostructure_type MoS2/Fe2O3 · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00478
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.4157 nm** — The volume-equivalent pseudo-cubic lattice parameter of relaxed Corliss-AFM CrN is 4.157 Å.
+  - `CLM-MAT-0493` · material CrN, magnetic_order Corliss-AFM · grade B · credibility unknown · simulated · as of 2026-11-24
+  - sources: SRC-00480
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 - **0.43 nm** — The RMS surface roughness of the as-grown heterostructure is 0.43 nm.
   - `CLM-MAT-0450` · measurement_area 3 × 3 μm² · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00460
@@ -1531,6 +1573,30 @@ Topic code `MAT`. Last reviewed 2026-11-28.
   - `CLM-MAT-0483` · material_stack t(2+1)LG-CW, excitation_energy 2.47 eV, phonon_mode C2,1 · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00475
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- At 3 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals exhibit a saturation moment of 1.67 ± 0.12 µB/f.u.
+  - `CLM-MAT-0494` · temperature 3 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At 395 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals exhibit a saturation magnetization of 0.22 µB/f.u.
+  - `CLM-MAT-0495` · temperature 395 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At 3 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals have a remanent magnetization of 0.17 µB/f.u.
+  - `CLM-MAT-0496` · temperature 3 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At 3 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals exhibit a coercive field of 720 Oe.
+  - `CLM-MAT-0497` · temperature 3 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At 395 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals have a remanent magnetization of 0.03 µB/f.u.
+  - `CLM-MAT-0498` · temperature 395 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At 395 K, VαCrβFeγCoδNi1-α-β-γ-δS2-x crystals exhibit a coercive field of 340 Oe.
+  - `CLM-MAT-0499` · temperature 395 K · grade B · credibility unknown · measured · as of 2026-11-24
+  - sources: SRC-00481
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 - Phono3GPU on the RTX PRO 6000 Blackwell achieves total wall times that are 2 to 6 times shorter compared to a GPU plug-in for phono3py.
   - `CLM-MAT-0451` · hardware RTX PRO 6000 Blackwell, baseline GPU plug-in for phono3py · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00461
@@ -2299,9 +2365,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0181` — temperature: _unexamined; classification pending_
   - claims: CLM-MAT-0474, CLM-MAT-0475
   - missing data: `not yet named`
+- `CFL-0182` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0491, CLM-MAT-0492
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 483
-- grades: {'B': 483}
-- distinct sources: 168
+- claims: 499
+- grades: {'B': 499}
+- distinct sources: 171
