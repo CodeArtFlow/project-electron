@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-11-29.
+Topic code `MAT`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -719,6 +719,21 @@ Topic code `MAT`. Last reviewed 2026-11-29.
   - sources: SRC-00467
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0180 — see the open register
+- **≈3.4 nm** — The moiré periodicity of the twisted NaNbO3 membrane stack with a twist angle of 6.7° is approximately 3.4 nm.
+  - `CLM-MAT-0500` · material NaNbO3 · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00482
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0183, CFL-0184 — see the open register
+- **≈1.5 nm** — The moiré periodicity of the twisted NaNbO3 membrane stack with a twist angle of 15.2° is approximately 1.5 nm.
+  - `CLM-MAT-0501` · material NaNbO3 · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00482
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0183, CFL-0185 — see the open register
+- **≈0.76 nm** — The moiré periodicity of the twisted NaNbO3 membrane stack with a twist angle of 30.0° is approximately 0.76 nm.
+  - `CLM-MAT-0502` · material NaNbO3 · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00482
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0184, CFL-0185 — see the open register
 
 ### power
 
@@ -1894,6 +1909,10 @@ Topic code `MAT`. Last reviewed 2026-11-29.
   - `CLM-MAT-0476` · model PET-OMATPES-L · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00470
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **171 degC** — The melting transition of the AcPNB ionic pair occurs at 171 °C.
+  - `CLM-MAT-0507` · transition_type melting transition, measurement_method DSC · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### temperature delta
 
@@ -2054,6 +2073,22 @@ Topic code `MAT`. Last reviewed 2026-11-29.
   - `CLM-MAT-0473` · model MatterSim-5M, system InxGa1-xN · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00470
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **7.7 ns** — AcPNB exhibits a prompt fluorescence lifetime of 7.7 ns in the solid state.
+  - `CLM-MAT-0503` · material AcPNB, sample_state solid-state, lifetime_type prompt fluorescence lifetime · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **10200 ns** — AcPNB exhibits a delayed fluorescence lifetime of 10.2 μs in the solid state.
+  - `CLM-MAT-0504` · material AcPNB, sample_state solid-state, lifetime_type delayed lifetime · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **4 ns** — AcSA displays a prompt lifetime of 4.0 ns.
+  - `CLM-MAT-0505` · material AcSA, lifetime_type prompt lifetime · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **2800 ns** — AcSA displays a delayed lifetime of 2.8 μs.
+  - `CLM-MAT-0506` · material AcSA, lifetime_type delayed lifetime · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -2107,6 +2142,10 @@ Topic code `MAT`. Last reviewed 2026-11-29.
   - `CLM-MAT-0270` · operating_condition transverse open-circuit conditions · grade B · credibility unknown · projected · as of 2026-11-02
   - sources: SRC-00278
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.27 V** — Cyclic voltammetry measurement of AcPNB reveals an oxidation peak at a potential of 0.27 V.
+  - `CLM-MAT-0508` · material AcPNB, measurement_method cyclic voltammetry, feature oxidation peak · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -2132,6 +2171,10 @@ Topic code `MAT`. Last reviewed 2026-11-29.
   - `CLM-MAT-0357` · source Cu-Anode, equipment Bruker D8 equipped with a monochromator · grade B · credibility unknown · measured · as of 2026-11-13
   - sources: SRC-00367
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.578 um** — AcPNB exhibits steady-state PL emission centered at 578 nm upon excitation at 355 nm.
+  - `CLM-MAT-0509` · material AcPNB, excitation_wavelength 355 nm, measurement emission centred · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00487
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -2368,9 +2411,18 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0182` — energy: _unexamined; classification pending_
   - claims: CLM-MAT-0491, CLM-MAT-0492
   - missing data: `not yet named`
+- `CFL-0183` — length_device: _unexamined; classification pending_
+  - claims: CLM-MAT-0500, CLM-MAT-0501
+  - missing data: `not yet named`
+- `CFL-0184` — length_device: _unexamined; classification pending_
+  - claims: CLM-MAT-0500, CLM-MAT-0502
+  - missing data: `not yet named`
+- `CFL-0185` — length_device: _unexamined; classification pending_
+  - claims: CLM-MAT-0501, CLM-MAT-0502
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 499
-- grades: {'B': 499}
-- distinct sources: 171
+- claims: 509
+- grades: {'B': 509}
+- distinct sources: 173

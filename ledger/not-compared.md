@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**36835 pair(s)** as of 2026-11-29.
+**38198 pair(s)** as of 2026-11-30.
 
 ## `area_die` (37 pair(s))
 
@@ -213,7 +213,7 @@ _and 3973 more_
 
 _and 1357 more_
 
-## `length_device` (8127 pair(s))
+## `length_device` (8430 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -258,7 +258,7 @@ _and 1357 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0143` = 1.136 nm | 100% | component=fiber delay line | structure=hydrogen-passivated zigzag graphene nanoribbon with six zigzag chains |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0151` = 2200 nm | 100% | component=fiber delay line | laser_fluence=5 mJ/cm2, location=center of the laser track, direction=Y-direction |
 
-_and 8087 more_
+_and 8390 more_
 
 ## `power` (570 pair(s))
 
@@ -320,7 +320,7 @@ _and 530 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (16265 pair(s))
+## `relative_deviation` (16526 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -365,7 +365,7 @@ _and 530 more_
 | `CLM-EDA-0052` = 76.7 percent | `CLM-MAT-0111` = -60 percent | 178% | optimizer_variant=PVTSizing 2.0, baseline=RobustAnalog | sample=B1-1 |
 | `CLM-MAT-0481` = -17 percent | `CLM-PROC-0026` = 13.2 percent | 178% | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG | material=WS2 |
 
-_and 16225 more_
+_and 16486 more_
 
 ## `resistance` (5 pair(s))
 
@@ -388,7 +388,7 @@ _and 16225 more_
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0017` = 13.5 dimensionless | 63% | scope=across all three attention mechanisms and batch sizes | target_gas=NO2, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0016` = 12.2 dimensionless | 59% | scope=across all three attention mechanisms and batch sizes | target_gas=CH4, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 
-## `temperature` (608 pair(s))
+## `temperature` (643 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -401,6 +401,7 @@ _and 16225 more_
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0004` = -73.15 degC | 186% | time_after_cooling_onset=10 s | calculation=optical phonon and surface polar phonon scattering |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0293` = -73.15 degC | 186% | time_after_cooling_onset=10 s | mn_content=0.1, compensation_degree=Kmax |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0053` = 230 degC | 185% | device=QHARS device | synthesis_approach=phosphine-free colloidal approach |
+| `CLM-DEV-0035` = -204.1 degC | `CLM-MAT-0507` = 171 degC | 184% | relaxation_temperature=TLIESST | transition_type=melting transition, measurement_method=DSC |
 | `CLM-DEV-0035` = -204.1 degC | `CLM-PROC-0075` = 160 degC | 178% | relaxation_temperature=TLIESST | material=Ta₂O₅, acceleration_voltage=250 V |
 | `CLM-DEV-0017` = 25.35 degC | `CLM-MAT-0356` = -33.15 degC | 176% | temperature_control_system=VAHEAT system | material=Pr1−xCaxMnO3 (PCMO) |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0091` = -113.1 degC | 175% | time_after_cooling_onset=10 s | pressure=ambient pressure, magnetic_field=0.05 T |
@@ -410,7 +411,9 @@ _and 16225 more_
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0003` = -123.1 degC | 169% | time_after_cooling_onset=10 s | calculation=acoustic phonon scattering |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0307` = 186.9 degC | 169% | device=QHARS device | property=T N |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0003` = -123.1 degC | 166% | time_after_cooling_onset=10 s | calculation=acoustic phonon scattering |
+| `CLM-DEV-0076` = -257.6 degC | `CLM-MAT-0507` = 171 degC | 166% | sample=NbN/I/FePt | transition_type=melting transition, measurement_method=DSC |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0292` = -133.1 degC | 164% | time_after_cooling_onset=10 s | mn_content=0.03, acceptor_binding_energy_e0=96.9 meV |
+| `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0507` = 171 degC | 163% | device=QHARS device | transition_type=melting transition, measurement_method=DSC |
 | `CLM-DEV-0076` = -257.6 degC | `CLM-PROC-0075` = 160 degC | 162% | sample=NbN/I/FePt | material=Ta₂O₅, acceleration_voltage=250 V |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0292` = -133.1 degC | 161% | time_after_cooling_onset=10 s | mn_content=0.03, acceptor_binding_energy_e0=96.9 meV |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-PROC-0075` = 160 degC | 159% | device=QHARS device | material=Ta₂O₅, acceleration_voltage=250 V |
@@ -429,11 +432,8 @@ _and 16225 more_
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0342` = -213.1 degC | 140% | time_after_cooling_onset=10 s | measurement_method=angle resolved photoemission spectroscopy (ARPES) |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0279` = 106.9 degC | 139% | device=QHARS device | sample_layer=IrMn3(10 nm)/Py bilayer |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0356` = -33.15 degC | 139% | time_after_cooling_onset=10 s | material=Pr1−xCaxMnO3 (PCMO) |
-| `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0342` = -213.1 degC | 138% | time_after_cooling_onset=10 s | measurement_method=angle resolved photoemission spectroscopy (ARPES) |
-| `CLM-DEV-0035` = -204.1 degC | `CLM-MAT-0093` = 76.85 degC | 138% | relaxation_temperature=TLIESST | magnetic_field=0.05 T |
-| `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0325` = -233.1 degC | 136% | time_after_cooling_onset=10 s | material=GdN |
 
-_and 568 more_
+_and 603 more_
 
 ## `temperature_delta` (52 pair(s))
 
@@ -494,13 +494,15 @@ _and 12 more_
 | `CLM-MAT-0006` = 22 W/(m*K) | `CLM-MAT-0439` = 140 W/(m*K) | 84% | material=𝛽-Ga2O3 substrate, orientation=(010), direction=cross-plane | structure=Al (70 nm)/Si structure |
 | `CLM-MAT-0006` = 22 W/(m*K) | `CLM-MAT-0438` = 93 W/(m*K) | 76% | material=𝛽-Ga2O3 substrate, orientation=(010), direction=cross-plane | structure=Al (70 nm)/Si structure |
 
-## `throughput_tool` (1 pair(s))
+## `throughput_tool` (3 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
 | `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0027` = 8.64e+15 wph | 100% | data_type=metric packets | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission |
+| `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 100% | data_type=metric packets | core_type=single computing core |
+| `CLM-PHOT-0027` = 8.64e+15 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 81% | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission | core_type=single computing core |
 
-## `time` (4980 pair(s))
+## `time` (5677 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -537,17 +539,17 @@ _and 12 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0077` = 1.752e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0078` = 4.576e+11 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0079` = 3.79e+08 ns | 100% | device_type=FTJ, architecture=Naive | path_budget=64 |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0081` = 2.5e+10 ns | 100% | device_type=FTJ, architecture=Naive | benchmark=fadd |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0007` = 2.17e+08 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_solves=144 solves, layer_matrix_size=578 × 578, hardware=RTX 5090, precision=single precision |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0008` = 2.04e+11 ns | 100% | device_type=FTJ, architecture=Naive | iterations=440 iterations, hardware=desktop processor, precision=double precision |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0119` = 0.00029 ns | 100% | device_type=FTJ, architecture=Naive | material=MAPbBr3, measurement_method=Time-resolved optical Kerr-effect measurements |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0120` = 0.0007 ns | 100% | device_type=FTJ, architecture=Naive | measurement_method=Time-resolved optical Kerr-effect measurements |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0123` = 0.00015 ns | 100% | device_type=FTJ, architecture=Naive | measurement_method=Multidimensional coherent spectroscopy |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0127` = 0.0003 ns | 100% | device_type=FTJ, architecture=Naive | feature=XA |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0170` = 0.002 ns | 100% | device_type=FTJ, architecture=Naive | state=bright exciton |
 
-_and 4940 more_
+_and 5637 more_
 
-## `voltage` (134 pair(s))
+## `voltage` (172 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -557,6 +559,8 @@ _and 4940 more_
 | `CLM-DEV-0067` = 0.47 V | `CLM-MAT-0247` = -1.96 V | 124% | device_architecture=Gr/n-Si, illumination=AM 1.5G, 100 mW cm⁻² | substituent=−H |
 | `CLM-MAT-0100` = 0.38 V | `CLM-MAT-0247` = -1.96 V | 119% | charging_voltage=0.6 V versus Ag/AgCl | substituent=−H |
 | `CLM-DEV-0026` = 12.65 V | `CLM-MAT-0247` = -1.96 V | 115% | device_type=VO2 thin film device, temperature=330 K, transition_type=set | substituent=−H |
+| `CLM-MAT-0247` = -1.96 V | `CLM-MAT-0508` = 0.27 V | 114% | substituent=−H | material=AcPNB, measurement_method=cyclic voltammetry, feature=oxidation peak |
+| `CLM-DEV-0128` = 42 V | `CLM-MAT-0247` = -1.96 V | 105% | voltage_type=punch-through voltage (Vpt) | substituent=−H |
 | `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0247` = -1.96 V | 104% | interlayer_distance=0.6 nm | substituent=−H |
 | `CLM-DEV-0006` = 85 V | `CLM-MAT-0247` = -1.96 V | 102% | incident_peak_electric_field=150 kV/cm | substituent=−H |
 | `CLM-MAT-0247` = -1.96 V | `CLM-PROC-0076` = 250 V | 101% | substituent=−H | material=Ta₂O₅, chamber_temperature=160 °C |
@@ -568,6 +572,8 @@ _and 4940 more_
 | `CLM-DEV-0067` = 0.47 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | device_architecture=Gr/n-Si, illumination=AM 1.5G, 100 mW cm⁻² | operating_condition=transverse open-circuit conditions |
 | `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | interlayer_distance=0.6 nm | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | interlayer_distance=0.6 nm | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0128` = 42 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | voltage_type=punch-through voltage (Vpt) | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
+| `CLM-DEV-0128` = 42 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | voltage_type=punch-through voltage (Vpt) | operating_condition=transverse open-circuit conditions |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0099` = 0.53 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | charging_voltage=0.6 V versus Ag/AgCl |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0100` = 0.38 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | charging_voltage=0.6 V versus Ag/AgCl |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0240` = 0.9 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | substituent=−F |
@@ -578,6 +584,7 @@ _and 4940 more_
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0245` = 1.63 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | substituent=−OSO2CF3 |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0246` = 1.99 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | substituent=−O (BA) |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0247` = -1.96 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | substituent=−H |
+| `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0508` = 0.27 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | material=AcPNB, measurement_method=cyclic voltammetry, feature=oxidation peak |
 | `CLM-MAT-0064` = 1.5e-07 V | `CLM-PROC-0076` = 250 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | material=Ta₂O₅, chamber_temperature=160 °C |
 | `CLM-MAT-0099` = 0.53 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | charging_voltage=0.6 V versus Ag/AgCl | operating_condition=transverse open-circuit conditions |
 | `CLM-MAT-0100` = 0.38 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | charging_voltage=0.6 V versus Ag/AgCl | operating_condition=transverse open-circuit conditions |
@@ -586,15 +593,10 @@ _and 4940 more_
 | `CLM-MAT-0242` = 1.95 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−Cl | operating_condition=transverse open-circuit conditions |
 | `CLM-MAT-0243` = 1.1 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−ONO2 | operating_condition=transverse open-circuit conditions |
 | `CLM-MAT-0244` = 1.4 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−ONO | operating_condition=transverse open-circuit conditions |
-| `CLM-MAT-0245` = 1.63 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−OSO2CF3 | operating_condition=transverse open-circuit conditions |
-| `CLM-MAT-0246` = 1.99 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−O (BA) | operating_condition=transverse open-circuit conditions |
-| `CLM-MAT-0247` = -1.96 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | substituent=−H | operating_condition=transverse open-circuit conditions |
-| `CLM-MAT-0270` = 2.94e-06 V | `CLM-MEM-0011` = 2.32 V | 100% | operating_condition=transverse open-circuit conditions | device=Ag/TiOx/NiOx/p++-Si device, operation=SET voltage (V SET) |
-| `CLM-MAT-0270` = 2.94e-06 V | `CLM-PROC-0076` = 250 V | 100% | operating_condition=transverse open-circuit conditions | material=Ta₂O₅, chamber_temperature=160 °C |
 
-_and 94 more_
+_and 132 more_
 
-## `wavelength` (554 pair(s))
+## `wavelength` (581 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -611,6 +613,7 @@ _and 94 more_
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0013` = 3.26 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | target_gas=CH4, structure=fabricated aperiodic Si/SiO2 multilayer on 100 nm TiN, 10 cm diameter |
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0014` = 6.3 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | target_gas=NO2, structure=fabricated aperiodic Si/SiO2 multilayer on 100 nm TiN, 10 cm diameter |
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | mo_coupling_coefficient=0 |
+| `CLM-MAT-0509` = 0.578 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=AcPNB, excitation_wavelength=355 nm, measurement=emission centred | mo_coupling_coefficient=0 |
 | `CLM-PHOT-0011` = 3.26 um | `CLM-PHOT-0157` = 5e-05 um | 100% | target_gas=CH4, method=TMM/FDTD inverse design (MOPSO) | device=fabricated chip |
 | `CLM-PHOT-0011` = 3.26 um | `CLM-PHOT-0173` = 0.0001 um | 100% | target_gas=CH4, method=TMM/FDTD inverse design (MOPSO) | footprint=250-μm, configuration=serpentine configuration |
 | `CLM-PHOT-0012` = 6.3 um | `CLM-PHOT-0157` = 5e-05 um | 100% | target_gas=NO2, method=TMM/FDTD inverse design (MOPSO) | device=fabricated chip |
@@ -637,6 +640,5 @@ _and 94 more_
 | `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0209` = 0.8 um | 100% | mo_coupling_coefficient=0 | excitation_mode=resonant continuous-wave excitation |
 | `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PKG-0003` = 0.001 um | 100% | mo_coupling_coefficient=0 | injection_current=9 mA, sample_type=D-DLAT sample |
 | `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PROC-0039` = 0.000388 um | 100% | mo_coupling_coefficient=0 | landing_energy=10 eV |
-| `CLM-PHOT-0155` = 1.643 um | `CLM-PHOT-0157` = 5e-05 um | 100% | in_plane_asymmetry_parameter=0.75 | device=fabricated chip |
 
-_and 514 more_
+_and 541 more_

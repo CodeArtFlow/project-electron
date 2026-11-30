@@ -1,0 +1,124 @@
+id: SRC-00484
+title: InGaAs/InP single-photon avalanche diodes with 50% detection efficiency and 0.7 kcps dark count
+  rate
+doi: null
+arxiv_id: 2611.36842v1
+url: https://arxiv.org/abs/2611.36842v1
+venue_id: arxiv_api
+authors:
+- name: Dajian Cui
+  affiliation: null
+  corresponding: null
+- name: Wei Chen
+  affiliation: null
+  corresponding: null
+- name: Yong Lei
+  affiliation: null
+  corresponding: null
+- name: Xuanyi Zhang
+  affiliation: null
+  corresponding: null
+- name: Qixia Tong
+  affiliation: null
+  corresponding: null
+- name: Pengyu Wen
+  affiliation: null
+  corresponding: null
+- name: Jianglin Zhao
+  affiliation: null
+  corresponding: null
+- name: Xxuefeng Yan
+  affiliation: null
+  corresponding: null
+- name: Yinlin Yan
+  affiliation: null
+  corresponding: null
+- name: Li Ren
+  affiliation: null
+  corresponding: null
+- name: Chao Yu
+  affiliation: null
+  corresponding: null
+- name: Jun Zhang
+  affiliation: null
+  corresponding: null
+- name: Chunhui Wang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-11-30'
+access: full_text
+read_scope: Automated reading. The full PDF text (16,587 characters, 4 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.36842v1 on
+  2026-11-30. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The simulated device exhibits a punch-through voltage (Vpt) of ~42 V, a breakdown voltage
+  (Vbr) of ~72 V, and a dark current of ~0.2 nA at 71 V and 300 K.”
+
+  “punch-through voltage (Vpt) of ~42 V”
+
+  “With 50% PDE, the system timing jitter, including the laser pulse, characterization system, and SPAD
+  device, is ~150 ps full width at half maximum (FWHM), which is well suited for quantum communication
+  and lidar applications.”
+
+  “full width at half maximum (FWHM)”
+
+  “The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating
+  system, as shown in Fig. 5(a).”'
+method_summary: '“Technology computer-aided design (TCAD) simulations are used to optimize the double-zinc-diffusion
+  process and guard-ring position.”
+
+  “The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating
+  system, as shown in Fig. 5(a).”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 7610
+    output: 2341
+  claims_accepted: 2
+  claims_rejected: 4
+  rejected:
+  - statement: The simulated device exhibits a dark current of approximately 0.2 nA at 71 V and 300 K.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - The simulated device exhibits a punch-through voltage (Vpt) of ~42 V, a breakdown voltage (Vbr)
+      of ~72 V, and a dark current of ~0.2 nA at 71 V and 300 K.
+    - at 71 V and 300 K.
+  - statement: At a reverse bias of Vbr−1V, the measured dark current of the packaged SPAD is as low as
+      approximately 20 pA at 233 K.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - At a reverse bias of Vbr−1V, the dark current is as low as ~20 pA at 233 K.
+    - Then, the current–voltage (I–V) characteristics of the packaged SPAD are measured under 0.1 μW of
+      1550 nm continuous illumination and in the dark at 300 K and 233 K, as shown in Fig. 4(c).
+    - At a reverse bias of Vbr−1V
+    - at 233 K.
+  - statement: Under 1.25 GHz sine-wave gating at 233 K and a Vex of 5.5 V, the SPAD achieves a dark count
+      rate of 0.7 kcps with a PDE of 50.4% at 1550 nm.
+    reason: the statement contains the number 1.25, which none of its quotes contain
+    quotes:
+    - With a Vex of 5.5 V and a temperature of 233 K, the PDE reaches a maximum of 50.4% at 1550 nm, while
+      the DCR is only 0.7 kcps.
+    - The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating
+      system, as shown in Fig. 5(a).
+    - under 1.25 GHz gating
+    - a temperature of 233 K
+  - statement: At 233 K and 50% PDE, the SPAD exhibits an afterpulse probability of approximately 8.4%.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At the operating point of 233 K and 50% PDE, the device exhibits a Pap of ~8.4%.
+    - The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating
+      system, as shown in Fig. 5(a).
+    - At the operating point of 233 K
+    - and 50% PDE
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  1). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

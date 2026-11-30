@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "model": "gemini-3.5-flash-lite",
   "extract_model": "gemini-3.6-flash",
   "prompt_version": "reader-v5",
@@ -10,801 +10,890 @@
   },
   "papers": [
     {
-      "candidate": "CAND-20261125-0091",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 73558,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "For SingleBOOM, Scissors recovers the key using 12,000 traces.",
-          "reason": "the value 12000 does not appear in any of the claim's quotes",
-          "quotes": [
-            "For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method), while improving correct-key correlation by 2",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        },
-        {
-          "statement": "For SingleBOOM under the unpartitioned baseline, key recovery requires 49,000 traces.",
-          "reason": "the value 49000 does not appear in any of the claim's quotes",
-          "quotes": [
-            "For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method), while improving correct-key correlation by 2",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        },
-        {
-          "statement": "For SingleBOOM using TritonPart partitioning, key recovery requires 43,000 traces.",
-          "reason": "the value 43000 does not appear in any of the claim's quotes",
-          "quotes": [
-            "For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared with 49,000 for the unpartitioned design and 43,000 for TritonPart (baseline partitioning method), while improving correct-key correlation by 2",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        },
-        {
-          "statement": "For QuadBOOM, Scissors reduces the required traces from 111,000 for TritonPart to 66,000.",
-          "reason": "the value 66000 does not appear in any of the claim's quotes",
-          "quotes": [
-            "For a quad-core processor (QuadBOOM), which exceeds the capacity of the CW340 single-FPGA platform, Scissors reduces the required traces from 111,000 to 66,000 and improves correlation by 1.48\u00d7 over TritonPart.",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        },
-        {
-          "statement": "Scissors achieves a 9.25x speedup for QuadBOOM RTL-to-bitstream generation compared to TritonPart.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '\u00d7' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit ",
-          "quotes": [
-            "Scissors also reduces QuadBOOM RTL-to-bitstream generation from 61 h 39 min to 6 h 40 min, a 9.25\u00d7 speedup.",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        },
-        {
-          "statement": "RTL ablation shows that 68 to 71 high-SVF signals dominate the key recovery process.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'signals' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a",
-          "quotes": [
-            "RTL ablation shows that only 68\u201371 high-SVF signals dominate key recovery process."
-          ]
-        },
-        {
-          "statement": "XeonBOOM preprocessing time is reduced from 16 h 48 min to 2 h 59 min, providing a 5.61x speedup.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '\u00d7' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit ",
-          "quotes": [
-            "Compared with TritonPart, Scissors reduces QuadBOOM RTL-to-bitstream time from 61 h 39 min to 6 h 40 min (9.25\u00d7) and XeonBOOM preprocessing time from 16 h 48 min to 2 h 59 min (5.61\u00d7), while reducing the XeonBOOM partition interface from 18",
-            "We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model."
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0090",
-      "decision": "out_of_scope",
-      "reason": "The paper studies the initial oxide film growth on structural metals (Al, Mg, and Ti) using molecular dynamics, which pertains to materials science and corrosion rather than semiconductor research.",
-      "chars": 43740,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0089",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses routing algorithms for molecular communication in the Internet of Bio-Nano Things, which is outside the scope of semiconductor research.",
-      "chars": 42651,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0088",
-      "decision": "read",
-      "reason": "",
-      "chars": 37021,
-      "claims": [
-        "CLM-ARCH-0296",
-        "CLM-ARCH-0297",
-        "CLM-ARCH-0298"
-      ],
-      "rejected": [
-        {
-          "statement": "OpenWoud achieves an accuracy of 86.69% on the AGRAWAL dataset with 2 concepts and drift width w1.",
-          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
-          "quotes": [
-            "2 1 86.45 \u00b1 0.26 79.04 \u00b1 1.84 83.21 \u00b1 0.06 86.69 \u00b1 0.46 16.11s 9.1s 25.9s 0.6 0.4",
-            "We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal, till the DMA-finished interrupt on the hard-processor.",
-            "AGRAWAL",
-            "OpenWoud (FPGA)"
-          ]
-        },
-        {
-          "statement": "OpenWoud achieves an inference time of 25.9 s on the AGRAWAL dataset with 2 concepts and drift width w1.",
-          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
-          "quotes": [
-            "2 1 86.45 \u00b1 0.26 79.04 \u00b1 1.84 83.21 \u00b1 0.06 86.69 \u00b1 0.46 16.11s 9.1s 25.9s 0.6 0.4",
-            "We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal, till the DMA-finished interrupt on the hard-processor.",
-            "AGRAWAL",
-            "OpenWoud (FPGA)"
-          ]
-        },
-        {
-          "statement": "OpenWoud achieves an accuracy of 69.87% on the COVTYPE dataset.",
-          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
-          "quotes": [
-            "COVTYPE - - 72.8 56.98 62.56 69.87 12.71s 6.78s 25.24s 0.5 0.3",
-            "We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal, till the DMA-finished interrupt on the hard-processor.",
-            "OpenWoud (FPGA)"
-          ]
-        },
-        {
-          "statement": "OpenWoud achieves an inference time of 25.24 s on the COVTYPE dataset.",
-          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
-          "quotes": [
-            "COVTYPE - - 72.8 56.98 62.56 69.87 12.71s 6.78s 25.24s 0.5 0.3",
-            "We measure OpenWoud's end-to-end inference-time (Table V) from the DMA bulk transfer start signal, till the DMA-finished interrupt on the hard-processor.",
-            "OpenWoud (FPGA)"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0087",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 70383,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "Evaluating the simulation-trained ResNet-18 neural network on test simulated AR-CL images yields a root-mean-square error of 37.38 nm for depth reconstruction a",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Combining bias and residual spread yields a root-mean-square-error (RM'",
-          "quotes": [
-            "Combining bias and residual spread yields a root-mean-square-error (RMSE = b2 + \u03c32) of 37.38 nm, quantifying the overall reconstruction performance of this network analysis.",
-            "The comparison between depth predictions and the ground truth input of the simulations for one trained network is plotted in Figure 3b.",
-            "To assess the reconstruction performance, we repeat the training using 20 different random seeds to initialize the training setup.",
-            "We train a ResNet-18 neural network [23] on the training data and track its convergence over a course of 50 epochs using the validation data"
-          ]
-        },
-        {
-          "statement": "The ResNet-18 neural network depth reconstruction on experimental AR-CL data yields an overall root-mean-square error of 132 nm relative to tilted-SEM reference",
-          "reason": "the statement contains the number 18, which none of its quotes contain",
-          "quotes": [
-            "Using tilted SEM as reference, we find a bias (mean residual) of 96 nm and an overall standard deviation of 90 nm, yielding an RMSE of 132 nm.",
-            "Next, we test the simulation-trained model on an experimentally measured dataset composed of 16 AR-CL measurements taken on 4 different cavities with depths between 0.9 and 2.5 \u00b5m, each for 4 different e-beam positions on the vertical symme"
-          ]
-        },
-        {
-          "statement": "The ResNet-18 neural network depth reconstruction on experimental AR-CL data yields an overall root-mean-square error of 130 nm relative to AFM reference depth ",
-          "reason": "the statement contains the number 18, which none of its quotes contain",
-          "quotes": [
-            "Using AFM as reference, these values become -84 nm, 99 nm and 130 nm respectively.",
-            "Next, we test the simulation-trained model on an experimentally measured dataset composed of 16 AR-CL measurements taken on 4 different cavities with depths between 0.9 and 2.5 \u00b5m, each for 4 different e-beam positions on the vertical symme"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0086",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses electromagnetic space-time metasurfaces and classical wave manipulation for quantum-inspired bits, which falls outside the scope of semiconductor devices, fabrication, or integrated circuit technologies.",
-      "chars": 55306,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0085",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on radio-wave propagation modeling over irregular terrain for wireless communications, which is out of scope for semiconductor research.",
-      "chars": 39024,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0084",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on general metallurgy and grain-boundary segregation in structural alloys rather than semiconductor materials or devices.",
-      "chars": 102122,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0083",
-      "decision": "out_of_scope",
-      "reason": "The paper investigates non-Hermitian photonics and polarization exceptional points in magneto-optical metasurfaces, which is outside the scope of semiconductor device or process research.",
-      "chars": 50245,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0082",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 64238,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "For single-layer graphene with a sixfold-symmetric response under microscopic high-harmonic-generation simulation, the predicted Fourier coefficient amplitude f",
-          "reason": "the statement contains the number 1, which none of its quotes contain",
-          "quotes": [
-            "SLG 0.777 0.768 0.716 0.878 0.824 0.817 -2.803 -2.871",
-            "The true and retrieved Fourier coefficients for each case are compared in Table II.",
-            "SLG",
-            "N = 6"
-          ]
-        },
-        {
-          "statement": "For AA-stacked bilayer graphene under microscopic high-harmonic-generation simulation, the predicted Fourier coefficient amplitude for the s = 1 term of the nin",
-          "reason": "the statement contains the number 1, which none of its quotes contain",
-          "quotes": [
-            "AA-BLG 1.991 2.035 1.341 1.323 1.562 1.796 -1.373 -1.349",
-            "The true and retrieved Fourier coefficients for each case are compared in Table II.",
-            "AA-BLG",
-            "N = 6"
-          ]
-        },
-        {
-          "statement": "For AB-stacked bilayer graphene under microscopic high-harmonic-generation simulation, the predicted Fourier coefficient amplitude for the s = 1 term of the nin",
-          "reason": "the statement contains the number 1, which none of its quotes contain",
-          "quotes": [
-            "AB-BLG 4.448 4.394 1.527 1.555 4.106 4.310 -1.239 -1.201",
-            "The true and retrieved Fourier coefficients for each case are compared in Table II.",
-            "AB-BLG",
-            "N = 6"
-          ]
-        },
-        {
-          "statement": "For monolayer hBN under microscopic high-harmonic-generation simulation, the predicted Fourier coefficient amplitude for the s = 1 term of the ninth harmonic co",
-          "reason": "the statement contains the number 1, which none of its quotes contain",
-          "quotes": [
-            "3 0.963 0.977 1.691 1.793 0.929 0.926 2.211 2.367",
-            "The true and retrieved Fourier coefficients for each symmetry are compared in Table III.",
-            "monolayer hBN",
-            "3"
-          ]
-        },
-        {
-          "statement": "For single-layer graphene driven by a LPVB50 1 flat-top beam under macroscopic high-harmonic-generation simulation, the predicted Fourier coefficient amplitude ",
-          "reason": "the statement contains the number 0, which none of its quotes contain",
-          "quotes": [
-            "LPVB50 1 0.777 0.653 0.716 0.909 0.824 0.642 -2.803 -2.671",
-            "The true and retrieved Fourier coefficients for the N = 6 response of SLG obtained for each driving beam are compared in Table IV.",
-            "SLG",
-            "LPVB50 1"
-          ]
-        },
-        {
-          "statement": "For single-layer graphene driven by a LPVB1 1 Laguerre-Gaussian beam under macroscopic high-harmonic-generation simulation, the predicted Fourier coefficient am",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'arb. u.' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a",
-          "quotes": [
-            "LPVB1 1 0.777 0.695 0.716 1.643 0.824 0.766 -2.803 -2.420",
-            "The true and retrieved Fourier coefficients for the N = 6 response of SLG obtained for each driving beam are compared in Table IV.",
-            "SLG",
-            "LPVB1 1"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0081",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses fundamental surface science and atomic self-assembly of phosphorus on iridium without a semiconductor application.",
-      "chars": 32759,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0080",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses the intrinsic longitudinal Hall effect in ferroaxial metals from a fundamental physics perspective, which is out of scope for semiconductor device, material, and circuit research.",
-      "chars": 41590,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0079",
-      "decision": "read",
-      "reason": "",
-      "chars": 48563,
-      "claims": [
-        "CLM-MAT-0484",
-        "CLM-MAT-0485",
-        "CLM-MAT-0486",
-        "CLM-MAT-0487"
-      ],
-      "rejected": [
-        {
-          "statement": "The binding energy per unit area for the Cr2O3/Fe2O3/Cr2O3 sandwich heterostructure is calculated to be -379 meV/\u00c52.",
-          "reason": "unit conversion refused: resistance: cannot convert -379.0 meV/\u00c52 to ohm - Cannot convert from 'millielectron_volt / angstrom ** 2' ([mass] / [time] ** 2) to 'ohm' ([mass] * [length] **",
-          "quotes": [
-            "Cr2O3/Fe2O3 Covalent/Ionic 1.44, 1.47 \u2212379",
-            "For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure and density of states (DOS) are performed.",
-            "subsequently relaxed using the SCAN-rVV10 functional [65\u201367]"
-          ]
-        },
-        {
-          "statement": "The binding energy per unit area for the Gr/Fe2O3/Gr hybrid heterostructure is calculated to be -57 meV/\u00c52.",
-          "reason": "unit conversion refused: resistance: cannot convert -57.0 meV/\u00c52 to ohm - Cannot convert from 'millielectron_volt / angstrom ** 2' ([mass] / [time] ** 2) to 'ohm' ([mass] * [length] ** ",
-          "quotes": [
-            "Gr/Fe2O3 van der Waals 2.57 \u221257",
-            "For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure and density of states (DOS) are performed.",
-            "subsequently relaxed using the SCAN-rVV10 functional [65\u201367]"
-          ]
-        },
-        {
-          "statement": "The binding energy per unit area for the MoS2/Fe2O3/MoS2 hybrid heterostructure is calculated to be -58 meV/\u00c52.",
-          "reason": "unit conversion refused: resistance: cannot convert -58.0 meV/\u00c52 to ohm - Cannot convert from 'millielectron_volt / angstrom ** 2' ([mass] / [time] ** 2) to 'ohm' ([mass] * [length] ** ",
-          "quotes": [
-            "MoS2/Fe2O3 van der Waals 2.47 \u221258",
-            "For all HSs, DFT calculations including structural relaxations as well as evaluation of band structure and density of states (DOS) are performed.",
-            "subsequently relaxed using the SCAN-rVV10 functional [65\u201367]"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0078",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on biological tissue phantoms and wireless propagation through skin for medical implants, which is out of scope for semiconductor research.",
-      "chars": 87283,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0077",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on chemistry and materials science involving metal-organic frameworks (ZIF-8) and neutron spectroscopy, which is out of scope for semiconductor research.",
-      "chars": 89825,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0076",
-      "decision": "read",
-      "reason": "",
-      "chars": 16946,
-      "claims": [
-        "CLM-PHOT-0211",
-        "CLM-PHOT-0212",
-        "CLM-PHOT-0213",
-        "CLM-PHOT-0214"
-      ],
-      "rejected": [
-        {
-          "statement": "The Quality Factor of the resonator at 1550 nm was measured to be 2 \u00b7 10^5 before operation of the experimental system.",
-          "reason": "the statement contains the number 10, which none of its quotes contain",
-          "quotes": [
-            "Before operation of the entire experimental system, the Quality Factor of the resonator was measured to be \ud835\udc44=2\u22c5105 at 1550nm.",
-            "at 1550nm"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0075",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 83390,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "On the SHD dataset, the parallel ASIC implementation synthesized targeting the ASAP7 PDK achieves an energy per inference of 20.37 \u00b5J at a clock frequency of 64",
-          "reason": "the quote says the number is approximate but approximate is false",
-          "quotes": [
-            "On the SHD dataset, the ASIC implementation reaches 92.46% classification accuracy, while sustaining \u2248 12,027 inferences per second at 20.37\u00b5J per inference",
-            "Ours (Par.) ASAP7 SHD 92.46 \u00b1 0.69 \u2248 12027 642 \u20210.1073 (0.49) 0 0.245",
-            "No tapeout was completed at this point in time. All results are from synthesis and simulation only."
-          ]
-        },
-        {
-          "statement": "The parallel ASIC implementation on the SHD dataset synthesized with the ASAP7 PDK consumes 0.245 W power.",
-          "reason": "the quote says the number is approximate but approximate is false",
-          "quotes": [
-            "Ours (Par.) ASAP7 SHD 92.46 \u00b1 0.69 \u2248 12027 642 \u20210.1073 (0.49) 0 0.245",
-            "No tapeout was completed at this point in time. All results are from synthesis and simulation only."
-          ]
-        },
-        {
-          "statement": "The parallel FPGA implementation targeting the ZCU102 device for the SHD dataset operates at a clock frequency of 328 MHz and consumes 3.325 W of power.",
-          "reason": "the statement contains the number 02, which none of its quotes contain",
-          "quotes": [
-            "Ours (Par.) ZCU102 SHD 92.46 \u00b1 0.69 \u2248 6023 328 53706 0 3.325",
-            "Synthesis Results: Reports area, power, and performance metrics for the ZCU102 FPGA and preliminary 7nm ASAP7 ASIC implementations using open-source tools (Section VI)."
-          ]
-        },
-        {
-          "statement": "The time-multiplexed ASIC implementation targeting the ASAP7 PDK on the SHD dataset reaches a clock frequency of 1103 MHz and consumes 0.296 W of power.",
-          "reason": "the quote says the number is approximate but approximate is false",
-          "quotes": [
-            "Ours (TM)* ASAP7 SHD 92.46 \u00b1 0.69 \u2248 6768 1103 \u20210.0933 (0.49) 0 0.296",
-            "No tapeout was completed at this point in time. All results are from synthesis and simulation only."
-          ]
-        },
-        {
-          "statement": "The parallel ASIC design targeting the SSC dataset using the ASAP7 PDK consumes 0.506 W of power at a clock frequency of 822 MHz.",
-          "reason": "the quote says the number is approximate but approximate is false",
-          "quotes": [
-            "Ours (Par.) ASAP7 SSC 82.08 \u00b1 0.18 \u2248 7032 822 \u20210.2033 (0.49) 0 0.506",
-            "No tapeout was completed at this point in time. All results are from synthesis and simulation only."
-          ]
-        },
-        {
-          "statement": "The parallel ASIC implementation targeting the PSMNIST dataset with the ASAP7 PDK consumes 0.233 W of power at 985 MHz.",
-          "reason": "the quote says the number is approximate but approximate is false",
-          "quotes": [
-            "Ours (Par.) ASAP7 PSMNIST 94.86 \u00b1 0.24 \u2248 11937 985 \u20210.0879 (0.49) 0 0.233",
-            "No tapeout was completed at this point in time. All results are from synthesis and simulation only."
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261125-0074",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses classical electromagnetic wave analogues of quantum entanglement using metasurfaces, which is outside the scope of semiconductor research.",
-      "chars": 61324,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0073",
+      "candidate": "CAND-20261130-0093",
       "decision": "too_long",
-      "reason": "120,509 characters exceeds the 120,000 budget; not truncated",
-      "chars": 120509,
+      "reason": "149,454 characters exceeds the 120,000 budget; not truncated",
+      "chars": 149454,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0072",
-      "decision": "out_of_scope",
-      "reason": "The paper studies theoretical physics concepts such as the non-Hermitian skin effect and nonlinear tight-binding models, which is out of scope.",
-      "chars": 44908,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0071",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 107079,
-      "claims": [],
+      "candidate": "CAND-20261130-0092",
+      "decision": "read",
+      "reason": "",
+      "chars": 42569,
+      "claims": [
+        "CLM-MAT-0500",
+        "CLM-MAT-0501",
+        "CLM-MAT-0502"
+      ],
       "rejected": [
         {
-          "statement": "A bcc 136 polyhedral design after two rounds of perturbed restarts achieves a complete 3D photonic band gap at a refractive index contrast of 1.547 (correspondi",
-          "reason": "the statement contains the number 3, which none of its quotes contain",
+          "statement": "In the 15.2\u00b0 twisted NaNbO3 membrane sample, the shear strain field reaches an upper bound of up to ~7%.",
+          "reason": "the statement contains the number 15.2, which none of its quotes contain",
           "quotes": [
-            "bcc 136 polyh., 2 rounds 2.3925 (1.547) 0.252 / 0.279 / 0.301 / 0.308 0.326",
-            "Its gap at index contrast 1.547 is 0.25 % on the refined band edges and grows to 0.31 % at resolution 80 (Fig. 2)",
-            "A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure, on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave extremal set, refinement of the ba",
-            "bcc 136 polyh., 2 rounds"
+            "The Exy field reaches values of up to ~7%, and the average strain-gradient magnitude is ~2 \u00d7 108 m-1 over a characteristic length scale of ~1.5 nm.",
+            "focusing on the 15.2\u00b0 sample, which exhibits the most clearly resolved and spatially ordered strain texture (Fig. 1C). The Exy field reaches values of up to ~7%",
+            "twisted freestanding NaNbO3 membranes (t-NNO)",
+            "focusing on the 15.2\u00b0 sample"
           ]
         },
         {
-          "statement": "The bcc 136 polyhedral design at a dielectric permittivity contrast c of 2.3925 has an extrapolated (res -> infinity) relative gap width of 0.326%.",
+          "statement": "The average strain-gradient magnitude in the 15.2\u00b0 twisted NaNbO3 membrane sample is approximately 2 \u00d7 108 m-1 over a characteristic length scale of ~1.5 nm.",
+          "reason": "the statement contains the number 15.2, which none of its quotes contain",
+          "quotes": [
+            "The Exy field reaches values of up to ~7%, and the average strain-gradient magnitude is ~2 \u00d7 108 m-1 over a characteristic length scale of ~1.5 nm.",
+            "focusing on the 15.2\u00b0 sample, which exhibits the most clearly resolved and spatially ordered strain texture (Fig. 1C). The Exy field reaches values of up to ~7%, and the average strain-gradient magnitude is ~2 \u00d7 108 m-1 over a characteristi",
+            "twisted freestanding NaNbO3 membranes (t-NNO)",
+            "focusing on the 15.2\u00b0 sample"
+          ]
+        },
+        {
+          "statement": "The depth-dependent structural evolution of the strain cores extends through nearly the full thickness of the top membrane, which is approximately 6 nm.",
+          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
+          "quotes": [
+            "extend through nearly the full thickness of the top membrane (~6 nm) and most of the bottom membrane (~4\u20135 nm, fig. S5 and supplementary text S1).",
+            "The depth-dependent evolution of Exy, incorporating the layer rotation with a subtle offset of the strain cores, the variation in strain magnitude, and the reversal of the rotational sense of the strain vortices across the membrane thicknes",
+            "top membrane (~6 nm)",
+            "twisted freestanding NaNbO3 membranes (t-NNO)"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0091",
+      "decision": "out_of_scope",
+      "reason": "The paper studies the assembly of quasi-two-dimensional colloidal microspheres, which is soft condensed matter physics and not semiconductor research.",
+      "chars": 67211,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0090",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on temperature prediction and reinforcement learning for alkaline electrolyzers used in hydrogen production, which is outside the scope of semiconductor research.",
+      "chars": 119746,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0089",
+      "decision": "read",
+      "reason": "",
+      "chars": 34910,
+      "claims": [
+        "CLM-PHOT-0215",
+        "CLM-PHOT-0216",
+        "CLM-PHOT-0217"
+      ],
+      "rejected": [
+        {
+          "statement": "The 4 mm-long TFLN phase modulator exhibits an electro-optic bandwidth of 37.7 GHz.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Specifically, a 4 mm-long modulator exhibits an electro-optic bandwidt'",
+          "quotes": [
+            "Specifically, a 4 mm-long modulator exhibits an electro-optic bandwidth of 37.7 GHz, an electrical reflection coefficient below -10 dB, and a half-wave voltage-length product (V\u03c0\u00b7L) of approximately 1.28 V\u00b7cm (Fig. 2e,f).",
+            "Specifically, a 4 mm-long modulator exhibits an electro-optic bandwidth of 37.7 GHz",
+            "To characterize the phase modulators, an MZI consisting of two phase modulators fabricated on the same chip is initially tested28, with its schematic shown in Supplementary Fig. 6. Specifically, a 4 mm-long modulator exhibits an electro-opt"
+          ]
+        },
+        {
+          "statement": "The photonic chip has an energy efficiency of 2.21 TOPS/W.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'In addition, the photonic chip has an energy consumption of 450 fJ/OP,'",
+          "quotes": [
+            "In addition, the photonic chip has an energy consumption of 450 fJ/OP, corresponding to an energy efficiency of 2.21 tera-operations per second per watt (TOPS/W); see Supplementary Note 4 for details.",
+            "In addition, the photonic chip has an energy consumption of 450 fJ/OP, corresponding to an energy efficiency of 2.21 tera-operations per second per watt (TOPS/W)"
+          ]
+        },
+        {
+          "statement": "The stock price optical prediction runtime is 13.3 ns.",
           "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
           "quotes": [
-            "bcc 136 polyh., 2 rounds 2.3925 (1.547) 0.252 / 0.279 / 0.301 / 0.308 0.326",
-            "A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure, on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave extremal set, refinement of the ba",
-            "bcc 136 polyh., 2 rounds",
-            "2.3925 (1.547)"
-          ]
-        },
-        {
-          "statement": "An MPB simulation of a bcc 136 Riesz design at a permittivity contrast of 2.7343 (refractive index 1.654) yields a gap width of 0.475% at resolution 80.",
-          "reason": "the statement contains the number 80, which none of its quotes contain",
-          "quotes": [
-            "bcc 136 Riesz 2.7343 (1.654) 0.428 / 0.449 / 0.464 / 0.475 0.488",
-            "A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure, on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave extremal set, refinement of the ba",
-            "bcc 136 Riesz",
-            "2.7343 (1.654)"
-          ]
-        },
-        {
-          "statement": "An MPB simulation of an fcc 118 Riesz design after two rounds of perturbed restarts at a dielectric contrast of 2.8108 (refractive index 1.677) produces a gap w",
-          "reason": "the statement contains the number 80, which none of its quotes contain",
-          "quotes": [
-            "fcc 118 Riesz, 2 rounds 2.8108 (1.677) 0.409 / 0.436 / 0.465 / 0.479 0.503",
-            "A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure, on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave extremal set, refinement of the ba",
-            "fcc 118 Riesz, 2 rounds",
-            "2.8108 (1.677)"
-          ]
-        },
-        {
-          "statement": "An MPB calculation for a sc 88 polyhedral design after 1 round of perturbed restarts at a contrast of 2.8272 (refractive index 1.681) yields a gap width of 0.49",
-          "reason": "the statement contains the number 80, which none of its quotes contain",
-          "quotes": [
-            "sc 88 polyh., 1 round 2.8272 (1.681) 0.424 / 0.448 / 0.478 / 0.491 0.515",
-            "A gap is claimed only from the independent solver MIT Photonic Bands (MPB) [32] on the binary structure, on a contrast ladder starting at 0.98 c03: a scan at resolution 40 on two k grids and the plane-wave extremal set, refinement of the ba",
-            "sc 88 polyh., 1 round",
-            "2.8272 (1.681)"
+            "The optical prediction runtime is 13.3 ns, approximately five orders of magnitude shorter than the 1.3 ms required on a conventional CPU.",
+            "Stock price prediction with optical RNN ... The optical prediction runtime is 13.3 ns"
           ]
         }
       ]
     },
     {
-      "candidate": "CAND-20261125-0070",
+      "candidate": "CAND-20261130-0088",
       "decision": "out_of_scope",
-      "reason": "The paper focuses on spectrum map construction for wireless networks using UAVs, which is out of scope for semiconductor research.",
-      "chars": 72962,
+      "reason": "The paper focuses on thermal management and cold plate design for lithium-ion battery pouch cells, which is outside the scope of semiconductor research.",
+      "chars": 79777,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0069",
+      "candidate": "CAND-20261130-0087",
       "decision": "out_of_scope",
-      "reason": "The paper focuses on molecular modulation in gas-filled hollow-core fibers for frequency conversion and quantum networking, which is outside the scope of semiconductor research.",
-      "chars": 20896,
+      "reason": "The paper focuses on wireless communication theory, specifically sparse code multiple access and rate-splitting multiple access, which is out of scope for semiconductor research.",
+      "chars": 61171,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0068",
+      "candidate": "CAND-20261130-0086",
       "decision": "out_of_scope",
-      "reason": "The paper focuses on wireless communications, antenna positioning, and network optimization rather than semiconductor research.",
-      "chars": 27924,
+      "reason": "The paper focuses on neuroevolution potentials for predicting detonation velocities in energetic materials, which is out of the scope of semiconductor research.",
+      "chars": 95120,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0067",
+      "candidate": "CAND-20261130-0085",
+      "decision": "read",
+      "reason": "",
+      "chars": 16587,
+      "claims": [
+        "CLM-DEV-0128",
+        "CLM-DEV-0129"
+      ],
+      "rejected": [
+        {
+          "statement": "The simulated device exhibits a dark current of approximately 0.2 nA at 71 V and 300 K.",
+          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
+          "quotes": [
+            "The simulated device exhibits a punch-through voltage (Vpt) of ~42 V, a breakdown voltage (Vbr) of ~72 V, and a dark current of ~0.2 nA at 71 V and 300 K.",
+            "at 71 V and 300 K."
+          ]
+        },
+        {
+          "statement": "At a reverse bias of Vbr\u22121V, the measured dark current of the packaged SPAD is as low as approximately 20 pA at 233 K.",
+          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'measured')",
+          "quotes": [
+            "At a reverse bias of Vbr\u22121V, the dark current is as low as ~20 pA at 233 K.",
+            "Then, the current\u2013voltage (I\u2013V) characteristics of the packaged SPAD are measured under 0.1 \u03bcW of 1550 nm continuous illumination and in the dark at 300 K and 233 K, as shown in Fig. 4(c).",
+            "At a reverse bias of Vbr\u22121V",
+            "at 233 K."
+          ]
+        },
+        {
+          "statement": "Under 1.25 GHz sine-wave gating at 233 K and a Vex of 5.5 V, the SPAD achieves a dark count rate of 0.7 kcps with a PDE of 50.4% at 1550 nm.",
+          "reason": "the statement contains the number 1.25, which none of its quotes contain",
+          "quotes": [
+            "With a Vex of 5.5 V and a temperature of 233 K, the PDE reaches a maximum of 50.4% at 1550 nm, while the DCR is only 0.7 kcps.",
+            "The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating system, as shown in Fig. 5(a).",
+            "under 1.25 GHz gating",
+            "a temperature of 233 K"
+          ]
+        },
+        {
+          "statement": "At 233 K and 50% PDE, the SPAD exhibits an afterpulse probability of approximately 8.4%.",
+          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
+          "quotes": [
+            "At the operating point of 233 K and 50% PDE, the device exhibits a Pap of ~8.4%.",
+            "The Geiger-mode performance of the InGaAs/InP SPAD is characterized using a 1.25 GHz sine-wave gating system, as shown in Fig. 5(a).",
+            "At the operating point of 233 K",
+            "and 50% PDE"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0084",
+      "decision": "read",
+      "reason": "",
+      "chars": 42410,
+      "claims": [
+        "CLM-EDA-0080",
+        "CLM-EDA-0081"
+      ],
+      "rejected": [
+        {
+          "statement": "Flattening the fmul RTL before Lean translation increases proof time from 7h 58m to 13h 20m.",
+          "reason": "the value 13.3333 does not appear in any of the claim's quotes",
+          "quotes": [
+            "To evaluate hierarchy preservation, we flattened the fmul RTL before Lean translation under identical settings. While it still compiles, proof time increases from 7h 58m to 13h 20m.",
+            "All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon Gold 6254 CPUs.",
+            "we flattened the fmul RTL before Lean translation under identical settings.",
+            "proof time increases from 7h 58m to 13h 20m."
+          ]
+        },
+        {
+          "statement": "TheoremV completes the end-to-end formal proof for the fma benchmark using 29h 39m and 63.61M tokens.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II'",
+          "quotes": [
+            "TABLE II",
+            "fma TO (> 24h) Build TO (> 1h) TO (> 48h) 29h 39m 63.61M",
+            "All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon Gold 6254 CPUs.",
+            "TheoremV (Ours)"
+          ]
+        },
+        {
+          "statement": "TheoremV proves end-to-end equivalence of the PicoRV32 core against the Sail ISA model in 12h 59m using 19.05M tokens.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II'",
+          "quotes": [
+            "TABLE II",
+            "PicoRV32 Unsup. TO (> 24h) TO (> 24h) 12h 59m 19.05M",
+            "All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon Gold 6254 CPUs.",
+            "TheoremV (Ours)"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0083",
       "decision": "out_of_scope",
-      "reason": "This paper focuses on AI ethics, gender bias in large language models, and sociotechnical aspects of artificial intelligence, which is outside the scope of semiconductor research.",
-      "chars": 63396,
+      "reason": "The paper focuses on wireless communication networks and resource optimization for reconfigurable intelligent surfaces, which is outside the scope of semiconductor devices and manufacturing.",
+      "chars": 69065,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0066",
+      "candidate": "CAND-20261130-0082",
+      "decision": "out_of_scope",
+      "reason": "The paper discusses scalar-map localisation and magnetic anomaly navigation, which is unrelated to semiconductor research.",
+      "chars": 51028,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0081",
+      "decision": "out_of_scope",
+      "reason": "The paper discusses artificial spin ice and magnetic vortex order in nanomagnet arrays, which falls under fundamental condensed matter and magnetism physics rather than semiconductor device or circuit research.",
+      "chars": 75762,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0080",
+      "decision": "out_of_scope",
+      "reason": "This paper discusses a molecular dynamics simulation technique (metadynamics) for sampling free energy landscapes, which is out of scope for semiconductor research.",
+      "chars": 22692,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0079",
+      "decision": "read",
+      "reason": "",
+      "chars": 50928,
+      "claims": [
+        "CLM-ARCH-0299",
+        "CLM-ARCH-0300"
+      ],
+      "rejected": [
+        {
+          "statement": "Refined linear CG circuits with ideal coefficient conductances reproduce digital finite element scalar diffusion solutions to within 1.342 \u00b5V root mean square i",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '\u00b5V' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "In LTspice simulations of scalar diffusion, refined linear (P1) and quadratic (P2) CG circuits with ideal coefficient conductances reproduce digital finite element solutions to within 1.342 and 5.161 \u00b5V root mean square.",
+            "refined linear (P1) and quadratic (P2) CG circuits",
+            "ideal coefficient conductances",
+            "scalar diffusion"
+          ]
+        },
+        {
+          "statement": "Refined quadratic CG circuits with ideal coefficient conductances reproduce digital finite element scalar diffusion solutions to within 5.161 \u00b5V root mean squar",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '\u00b5V' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "In LTspice simulations of scalar diffusion, refined linear (P1) and quadratic (P2) CG circuits with ideal coefficient conductances reproduce digital finite element solutions to within 1.342 and 5.161 \u00b5V root mean square.",
+            "refined linear (P1) and quadratic (P2) CG circuits",
+            "ideal coefficient conductances",
+            "scalar diffusion"
+          ]
+        },
+        {
+          "statement": "The minimum phase margin observed in 181 isolated-buffer AC tests is 52.8 degrees.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '\u25e6' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit ",
+          "quotes": [
+            "In 181 isolated-buffer AC tests, dual injection into the feedback loop [12] gave minimum phase and gain margins of 52.8\u25e6 and 6.72 dB.",
+            "181 isolated-buffer AC tests",
+            "dual injection into the feedback loop"
+          ]
+        },
+        {
+          "statement": "The minimum gain margin obtained in 181 isolated-buffer AC tests is 6.72 dB.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'dB' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "In 181 isolated-buffer AC tests, dual injection into the feedback loop [12] gave minimum phase and gain margins of 52.8\u25e6 and 6.72 dB.",
+            "181 isolated-buffer AC tests",
+            "dual injection into the feedback loop"
+          ]
+        },
+        {
+          "statement": "On the 162-tetrahedron finest mesh for the smooth lid, the P1 CG circuit achieves a volume RMS error against the exact harmonic field of 1.29 \u00b5V.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Finest mesh Ec (\u00b5V) 1.29'",
+          "quotes": [
+            "Table 2. Smooth-lid circuit errors on the coarsest and finest meshes. The last two columns compare the finest circuit with same-mesh digital FEM.",
+            "Finest mesh Ec (\u00b5V) 1.29",
+            "Table 2. Smooth-lid circuit errors on the coarsest and finest meshes.",
+            "162 tetrahedra"
+          ]
+        },
+        {
+          "statement": "On the 162-tetrahedron finest mesh for the smooth lid, the P1 CG circuit error is 0.06% of the same-mesh digital FEM discretization error.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Finest mesh 100Ec/Ed (%) 0.06'",
+          "quotes": [
+            "Table 2. Smooth-lid circuit errors on the coarsest and finest meshes. The last two columns compare the finest circuit with same-mesh digital FEM.",
+            "Finest mesh 100Ec/Ed (%) 0.06",
+            "Table 2. Smooth-lid circuit errors on the coarsest and finest meshes.",
+            "162 tetrahedra"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0078",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on quantum dot devices for quantum computing using complex oxides, which falls under quantum information hardware rather than classical semiconductor research.",
+      "chars": 37296,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0077",
+      "decision": "read",
+      "reason": "",
+      "chars": 36543,
+      "claims": [
+        "CLM-MAT-0503",
+        "CLM-MAT-0504",
+        "CLM-MAT-0505",
+        "CLM-MAT-0506",
+        "CLM-MAT-0507",
+        "CLM-MAT-0508",
+        "CLM-MAT-0509"
+      ],
+      "rejected": [
+        {
+          "statement": "AcPNB exhibits a calculated singlet-triplet energy gap \u0394ES1-T1 of 6 meV.",
+          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'simulated')",
+          "quotes": [
+            "The calculated singlet-triplet energy gap for \u0394ES1-T1 is 6 meV, and the SOC is 2.41 cm-1.",
+            "DFT calculations were carried out to gain information about electronic and excited-state properties, and the energy values are tabulated in Table 1.",
+            "AcPNB \u2212 6.73 \u2212 3.57 3.16 2.580 2.574 6"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0076",
+      "decision": "read",
+      "reason": "",
+      "chars": 101831,
+      "claims": [
+        "CLM-MEM-0062"
+      ],
+      "rejected": [
+        {
+          "statement": "The overall R2 fitting score of the VTEAM model for potentiation is 0.807.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'R2' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "Although the overall fitting accuracy is moderate, with \ud835\udc452 = 0.807 for potentiation and \ud835\udc452 = 0.452 for depression",
+            "\ud835\udc452 = 0.807 for potentiation",
+            "We adopt the Voltage Threshold Adaptive Memristor (VTEAM) model (15) as the physical modeling framework."
+          ]
+        },
+        {
+          "statement": "The overall R2 fitting score of the VTEAM model for depression is 0.452.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'R2' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "Although the overall fitting accuracy is moderate, with \ud835\udc452 = 0.807 for potentiation and \ud835\udc452 = 0.452 for depression",
+            "\ud835\udc452 = 0.452 for depression",
+            "We adopt the Voltage Threshold Adaptive Memristor (VTEAM) model (15) as the physical modeling framework."
+          ]
+        },
+        {
+          "statement": "Within the 1040\u20131130 \u03a9 operating range, the VTEAM model fitting accuracy for potentiation increases to R2 = 0.958.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'R2' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "Within this practically relevant operating range, the fitting accuracy increases to \ud835\udc452 = 0.958 for potentiation and \ud835\udc452 = 0.896 for depression",
+            "substantially improved agreement is obtained when the resistance range is restricted to 1040\u20131130 \u03a9",
+            "\ud835\udc452 = 0.958 for potentiation"
+          ]
+        },
+        {
+          "statement": "Within the 1040\u20131130 \u03a9 operating range, the VTEAM model fitting accuracy for depression is R2 = 0.896.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'R2' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "Within this practically relevant operating range, the fitting accuracy increases to \ud835\udc452 = 0.958 for potentiation and \ud835\udc452 = 0.896 for depression",
+            "substantially improved agreement is obtained when the resistance range is restricted to 1040\u20131130 \u03a9",
+            "\ud835\udc452 = 0.896 for depression"
+          ]
+        },
+        {
+          "statement": "The on-device adapted policy under Curriculum A achieves a post-adaptation programming accuracy of 0.82.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'accuracy' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide ",
+          "quotes": [
+            "Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively (Fig. 6a)",
+            "0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively",
+            "Post-adaptation mean accuracies"
+          ]
+        },
+        {
+          "statement": "The on-device adapted policy under Curriculum B achieves a post-adaptation programming accuracy of 0.85.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'accuracy' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide ",
+          "quotes": [
+            "Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively (Fig. 6a)",
+            "0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively",
+            "Post-adaptation mean accuracies"
+          ]
+        },
+        {
+          "statement": "The on-device adapted policy under Curriculum C achieves a post-adaptation programming accuracy of 0.89.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'accuracy' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide ",
+          "quotes": [
+            "Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively (Fig. 6a)",
+            "0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively",
+            "Post-adaptation mean accuracies"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0075",
+      "decision": "out_of_scope",
+      "reason": "The paper describes a biomimetic panoramic optical imaging system and lens design for machine vision, which is outside the scope of semiconductor devices and manufacturing.",
+      "chars": 115698,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0074",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on decentralized digital identity wallets and governance using software protocols, smart contracts, and trusted execution environments at the application/system level rather than semiconductor hardware or chip design.",
+      "chars": 83531,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0073",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on wireless channel modeling, diffraction theory, and environmental sensing for ISAC (integrated sensing and communication), which are outside the scope of semiconductor devices and manufacturing.",
+      "chars": 84993,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0072",
+      "decision": "out_of_scope",
+      "reason": "The paper discusses density functional theory calculations for general materials physics rather than semiconductor devices, fabrication, or circuits.",
+      "chars": 96656,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0071",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on wireless communication systems, channel tracking, and 5G NR physical layer algorithms, which are out of scope for semiconductor research.",
+      "chars": 79787,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0070",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on EEG-to-image retrieval and brain-computer interfaces, which is out of scope for semiconductor research.",
+      "chars": 71685,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0069",
+      "decision": "out_of_scope",
+      "reason": "The paper describes a synchrotron/X-ray free-electron laser instrument for condensed matter physics research rather than semiconductor manufacturing, devices, or circuits.",
+      "chars": 77411,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0068",
+      "decision": "out_of_scope",
+      "reason": "The paper investigates the magnetic-field-induced contraction and thermal expansion properties of sintered CrSb0.5Te0.5, which is focused on solid-state physics and materials science rather than semiconductor devices or technology.",
+      "chars": 27128,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0067",
+      "decision": "no_claims",
+      "reason": "the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader may do better",
+      "chars": 39858,
+      "claims": [],
+      "rejected": [
+        {
+          "statement": "On the SKY130HD AES benchmark, PILOT-Agent achieves a clean-feasible best power of 398.2 mW while keeping effective clock period and area no worse than the defa",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Base. [14] [24] [10] Ours'",
+          "quotes": [
+            "Table 3: Best clean-feasible value of each objective when the other two objectives are constrained to be no worse than the default OpenROAD baseline (Base.).",
+            "Base. [14] [24] [10] Ours",
+            "405.9 1197.6 426.5 396.8 398.2",
+            "Each run is allocated four CPU cores and 4 GB of RAM on an Intel Xeon Gold 5218."
+          ]
+        },
+        {
+          "statement": "On the SKY130HD IBEX benchmark, PILOT-Agent achieves a clean-feasible best area of 150977 \u03bcm2 when the other two objectives are constrained to be no worse than ",
+          "reason": "the statement contains the number 30, which none of its quotes contain",
+          "quotes": [
+            "Table 3: Best clean-feasible value of each objective when the other two objectives are constrained to be no worse than the default OpenROAD baseline (Base.).",
+            "157149 151268 152155 150721 150977",
+            "Each run is allocated four CPU cores and 4 GB of RAM on an Intel Xeon Gold 5218.",
+            "IBEX"
+          ]
+        },
+        {
+          "statement": "On the ASAP7 AES benchmark, PILOT-Agent obtains a clean-feasible best effective clock period of 0.405 ns under constraints that the other two objectives are no ",
+          "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
+          "quotes": [
+            "Table 3: Best clean-feasible value of each objective when the other two objectives are constrained to be no worse than the default OpenROAD baseline (Base.).",
+            "0.424 0.435 0.422 0.410 0.405",
+            "Each run is allocated four CPU cores and 4 GB of RAM on an Intel Xeon Gold 5218.",
+            "AES"
+          ]
+        },
+        {
+          "statement": "On the ASAP7 JPEG benchmark, PILOT-Agent yields a best power of 66.6 mW while satisfying the baseline constraints on the other two PPA objectives.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): '88.6 94.2 67.0 79.1 66.6'",
+          "quotes": [
+            "Table 3: Best clean-feasible value of each objective when the other two objectives are constrained to be no worse than the default OpenROAD baseline (Base.).",
+            "88.6 94.2 67.0 79.1 66.6",
+            "Each run is allocated four CPU cores and 4 GB of RAM on an Intel Xeon Gold 5218.",
+            "JPEG"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261130-0066",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on signal detection algorithms and modulation schemes for wireless communications rather than semiconductor research.",
+      "chars": 59146,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0065",
       "decision": "no_claims",
       "reason": "evidence type not established by a verifiable quote (or 'mixed'); no claims extracted, a human reader is needed",
-      "chars": 45182,
+      "chars": 26361,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0065",
+      "candidate": "CAND-20261130-0064",
       "decision": "out_of_scope",
-      "reason": "The paper focuses on numerical algorithms and tensor-train spectral solvers for partial differential equations in computational mechanics and fluid dynamics, which is out of scope for semiconductor research.",
-      "chars": 87364,
+      "reason": "The paper focuses on quantum computing platforms using electrons on liquid helium and fundamental physics phenomena such as plasmon resonances and magnetic field suppression, which is out of scope for semiconductor research.",
+      "chars": 47889,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0064",
+      "candidate": "CAND-20261130-0063",
       "decision": "out_of_scope",
-      "reason": "The paper discusses a general nanoparticle synthesis method using detonation chemistry, which is focused on materials chemistry and energetic materials rather than semiconductor research.",
-      "chars": 62127,
+      "reason": "This paper is about theoretical high-energy physics, Carrollian symmetry, and condensed matter flat band concepts, which are out of scope for semiconductor research.",
+      "chars": 52375,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0063",
+      "candidate": "CAND-20261130-0062",
       "decision": "out_of_scope",
-      "reason": "This paper focuses on score-based diffusion models for hypergraph signals using tensor algebra, which is purely mathematical and signal processing research unrelated to semiconductor hardware or fabrication.",
-      "chars": 25843,
+      "reason": "The paper focuses on wireless communication waveforms and channel estimation for low-altitude networks, which is outside the scope of semiconductor research.",
+      "chars": 67587,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0062",
-      "decision": "out_of_scope",
-      "reason": "This paper focuses on computer vision and image processing algorithms for hyperspectral super-resolution from camera measurements, which is out of scope for semiconductor research.",
-      "chars": 59141,
+      "candidate": "CAND-20261130-0061",
+      "decision": "no_claims",
+      "reason": "the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader may do better",
+      "chars": 34696,
       "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0061",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on superconducting quantum/cryogenic thermoelectric devices and fundamental physics rather than semiconductor electronics, technology, or manufacturing.",
-      "chars": 69257,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0060",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on an unsupervised voice activity detection algorithm for speech processing pipelines and is unrelated to semiconductor research.",
-      "chars": 56435,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0059",
-      "decision": "read",
-      "reason": "",
-      "chars": 103486,
-      "claims": [
-        "CLM-MAT-0488",
-        "CLM-MAT-0489",
-        "CLM-MAT-0490",
-        "CLM-MAT-0491",
-        "CLM-MAT-0492",
-        "CLM-MAT-0493"
-      ],
       "rejected": [
         {
-          "statement": "In bulk TiN, the average association energy for 1NN-6NN mixed VTi-VN pairs is +0.132 eV.",
-          "reason": "the statement contains the number 1, which none of its quotes contain",
+          "statement": "At 6.25% substitution in w-AlN, Sc reduces the c/a ratio by 2.852152% relative to pristine AlN.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'atom Sc'",
           "quotes": [
-            "All sampled mixed VTi-VN pairs have positive association energies, ranging from +0.009 to +0.251 eV, with a mean of +0.132 eV.",
-            "All calculations were performed using density functional theory (DFT) as implemented in the CP2K package, version 2024.3 [28].",
-            "In TiN, the relative stability of VN and VTi changes substantially with the chemical environment.",
-            "Mean bulk association energies for mixed metal-nitrogen pairs are +0.132 eV in TiN and +1.053 eV in CrN."
+            "atom Sc",
+            "c/a change, % -2,852152",
+            "We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%.",
+            "6.25% substitution"
           ]
         },
         {
-          "statement": "The bulk equilibrium lattice parameter of pristine TiN obtained after DFT relaxation is 4.247 \u00c5.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'The relaxed TiN reference structure retained the cubic rocksalt geomet'",
+          "statement": "At 6.25% substitution in w-AlN, Nb reduces the c/a ratio by 0.8254202% relative to pristine AlN.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Nb'",
           "quotes": [
-            "The relaxed TiN reference structure retained the cubic rocksalt geometry, with a lattice parameter of a = 4.247 \u02daA and a nearest-neighbour Ti-N bond length of 2.124 \u02daA.",
-            "All calculations were performed using density functional theory (DFT) as implemented in the CP2K package, version 2024.3 [28].",
-            "The equilibrium lattice parameters of pristine TiN and CrN were obtained by fully relaxing both the cell vectors and the internal atomic positions."
+            "Nb",
+            "c/a change, % -0,8254202",
+            "We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%.",
+            "6.25% substitution"
+          ]
+        },
+        {
+          "statement": "At 6.25% substitution in w-AlN, Ta reduces the c/a ratio by 0.5796177% relative to pristine AlN.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Ta'",
+          "quotes": [
+            "Ta",
+            "c/a change, % -0,5796177",
+            "We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%.",
+            "6.25% substitution"
+          ]
+        },
+        {
+          "statement": "At 12.5% substitution in w-AlN, Nb expands the c/a ratio by 3.21463391% relative to pristine AlN.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Nb'",
+          "quotes": [
+            "Nb",
+            "c/a change, % 3,21463391",
+            "We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%.",
+            "12.5% substitution"
+          ]
+        },
+        {
+          "statement": "At 12.5% substitution in w-AlN, Ta expands the c/a ratio by 3.10667045% relative to pristine AlN.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Ta'",
+          "quotes": [
+            "Ta",
+            "c/a change, % 3,10667045",
+            "We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%.",
+            "12.5% substitution"
+          ]
+        },
+        {
+          "statement": "The calculated bandgap for pristine AlN is 4.26 eV.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'pure AlN'",
+          "quotes": [
+            "pure AlN",
+            "bandgap, eV 4,26",
+            "All density-functional calculations were performed using Quantum ESPRESSO package [19]."
+          ]
+        },
+        {
+          "statement": "At 6.25% substitution in w-AlN, the remanent polarization for Sc-doped AlN is 1.293995 C/m2.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'atom Sc'",
+          "quotes": [
+            "atom Sc",
+            "polarization, C/m2 1,293995",
+            "All density-functional calculations were performed using Quantum ESPRESSO package [19].",
+            "6.25% substitution"
           ]
         }
       ]
     },
     {
-      "candidate": "CAND-20261125-0058",
-      "decision": "out_of_scope",
-      "reason": "This paper focuses on quantum spin liquid states and condensed matter physics in alpha-RuCl3 using nitrogen-vacancy spin-noise spectroscopy, which is outside the scope of semiconductor devices and manufacturing.",
-      "chars": 61096,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0057",
+      "candidate": "CAND-20261130-0060",
       "decision": "no_claims",
       "reason": "the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 57039,
+      "chars": 26928,
       "claims": [],
       "rejected": [
         {
-          "statement": "For the 1998-atom system with nominal volume V = (40 \u00c5)3, the thermal conductivity calculated using the Green\u2013Kubo method is 0.181 \u00b1 0.005 W m\u22121 K\u22121.",
-          "reason": "unit conversion refused: thermal_conductivity: could not parse 0.181 'W m\u22121 K\u22121': 'm\u22121' is not defined in the unit registry",
+          "statement": "After 5000 updates on the initial test set, Pretrained 1 achieved a mean normalized full-vector field error of 14.31%.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Pretrained 1 14.31 0.480'",
           "quotes": [
-            "For the 1998-atom system with nominal volume V = (40 \u02daA)3, we obtain \u03baGK = 0.181 \u00b1 0.005 W m\u22121 K\u22121",
-            "\u03baGK = 0.181 \u00b1 0.005 W m\u22121 K\u22121",
-            "For the 1998-atom system with nominal volume V = (40 \u02daA)3",
-            "We begin by determining the LTC of aGST at T = 300 K with the Green\u2013Kubo integral and the equivalent Helfand\u2013Einstein expression."
+            "Pretrained 1 14.31 0.480",
+            "Pretrained 1",
+            "Initial test set after 5000 updates.",
+            "Mean e_E (%)"
           ]
         },
         {
-          "statement": "For the 1998-atom system with nominal volume V = (40 \u00c5)3, the Helfand\u2013Einstein method yields a thermal conductivity of 0.178 \u00b1 0.005 W m\u22121 K\u22121.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): '\u03baHE = 0.178 \u00b1 0.005 W m\u22121 K\u22121.'",
+          "statement": "After 5000 updates on the initial test set, Pretrained 2 achieved a mean normalized full-vector field error of 20.50%.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Pretrained 2 20.50 0.409'",
           "quotes": [
-            "\u03baHE = 0.178 \u00b1 0.005 W m\u22121 K\u22121.",
-            "For the 1998-atom system with nominal volume V = (40 \u02daA)3",
-            "We begin by determining the LTC of aGST at T = 300 K with the Green\u2013Kubo integral and the equivalent Helfand\u2013Einstein expression."
+            "Pretrained 2 20.50 0.409",
+            "Pretrained 2",
+            "Initial test set after 5000 updates.",
+            "Mean e_E (%)"
           ]
         },
         {
-          "statement": "The thermal conductivity calculated with the RNEMD method at T = 300 K for the 1998-atom cell is 0.180 \u00b1 0.005 W m\u22121 K\u22121.",
-          "reason": "the value 0.18 does not appear in any of the claim's quotes",
+          "statement": "After 5000 updates on the initial test set, Random 1 achieved a mean normalized full-vector field error of 32.35%.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Random 1 32.35 1.343'",
           "quotes": [
-            "In this case, we obtain \u03baRNEMD = 0.180 \u00b1 0.005 W m\u22121 K\u22121",
-            "\u03baRNEMD = 0.180 \u00b1 0.005 W m\u22121 K\u22121",
-            "FIG. 3. Lattice thermal conductivity of aGST computed with the reverse nonequilibrium molecular dynamics method at T = 300 K as a function of length.",
-            "Each sample length was obtained by replicating the 1998-atom cell along the heat flux direction up to 12 times."
+            "Random 1 32.35 1.343",
+            "Random 1",
+            "Initial test set after 5000 updates.",
+            "Mean e_E (%)"
           ]
         },
         {
-          "statement": "The lattice thermal conductivity computed with the HNEMD method for the largest cell with 1998 atoms at T = 300 K is 0.171 \u00b1 0.002 W m\u22121 K\u22121.",
-          "reason": "unit conversion refused: thermal_conductivity: could not parse 0.171 'W m\u22121 K\u22121': 'm\u22121' is not defined in the unit registry",
+          "statement": "After 5000 updates on the initial test set, Random 2 achieved a mean normalized full-vector field error of 30.43%.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Random 2 30.43 1.247'",
           "quotes": [
-            "For the largest cell, with 1998 atoms, we obtain \u03baHNEMD = 0.171 \u00b1 0.002 W m\u22121 K\u22121",
-            "\u03baHNEMD = 0.171 \u00b1 0.002 W m\u22121 K\u22121",
-            "FIG. 4. Average running lattice thermal conductivity of aGST computed with HNEMD for 3 system sizes at T = 300 K."
+            "Random 2 30.43 1.247",
+            "Random 2",
+            "Initial test set after 5000 updates.",
+            "Mean e_E (%)"
           ]
         },
         {
-          "statement": "The Allen\u2013Feldman lattice thermal conductivity at T = 300 K for the 216-atom cell is 0.152 W m\u22121 K\u22121.",
-          "reason": "unit conversion refused: thermal_conductivity: could not parse 0.152 'W m\u22121 K\u22121': 'm\u22121' is not defined in the unit registry",
+          "statement": "On the second test set with larger test regions, the pretrained model seed 1 reached a mean field error of 11.02%.",
+          "reason": "the statement contains the number 1, which none of its quotes contain",
           "quotes": [
-            "\u03baAF(N = 216, \u210f\u03b7 = 0.5 cm\u22121) = 0.152 W m\u22121 K\u22121",
-            "N = 216",
-            "\u210f\u03b7 = 0.5 cm\u22121",
-            "Figure 5 shows the dependence of \u03baAF on the broadening parameter \u03b7 for three system sizes computed at q=0 and on a 3\u00d73\u00d73 q-mesh at T = 300 K."
+            "Larger test regions Pretrained 11.02, 12.82 0.367, 0.317",
+            "Larger test regions",
+            "Pretrained",
+            "Each cell lists seed 1, seed 2"
           ]
         },
         {
-          "statement": "The regularized WTE lattice thermal conductivity at T = 300 K for the 216-atom cell is 0.168 W m\u22121 K\u22121.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'rWTE \u2013 0.168'",
+          "statement": "On the second test set with larger test regions, the pretrained model seed 2 reached a mean field error of 12.82%.",
+          "reason": "the statement contains the number 2, which none of its quotes contain",
           "quotes": [
-            "TABLE I. Lattice thermal conductivity of aGST at T = 300 K computed with MD- and LD-based methods, using NEP. MD results are for the 1998-atom cell, while LD (Allen\u2013Feldman and rWTE) results are for the 216-atom cell.",
-            "rWTE \u2013 0.168",
-            "Lattice thermal conductivity of aGST at T = 300 K computed with MD- and LD-based methods, using NEP.",
-            "while LD (Allen\u2013Feldman and rWTE) results are for the 216-atom cell."
+            "Larger test regions Pretrained 11.02, 12.82 0.367, 0.317",
+            "Larger test regions",
+            "Pretrained",
+            "Each cell lists seed 1, seed 2"
           ]
         }
       ]
     },
     {
-      "candidate": "CAND-20261125-0056",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on colloidal gel physics, emulsion systems, and inter-particle forces, which are outside semiconductor research.",
-      "chars": 71291,
+      "candidate": "CAND-20261130-0059",
+      "decision": "too_long",
+      "reason": "137,226 characters exceeds the 120,000 budget; not truncated",
+      "chars": 137226,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0055",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on superconducting quantum circuits and hardware, which are explicitly out of scope per the instructions.",
-      "chars": 80031,
+      "candidate": "CAND-20261130-0058",
+      "decision": "no_claims",
+      "reason": "the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader may do better",
+      "chars": 73740,
       "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261125-0054",
-      "decision": "read",
-      "reason": "",
-      "chars": 62514,
-      "claims": [
-        "CLM-MAT-0494",
-        "CLM-MAT-0495",
-        "CLM-MAT-0496",
-        "CLM-MAT-0497",
-        "CLM-MAT-0498",
-        "CLM-MAT-0499"
-      ],
       "rejected": [
         {
-          "statement": "DFT calculations for the magnetic ground state of the V4Cr4Fe3Co3Ni4S28 supercell yield a net total magnetic moment of 3.016 \u03bcB per unit cell.",
-          "reason": "the statement contains the number 8, which none of its quotes contain",
+          "statement": "At a production volume of one million units, cost-oriented search reduces the geometric mean package cost by 26.9% compared to the manual reference designs.",
+          "reason": "the value -26.9 does not appear in any of the claim's quotes",
           "quotes": [
-            "In fact, it has a notable non-zero total magnetic moment of 3.016 \u03bcB per unit cell.",
-            "To understand the effect of configurational entropy on magnetic configurations in 2D HE-TMDs, first-principles density functional theory (DFT) simulations were carried out",
-            "first-principles density functional theory (DFT) simulations were carried out with a supercell structure containing 46 atoms with formula of V4Cr4Fe3Co3Ni4S28",
-            "Spin configuration 1 is the magnetic ground state that resembles the A-type antiferromagnetic order"
+            "At a production volume of one million units, cost-oriented search lowers geometric mean package cost by 26.9% relative to the manual references.",
+            "At a production volume of one million units",
+            "cost-oriented search",
+            "relative to the manual references"
           ]
         },
         {
-          "statement": "DFT calculations for spin configuration 3 of the V4Cr4Fe3Co3Ni4S28 supercell show it is less stable than the ground state by 0.283 eV.",
-          "reason": "the statement contains the number 8, which none of its quotes contain",
+          "statement": "Capacity-oriented search lowers the geometric mean of installed capacity by 16.8% relative to the manual references under their package cost ceilings.",
+          "reason": "the value -16.8 does not appear in any of the claim's quotes",
           "quotes": [
-            "Spin configuration 3 is the one that is most similar to A-type antiferromagnetic, but it is less stable by 0.283 eV and it also has a non-zero magnetic moment of -4.996 \u03bcB per unit cell.",
-            "To understand the effect of configurational entropy on magnetic configurations in 2D HE-TMDs, first-principles density functional theory (DFT) simulations were carried out",
-            "first-principles density functional theory (DFT) simulations were carried out with a supercell structure containing 46 atoms with formula of V4Cr4Fe3Co3Ni4S28",
-            "Spin configuration 3 is the one that is most similar to A-type antiferromagnetic"
+            "With each reference\u2019s package cost as the ceiling, capacity-oriented search meets the same communication requirements while reducing the geometric means of installed capacity and package cost by 16.8% and 2.1%, respectively.",
+            "capacity-oriented search",
+            "With each reference\u2019s package cost as the ceiling",
+            "reducing the geometric means of installed capacity"
+          ]
+        },
+        {
+          "statement": "Capacity-oriented search reduces the geometric mean package cost by 2.1% relative to the manual references under their cost ceilings.",
+          "reason": "the value -2.1 does not appear in any of the claim's quotes",
+          "quotes": [
+            "With each reference\u2019s package cost as the ceiling, capacity-oriented search meets the same communication requirements while reducing the geometric means of installed capacity and package cost by 16.8% and 2.1%, respectively.",
+            "capacity-oriented search",
+            "With each reference\u2019s package cost as the ceiling",
+            "reducing the geometric means of installed capacity and package cost by 16.8% and 2.1%, respectively."
+          ]
+        },
+        {
+          "statement": "For the Intel Sapphire Rapids benchmark in capacity mode at Q = 10^6, NoPG-B achieves an installed capacity of 5.920 TB/s.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Intel Sapphire Rapids'",
+          "quotes": [
+            "Intel Sapphire Rapids",
+            "B 934.31 27.328 129.4 978.83 5.920 48.2",
+            "NoPG-B targets installed capacity",
+            "Q = 106"
+          ]
+        },
+        {
+          "statement": "For the NVIDIA GA100 benchmark, NoPG-C reduces package cost by 22.3% relative to Manual at Q = 10^6.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'On GA100, NoPG-C splits Manual\u2019s near-reticle-sized logic die into sma'",
+          "quotes": [
+            "On GA100, NoPG-C splits Manual\u2019s near-reticle-sized logic die into smaller, reusable dies, lowering package cost by 22.3%, or 51.8% after subtracting the standalone cost of the six fixed HBM2 stacks from both totals.",
+            "On GA100",
+            "NoPG-C",
+            "Manual\u2019s near-reticle-sized logic die"
+          ]
+        },
+        {
+          "statement": "Subtracting the standalone cost of six fixed HBM2 stacks on GA100, NoPG-C lowers package cost by 51.8% relative to Manual.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'On GA100, NoPG-C splits Manual\u2019s near-reticle-sized logic die into sma'",
+          "quotes": [
+            "On GA100, NoPG-C splits Manual\u2019s near-reticle-sized logic die into smaller, reusable dies, lowering package cost by 22.3%, or 51.8% after subtracting the standalone cost of the six fixed HBM2 stacks from both totals.",
+            "On GA100",
+            "NoPG-C",
+            "after subtracting the standalone cost of the six fixed HBM2 stacks from both totals"
+          ]
+        },
+        {
+          "statement": "Batch merging reduces the geometric mean package cost by 20.8% compared to single-pair merging.",
+          "reason": "the value -20.8 does not appear in any of the claim's quotes",
+          "quotes": [
+            "Batch merging lowers package cost on all seven benchmarks, with a 20.8% reduction in geometric mean cost (Fig. 10).",
+            "Batch merging",
+            "We compare batch merging (Section IV-B) with single-pair merging"
+          ]
+        },
+        {
+          "statement": "Batch merging reduces the geometric mean installed capacity by 50.4% compared to single-pair merging on five feasible benchmarks.",
+          "reason": "the value -50.4 does not appear in any of the claim's quotes",
+          "quotes": [
+            "In capacity mode, it finds feasible layouts on two additional benchmarks and lowers geometric mean installed capacity by 50.4% on the five where both variants find a feasible layout.",
+            "In capacity mode, it finds feasible layouts",
+            "on the five where both variants find a feasible layout."
           ]
         }
       ]
     },
     {
-      "candidate": "CAND-20261125-0053",
+      "candidate": "CAND-20261130-0057",
       "decision": "out_of_scope",
-      "reason": "The paper is a theoretical physics study on topological insulators on fractal lattices and is out of scope for semiconductor research.",
-      "chars": 99867,
+      "reason": "This paper focuses on wireless communication networks, specifically cell-free massive MIMO systems, which is out of scope for semiconductor research.",
+      "chars": 25988,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261125-0052",
+      "candidate": "CAND-20261130-0056",
       "decision": "out_of_scope",
-      "reason": "The paper investigates fundamental antiferromagnetic and phonon properties of MnTe2 rather than semiconductor devices, materials for electronics, or related semiconductor manufacturing technologies.",
-      "chars": 40550,
+      "reason": "This paper focuses on wireless communication networks, specifically fronthaul bit allocation for cell-free massive MIMO systems, which is out of scope for semiconductor research.",
+      "chars": 65239,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0055",
+      "decision": "no_claims",
+      "reason": "evidence type not established by a verifiable quote (or 'mixed'); no claims extracted, a human reader is needed",
+      "chars": 31895,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261130-0054",
+      "decision": "out_of_scope",
+      "reason": "The paper is about general-purpose AI agents and software tool selection for antenna design, which falls under general electromagnetics and artificial intelligence rather than semiconductor research.",
+      "chars": 20079,
       "claims": [],
       "rejected": []
     }
   ],
   "counts": {
-    "no_claims": 7,
-    "out_of_scope": 27,
-    "read": 5,
-    "too_long": 1
+    "too_long": 2,
+    "read": 7,
+    "out_of_scope": 25,
+    "no_claims": 6
   },
-  "claims_accepted": 23,
-  "claims_rejected": 45,
+  "claims_accepted": 20,
+  "claims_rejected": 52,
   "tokens": {
-    "input": 284571,
-    "output": 35590
+    "input": 210480,
+    "output": 29924
   },
   "stop_reason": "paper_cap",
-  "seconds": 415.1,
-  "cost_usd": 0.326976,
+  "seconds": 397.0,
+  "cost_usd": 0.250883,
   "budget": {
     "monthly_cap_usd": 10.0,
-    "spent_month_usd": 7.90021,
-    "spent_today_usd": 0.326976,
-    "allowance_today_usd": 1.213383,
-    "remaining_today_usd": 0.886407,
-    "run_usd": 0.326976,
+    "spent_month_usd": 8.151093,
+    "spent_today_usd": 0.250883,
+    "allowance_today_usd": 2.09979,
+    "remaining_today_usd": 1.848907,
+    "run_usd": 0.250883,
     "run_calls": 51,
     "run_unknown_calls": 0,
     "price_table_retrieved": "2026-09-21",
-    "price_table_age_days": 69
+    "price_table_age_days": 70
   },
   "errors": 0
 }

@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-11-29.
+Topic code `EDA`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -310,6 +310,10 @@ Topic code `EDA`. Last reviewed 2026-11-29.
   - sources: SRC-00377
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0139 — see the open register
+- **≤ 47.6 percent** — Speculated IRs cut execution runtime by up to 47.6% on arithmetic units.
+  - `CLM-EDA-0080` · benchmark_scope arithmetic units · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00485
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -358,6 +362,10 @@ Topic code `EDA`. Last reviewed 2026-11-29.
 - **3.79e+08 ns** — Using subgrid TSV homogenization reduces GPU execution time to 0.379 s compared to 1.990 s for the explicitly resolved TSV mesh.
   - `CLM-EDA-0079` · path_budget 64 · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00451
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **2.5e+10 ns** — Commercial High-Level Equivalence Checking in X-EPIC GalaxFV verifies the fadd datapath in 25 s.
+  - `CLM-EDA-0081` · benchmark fadd · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00485
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
@@ -415,6 +423,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 79
-- grades: {'B': 79}
-- distinct sources: 21
+- claims: 81
+- grades: {'B': 81}
+- distinct sources: 22

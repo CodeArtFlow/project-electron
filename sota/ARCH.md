@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-11-29.
+Topic code `ARCH`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -786,6 +786,10 @@ Topic code `ARCH`. Last reviewed 2026-11-29.
   - `CLM-ARCH-0294` · memory_type DRAM DDR4, 2 × 64-bit channels · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00472
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- With fixed-state memristor reads and transistor buffers under a 25 mV drive, the circuit error ranges from 1.76% to 3.73% of the digital discretization error across six new P2 CG and SIPG cases.
+  - `CLM-ARCH-0299` · circuit_components fixed-state memristor reads and transistor buffers · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00486
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1093,6 +1097,10 @@ Topic code `ARCH`. Last reviewed 2026-11-29.
   - `CLM-ARCH-0290` · variant I-POP (ML variant), baseline original I-POP · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00459
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **3.98 percent** — For three-dimensional elasticity of a base-clamped Stanford bunny, reprogramming voltage polarities and element current scales lowers the finest P1 CG circuit error from 146% to 3.98% of the discretization error.
+  - `CLM-ARCH-0300` · problem three-dimensional elasticity of a base-clamped Stanford bunny, components exact coefficient resistors and transistor buffers, action reprogramming the voltage polarities and element current scales · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00486
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### sensitivity advantage ratio
 
@@ -1340,6 +1348,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 298
-- grades: {'B': 298}
-- distinct sources: 106
+- claims: 300
+- grades: {'B': 300}
+- distinct sources: 107

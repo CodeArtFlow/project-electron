@@ -1,6 +1,6 @@
 # Memory — state of the art
 
-Topic code `MEM`. Last reviewed 2026-11-29.
+Topic code `MEM`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -160,6 +160,10 @@ Topic code `MEM`. Last reviewed 2026-11-29.
   - `CLM-MEM-0060` · process 14nm logic die onto a 3D NAND Flash memory wafer · grade B · credibility unknown · measured · as of 2026-11-20
   - sources: SRC-00436
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Under Curriculum A, the on-device fine-tuned policy achieves 32-level programming using an average of 45.3 write pulses.
+  - `CLM-MEM-0062` · curriculum Curriculum A, levels 32 · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00488
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -307,6 +311,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 61
-- grades: {'B': 61}
-- distinct sources: 24
+- claims: 62
+- grades: {'B': 62}
+- distinct sources: 25

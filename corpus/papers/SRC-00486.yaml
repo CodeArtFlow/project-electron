@@ -1,0 +1,121 @@
+id: SRC-00486
+title: A Repeating Analog Finite-Element Circuit Block for 3D Continuous and Discontinuous Galerkin Methods
+doi: null
+arxiv_id: 2611.36892v1
+url: https://arxiv.org/abs/2611.36892v1
+venue_id: arxiv_api
+authors:
+- name: Arash Ghasemi
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-11-30'
+access: full_text
+read_scope: Automated reading. The full PDF text (50,928 characters, 19 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.36892v1 on
+  2026-11-30. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“With fixed-state memristor reads and transistor buffers, a 25 mV drive chosen on one family
+  of meshes holds the circuit error to 1.76–3.73% of the digital discretization error on six new P2 CG
+  and SIPG cases, well inside a 10% budget.”
+
+  “fixed-state memristor reads and transistor buffers”
+
+  “reprogramming the voltage polarities and element current scales lowers the finest P1 CG circuit error
+  from 146% to 3.98% of the discretization error estimated from a finer P2 solution”
+
+  “three-dimensional elasticity of a base-clamped Stanford bunny”
+
+  “exact coefficient resistors and transistor buffers”
+
+  “reprogramming the voltage polarities and element current scales”
+
+  “For three-dimensional elasticity of a base-clamped Stanford bunny, simulated with exact coefficient
+  resistors and transistor buffers, reprogramming the voltage polarities and element current scales lowers
+  the finest P1 CG circuit error from 146% to 3.98% of the discretization error estimated from a finer
+  P2 solution”'
+method_summary: '“In LTspice simulations of scalar diffusion, refined linear (P1) and quadratic (P2) CG
+  circuits with ideal coefficient conductances reproduce digital finite element solutions to within 1.342
+  and 5.161 µV root mean square.”
+
+  “For each new P2 mesh and method we solve four versions of the circuit in LTspice.”'
+limitations: “Lowering the drive reduces read nonlinearity, but recovering the physical voltage also magnifies
+  the effect of buffer tracking error.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 16412
+    output: 3100
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: Refined linear CG circuits with ideal coefficient conductances reproduce digital finite
+      element scalar diffusion solutions to within 1.342 µV root mean square i
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''µV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - In LTspice simulations of scalar diffusion, refined linear (P1) and quadratic (P2) CG circuits with
+      ideal coefficient conductances reproduce digital finite element solutions to within 1.342 and 5.161
+      µV root mean square.
+    - refined linear (P1) and quadratic (P2) CG circuits
+    - ideal coefficient conductances
+    - scalar diffusion
+  - statement: Refined quadratic CG circuits with ideal coefficient conductances reproduce digital finite
+      element scalar diffusion solutions to within 5.161 µV root mean squar
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''µV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - In LTspice simulations of scalar diffusion, refined linear (P1) and quadratic (P2) CG circuits with
+      ideal coefficient conductances reproduce digital finite element solutions to within 1.342 and 5.161
+      µV root mean square.
+    - refined linear (P1) and quadratic (P2) CG circuits
+    - ideal coefficient conductances
+    - scalar diffusion
+  - statement: The minimum phase margin observed in 181 isolated-buffer AC tests is 52.8 degrees.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''◦'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - In 181 isolated-buffer AC tests, dual injection into the feedback loop [12] gave minimum phase and
+      gain margins of 52.8◦ and 6.72 dB.
+    - 181 isolated-buffer AC tests
+    - dual injection into the feedback loop
+  - statement: The minimum gain margin obtained in 181 isolated-buffer AC tests is 6.72 dB.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''dB'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - In 181 isolated-buffer AC tests, dual injection into the feedback loop [12] gave minimum phase and
+      gain margins of 52.8◦ and 6.72 dB.
+    - 181 isolated-buffer AC tests
+    - dual injection into the feedback loop
+  - statement: On the 162-tetrahedron finest mesh for the smooth lid, the P1 CG circuit achieves a volume
+      RMS error against the exact harmonic field of 1.29 µV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Finest mesh
+      Ec (µV) 1.29'''
+    quotes:
+    - Table 2. Smooth-lid circuit errors on the coarsest and finest meshes. The last two columns compare
+      the finest circuit with same-mesh digital FEM.
+    - Finest mesh Ec (µV) 1.29
+    - Table 2. Smooth-lid circuit errors on the coarsest and finest meshes.
+    - 162 tetrahedra
+  - statement: On the 162-tetrahedron finest mesh for the smooth lid, the P1 CG circuit error is 0.06%
+      of the same-mesh digital FEM discretization error.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Finest mesh
+      100Ec/Ed (%) 0.06'''
+    quotes:
+    - Table 2. Smooth-lid circuit errors on the coarsest and finest meshes. The last two columns compare
+      the finest circuit with same-mesh digital FEM.
+    - Finest mesh 100Ec/Ed (%) 0.06
+    - Table 2. Smooth-lid circuit errors on the coarsest and finest meshes.
+    - 162 tetrahedra
+corrections: []

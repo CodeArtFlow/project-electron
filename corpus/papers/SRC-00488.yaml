@@ -1,0 +1,140 @@
+id: SRC-00488
+title: Digital Twin-Enabled Sim-to-Real Reinforcement Learning for Linear and Multi-Level Analog Memristor
+  Programming
+doi: null
+arxiv_id: 2611.36947v1
+url: https://arxiv.org/abs/2611.36947v1
+venue_id: arxiv_api
+authors:
+- name: Zhuo Diao
+  affiliation: null
+  corresponding: null
+- name: Tetsuya Tohei
+  affiliation: null
+  corresponding: null
+- name: Akira Sakai
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-11-30'
+access: full_text
+read_scope: Automated reading. The full PDF text (101,831 characters, 53 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.36947v1 on
+  2026-11-30. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Curriculum A programs all 32 conductance levels using only 45.3 pulses on average, corresponding
+  to approximately 1.4 write operations per level while maintaining an accuracy of 0.82.”
+
+  “Quantitatively, the mean episode length decreases from 63.0 steps (simulation) to 45.3 steps (after
+  fine-tuning)”
+
+  “Curriculum A programs all 32 conductance levels using only 45.3 pulses on average”'
+method_summary: '“The measurement system consists of two primary instruments: a Keithley 3706A switch/multimeter
+  system and a semiconductor parameter analyzer, either a Keysight B1500A or a Keysight B2900 series source-measure
+  unit.”
+
+  “The RL agent is implemented using the stable-baselines3 Python library (41).”
+
+  “We adopt the Voltage Threshold Adaptive Memristor (VTEAM) model (15) as the physical modeling framework.”
+
+  “We use the IBM Analog Hardware Acceleration Kit (AIHWKit) (47) to simulate inference on a resistive-memory
+  crossbar array architecture.”'
+limitations: '“The most consequential limitation lies in the device model itself. The generalized VTEAM
+  model is a compact phenomenological surrogate rather than a complete physical description: it assumes
+  a single internal state variable with a linear state–resistance relation, neglects thermally activated
+  (Joule-heating-assisted) oxygen-vacancy diffusion, and represents cycle-to-cycle variability only as
+  additive uniform noise.”
+
+  “These simplifications surface in the calibration, where the twin is quantitatively reliable mainly
+  for potentiation within the 1040–1130 Ω operating window and degrades at low write amplitudes (|𝑉 |
+  ≤ 0.5 V) and for depression (overall 𝑅2 = 0.452; Section 4.1).”
+
+  “Because the model was moreover calibrated only on constant-amplitude pulse trains, whereas the agent
+  applies mixed-amplitude sequences, its accuracy for such sequences could be assessed only indirectly,
+  through the transfer performance.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 28598
+    output: 3079
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: The overall R2 fitting score of the VTEAM model for potentiation is 0.807.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''R2'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Although the overall fitting accuracy is moderate, with 𝑅2 = 0.807 for potentiation and 𝑅2 = 0.452
+      for depression
+    - 𝑅2 = 0.807 for potentiation
+    - We adopt the Voltage Threshold Adaptive Memristor (VTEAM) model (15) as the physical modeling framework.
+  - statement: The overall R2 fitting score of the VTEAM model for depression is 0.452.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''R2'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Although the overall fitting accuracy is moderate, with 𝑅2 = 0.807 for potentiation and 𝑅2 = 0.452
+      for depression
+    - 𝑅2 = 0.452 for depression
+    - We adopt the Voltage Threshold Adaptive Memristor (VTEAM) model (15) as the physical modeling framework.
+  - statement: Within the 1040–1130 Ω operating range, the VTEAM model fitting accuracy for potentiation
+      increases to R2 = 0.958.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''R2'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Within this practically relevant operating range, the fitting accuracy increases to 𝑅2 = 0.958 for
+      potentiation and 𝑅2 = 0.896 for depression
+    - substantially improved agreement is obtained when the resistance range is restricted to 1040–1130
+      Ω
+    - 𝑅2 = 0.958 for potentiation
+  - statement: Within the 1040–1130 Ω operating range, the VTEAM model fitting accuracy for depression
+      is R2 = 0.896.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''R2'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Within this practically relevant operating range, the fitting accuracy increases to 𝑅2 = 0.958 for
+      potentiation and 𝑅2 = 0.896 for depression
+    - substantially improved agreement is obtained when the resistance range is restricted to 1040–1130
+      Ω
+    - 𝑅2 = 0.896 for depression
+  - statement: The on-device adapted policy under Curriculum A achieves a post-adaptation programming
+      accuracy of 0.82.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''accuracy'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+      (Fig. 6a)
+    - 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+    - Post-adaptation mean accuracies
+  - statement: The on-device adapted policy under Curriculum B achieves a post-adaptation programming
+      accuracy of 0.85.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''accuracy'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+      (Fig. 6a)
+    - 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+    - Post-adaptation mean accuracies
+  - statement: The on-device adapted policy under Curriculum C achieves a post-adaptation programming
+      accuracy of 0.89.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''accuracy'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - Post-adaptation mean accuracies are 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+      (Fig. 6a)
+    - 0.82, 0.85, and 0.89 for Curricula A, B, and C, respectively
+    - Post-adaptation mean accuracies
+corrections: []

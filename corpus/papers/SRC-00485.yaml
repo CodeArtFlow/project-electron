@@ -1,0 +1,114 @@
+id: SRC-00485
+title: 'QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification'
+doi: null
+arxiv_id: 2611.36857v1
+url: https://arxiv.org/abs/2611.36857v1
+venue_id: arxiv_api
+authors:
+- name: Chenrui Cao
+  affiliation: null
+  corresponding: null
+- name: Chongxiao Li
+  affiliation: null
+  corresponding: null
+- name: Yutong Wu
+  affiliation: null
+  corresponding: null
+- name: Hongqin Lyu
+  affiliation: null
+  corresponding: null
+- name: Di Huang
+  affiliation: null
+  corresponding: null
+- name: Chuanhao Wang
+  affiliation: null
+  corresponding: null
+- name: Lei Zhang
+  affiliation: null
+  corresponding: null
+- name: Chao Wang
+  affiliation: null
+  corresponding: null
+- name: Tian Zhi
+  affiliation: null
+  corresponding: null
+- name: Rui Zhang
+  affiliation: null
+  corresponding: null
+- name: Zidong Du
+  affiliation: null
+  corresponding: null
+- name: Qi Guo
+  affiliation: null
+  corresponding: null
+- name: Xing Hu
+  affiliation: null
+  corresponding: null
+- name: Yunji Chen
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-11-30'
+access: full_text
+read_scope: Automated reading. The full PDF text (42,410 characters, 8 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.36857v1 on
+  2026-11-30. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Speculated IRs cut runtime by up to 47.6% on arithmetic units and enable full proofs for fma
+  and PicoRV32.”
+
+  “Speculated IRs cut runtime by up to 47.6% on arithmetic units”
+
+  “All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon Gold
+  6254 CPUs.”
+
+  “Although HEC verifies the lightweight, linear fadd datapath in 25 s, it times out after 24 h on all
+  remaining arithmetic benchmarks”
+
+  “Although HEC verifies the lightweight, linear fadd datapath in 25 s”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13665
+    output: 1877
+  claims_accepted: 2
+  claims_rejected: 3
+  rejected:
+  - statement: Flattening the fmul RTL before Lean translation increases proof time from 7h 58m to 13h
+      20m.
+    reason: the value 13.3333 does not appear in any of the claim's quotes
+    quotes:
+    - To evaluate hierarchy preservation, we flattened the fmul RTL before Lean translation under identical
+      settings. While it still compiles, proof time increases from 7h 58m to 13h 20m.
+    - All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon
+      Gold 6254 CPUs.
+    - we flattened the fmul RTL before Lean translation under identical settings.
+    - proof time increases from 7h 58m to 13h 20m.
+  - statement: TheoremV completes the end-to-end formal proof for the fma benchmark using 29h 39m and
+      63.61M tokens.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''TABLE II'''
+    quotes:
+    - TABLE II
+    - fma TO (> 24h) Build TO (> 1h) TO (> 48h) 29h 39m 63.61M
+    - All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon
+      Gold 6254 CPUs.
+    - TheoremV (Ours)
+  - statement: TheoremV proves end-to-end equivalence of the PicoRV32 core against the Sail ISA model
+      in 12h 59m using 19.05M tokens.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''TABLE II'''
+    quotes:
+    - TABLE II
+    - PicoRV32 Unsup. TO (> 24h) TO (> 24h) 12h 59m 19.05M
+    - All proofs are built and checked in Lean v4.29.0 with Mathlib on a Linux server with Intel Xeon
+      Gold 6254 CPUs.
+    - TheoremV (Ours)
+corrections: []

@@ -1722,3 +1722,23 @@ claims:
       unit: percent
     conditions:
       baseline: reading it from HBF whenever HBM is full
+- id: CLM-MEM-0062
+  topic: MEM
+  statement: Under Curriculum A, the on-device fine-tuned policy achieves 32-level programming using an
+    average of 45.3 write pulses.
+  sources:
+  - SRC-00488
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    curriculum: Curriculum A
+    levels: '32'

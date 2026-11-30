@@ -1,6 +1,6 @@
 # The field, as our corpus knows it
 
-Generated 2026-11-29 from the claim ledger.
+Generated 2026-11-30 from the claim ledger.
 
 > **Read this as a description of our corpus, not of the field.** Every number below counts what we have read and extracted. A layer with no claims means we have not read anything for it — never that nothing is happening there.
 
@@ -8,43 +8,43 @@ Generated 2026-11-29 from the claim ledger.
 
 | Layer | Claims | Read |
 |---|---|---|
-| Materials (`MAT`) | 499 | yes |
-| Devices (`DEV`) | 124 | yes |
+| Materials (`MAT`) | 509 | yes |
+| Devices (`DEV`) | 126 | yes |
 | Lithography (`LITHO`) | 8 | yes |
 | Process (`PROC`) | 80 | yes |
 | Packaging (`PKG`) | 12 | yes |
-| Memory (`MEM`) | 61 | yes |
-| Architecture (`ARCH`) | 298 | yes |
-| Photonics (`PHOT`) | 214 | yes |
-| EDA (`EDA`) | 79 | yes |
+| Memory (`MEM`) | 62 | yes |
+| Architecture (`ARCH`) | 300 | yes |
+| Photonics (`PHOT`) | 217 | yes |
+| EDA (`EDA`) | 81 | yes |
 | Economics (`ECON`) | 0 | **nothing yet** |
 
-9 of 10 layers have any claim at all. 481 source record(s) read; 3904 candidate(s) queued unread.
+9 of 10 layers have any claim at all. 488 source record(s) read; 3957 candidate(s) queued unread.
 
 ## Evidence quality
 
 | Grade | Claims |
 |---|---|
 | A | 7 |
-| B | 1371 |
+| B | 1391 |
 | C | 0 |
 | D | 0 |
 | E | 0 |
 
 | Evidence type | Claims |
 |---|---|
-| simulated | 686 |
-| measured | 680 |
-| projected | 12 |
+| measured | 694 |
+| simulated | 691 |
+| projected | 13 |
 
 ## Where the corpus disagrees with itself
 
-**168 conflict(s) are unexamined.** Reconciliation is unfinished, so the picture below is provisional and publication is blocked.
+**171 conflict(s) are unexamined.** Reconciliation is unfinished, so the picture below is provisional and publication is blocked.
 
 ## What we cannot yet say
 
 - Nothing about **Economics** — no claims extracted for those layers.
 
-- 3904 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
+- 3957 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
 
 - Nothing about any paper with no legal open-access copy. That exclusion is a property of our access policy, and it is tracked as `access-blocked`.

@@ -22,6 +22,94 @@ id: CAND-20261130-0058
 harvested_date: '2026-11-30'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-30'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: At a production volume of one million units, cost-oriented search reduces the geometric
+      mean package cost by 26.9% compared to the manual reference designs.
+    reason: the value -26.9 does not appear in any of the claim's quotes
+    quotes:
+    - At a production volume of one million units, cost-oriented search lowers geometric mean package
+      cost by 26.9% relative to the manual references.
+    - At a production volume of one million units
+    - cost-oriented search
+    - relative to the manual references
+  - statement: Capacity-oriented search lowers the geometric mean of installed capacity by 16.8% relative
+      to the manual references under their package cost ceilings.
+    reason: the value -16.8 does not appear in any of the claim's quotes
+    quotes:
+    - With each reference’s package cost as the ceiling, capacity-oriented search meets the same communication
+      requirements while reducing the geometric means of installed capacity and package cost by 16.8%
+      and 2.1%, respectively.
+    - capacity-oriented search
+    - With each reference’s package cost as the ceiling
+    - reducing the geometric means of installed capacity
+  - statement: Capacity-oriented search reduces the geometric mean package cost by 2.1% relative to the
+      manual references under their cost ceilings.
+    reason: the value -2.1 does not appear in any of the claim's quotes
+    quotes:
+    - With each reference’s package cost as the ceiling, capacity-oriented search meets the same communication
+      requirements while reducing the geometric means of installed capacity and package cost by 16.8%
+      and 2.1%, respectively.
+    - capacity-oriented search
+    - With each reference’s package cost as the ceiling
+    - reducing the geometric means of installed capacity and package cost by 16.8% and 2.1%, respectively.
+  - statement: For the Intel Sapphire Rapids benchmark in capacity mode at Q = 10^6, NoPG-B achieves an
+      installed capacity of 5.920 TB/s.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Intel Sapphire
+      Rapids'''
+    quotes:
+    - Intel Sapphire Rapids
+    - B 934.31 27.328 129.4 978.83 5.920 48.2
+    - NoPG-B targets installed capacity
+    - Q = 106
+  - statement: For the NVIDIA GA100 benchmark, NoPG-C reduces package cost by 22.3% relative to Manual
+      at Q = 10^6.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''On GA100,
+      NoPG-C splits Manual’s near-reticle-sized logic die into sma'''
+    quotes:
+    - On GA100, NoPG-C splits Manual’s near-reticle-sized logic die into smaller, reusable dies, lowering
+      package cost by 22.3%, or 51.8% after subtracting the standalone cost of the six fixed HBM2 stacks
+      from both totals.
+    - On GA100
+    - NoPG-C
+    - Manual’s near-reticle-sized logic die
+  - statement: Subtracting the standalone cost of six fixed HBM2 stacks on GA100, NoPG-C lowers package
+      cost by 51.8% relative to Manual.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''On GA100,
+      NoPG-C splits Manual’s near-reticle-sized logic die into sma'''
+    quotes:
+    - On GA100, NoPG-C splits Manual’s near-reticle-sized logic die into smaller, reusable dies, lowering
+      package cost by 22.3%, or 51.8% after subtracting the standalone cost of the six fixed HBM2 stacks
+      from both totals.
+    - On GA100
+    - NoPG-C
+    - after subtracting the standalone cost of the six fixed HBM2 stacks from both totals
+  - statement: Batch merging reduces the geometric mean package cost by 20.8% compared to single-pair
+      merging.
+    reason: the value -20.8 does not appear in any of the claim's quotes
+    quotes:
+    - Batch merging lowers package cost on all seven benchmarks, with a 20.8% reduction in geometric mean
+      cost (Fig. 10).
+    - Batch merging
+    - We compare batch merging (Section IV-B) with single-pair merging
+  - statement: Batch merging reduces the geometric mean installed capacity by 50.4% compared to single-pair
+      merging on five feasible benchmarks.
+    reason: the value -50.4 does not appear in any of the claim's quotes
+    quotes:
+    - In capacity mode, it finds feasible layouts on two additional benchmarks and lowers geometric mean
+      installed capacity by 50.4% on the five where both variants find a feasible layout.
+    - In capacity mode, it finds feasible layouts
+    - on the five where both variants find a feasible layout.
+  tokens:
+    input: 23742
+    output: 3060
+  fetched_chars: 73740

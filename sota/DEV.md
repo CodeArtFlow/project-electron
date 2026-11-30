@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-11-29.
+Topic code `DEV`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -524,6 +524,10 @@ Topic code `DEV`. Last reviewed 2026-11-29.
   - `CLM-DEV-0116` · method AI surrogate to perform 5000 MC fittings, parallelization without any parallelization · grade B · credibility unknown · simulated · as of 2026-11-19
   - sources: SRC-00404
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈0.15 ns** — With 50% PDE, the system timing jitter is approximately 150 ps full width at half maximum (FWHM).
+  - `CLM-DEV-0129` · measurement_type full width at half maximum (FWHM) · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00484
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -546,6 +550,10 @@ Topic code `DEV`. Last reviewed 2026-11-29.
 - **≈0.069 V** — The interlayer potential P in bilayer R-WSe2 is estimated to be 69 mV.
   - `CLM-DEV-0120` · interlayer_distance 0.6 nm · grade B · credibility unknown · measured · as of 2026-11-19
   - sources: SRC-00414
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈42 V** — The simulated device exhibits a punch-through voltage of approximately 42 V.
+  - `CLM-DEV-0128` · voltage_type punch-through voltage (Vpt) · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00484
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
@@ -609,6 +617,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 124
-- grades: {'B': 124}
-- distinct sources: 52
+- claims: 126
+- grades: {'B': 126}
+- distinct sources: 53

@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-11-29.
+Topic code `PHOT`. Last reviewed 2026-11-30.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -638,6 +638,10 @@ Topic code `PHOT`. Last reviewed 2026-11-29.
   - `CLM-PHOT-0208` · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00471
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The spiral waveguides exhibit an optical propagation loss of 0.32 dB/cm.
+  - `CLM-PHOT-0215` · component spiral waveguides · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00483
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -788,6 +792,10 @@ Topic code `PHOT`. Last reviewed 2026-11-29.
   - `CLM-PHOT-0027` · modulation_format 60-Gbaud PAM4, link_type single-link WDM transmission · grade B · credibility unknown · measured · as of 2026-09-23
   - sources: SRC-00032
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈1.6272e+15 wph** — A single computing core provides a theoretical computational throughput of 452 GOPS.
+  - `CLM-PHOT-0216` · core_type single computing core · grade B · credibility unknown · projected · as of 2026-11-27
+  - sources: SRC-00483
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -807,6 +815,10 @@ Topic code `PHOT`. Last reviewed 2026-11-29.
   - `CLM-PHOT-0202` · pulse_count 1000 pulses, pulse_voltage +6 V, pulse_width 250 ms, pulse_frequency 2 Hz · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00464
   - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- **4.211 ns** — The optical convolution runtime is 4.211 ns per 2 × 2 image patch.
+  - `CLM-PHOT-0217` · task optical convolution, input_size 2 × 2 image patch · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00483
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -957,6 +969,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 214
-- grades: {'B': 207, 'A': 7}
-- distinct sources: 73
+- claims: 217
+- grades: {'B': 210, 'A': 7}
+- distinct sources: 74

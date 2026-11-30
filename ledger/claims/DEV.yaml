@@ -3543,3 +3543,70 @@ claims:
       unit: um
     conditions:
       frequency: 7.845 GHz
+- id: CLM-DEV-0128
+  topic: DEV
+  statement: The simulated device exhibits a punch-through voltage of approximately 42 V.
+  sources:
+  - SRC-00484
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    voltage_type: punch-through voltage (Vpt)
+  quantity:
+    quantity: voltage
+    bound: exact
+    approximate: true
+    as_published:
+      value: 42.0
+      unit: V
+    si_base:
+      value: 42.0
+      unit: V
+    display:
+      value: 42.0
+      unit: V
+    conditions:
+      voltage_type: punch-through voltage (Vpt)
+- id: CLM-DEV-0129
+  topic: DEV
+  statement: With 50% PDE, the system timing jitter is approximately 150 ps full width at half maximum
+    (FWHM).
+  sources:
+  - SRC-00484
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    measurement_type: full width at half maximum (FWHM)
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 150.0
+      unit: ps
+    si_base:
+      value: 1.5e-10
+      unit: s
+    display:
+      value: 0.15
+      unit: ns
+    conditions:
+      measurement_type: full width at half maximum (FWHM)

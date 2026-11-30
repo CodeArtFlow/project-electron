@@ -1,0 +1,120 @@
+id: SRC-00483
+title: Integrated time-synthetic photonic processor with programmable network topology
+doi: null
+arxiv_id: 2611.36805v1
+url: https://arxiv.org/abs/2611.36805v1
+venue_id: arxiv_api
+authors:
+- name: Bei Wu
+  affiliation: null
+  corresponding: null
+- name: Juzheng Li
+  affiliation: null
+  corresponding: null
+- name: Yucong Gao
+  affiliation: null
+  corresponding: null
+- name: Sen Wang
+  affiliation: null
+  corresponding: null
+- name: Yuhao Fang
+  affiliation: null
+  corresponding: null
+- name: Yaqi Li
+  affiliation: null
+  corresponding: null
+- name: Haiyao Luo
+  affiliation: null
+  corresponding: null
+- name: Li Zhang
+  affiliation: null
+  corresponding: null
+- name: William Shieh
+  affiliation: null
+  corresponding: null
+- name: Tao Chu
+  affiliation: null
+  corresponding: null
+- name: Hongsheng Chen
+  affiliation: null
+  corresponding: null
+- name: Bo Xiong
+  affiliation: null
+  corresponding: null
+- name: Yihao Yang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-11-30'
+access: full_text
+read_scope: Automated reading. The full PDF text (34,910 characters, 17 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.36805v1 on
+  2026-11-30. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Optimized reactive ion etching produces smooth waveguide sidewalls (Fig. 2d, right), yielding
+  a low optical propagation loss of 0.32 dB/cm.”
+
+  “The spiral waveguides have a minimum bend radius of 100 μm, with adjacent waveguides separated by a
+  10 μm gap to suppress coupling. Optimized reactive ion etching produces smooth waveguide sidewalls (Fig.
+  2d, right), yielding a low optical propagation loss of 0.32 dB/cm.”
+
+  “Hence, a single computing core thus provides a theoretical computational throughput of R = 12 operations
+  × 37.7 GHz ≈ 452 GOPS.”
+
+  “The optical convolution runtime is 4.211 ns per 2 × 2 image patch, over four orders of magnitude shorter
+  than the 97 μs required on a conventional central processing unit (CPU).”
+
+  “The optical convolution runtime is 4.211 ns per 2 × 2 image patch”'
+method_summary: '“We fabricate the photonic chip on a commercial X-cut TFLN-on-insulator wafer (NANOLN),
+  as shown in Fig. 2a.”
+
+  “Continuous-wave light at 1550 nm passes through a polarization controller (PC) and an EOM (AFR AM40),
+  which generates optical pulses and encodes the input vector in their amplitudes.”'
+limitations: “The predictions closely follow the overall price trajectories in both the training and test
+  sets, with modest local deviations and a slight time delay due to model approximation and experimental
+  imperfections, including propagation loss and detection noise.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 10998
+    output: 2033
+  claims_accepted: 3
+  claims_rejected: 3
+  rejected:
+  - statement: The 4 mm-long TFLN phase modulator exhibits an electro-optic bandwidth of 37.7 GHz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Specifically,
+      a 4 mm-long modulator exhibits an electro-optic bandwidt'''
+    quotes:
+    - Specifically, a 4 mm-long modulator exhibits an electro-optic bandwidth of 37.7 GHz, an electrical
+      reflection coefficient below -10 dB, and a half-wave voltage-length product (Vπ·L) of approximately
+      1.28 V·cm (Fig. 2e,f).
+    - Specifically, a 4 mm-long modulator exhibits an electro-optic bandwidth of 37.7 GHz
+    - To characterize the phase modulators, an MZI consisting of two phase modulators fabricated on the
+      same chip is initially tested28, with its schematic shown in Supplementary Fig. 6. Specifically,
+      a 4 mm-long modulator exhibits an electro-opt
+  - statement: The photonic chip has an energy efficiency of 2.21 TOPS/W.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''In addition,
+      the photonic chip has an energy consumption of 450 fJ/OP,'''
+    quotes:
+    - In addition, the photonic chip has an energy consumption of 450 fJ/OP, corresponding to an energy
+      efficiency of 2.21 tera-operations per second per watt (TOPS/W); see Supplementary Note 4 for details.
+    - In addition, the photonic chip has an energy consumption of 450 fJ/OP, corresponding to an energy
+      efficiency of 2.21 tera-operations per second per watt (TOPS/W)
+  - statement: The stock price optical prediction runtime is 13.3 ns.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The optical prediction runtime is 13.3 ns, approximately five orders of magnitude shorter than the
+      1.3 ms required on a conventional CPU.
+    - Stock price prediction with optical RNN ... The optical prediction runtime is 13.3 ns
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, projected:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2611.37110v1
 doi: null
-title: Does fluid pretraining help neural networks learn optical waveguide modes without
-  solver labels?
+title: Does fluid pretraining help neural networks learn optical waveguide modes without solver labels?
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-11-27'
@@ -25,6 +24,70 @@ id: CAND-20261130-0060
 harvested_date: '2026-11-30'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-11-30'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: After 5000 updates on the initial test set, Pretrained 1 achieved a mean normalized full-vector
+      field error of 14.31%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Pretrained
+      1 14.31 0.480'''
+    quotes:
+    - Pretrained 1 14.31 0.480
+    - Pretrained 1
+    - Initial test set after 5000 updates.
+    - Mean e_E (%)
+  - statement: After 5000 updates on the initial test set, Pretrained 2 achieved a mean normalized full-vector
+      field error of 20.50%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Pretrained
+      2 20.50 0.409'''
+    quotes:
+    - Pretrained 2 20.50 0.409
+    - Pretrained 2
+    - Initial test set after 5000 updates.
+    - Mean e_E (%)
+  - statement: After 5000 updates on the initial test set, Random 1 achieved a mean normalized full-vector
+      field error of 32.35%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Random 1
+      32.35 1.343'''
+    quotes:
+    - Random 1 32.35 1.343
+    - Random 1
+    - Initial test set after 5000 updates.
+    - Mean e_E (%)
+  - statement: After 5000 updates on the initial test set, Random 2 achieved a mean normalized full-vector
+      field error of 30.43%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Random 2
+      30.43 1.247'''
+    quotes:
+    - Random 2 30.43 1.247
+    - Random 2
+    - Initial test set after 5000 updates.
+    - Mean e_E (%)
+  - statement: On the second test set with larger test regions, the pretrained model seed 1 reached a
+      mean field error of 11.02%.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - Larger test regions Pretrained 11.02, 12.82 0.367, 0.317
+    - Larger test regions
+    - Pretrained
+    - Each cell lists seed 1, seed 2
+  - statement: On the second test set with larger test regions, the pretrained model seed 2 reached a
+      mean field error of 12.82%.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - Larger test regions Pretrained 11.02, 12.82 0.367, 0.317
+    - Larger test regions
+    - Pretrained
+    - Each cell lists seed 1, seed 2
+  tokens:
+    input: 9552
+    output: 2289
+  fetched_chars: 26928

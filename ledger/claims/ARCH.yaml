@@ -8527,3 +8527,62 @@ claims:
       unit: GHz
     conditions:
       clock_type: system clock
+- id: CLM-ARCH-0299
+  topic: ARCH
+  statement: With fixed-state memristor reads and transistor buffers under a 25 mV drive, the circuit
+    error ranges from 1.76% to 3.73% of the digital discretization error across six new P2 CG and SIPG
+    cases.
+  sources:
+  - SRC-00486
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    circuit_components: fixed-state memristor reads and transistor buffers
+- id: CLM-ARCH-0300
+  topic: ARCH
+  statement: For three-dimensional elasticity of a base-clamped Stanford bunny, reprogramming voltage
+    polarities and element current scales lowers the finest P1 CG circuit error from 146% to 3.98% of
+    the discretization error.
+  sources:
+  - SRC-00486
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    problem: three-dimensional elasticity of a base-clamped Stanford bunny
+    components: exact coefficient resistors and transistor buffers
+    action: reprogramming the voltage polarities and element current scales
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 3.98
+      unit: '%'
+    si_base:
+      value: 0.0398
+      unit: dimensionless
+    display:
+      value: 3.9800000000000004
+      unit: percent
+    conditions:
+      problem: three-dimensional elasticity of a base-clamped Stanford bunny
+      components: exact coefficient resistors and transistor buffers
+      action: reprogramming the voltage polarities and element current scales

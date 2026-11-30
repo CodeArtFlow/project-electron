@@ -2038,3 +2038,70 @@ claims:
       unit: ns
     conditions:
       path_budget: '64'
+- id: CLM-EDA-0080
+  topic: EDA
+  statement: Speculated IRs cut execution runtime by up to 47.6% on arithmetic units.
+  sources:
+  - SRC-00485
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    benchmark_scope: arithmetic units
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 47.6
+      unit: '%'
+    si_base:
+      value: 0.47600000000000003
+      unit: dimensionless
+    display:
+      value: 47.6
+      unit: percent
+    conditions:
+      benchmark_scope: arithmetic units
+- id: CLM-EDA-0081
+  topic: EDA
+  statement: Commercial High-Level Equivalence Checking in X-EPIC GalaxFV verifies the fadd datapath in
+    25 s.
+  sources:
+  - SRC-00485
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-11-30'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    benchmark: fadd
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 25.0
+      unit: s
+    si_base:
+      value: 25.0
+      unit: s
+    display:
+      value: 24999999999.999996
+      unit: ns
+    conditions:
+      benchmark: fadd
