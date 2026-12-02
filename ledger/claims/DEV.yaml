@@ -3610,3 +3610,38 @@ claims:
       unit: ns
     conditions:
       measurement_type: full width at half maximum (FWHM)
+- id: CLM-DEV-0130
+  topic: DEV
+  statement: The phase-coherence length extracted using the ILP model is 23.27 nm at 20 K.
+  sources:
+  - SRC-00493
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-11-27'
+  created: '2026-12-02'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    temperature: 20 K
+    model: ILP
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 23.27
+      unit: nm
+    si_base:
+      value: 2.3270000000000003e-08
+      unit: m
+    display:
+      value: 23.27
+      unit: nm
+    conditions:
+      temperature: 20 K
+      model: ILP

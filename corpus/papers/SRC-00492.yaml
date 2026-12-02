@@ -1,0 +1,102 @@
+id: SRC-00492
+title: Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven
+  Learning
+doi: null
+arxiv_id: 2611.37684v1
+url: https://arxiv.org/abs/2611.37684v1
+venue_id: arxiv_api
+authors:
+- name: Zhenhao Zhou
+  affiliation: null
+  corresponding: null
+- name: Yi Li
+  affiliation: null
+  corresponding: null
+- name: Yang Cao
+  affiliation: null
+  corresponding: null
+- name: Zhenpeng Yao
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-12-02'
+access: full_text
+read_scope: Automated reading. The full PDF text (54,324 characters, 27 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.37684v1 on
+  2026-12-02. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: “TabDPT gave an MAE of 0.240 eV and an R2 of 0.935.”
+method_summary: '“All trial structures were relaxed using DFT, with both ionic positions and lattice parameters
+  optimized.”
+
+  “The workflow involved more than 15,000 first-principles calculation tasks, including pristine and defective
+  structural optimizations and total-energy calculations.”
+
+  “Density-of-states (DOS) calculations and crystal orbital Hamilton population (COHP) 71 analyses using
+  LOBSTER72 were performed for all pristine structures and the selected lowest-energy defect configurations,
+  providing electronic-structure and chemical-bonding information for both states.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 17256
+    output: 2836
+  claims_accepted: 1
+  claims_rejected: 6
+  rejected:
+  - statement: TabDPT predicted fixed-ion removal energy Es with a mean absolute error of 0.240 eV.
+    reason: the value 0.24 does not appear in any of the claim's quotes
+    quotes:
+    - TabDPT gave an MAE of 0.240 eV and an R2 of 0.935.
+    - We next evaluated 𝐸𝑠 prediction with the selected features set using TabDPT
+  - statement: TabDPT predicted relaxation energy Er with a mean absolute error of 0.413 eV using the
+      pre-relaxation feature set.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''eV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Using this feature set, TabDPT predicted 𝐸𝑟 with an MAE of 0.413 eV, and XGBoost and RBF SVR gave
+      comparable errors (Fig. 3e).
+  - statement: TabDPT predicted total oxygen-vacancy formation energy Ef with a mean absolute error of
+      0.435 eV and an R2 of 0.864.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''eV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Using the features selected for 𝐸𝑠 together with atomic forces, TabDPT predicted 𝐸𝑓 with an MAE
+      of 0.435 eV and R2=0.864 (Fig. 3f).
+  - statement: EquiformerV3 predicted relaxation energy Er with a mean absolute error of 0.454 eV.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''eV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - EqV3 predicted a comparable 𝐸𝑟 with an MAE of 0.454 eV [Fig. 6(a)], to the 0.413 eV obtained by
+      TabDPT [Fig. 3(e)].
+  - statement: Direct EquiformerV3 calculation achieved a mean absolute error of 0.515 eV for total formation
+      energies.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''eV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - 'Although for the total formation energies, direct TabDPT prediction achieved a lower MAE than EqV3
+      calculations (0.435 versus 0.515 eV), EqV3 predicted a comparable 𝐸𝑟 with an MAE of 0.454 eV [Fig.
+      6(a)], to the 0.413 eV obtained by TabDPT '
+    - direct TabDPT prediction achieved a lower MAE than EqV3 calculations (0.435 versus 0.515 eV)
+    - Although for the total formation energies, direct TabDPT prediction achieved a lower MAE than EqV3
+      calculations (0.435 versus 0.515 eV)
+  - statement: Adding the TabDPT-predicted residual to EquiformerV3 formation energy predictions reduced
+      the mean absolute error to 0.282 eV.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''eV'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Adding the predicted residual to 𝐸𝑓 ML gave an MAE of 0.282 eV, compared with 0.448 eV after a constant
+      offset correction [Fig. 6(b)].
+corrections: []

@@ -1,0 +1,99 @@
+id: SRC-00489
+title: Study of the optical properties and formation process of nanocrystalline graphite layers on silicon
+  substrates
+doi: null
+arxiv_id: 2611.37287v1
+url: https://arxiv.org/abs/2611.37287v1
+venue_id: arxiv_api
+authors:
+- name: Z. E. Kun'kova
+  affiliation: null
+  corresponding: null
+- name: O. V. Vikhrova
+  affiliation: null
+  corresponding: null
+- name: Yu. A. Danilov
+  affiliation: null
+  corresponding: null
+- name: A. I. Rukovishnikov
+  affiliation: null
+  corresponding: null
+- name: A. A. Fedorova
+  affiliation: null
+  corresponding: null
+- name: Yu. V. Markin
+  affiliation: null
+  corresponding: null
+- name: R. N. Kryukov
+  affiliation: null
+  corresponding: null
+- name: V. P. Lesnikov
+  affiliation: null
+  corresponding: null
+- name: A. V. Nezhdanov
+  affiliation: null
+  corresponding: null
+- name: P. A. Yunin
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-12-02'
+access: full_text
+read_scope: Automated reading. The full PDF text (26,992 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.37287v1 on
+  2026-12-02. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“С-S1 200°C 2 min d = 13.3 nm, R = 1.7 nm, D = 2.85 gcm-3 11 6 1.172 39.08”
+
+  “XRD data – d is the thickness of a C-layer”
+
+  “С-S4 500°C 2 min d = 22.9 nm, R = 5.9 nm, D = 3.09 gcm-3 33 7 0.226 1.93”
+
+  “AFM data – Sq is the root-mean-square roughness, Sz is the maximum roughness height.”
+
+  “For the C-S7 layer, the calculated value of La is ~ 7 nm.”
+
+  “where λ [nm] is the wavelength of the excitation laser (in this work, λ = 473 nm)”
+
+  “The planar grain size (coherence region) can be calculated using the formula [22]”'
+method_summary: '“The optical properties of the carbon layers were studied using spectral ellipsometry
+  (SE) and Raman spectroscopy.”
+
+  “The surface topography of the layers was studied using an atomic force microscope SmartSPM (AIST-NT).
+  The thickness, roughness, and density of carbon layers in several structures were determined using X-ray
+  diffraction reflectometry (XRD) (a Brucker D8 Discover diffractometer).”'
+limitations: “For the C-S1–C-S5 layers, the differences in the spectra are significant across the entire
+  measurement range, while for the C-S6 and C-S7 layers they are substantial in the region where silicon
+  is transparent (λ > 1000 nm).”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 11190
+    output: 2389
+  claims_accepted: 3
+  claims_rejected: 2
+  rejected:
+  - statement: The C-layer density in structure S1 is 2.85 g·cm-3.
+    reason: 'unit conversion refused: power_density: could not parse 2.85 ''g\uf0d7cm-3'': ''gcm'' is
+      not defined in the unit registry'
+    quotes:
+    - С-S1 200°C 2 min d = 13.3 nm, R = 1.7 nm, D = 2.85 gcm-3 11 6 1.172 39.08
+    - XRD data – d is the thickness of a C-layer, R is the roughness height, D is the layer density
+  - statement: The full width at half maximum of the 2D Raman peak for the C-S7 layer is 220 cm-1.
+    reason: 'unit conversion refused: frequency: cannot convert 220.0 cm-1 to Hz - Cannot convert from
+      ''1 / centimeter'' (1 / [length]) to ''hertz'' (1 / [time]). A dimensional mismatch means the value'
+    quotes:
+    - w, cm-1 165.9±3.6 89.2±2.4 220±43 266±48
+    - peak D peak G – peak 2D peak D+D'
+    - 'Table 2. Fitting parameters for the Raman peaks of the C-S7 layer: xc - peak position; w - peak
+      full width at the half-maximum; A - area under the peaks; H - peak height.'
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, simulated:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

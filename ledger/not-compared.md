@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**38198 pair(s)** as of 2026-11-30.
+**38729 pair(s)** as of 2026-12-02.
 
 ## `area_die` (37 pair(s))
 
@@ -166,7 +166,7 @@ _and 3973 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (1397 pair(s))
+## `frequency` (1453 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -211,9 +211,9 @@ _and 3973 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0061` = 7.48 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | corner_radius=1.4 mm |
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0125` = 6 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | pump_detuning=27 MHz |
 
-_and 1357 more_
+_and 1413 more_
 
-## `length_device` (8430 pair(s))
+## `length_device` (8905 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -225,6 +225,7 @@ _and 1357 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0093` = 502.3 nm | 100% | component=fiber delay line | cell_size=1 µm |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0112` = 0.3158 nm | 100% | component=fiber delay line | stacking_configuration=vdWH-IV |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0113` = 0.6427 nm | 100% | component=fiber delay line | stacking_configuration=vdWH-IV |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0130` = 23.27 nm | 100% | component=fiber delay line | temperature=20 K, model=ILP |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0001` = 500 nm | 100% | component=fiber delay line | material=crystalline silicon membrane |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0005` = 3e+06 nm | 100% | component=fiber delay line | beam_profile=Gaussian |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0017` = 0.284 nm | 100% | component=fiber delay line | material=Sb monolayer on SiC(0001) |
@@ -256,9 +257,8 @@ _and 1357 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0140` = 0.005 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0141` = 0.3947 nm | 100% | component=fiber delay line | layer_type=SrTiO3 layers, superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0143` = 1.136 nm | 100% | component=fiber delay line | structure=hydrogen-passivated zigzag graphene nanoribbon with six zigzag chains |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0151` = 2200 nm | 100% | component=fiber delay line | laser_fluence=5 mJ/cm2, location=center of the laser track, direction=Y-direction |
 
-_and 8390 more_
+_and 8865 more_
 
 ## `power` (570 pair(s))
 

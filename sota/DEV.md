@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-11-30.
+Topic code `DEV`. Last reviewed 2026-12-02.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -112,6 +112,10 @@ Topic code `DEV`. Last reviewed 2026-11-30.
   - sources: SRC-00370
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0136 — see the open register
+- **23.27 nm** — The phase-coherence length extracted using the ILP model is 23.27 nm at 20 K.
+  - `CLM-DEV-0130` · temperature 20 K, model ILP · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00493
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -617,6 +621,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 126
-- grades: {'B': 126}
-- distinct sources: 53
+- claims: 127
+- grades: {'B': 127}
+- distinct sources: 54

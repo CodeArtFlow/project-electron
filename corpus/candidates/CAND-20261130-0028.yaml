@@ -22,6 +22,99 @@ id: CAND-20261130-0028
 harvested_date: '2026-11-30'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-02'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Across ten long, curved events, GeoSaddle channel seeding required 20,487 PES evaluations
+      in total.
+    reason: the value 20487 does not appear in any of the claim's quotes
+    quotes:
+    - Channel seeding in GeoSaddle required zero PES preparation calls and 20,487 PES evaluations in total,
+      12.7% of the grid-control cost and less than half of the 43,415–45,535 evaluations used by random
+      seeding.
+    - In this work, the TensorNet-PES-MatPES-PBE-2025.2 FP [15–17] is used for PES evaluations.
+    - Channel seeding in GeoSaddle
+    - Across all ten events, GeoSaddle converged to strict index-one saddles in 85 of the 97 dimer attempts
+  - statement: On the recovered set of 92 LiTraj paths, GeoSaddle achieved a mean whole-path RMS deviation
+      from DFT of 0.120 Å.
+    reason: the statement contains the number 92, which none of its quotes contain
+    quotes:
+    - The mean whole-path root-mean-square (RMS) deviation from DFT was 0.120 Å for GeoSaddle compared
+      with 0.196 Å for BVSE, a reduction of 38.9%.
+    - GeoSaddle recovered a chain of verified index-one saddles connecting A and B for 92 of the 100 paths
+    - 0.120 Å for GeoSaddle
+    - For the 92 recovered paths, we compared the GeoSaddle chains and the BVSE paths against the DFT
+      reference.
+  - statement: On the recovered set of 92 LiTraj paths, BVSE achieved a mean whole-path RMS deviation
+      from DFT of 0.196 Å.
+    reason: the statement contains the number 92, which none of its quotes contain
+    quotes:
+    - The mean whole-path root-mean-square (RMS) deviation from DFT was 0.120 Å for GeoSaddle compared
+      with 0.196 Å for BVSE, a reduction of 38.9%.
+    - For the 92 recovered paths, we compared the GeoSaddle chains and the BVSE paths against the DFT
+      reference.
+    - 0.196 Å for BVSE
+  - statement: GeoSaddle initialization required a mean of 70.9 NEB steps on 15 matched LiTraj paths.
+    reason: the statement contains the number 15, which none of its quotes contain
+    quotes:
+    - the GeoSaddle guess required a mean of 70.9 NEB steps, compared with 98.9 for BVSE and 101.9 for
+      Pathfinder
+    - We compared the GeoSaddle guesses with BVSE and charge-density Pathfinder [4] guesses on 15 LiTraj
+      paths for which the MatPES-relaxed endpoints passed the basin checks and all three initializations
+      yielded a resolved climbing-image saddle (
+    - the GeoSaddle guess required a mean of 70.9 NEB steps
+    - on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks
+  - statement: GeoSaddle initial path guess achieved a mean initial Li-path RMS of 0.089 Å across 15 matched
+      LiTraj paths.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The GeoSaddle
+      guesses started closest to the DFT reference, with a mea'''
+    quotes:
+    - The GeoSaddle guesses started closest to the DFT reference, with a mean input RMS of 0.089 Å compared
+      with 0.252 Å for BVSE and 0.222 Å for Pathfinder.
+    - We compared the GeoSaddle guesses with BVSE and charge-density Pathfinder [4] guesses on 15 LiTraj
+      paths for which the MatPES-relaxed endpoints passed the basin checks
+    - The GeoSaddle guesses started closest to the DFT reference
+    - on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks
+  - statement: In single-vacancy Li5BO4, the GeoSaddle-initialized band reached the 0.03 eV Å−1 force
+      threshold in 21 ionic steps.
+    reason: 'unit conversion refused: throughput_tool: could not parse 21.0 ''ionic steps'': ''ionic''
+      is not defined in the unit registry'
+    quotes:
+    - The GeoSaddle-initialized band reached the force criterion of 0.03 eV Å−1 in 21 ionic steps.
+    - We also performed DFT CI-NEB for Li5BO4, one of these cases, in a single-vacancy cell with all 79
+      atoms relaxed (Fig. 3c,d).
+    - DFT CI-NEB for Li5BO4, one of these cases, in a single-vacancy cell with all 79 atoms relaxed
+    - The GeoSaddle-initialized band reached the force criterion
+  - statement: Full-ion DFT refinement of the three-Li relay cycle in Li10GeP2S12 yielded a peak energy
+      of 0.346 eV above the initial state.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - left the DFT peak at 0.346 eV above A, close to its conditional host-relaxed MatPES peak of 0.342
+      eV (Fig. 6d).
+    - On the full-ion DFT surface, the three-Li relay configurations remained near crystallographic sites
+      and shifted by only 0.08–0.13 Å all-Li RMS upon relaxation
+    - ordered 50-atom LGPS cell
+    - the three-Li relay configurations remained near crystallographic sites
+  - statement: Full-ion DFT refinement of the four-step relay cycle in Li10GeP2S12 yielded a peak energy
+      of 0.116 eV above the initial state.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - Full-ion DFT refinement yielded an overall peak of 0.116 eV, compared with 0.378 eV on conditional
+      host-relaxed MatPES, and preserved all three intermediate basins and their cyclic Li-exchange sequence
+      (Fig. 6e).
+    - Full-ion DFT refinement yielded an overall peak of 0.116 eV
+    - ordered 50-atom LGPS cell
+    - Along the four-step channel, where several relay ions lie 0.80–1.18 Å from the nearest experimental
+      Li sites
+  tokens:
+    input: 39113
+    output: 3097
+  fetched_chars: 106707

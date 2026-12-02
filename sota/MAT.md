@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-11-30.
+Topic code `MAT`. Last reviewed 2026-12-02.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -413,6 +413,10 @@ Topic code `MAT`. Last reviewed 2026-11-30.
   - `CLM-MAT-0464` · material C, space_group Fd3m, functional PBEsol · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00465
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.63 GHz** — Quantum beating in rubrene crystals in zones with a dominant 650 nm band without external magnetic fields exhibits a beating frequency of 0.63 GHz.
+  - `CLM-MAT-0514` · external_field absence of an external magnetic field, photoluminescence_band dominant 650 nm luminescence band · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00491
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -734,6 +738,18 @@ Topic code `MAT`. Last reviewed 2026-11-30.
   - sources: SRC-00482
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0184, CFL-0185 — see the open register
+- **13.3 nm** — The C-layer in structure S1 has a thickness of 13.3 nm as measured by XRD.
+  - `CLM-MAT-0510` · sample С-S1, temperature 200°C, deposition_time 2 min · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00489
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.226 nm** — The root-mean-square roughness Sq of the C-S4 layer is 0.226 nm.
+  - `CLM-MAT-0511` · sample С-S4, temperature 500°C, deposition_time 2 min · grade B · credibility unknown · measured · as of 2026-11-27
+  - sources: SRC-00489
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≈7 nm** — The calculated grain size La for the C-S7 layer is approximately 7 nm.
+  - `CLM-MAT-0512` · sample C-S7, excitation_wavelength 473 nm · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00489
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -1628,6 +1644,14 @@ Topic code `MAT`. Last reviewed 2026-11-30.
   - `CLM-MAT-0480` · magnetic_field 9 T, exciton_label IX2 · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00473
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The second-principles atomic model calculation yields a roton electron-phonon coupling constant of λ = 0.4.
+  - `CLM-MAT-0513` · material SrTiO3 · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00490
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- TabDPT predicted fixed-ion removal energy Es with an R2 of 0.935.
+  - `CLM-MAT-0515` · model TabDPT · grade B · credibility unknown · simulated · as of 2026-11-27
+  - sources: SRC-00492
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2423,6 +2447,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 509
-- grades: {'B': 509}
-- distinct sources: 173
+- claims: 515
+- grades: {'B': 515}
+- distinct sources: 177

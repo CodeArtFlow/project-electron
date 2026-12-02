@@ -1,0 +1,73 @@
+id: SRC-00490
+title: Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO$_3$
+doi: null
+arxiv_id: 2611.37494v1
+url: https://arxiv.org/abs/2611.37494v1
+venue_id: arxiv_api
+authors:
+- name: Fernando Gómez-Ortiz
+  affiliation: null
+  corresponding: null
+- name: Louis Bastogne
+  affiliation: null
+  corresponding: null
+- name: Philippe Ghosez
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-12-02'
+access: full_text
+read_scope: Automated reading. The full PDF text (60,949 characters, 15 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.37494v1 on
+  2026-12-02. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“we obtain an electron–phonon coupling constant of λ = 0.4.”
+
+  “Strontium titanate, SrTiO3, is known as an intriguing and fascinating compound”'
+method_summary: “We estimate N (εF ) using a parabolic-band approximation at a carrier density of n ∼
+  1019 cm−3 with effective masses computed within first-principles. Then, using ω ∼ 90 cm−1 as the characteristic
+  frequency of the roton mode, ∆E = 6 meV as the induced gap associated with the condensation of the distortion
+  with a mass-normalized amplitude of ∆Q = 0.573 ˚A√amu, we obtain an electron–phonon coupling constant
+  of λ = 0.4. We then estimate the superconducting transition temperature using the McMillan–Allen–Dynes
+  formalism [51, 52].”
+limitations: “Given the computational cost of treating the large supercell associated with the ARP modulation,
+  we estimate the electron–phonon coupling strength using a finite-difference frozen-phonon approach [65,
+  66].”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18931
+    output: 1644
+  claims_accepted: 1
+  claims_rejected: 2
+  rejected:
+  - statement: 'Calculations within the McMillan-Allen-Dynes formalism yield a superconducting transition
+      temperature of Tc ≃ 0.54 K under a screened Coulomb parameter of µ⋆ = '
+    reason: '[qualifier_dropped] the statement is a bound but quantity.bound is ''exact''. Record the
+      qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).'
+    quotes:
+    - our calculations yield a roton coupling constant of λ = 0.4, corresponding to superconducting transition
+      temperatures of Tc ≃ 0.54 K – 0.12 K for screened Coulomb parameters µ⋆ = 0.10 – 0.15, respectively,
+      within the McMillan–Allen–Dynes fo
+    - µ⋆ = 0.10 – 0.15
+    - λ = 0.4
+    - Strontium titanate, SrTiO3, is known as an intriguing and fascinating compound
+  - statement: 'Calculations within the McMillan-Allen-Dynes formalism yield a superconducting transition
+      temperature of Tc ≃ 0.12 K under a screened Coulomb parameter of µ⋆ = '
+    reason: '[qualifier_dropped] the statement is a bound but quantity.bound is ''exact''. Record the
+      qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).'
+    quotes:
+    - our calculations yield a roton coupling constant of λ = 0.4, corresponding to superconducting transition
+      temperatures of Tc ≃ 0.54 K – 0.12 K for screened Coulomb parameters µ⋆ = 0.10 – 0.15, respectively,
+      within the McMillan–Allen–Dynes fo
+    - µ⋆ = 0.10 – 0.15
+    - λ = 0.4
+    - Strontium titanate, SrTiO3, is known as an intriguing and fascinating compound
+corrections: []

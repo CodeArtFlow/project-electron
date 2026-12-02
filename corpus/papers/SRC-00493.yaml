@@ -1,0 +1,113 @@
+id: SRC-00493
+title: Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices
+doi: null
+arxiv_id: 2611.37817v1
+url: https://arxiv.org/abs/2611.37817v1
+venue_id: arxiv_api
+authors:
+- name: Long Cheng
+  affiliation: null
+  corresponding: null
+- name: Junghyun Koo
+  affiliation: null
+  corresponding: null
+- name: Dongho Won
+  affiliation: null
+  corresponding: null
+- name: Donghwan Kim
+  affiliation: null
+  corresponding: null
+- name: Chengyu Zhu
+  affiliation: null
+  corresponding: null
+- name: Bharat Jalan
+  affiliation: null
+  corresponding: null
+- name: Kiyoung Lee
+  affiliation: null
+  corresponding: null
+- name: Weideng Sun
+  affiliation: null
+  corresponding: null
+- name: Gang Qiu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-11-27'
+retrieved_date: '2026-12-02'
+access: full_text
+read_scope: Automated reading. The full PDF text (33,195 characters, 18 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2611.37817v1 on
+  2026-12-02. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: “The ILP-derived L decreases from 112.1  4.8 nm at 1.7 K to 53.78  0.47, 34.85  0.16, and
+  23.27  0.14 nm at 5, 10, and 20 K, respectively (Fig. 3(c)).”
+method_summary: “Electrical transport measurements were performed on Hall-bar channels using a Quantum
+  Design DynaCool cryostat system with a 9 T magnet and a rotator probe.”
+limitations: “However, the low-temperature data for this non-ALD channel should be interpreted with caution,
+  as its high resistance makes the measurements susceptible to experimental artifacts.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 11956
+    output: 4000
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: The room-temperature Hall mobility of the ALD-capped channel is 47.80 cm2/(Vs).
+    reason: the value 47.8 does not appear in any of the claim's quotes
+    quotes:
+    - The Hall mobility of the ALD-capped channel decreases from 47.80 cm2/(Vs) at room temperature to
+      37.37 cm2/(Vs) at 1.7 K.
+  - statement: The Hall mobility of the ALD-capped channel at 1.7 K is 37.37 cm2/(Vs).
+    reason: 'unit conversion refused: mobility: could not parse 37.37 ''cm2/(Vs)'': ''Vs'' is not defined
+      in the unit registry'
+    quotes:
+    - The Hall mobility of the ALD-capped channel decreases from 47.80 cm2/(Vs) at room temperature to
+      37.37 cm2/(Vs) at 1.7 K.
+  - statement: The phase-coherence length extracted using the ILP model is 112.1 nm at 1.7 K.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The extracted
+      phase-coherence length increases from 23.3 nm at 20 K to'''
+    quotes:
+    - The extracted phase-coherence length increases from 23.3 nm at 20 K to 112.1 nm at 1.7 K.
+    - The ILP-derived L decreases from 112.1  4.8 nm at 1.7 K to 53.78  0.47, 34.85  0.16, and 23.27
+       0.14 nm at 5, 10, and 20 K, respectively (Fig. 3(c)).
+  - statement: At a gate voltage of 0 V and a temperature of 1.7 K, the extracted phase-coherence length
+      is 48.05 nm.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Using Eq. (5), the extracted L (Lso) increases from 48.05  1.05 nm (38.54  0.34 nm) at Vg = 0
+      V to 67.54  1.34 nm (44.46  0.37 nm) at Vg = 4 V, as shown in Fig. 5(b).
+    - The magnetoconductance curves were measured under the gate voltages Vg = 0, 0.5, 1, 2, 3, and 4
+      V at 1.7 K, and the ILP fits were performed at every gate bias with the magnetic field up to 4 T,
+      as shown in Fig. 5(a).
+  - statement: At a gate voltage of 4 V and a temperature of 1.7 K, the extracted phase-coherence length
+      is 67.54 nm.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Using Eq. (5), the extracted L (Lso) increases from 48.05  1.05 nm (38.54  0.34 nm) at Vg = 0
+      V to 67.54  1.34 nm (44.46  0.37 nm) at Vg = 4 V, as shown in Fig. 5(b).
+    - The magnetoconductance curves were measured under the gate voltages Vg = 0, 0.5, 1, 2, 3, and 4
+      V at 1.7 K, and the ILP fits were performed at every gate bias with the magnetic field up to 4 T,
+      as shown in Fig. 5(a).
+  - statement: The extracted phase-coherence time has an average value of 12.6 ps across the gate voltage
+      range from 0 to 4 V.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The extracted phase-coherence time τ shows a weak gate dependence between 0 and 4 V, with an average
+      value of 12.6 ps (Fig. 5(c)).
+  - statement: The room-temperature Hall mobility of the non-ALD channel is 28.66 cm2/(Vs).
+    reason: 'unit conversion refused: mobility: could not parse 28.66 ''cm2/(Vs)'': ''Vs'' is not defined
+      in the unit registry'
+    quotes:
+    - The non-ALD channel, on the other hand, exhibits a substantially lower n2D of 1.70 × 1013 cm-2 and
+      lower Hall mobility of 28.66 cm2/(Vs) at room temperature compared to the ALD-capped channel.
+corrections: []
