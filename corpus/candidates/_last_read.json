@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "model": "gemini-3.5-flash-lite",
   "extract_model": "gemini-3.6-flash",
   "prompt_version": "reader-v5",
@@ -10,702 +10,676 @@
   },
   "papers": [
     {
-      "candidate": "CAND-20261130-0053",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 33345,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "The synthesized single-expert model incurs a startup setup time of 387 ms.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II: Deployment metrics of the synthesized single-expert model fo'",
-          "quotes": [
-            "TABLE II: Deployment metrics of the synthesized single-expert model for different number formats",
-            "387 ms",
-            "Because the final deployment on the target hardware is currently ongoing, the reported values are taken from the synthesized model file pre deployment.",
-            "Startup setup time"
-          ]
-        },
-        {
-          "statement": "The synthesized single-expert model achieves an inference latency of 0.01 ms.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II: Deployment metrics of the synthesized single-expert model fo'",
-          "quotes": [
-            "TABLE II: Deployment metrics of the synthesized single-expert model for different number formats",
-            "0.01 ms",
-            "Because the final deployment on the target hardware is currently ongoing, the reported values are taken from the synthesized model file pre deployment.",
-            "Inference latency"
-          ]
-        },
-        {
-          "statement": "In the FP16 format, the synthesized single-expert model achieves a startup setup time of 450 ms.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II: Deployment metrics of the synthesized single-expert model fo'",
-          "quotes": [
-            "TABLE II: Deployment metrics of the synthesized single-expert model for different number formats",
-            "450 ms",
-            "Because the final deployment on the target hardware is currently ongoing, the reported values are taken from the synthesized model file pre deployment.",
-            "Startup setup time"
-          ]
-        },
-        {
-          "statement": "In the Mixed format, the synthesized single-expert model incurs a startup setup time of 382 ms.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'TABLE II: Deployment metrics of the synthesized single-expert model fo'",
-          "quotes": [
-            "TABLE II: Deployment metrics of the synthesized single-expert model for different number formats",
-            "382 ms",
-            "Because the final deployment on the target hardware is currently ongoing, the reported values are taken from the synthesized model file pre deployment.",
-            "Startup setup time"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0052",
-      "decision": "read",
-      "reason": "",
-      "chars": 26992,
-      "claims": [
-        "CLM-MAT-0510",
-        "CLM-MAT-0511",
-        "CLM-MAT-0512"
-      ],
-      "rejected": [
-        {
-          "statement": "The C-layer density in structure S1 is 2.85 g\u00b7cm-3.",
-          "reason": "unit conversion refused: power_density: could not parse 2.85 'g\\uf0d7cm-3': 'g\uf0d7cm' is not defined in the unit registry",
-          "quotes": [
-            "\u0421-S1 200\u00b0C 2 min d = 13.3 nm, R = 1.7 nm, D = 2.85 g\uf0d7cm-3 11 6 1.172 39.08",
-            "XRD data \u2013 d is the thickness of a C-layer, R is the roughness height, D is the layer density"
-          ]
-        },
-        {
-          "statement": "The full width at half maximum of the 2D Raman peak for the C-S7 layer is 220 cm-1.",
-          "reason": "unit conversion refused: frequency: cannot convert 220.0 cm-1 to Hz - Cannot convert from '1 / centimeter' (1 / [length]) to 'hertz' (1 / [time]). A dimensional mismatch means the value",
-          "quotes": [
-            "w, cm-1 165.9\u00b13.6 89.2\u00b12.4 220\u00b143 266\u00b148",
-            "peak D peak G \u2013 peak 2D peak D+D'",
-            "Table 2. Fitting parameters for the Raman peaks of the C-S7 layer: xc - peak position; w - peak full width at the half-maximum; A - area under the peaks; H - peak height."
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0051",
+      "candidate": "CAND-20261203-0145",
       "decision": "out_of_scope",
-      "reason": "The paper describes X-ray phase-contrast imaging of biological samples using a tabletop laser-driven X-ray source, which is outside the scope of semiconductor research.",
-      "chars": 36882,
+      "reason": "The paper focuses on wireless communication systems and signal processing for cell-free massive MIMO, which is out of scope for semiconductor research.",
+      "chars": 30849,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261130-0050",
-      "decision": "out_of_scope",
-      "reason": "The paper studies fundamental condensed matter physics and electron-lattice dynamics in moire materials like twisted bilayer graphene rather than semiconductor devices or technology.",
-      "chars": 51751,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0049",
-      "decision": "out_of_scope",
-      "reason": "The paper investigates fundamental physics of quantum transport and Anderson localization in disordered rings rather than semiconductor devices or technology.",
-      "chars": 35484,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0048",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on biomedical signal processing algorithms (ECG and sEMG denoising) and deep learning model capacity, which is outside semiconductor research.",
-      "chars": 94385,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0047",
-      "decision": "out_of_scope",
-      "reason": "This paper focuses on quantum computing hardware based on superconducting qubits and Cooper-pair splitting, which is explicitly out of scope.",
-      "chars": 69697,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0046",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on laser ablation and melting dynamics of aluminum-copper alloys used in aerospace and general manufacturing, which is outside the scope of semiconductor research.",
-      "chars": 73969,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0045",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on the fundamental physics of optical angular momentum precession in free-space light beams rather than semiconductor devices or materials.",
-      "chars": 68782,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0044",
+      "candidate": "CAND-20261203-0144",
       "decision": "too_long",
-      "reason": "128,195 characters exceeds the 120,000 budget; not truncated",
-      "chars": 128195,
+      "reason": "134,714 characters exceeds the 120,000 budget; not truncated",
+      "chars": 134714,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261130-0043",
+      "candidate": "CAND-20261203-0143",
       "decision": "out_of_scope",
-      "reason": "The paper focuses on fundamental electrodynamics and the excitation of non-radiating modes in chains of emitters, which is out of scope for semiconductor research.",
-      "chars": 21509,
+      "reason": "This paper discusses pure condensed matter physics and theoretical quantum transport in flat-band lattices, which is outside the scope of semiconductor devices and manufacturing.",
+      "chars": 42064,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261130-0042",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on pure atomic and molecular physics regarding Compton scattering and electron momentum distributions in randomly oriented molecules, which is out of scope for semiconductor research.",
-      "chars": 46928,
+      "candidate": "CAND-20261203-0142",
+      "decision": "too_long",
+      "reason": "126,507 characters exceeds the 120,000 budget; not truncated",
+      "chars": 126507,
       "claims": [],
       "rejected": []
     },
     {
-      "candidate": "CAND-20261130-0041",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on wireless communication and radar sensing algorithms (OTFS-based mmWave MIMO radar) rather than semiconductor research.",
-      "chars": 30559,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0040",
-      "decision": "out_of_scope",
-      "reason": "This paper is about theoretical physics, specifically the non-Hermitian skin effect and exceptional points in the Baxter-Fendley spin chain, which is outside the scope of semiconductor research.",
-      "chars": 74247,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0039",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on fundamental thermal radiation physics (super-Planckian thermal emission) of subwavelength dielectric surface discs, which is out of scope for semiconductor devices or microelectronics.",
-      "chars": 23807,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0038",
-      "decision": "out_of_scope",
-      "reason": "This paper focuses on wireless communications and radio map construction for 6G networks, which is outside the scope of semiconductor devices and hardware.",
-      "chars": 67456,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0037",
-      "decision": "out_of_scope",
-      "reason": "The paper is about optical trapping and assembly of plasmonic colloids at liquid-liquid interfaces, which belongs to optics and soft matter physics rather than semiconductor research.",
-      "chars": 46864,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0036",
-      "decision": "out_of_scope",
-      "reason": "The paper is a fundamental physics study on the electronic and magnetic properties of two-dimensional lanthanide compounds, which is out of scope for semiconductor research.",
-      "chars": 45579,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0035",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on GNSS and inertial navigation systems (INS) integration algorithms rather than semiconductor devices, materials, or manufacturing.",
-      "chars": 59094,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0034",
+      "candidate": "CAND-20261203-0141",
       "decision": "read",
       "reason": "",
-      "chars": 60949,
+      "chars": 49111,
       "claims": [
-        "CLM-MAT-0513"
+        "CLM-EDA-0082",
+        "CLM-EDA-0083",
+        "CLM-EDA-0084",
+        "CLM-EDA-0085",
+        "CLM-EDA-0086",
+        "CLM-EDA-0087",
+        "CLM-EDA-0088"
+      ],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0140",
+      "decision": "read",
+      "reason": "",
+      "chars": 74624,
+      "claims": [
+        "CLM-PHOT-0218"
       ],
       "rejected": [
         {
-          "statement": "Calculations within the McMillan-Allen-Dynes formalism yield a superconducting transition temperature of Tc \u2243 0.54 K under a screened Coulomb parameter of \u00b5\u22c6 = ",
-          "reason": "[qualifier_dropped] the statement is a bound but quantity.bound is 'exact'. Record the qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).",
+          "statement": "At a radius of 1 \u00b5m, the vacuum optomechanical coupling frequency g0/2\u03c0 of the confined 18-GHz breathing mode in the GaAs/air Bragg membrane micropillar is simu",
+          "reason": "the statement contains the number 18, which none of its quotes contain",
           "quotes": [
-            "our calculations yield a roton coupling constant of \u03bb = 0.4, corresponding to superconducting transition temperatures of Tc \u2243 0.54 K \u2013 0.12 K for screened Coulomb parameters \u00b5\u22c6 = 0.10 \u2013 0.15, respectively, within the McMillan\u2013Allen\u2013Dynes fo",
-            "\u00b5\u22c6 = 0.10 \u2013 0.15",
-            "\u03bb = 0.4",
-            "Strontium titanate, SrTiO3, is known as an intriguing and fascinating compound"
+            "First-order perturbation theory including the moving-boundary and the photoelastic contributions [27, 29], with p11 = \u22120.29 and p12 = \u22120.27 at 950 nm [28], smaller in magnitude than at 907 nm because the photoelastic dispersion is strong ne",
+            "at R = 1 \u00b5m",
+            "vacuum coupling of this mode to the optical mode of g0/2\u03c0 = 4.4 MHz"
           ]
         },
         {
-          "statement": "Calculations within the McMillan-Allen-Dynes formalism yield a superconducting transition temperature of Tc \u2243 0.12 K under a screened Coulomb parameter of \u00b5\u22c6 = ",
-          "reason": "[qualifier_dropped] the statement is a bound but quantity.bound is 'exact'. Record the qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).",
-          "quotes": [
-            "our calculations yield a roton coupling constant of \u03bb = 0.4, corresponding to superconducting transition temperatures of Tc \u2243 0.54 K \u2013 0.12 K for screened Coulomb parameters \u00b5\u22c6 = 0.10 \u2013 0.15, respectively, within the McMillan\u2013Allen\u2013Dynes fo",
-            "\u00b5\u22c6 = 0.10 \u2013 0.15",
-            "\u03bb = 0.4",
-            "Strontium titanate, SrTiO3, is known as an intriguing and fascinating compound"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0033",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on biomolecular redox control and cytochrome c reduction using porous silicon for biological and chemical applications rather than semiconductor device engineering.",
-      "chars": 22678,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0032",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on quantum measure transport and mathematical foundations for generative AI and sampling using wavefunctions, which falls under quantum information and applied mathematics rather than semiconductor research.",
-      "chars": 108372,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0031",
-      "decision": "out_of_scope",
-      "reason": "The paper presents a theoretical physics formulation of nonlinear translational-gauge dynamics of acoustic phonons in crystals, which is out of scope for semiconductor engineering and devices.",
-      "chars": 44157,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0030",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on non-invasive auditory language decoding and brain-computer interfaces using EEG and MEG, which is outside the scope of semiconductor research.",
-      "chars": 32941,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0029",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on quantum optics and photonic quantum information processing using a single colloidal perovskite quantum dot coupled to a microcavity, which falls under quantum information hardware rather than semiconductor research.",
-      "chars": 47838,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0028",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 106707,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "Across ten long, curved events, GeoSaddle channel seeding required 20,487 PES evaluations in total.",
-          "reason": "the value 20487 does not appear in any of the claim's quotes",
-          "quotes": [
-            "Channel seeding in GeoSaddle required zero PES preparation calls and 20,487 PES evaluations in total, 12.7% of the grid-control cost and less than half of the 43,415\u201345,535 evaluations used by random seeding.",
-            "In this work, the TensorNet-PES-MatPES-PBE-2025.2 FP [15\u201317] is used for PES evaluations.",
-            "Channel seeding in GeoSaddle",
-            "Across all ten events, GeoSaddle converged to strict index-one saddles in 85 of the 97 dimer attempts"
-          ]
-        },
-        {
-          "statement": "On the recovered set of 92 LiTraj paths, GeoSaddle achieved a mean whole-path RMS deviation from DFT of 0.120 \u00c5.",
-          "reason": "the statement contains the number 92, which none of its quotes contain",
-          "quotes": [
-            "The mean whole-path root-mean-square (RMS) deviation from DFT was 0.120 \u00c5 for GeoSaddle compared with 0.196 \u00c5 for BVSE, a reduction of 38.9%.",
-            "GeoSaddle recovered a chain of verified index-one saddles connecting A and B for 92 of the 100 paths",
-            "0.120 \u00c5 for GeoSaddle",
-            "For the 92 recovered paths, we compared the GeoSaddle chains and the BVSE paths against the DFT reference."
-          ]
-        },
-        {
-          "statement": "On the recovered set of 92 LiTraj paths, BVSE achieved a mean whole-path RMS deviation from DFT of 0.196 \u00c5.",
-          "reason": "the statement contains the number 92, which none of its quotes contain",
-          "quotes": [
-            "The mean whole-path root-mean-square (RMS) deviation from DFT was 0.120 \u00c5 for GeoSaddle compared with 0.196 \u00c5 for BVSE, a reduction of 38.9%.",
-            "For the 92 recovered paths, we compared the GeoSaddle chains and the BVSE paths against the DFT reference.",
-            "0.196 \u00c5 for BVSE"
-          ]
-        },
-        {
-          "statement": "GeoSaddle initialization required a mean of 70.9 NEB steps on 15 matched LiTraj paths.",
-          "reason": "the statement contains the number 15, which none of its quotes contain",
-          "quotes": [
-            "the GeoSaddle guess required a mean of 70.9 NEB steps, compared with 98.9 for BVSE and 101.9 for Pathfinder",
-            "We compared the GeoSaddle guesses with BVSE and charge-density Pathfinder [4] guesses on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks and all three initializations yielded a resolved climbing-image saddle (",
-            "the GeoSaddle guess required a mean of 70.9 NEB steps",
-            "on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks"
-          ]
-        },
-        {
-          "statement": "GeoSaddle initial path guess achieved a mean initial Li-path RMS of 0.089 \u00c5 across 15 matched LiTraj paths.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'The GeoSaddle guesses started closest to the DFT reference, with a mea'",
-          "quotes": [
-            "The GeoSaddle guesses started closest to the DFT reference, with a mean input RMS of 0.089 \u00c5 compared with 0.252 \u00c5 for BVSE and 0.222 \u00c5 for Pathfinder.",
-            "We compared the GeoSaddle guesses with BVSE and charge-density Pathfinder [4] guesses on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks",
-            "The GeoSaddle guesses started closest to the DFT reference",
-            "on 15 LiTraj paths for which the MatPES-relaxed endpoints passed the basin checks"
-          ]
-        },
-        {
-          "statement": "In single-vacancy Li5BO4, the GeoSaddle-initialized band reached the 0.03 eV \u00c5\u22121 force threshold in 21 ionic steps.",
-          "reason": "unit conversion refused: throughput_tool: could not parse 21.0 'ionic steps': 'ionic' is not defined in the unit registry",
-          "quotes": [
-            "The GeoSaddle-initialized band reached the force criterion of 0.03 eV \u00c5\u22121 in 21 ionic steps.",
-            "We also performed DFT CI-NEB for Li5BO4, one of these cases, in a single-vacancy cell with all 79 atoms relaxed (Fig. 3c,d).",
-            "DFT CI-NEB for Li5BO4, one of these cases, in a single-vacancy cell with all 79 atoms relaxed",
-            "The GeoSaddle-initialized band reached the force criterion"
-          ]
-        },
-        {
-          "statement": "Full-ion DFT refinement of the three-Li relay cycle in Li10GeP2S12 yielded a peak energy of 0.346 eV above the initial state.",
-          "reason": "the statement contains the number 0, which none of its quotes contain",
-          "quotes": [
-            "left the DFT peak at 0.346 eV above A, close to its conditional host-relaxed MatPES peak of 0.342 eV (Fig. 6d).",
-            "On the full-ion DFT surface, the three-Li relay configurations remained near crystallographic sites and shifted by only 0.08\u20130.13 \u00c5 all-Li RMS upon relaxation",
-            "ordered 50-atom LGPS cell",
-            "the three-Li relay configurations remained near crystallographic sites"
-          ]
-        },
-        {
-          "statement": "Full-ion DFT refinement of the four-step relay cycle in Li10GeP2S12 yielded a peak energy of 0.116 eV above the initial state.",
-          "reason": "the statement contains the number 0, which none of its quotes contain",
-          "quotes": [
-            "Full-ion DFT refinement yielded an overall peak of 0.116 eV, compared with 0.378 eV on conditional host-relaxed MatPES, and preserved all three intermediate basins and their cyclic Li-exchange sequence (Fig. 6e).",
-            "Full-ion DFT refinement yielded an overall peak of 0.116 eV",
-            "ordered 50-atom LGPS cell",
-            "Along the four-step channel, where several relay ions lie 0.80\u20131.18 \u00c5 from the nearest experimental Li sites"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0027",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on molecular dynamics simulations and machine learning interatomic potentials, which is out of scope as it pertains to computational chemistry and physics rather than semiconductor hardware or manufacturing.",
-      "chars": 84384,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0026",
-      "decision": "read",
-      "reason": "",
-      "chars": 38995,
-      "claims": [
-        "CLM-MAT-0514"
-      ],
-      "rejected": [
-        {
-          "statement": "In zones with dominant 650 nm photoluminescence, early-time diffusion along the a-axis yields a diffusion coefficient of 0.21 cm2s-1.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Fitting this equation to the diffusion for the first 10 ns, the early '",
-          "quotes": [
-            "Fitting this equation to the diffusion for the first 10 ns, the early time diffusion coefficient DT T is obtained as ~ (2.1 \u00b1 0.1) \u00d710\u22121cm2s\u22121 along a-axis and ~ (3.3 \u00b1 0.08) \u00d710\u22121cm2s\u22121 along c-axis.",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "along a-axis",
-            "first 10 ns"
-          ]
-        },
-        {
-          "statement": "In zones with dominant 650 nm photoluminescence, early-time diffusion along the c-axis yields a diffusion coefficient of 0.33 cm2s-1.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Fitting this equation to the diffusion for the first 10 ns, the early '",
-          "quotes": [
-            "Fitting this equation to the diffusion for the first 10 ns, the early time diffusion coefficient DT T is obtained as ~ (2.1 \u00b1 0.1) \u00d710\u22121cm2s\u22121 along a-axis and ~ (3.3 \u00b1 0.08) \u00d710\u22121cm2s\u22121 along c-axis.",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "along c-axis",
-            "first 10 ns"
-          ]
-        },
-        {
-          "statement": "During the first ~ 10 nanoseconds after excitation, the photoluminescence kinetics are described by a mono-exponential decay with a lifetime of ~ 3.5 ns.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'During the first ~ 10 nanoseconds after excitation, the photoluminesce'",
-          "quotes": [
-            "During the first ~ 10 nanoseconds after excitation, the photoluminescence kinetics are described by a mono-exponential decay with a characteristic lifetime of ~ 3.5 ns; this holds for both directions with very similar time constants.",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "first ~ 10 nanoseconds after excitation",
-            "mono-exponential decay"
-          ]
-        },
-        {
-          "statement": "In zones with dominant 650 nm emission, long-term non-geminate triplet exciton diffusion along the a-axis yields a diffusion coefficient of 0.0035 cm2s-1.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'yielding diffusion coefficients in the range of D=(3.5 \u00b1 0.01)\u00d710\u22123cm2'",
-          "quotes": [
-            "yielding diffusion coefficients in the range of D=(3.5 \u00b1 0.01)\u00d710\u22123cm2s\u22121 along the a-axis.",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "along the a-axis",
-            "zones (bright regions in Figure 1e) where the emission spectra are dominated by the band at 650 nm"
-          ]
-        },
-        {
-          "statement": "In zones with dominant 650 nm emission, long-term non-geminate triplet exciton diffusion along the c-axis yields a diffusion coefficient of 0.00012 cm2s-1.",
-          "reason": "the statement contains the number 650, which none of its quotes contain",
-          "quotes": [
-            "For the c-axis, however, a diffusion coefficient in the order of (1.2 \u00b1 0.005)\u00d710\u22124 cm2s\u22121 is obtained, which is almost one order of magnitude smaller compared to that along the a-axis (see Figure 2b).",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "For the c-axis",
-            "zones (bright regions in Figure 1e) where the emission spectra are dominated by the band at 650 nm"
-          ]
-        },
-        {
-          "statement": "In zones with dominant intrinsic 564 nm and 600 nm bands, long-time triplet exciton diffusion along the c-axis has a diffusion coefficient of 0.00067 cm2s-1.",
-          "reason": "the statement contains the number 600, which none of its quotes contain",
-          "quotes": [
-            "diffusion remains extremely weak along the c-axis with a diffusion constant of D=(0.67 \u00b1 0.002)\u00d710\u22123cm2s\u22121, whereas along the a-axis strong diffusion with a diffusion coefficient of about D=(3.78 \u00b1 0.003)\u00d710\u22123cm2s\u22121 is found, comparable to ",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "along the c-axis",
-            "zones with a dominant 564 nm bands"
-          ]
-        },
-        {
-          "statement": "In zones with dominant intrinsic 564 nm and 600 nm bands, long-time triplet exciton diffusion along the a-axis yields a diffusion coefficient of 0.00378 cm2s-1.",
-          "reason": "the statement contains the number 600, which none of its quotes contain",
-          "quotes": [
-            "whereas along the a-axis strong diffusion with a diffusion coefficient of about D=(3.78 \u00b1 0.003)\u00d710\u22123cm2s\u22121 is found, comparable to those obtained for the 650 nm dominated zones.",
-            "Spatiotemporal imaging was performed in a confocal microscope setup (MicroTime 200, PicoQuant) using with a time correlated single photon detector, were the excitation and detection are spatially decoupled via a galvo scanner.",
-            "along the a-axis",
-            "zones with a dominant 564 nm bands"
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0025",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on quantum computing hardware and fundamental quantum emitters rather than mainstream semiconductor devices or manufacturing.",
-      "chars": 41850,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0024",
-      "decision": "no_claims",
-      "reason": "evidence type not established by a verifiable quote (or 'mixed'); no claims extracted, a human reader is needed",
-      "chars": 39158,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0023",
-      "decision": "read",
-      "reason": "",
-      "chars": 54324,
-      "claims": [
-        "CLM-MAT-0515"
-      ],
-      "rejected": [
-        {
-          "statement": "TabDPT predicted fixed-ion removal energy Es with a mean absolute error of 0.240 eV.",
-          "reason": "the value 0.24 does not appear in any of the claim's quotes",
-          "quotes": [
-            "TabDPT gave an MAE of 0.240 eV and an R2 of 0.935.",
-            "We next evaluated \ud835\udc38\ud835\udc60 prediction with the selected features set using TabDPT"
-          ]
-        },
-        {
-          "statement": "TabDPT predicted relaxation energy Er with a mean absolute error of 0.413 eV using the pre-relaxation feature set.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'eV' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
-          "quotes": [
-            "Using this feature set, TabDPT predicted \ud835\udc38\ud835\udc5f with an MAE of 0.413 eV, and XGBoost and RBF SVR gave comparable errors (Fig. 3e)."
-          ]
-        },
-        {
-          "statement": "TabDPT predicted total oxygen-vacancy formation energy Ef with a mean absolute error of 0.435 eV and an R2 of 0.864.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'eV' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
-          "quotes": [
-            "Using the features selected for \ud835\udc38\ud835\udc60 together with atomic forces, TabDPT predicted \ud835\udc38\ud835\udc53 with an MAE of 0.435 eV and R2=0.864 (Fig. 3f)."
-          ]
-        },
-        {
-          "statement": "EquiformerV3 predicted relaxation energy Er with a mean absolute error of 0.454 eV.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'eV' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
-          "quotes": [
-            "EqV3 predicted a comparable \ud835\udc38\ud835\udc5f with an MAE of 0.454 eV [Fig. 6(a)], to the 0.413 eV obtained by TabDPT [Fig. 3(e)]."
-          ]
-        },
-        {
-          "statement": "Direct EquiformerV3 calculation achieved a mean absolute error of 0.515 eV for total formation energies.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'eV' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
-          "quotes": [
-            "Although for the total formation energies, direct TabDPT prediction achieved a lower MAE than EqV3 calculations (0.435 versus 0.515 eV), EqV3 predicted a comparable \ud835\udc38\ud835\udc5f with an MAE of 0.454 eV [Fig. 6(a)], to the 0.413 eV obtained by TabDPT ",
-            "direct TabDPT prediction achieved a lower MAE than EqV3 calculations (0.435 versus 0.515 eV)",
-            "Although for the total formation energies, direct TabDPT prediction achieved a lower MAE than EqV3 calculations (0.435 versus 0.515 eV)"
-          ]
-        },
-        {
-          "statement": "Adding the TabDPT-predicted residual to EquiformerV3 formation energy predictions reduced the mean absolute error to 0.282 eV.",
-          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'eV' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
-          "quotes": [
-            "Adding the predicted residual to \ud835\udc38\ud835\udc53 ML gave an MAE of 0.282 eV, compared with 0.448 eV after a constant offset correction [Fig. 6(b)]."
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0022",
-      "decision": "out_of_scope",
-      "reason": "The paper discusses fundamental optical properties and surface electron scattering of plasmonic metal nanoparticles, which falls under physics and physical chemistry rather than semiconductor research.",
-      "chars": 111475,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0021",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on systems and architecture optimization for machine learning inference using CXL memory and tiered storage, which is out of the scope of semiconductor devices and hardware.",
-      "chars": 65389,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0020",
-      "decision": "no_claims",
-      "reason": "the verifier rejected all 1 claim(s) the model proposed; a stronger model or a human reader may do better",
-      "chars": 44326,
-      "claims": [],
-      "rejected": [
-        {
-          "statement": "The relative deviation of the flux of D through a closed surface around r0 from the enclosed charge for the CdWO4 tensor is less than 10^-5.",
-          "reason": "the value 1e-05 does not appear in any of the claim's quotes",
-          "quotes": [
-            "We checked numerically for the CdWO4 tensor that Eq. (7) satisfies Eq. (4) away from r0 and that the flux of D through a closed surface around r0 equals the enclosed charge (relative deviation < 10\u22125)."
-          ]
-        }
-      ]
-    },
-    {
-      "candidate": "CAND-20261130-0019",
-      "decision": "out_of_scope",
-      "reason": "This paper is about resilient tracking and consensus algorithms in multi-agent networks, which is out of scope for semiconductor research.",
-      "chars": 42615,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0018",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on stochastic thermodynamics and inference theory applied to quantum dots, which falls under quantum physics and statistical mechanics rather than semiconductor device engineering.",
-      "chars": 100266,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0017",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on electrode materials for sodium-ion batteries, which falls under energy storage and electrochemistry rather than semiconductor research.",
-      "chars": 70413,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0016",
-      "decision": "out_of_scope",
-      "reason": "The paper focuses on millimeter-wave beam prediction and multimodal sensor fusion for vehicle-to-infrastructure (V2I) communication systems, which is out of scope for semiconductor research.",
-      "chars": 32683,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0015",
-      "decision": "out_of_scope",
-      "reason": "The paper describes an edge-to-cloud data processing pipeline for marine echosounder data used in fisheries surveys, which is out of scope for semiconductor research.",
-      "chars": 73291,
-      "claims": [],
-      "rejected": []
-    },
-    {
-      "candidate": "CAND-20261130-0014",
-      "decision": "read",
-      "reason": "",
-      "chars": 33195,
-      "claims": [
-        "CLM-DEV-0130"
-      ],
-      "rejected": [
-        {
-          "statement": "The room-temperature Hall mobility of the ALD-capped channel is 47.80 cm2/(Vs).",
-          "reason": "the value 47.8 does not appear in any of the claim's quotes",
-          "quotes": [
-            "The Hall mobility of the ALD-capped channel decreases from 47.80 cm2/(Vs) at room temperature to 37.37 cm2/(Vs) at 1.7 K."
-          ]
-        },
-        {
-          "statement": "The Hall mobility of the ALD-capped channel at 1.7 K is 37.37 cm2/(Vs).",
-          "reason": "unit conversion refused: mobility: could not parse 37.37 'cm2/(Vs)': 'Vs' is not defined in the unit registry",
-          "quotes": [
-            "The Hall mobility of the ALD-capped channel decreases from 47.80 cm2/(Vs) at room temperature to 37.37 cm2/(Vs) at 1.7 K."
-          ]
-        },
-        {
-          "statement": "The phase-coherence length extracted using the ILP model is 112.1 nm at 1.7 K.",
-          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'The extracted phase-coherence length increases from 23.3 nm at 20 K to'",
-          "quotes": [
-            "The extracted phase-coherence length increases from 23.3 nm at 20 K to 112.1 nm at 1.7 K.",
-            "The ILP-derived L\uf066 decreases from 112.1 \uf0b1 4.8 nm at 1.7 K to 53.78 \uf0b1 0.47, 34.85 \uf0b1 0.16, and 23.27 \uf0b1 0.14 nm at 5, 10, and 20 K, respectively (Fig. 3(c))."
-          ]
-        },
-        {
-          "statement": "At a gate voltage of 0 V and a temperature of 1.7 K, the extracted phase-coherence length is 48.05 nm.",
-          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
-          "quotes": [
-            "Using Eq. (5), the extracted L\uf066 (Lso) increases from 48.05 \uf0b1 1.05 nm (38.54 \uf0b1 0.34 nm) at Vg = 0 V to 67.54 \uf0b1 1.34 nm (44.46 \uf0b1 0.37 nm) at Vg = 4 V, as shown in Fig. 5(b).",
-            "The magnetoconductance curves were measured under the gate voltages Vg = 0, 0.5, 1, 2, 3, and 4 V at 1.7 K, and the ILP fits were performed at every gate bias with the magnetic field up to 4 T, as shown in Fig. 5(a)."
-          ]
-        },
-        {
-          "statement": "At a gate voltage of 4 V and a temperature of 1.7 K, the extracted phase-coherence length is 67.54 nm.",
-          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
-          "quotes": [
-            "Using Eq. (5), the extracted L\uf066 (Lso) increases from 48.05 \uf0b1 1.05 nm (38.54 \uf0b1 0.34 nm) at Vg = 0 V to 67.54 \uf0b1 1.34 nm (44.46 \uf0b1 0.37 nm) at Vg = 4 V, as shown in Fig. 5(b).",
-            "The magnetoconductance curves were measured under the gate voltages Vg = 0, 0.5, 1, 2, 3, and 4 V at 1.7 K, and the ILP fits were performed at every gate bias with the magnetic field up to 4 T, as shown in Fig. 5(a)."
-          ]
-        },
-        {
-          "statement": "The extracted phase-coherence time has an average value of 12.6 ps across the gate voltage range from 0 to 4 V.",
+          "statement": "The zero-point amplitude xzpf of the breathing mode in the GaAs/air Bragg membrane micropillar at R = 1 \u00b5m is simulated to be 2.2 fm.",
           "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
           "quotes": [
-            "The extracted phase-coherence time \u03c4\uf066 shows a weak gate dependence between 0 and 4 V, with an average value of 12.6 ps (Fig. 5(c))."
+            "First-order perturbation theory including the moving-boundary and the photoelastic contributions [27, 29], with p11 = \u22120.29 and p12 = \u22120.27 at 950 nm [28], smaller in magnitude than at 907 nm because the photoelastic dispersion is strong ne",
+            "at R = 1 \u00b5m"
           ]
         },
         {
-          "statement": "The room-temperature Hall mobility of the non-ALD channel is 28.66 cm2/(Vs).",
-          "reason": "unit conversion refused: mobility: could not parse 28.66 'cm2/(Vs)': 'Vs' is not defined in the unit registry",
+          "statement": "The spacer disk supports a breathing mode at a simulated frequency fm of 17.8 GHz.",
+          "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
           "quotes": [
-            "The non-ALD channel, on the other hand, exhibits a substantially lower n2D of 1.70 \u00d7 1013 cm-2 and lower Hall mobility of 28.66 cm2/(Vs) at room temperature compared to the ALD-capped channel."
+            "Because the vertical breathing frequency of a thin disk scales inversely with its thickness and the GaAs/air interfaces reflect sound almost perfectly, the spacer supports a breathing mode at fm = 17.8 GHz [Fig. 1(b)] that is not resonant i",
+            "the spacer supports a breathing mode at fm = 17.8 GHz"
+          ]
+        },
+        {
+          "statement": "A 60 nm reduction in the radius of the first mirror disk raises the l = 7 quality factor maximum to 1.15 \u00d7 105.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'a reduction by 60 nm raises the l = 7 maximum by a factor of 2.4 to Q '",
+          "quotes": [
+            "a reduction by 60 nm raises the l = 7 maximum by a factor of 2.4 to Q = 1.15 \u00d7 105 at frequencies that change by less than 0.1 THz, whereas enlarging these disks or changing the GaAs fraction of the first period lowers Q.",
+            "a reduction by 60 nm",
+            "the l = 7 maximum"
           ]
         }
       ]
+    },
+    {
+      "candidate": "CAND-20261203-0139",
+      "decision": "out_of_scope",
+      "reason": "This paper is about EEG signal decoding using vision backbones and machine learning, which is out of scope for semiconductor research.",
+      "chars": 119764,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0138",
+      "decision": "read",
+      "reason": "",
+      "chars": 24676,
+      "claims": [
+        "CLM-PHOT-0219",
+        "CLM-PHOT-0220"
+      ],
+      "rejected": [
+        {
+          "statement": "Without any training data, the adapted subspace AMP with TV refinement comes within 3.1 dB of a trained U-Net on the network's 17 validation scenes at 30 dB SNR",
+          "reason": "the statement contains the number 17, which none of its quotes contain",
+          "quotes": [
+            "Without any training data, it comes within 3.1 dB of a trained U-Net on the network\u2019s own validation scenes, and beats it on two of them.",
+            "comes within 3.1 dB of a trained U-Net on the network\u2019s own validation scenes",
+            "on the network\u2019s own validation scenes"
+          ]
+        },
+        {
+          "statement": "The 25-filter plasmonic mosaic set transmits 43% of the incident light on average across 400-700 nm.",
+          "reason": "the statement contains the number 400, which none of its quotes contain",
+          "quotes": [
+            "The 25 filters we use transmit 43% of the incident light on average, about 13 times more than an ideal 10 nm narrow-band filter.",
+            "The 25-filter set is drawn from this validated library, but has not itself been fabricated yet.",
+            "The 25 filters we use transmit 43% of the incident light on average",
+            "across 400\u2013700 nm."
+          ]
+        },
+        {
+          "statement": "Subspace AMP + TV (sigma = 1) achieves an average PSNR of 29.82 dB on the 17 CNN validation scenes at 30 dB measurement SNR.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'dB' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "Subspace AMP + TV, \u03c3 = 1 29.82 \u00b1 3.58 0.89 7.2",
+            "CNN VALIDATION SCENES (17 IMAGES, 30 DB)"
+          ]
+        },
+        {
+          "statement": "Subspace AMP + TV achieves a mean PSNR of 31.85 dB across 25 scenes (five per dataset) at 30 dB SNR with sigma = 1.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit 'dB' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit",
+          "quotes": [
+            "+ TV 32.4 34.0 31.7 29.1 32.0 31.85",
+            "TABLE III PSNR (DB) ON 25 SCENES, FIVE PER DATASET (30 DB, \u03c3 = 1)",
+            "PSNR (DB) ON 25 SCENES, FIVE PER DATASET (30 DB, \u03c3 = 1)"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0137",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on robot motion planning and collision checking algorithms accelerated on specific hardware architectures, rather than semiconductor device physics or fabrication.",
+      "chars": 34482,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0136",
+      "decision": "out_of_scope",
+      "reason": "The paper is about computed tomography (CT) reconstruction using quantum annealing algorithms, which is in the domain of medical imaging and image processing rather than semiconductor research.",
+      "chars": 81194,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0135",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on symbol-level precoding design for wireless communications and multi-user MIMO systems, which is out of scope for semiconductor research.",
+      "chars": 55032,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0134",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on Bayesian optimal experimental design for time-zero determination in ultrafast electron diffraction (UED) facilities, which is outside semiconductor research.",
+      "chars": 52742,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0133",
+      "decision": "read",
+      "reason": "",
+      "chars": 40192,
+      "claims": [
+        "CLM-MAT-0516",
+        "CLM-MAT-0517"
+      ],
+      "rejected": [
+        {
+          "statement": "Monolayer Cr2NSCl exhibits a spontaneous valley splitting of 33 meV in the conduction band with spin-orbit coupling.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Upon inclusion of SOC [Fig. 2(b)], the valley degeneracy is lifted, wi'",
+          "quotes": [
+            "Upon inclusion of SOC [Fig. 2(b)], the valley degeneracy is lifted, with the valley at \u2212K shifting downward, whereas the valley at K shifts upward, resulting in a spontaneous valley splitting of 33 meV in the conduction band.",
+            "Band structures of monolayer Cr2NSCl MXene (a) without and (b) with considering spin-orbit coupling (SOC).",
+            "Figures 2(a) and 2(b) show the band structures of monolayer Cr2NSCl without and with spin-orbit coupling (SOC) for the magnetization direction along the positive z direction, respectively."
+          ]
+        },
+        {
+          "statement": "Monolayer Cr2NSCl exhibits an MAE of 30 \u00b5eV, indicating out-of-plane magnetization.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'The calculated MAE of 30 \u00b5eV suggests an out-of-plane magnetization or'",
+          "quotes": [
+            "The calculated MAE of 30 \u00b5eV suggests an out-of-plane magnetization orientation in the Janus Cr2NSCl monolayer."
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0132",
+      "decision": "read",
+      "reason": "",
+      "chars": 41196,
+      "claims": [
+        "CLM-PHOT-0221",
+        "CLM-PHOT-0222",
+        "CLM-PHOT-0223",
+        "CLM-PHOT-0224",
+        "CLM-PHOT-0225",
+        "CLM-PHOT-0226",
+        "CLM-PHOT-0227"
+      ],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0131",
+      "decision": "read",
+      "reason": "",
+      "chars": 38096,
+      "claims": [
+        "CLM-PHOT-0228",
+        "CLM-PHOT-0229",
+        "CLM-PHOT-0230",
+        "CLM-PHOT-0231",
+        "CLM-PHOT-0232"
+      ],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0130",
+      "decision": "out_of_scope",
+      "reason": "The paper presents computational methods for calculating non-adiabatic couplings using density functional theory and the Bethe-Salpeter equation, focusing on general molecular and solid-state physics rather than semiconductor devices or manufacturing.",
+      "chars": 56455,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0129",
+      "decision": "read",
+      "reason": "",
+      "chars": 27837,
+      "claims": [
+        "CLM-ARCH-0301",
+        "CLM-ARCH-0302"
+      ],
+      "rejected": [
+        {
+          "statement": "On the Free Spoken Digit Dataset (FSDD), our near-sensor PIM design achieves an end-to-end latency of 157.8 \u00b5s.",
+          "reason": "this claim's own evidence_type was not established by a verifiable quote (got 'simulated')",
+          "quotes": [
+            "Near-sensor PIM 157.8 \u00b5s (59.0\u00d7 faster)",
+            "(ii) a 32 nm ReRAM-based PIM accelerator evaluated with the HDnn-PIM-Opt simulator [20].",
+            "End-to-end latency breakdown on FSDD across the Raspberry Pi 4B and the near-sensor ASIC and PIM designs."
+          ]
+        },
+        {
+          "statement": "On the Free Spoken Digit Dataset (FSDD), the Raspberry Pi 4B achieves an end-to-end latency of 9.31 ms.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Raspberry Pi 4B 9.31 ms'",
+          "quotes": [
+            "Raspberry Pi 4B 9.31 ms",
+            "We measure software latency on a Raspberry Pi (RPi) 4B with a quad-core Arm Cortex-A72 CPU.",
+            "End-to-end latency breakdown on FSDD across the Raspberry Pi 4B and the near-sensor ASIC and PIM designs."
+          ]
+        },
+        {
+          "statement": "The estimated power of the near-sensor ASIC design is 2 mW.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Power 2 mW'",
+          "quotes": [
+            "Power 2 mW",
+            "For near-sensor hardware, we evaluate (i) an ASIC with logic in the ASAP7 7 nm predictive PDK [26] and SRAM modeled with P-CACTI [27]",
+            "TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS."
+          ]
+        },
+        {
+          "statement": "The estimated area of the near-sensor ASIC design is 3.241 mm2.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Area (mm2) 3.241'",
+          "quotes": [
+            "Area (mm2) 3.241",
+            "For near-sensor hardware, we evaluate (i) an ASIC with logic in the ASAP7 7 nm predictive PDK [26] and SRAM modeled with P-CACTI [27]",
+            "TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS."
+          ]
+        },
+        {
+          "statement": "The estimated area of the near-sensor PIM design is 3.859 mm2.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'Area (mm2) 3.241 3.859'",
+          "quotes": [
+            "Area (mm2) 3.241 3.859",
+            "(ii) a 32 nm ReRAM-based PIM accelerator evaluated with the HDnn-PIM-Opt simulator [20].",
+            "TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS."
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0128",
+      "decision": "read",
+      "reason": "",
+      "chars": 35747,
+      "claims": [
+        "CLM-MAT-0518",
+        "CLM-MAT-0519",
+        "CLM-MAT-0520"
+      ],
+      "rejected": [
+        {
+          "statement": "Near 0.8 eV photon energy and at 60\u00b0 incidence, the Kerr angles of C-type KV2Se2O(001) reach 0.8\u20131.8 \u00b5rad.",
+          "reason": "the statement contains the number 001, which none of its quotes contain",
+          "quotes": [
+            "There, near 0.8 eV and at 60\u25e6 incidence, the Kerr angles reach 0.8\u20131.8 \u00b5rad",
+            "On KV2Se2O(001)",
+            "near 0.8 eV",
+            "at 60\u25e6 incidence"
+          ]
+        },
+        {
+          "statement": "At normal incidence and 100 nm film thickness, the bulk octupolar sheet conductance of CrSb(01\u030410) is smaller than the surface Hall sheet conductance of its two",
+          "reason": "the statement contains the number 01, which none of its quotes contain",
+          "quotes": [
+            "The bulk octupolar sheet conductance of a 100 nm film, the film thickness times \u03c3A zx at the wave vector of the light, is smaller by factors from 1.4 at 2.45 eV to 66\u20131200 in the near infrared.",
+            "In bulk-truncated slabs [End Matter] of CrSb(0\u00af110)",
+            "100 nm film",
+            "2.45 eV"
+          ]
+        },
+        {
+          "statement": "For C-type KV2Se2O(001) at an incidence angle of 60\u00b0 and photon energy of 0.8 eV, the moduli of the Kerr angles \u03a6s and \u03a6p are 0.80 and 1.75 \u00b5rad.",
+          "reason": "the statement contains the number 001, which none of its quotes contain",
+          "quotes": [
+            "At \u03b8 = 60\u25e6 and 0.8 eV their moduli are 0.80 and 1.75 \u00b5rad, with rotations of 0.76 and 0.36 \u00b5rad [Fig. 4(a)].",
+            "KV2Se2O(001)",
+            "KV2Se2O(001), C-type",
+            "\u03b8 = 60\u25e6"
+          ]
+        },
+        {
+          "statement": "At an incidence angle of 60\u00b0 and photon energy of 0.8 eV, the rotations of the Kerr angles \u03a6s and \u03a6p for C-type KV2Se2O(001) are 0.76 and 0.36 \u00b5rad.",
+          "reason": "the statement contains the number 001, which none of its quotes contain",
+          "quotes": [
+            "At \u03b8 = 60\u25e6 and 0.8 eV their moduli are 0.80 and 1.75 \u00b5rad, with rotations of 0.76 and 0.36 \u00b5rad [Fig. 4(a)].",
+            "KV2Se2O(001)",
+            "KV2Se2O(001), C-type",
+            "\u03b8 = 60\u25e6"
+          ]
+        },
+        {
+          "statement": "In KV2Se2O, the rms ratio of the SOC-free to full Faraday angle is 1.02 in the near infrared and 0.38 in the visible.",
+          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
+          "quotes": [
+            "In KV2Se2O, whose SOC is weak, the ratio is 1.02 in the near infrared and 0.38 in the visible.",
+            "In KV2Se2O"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0127",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on fundamental quantum transport and electron quantum optics in quantum dots driven by voltage pulses, which falls under basic physics rather than semiconductor research.",
+      "chars": 59971,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0126",
+      "decision": "out_of_scope",
+      "reason": "The paper is about fundamental condensed matter physics regarding altermagnets and magneto-optics, which is out of scope for semiconductor research.",
+      "chars": 62006,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0125",
+      "decision": "no_claims",
+      "reason": "the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader may do better",
+      "chars": 50107,
+      "claims": [],
+      "rejected": [
+        {
+          "statement": "The quasi-BIC operating wavelength of the proposed 3D metasurface is 1550 nm.",
+          "reason": "the statement contains the number 3, which none of its quotes contain",
+          "quotes": [
+            "where the 1550 nm wavelength corresponds to the operating wavelength of the quasi-BIC, and the 1565 nm wavelength corresponds to that of the GM resonance.",
+            "Figure 4(f) shows the calculated reflection spectra for seven different 3D meta-atoms at \ud835\udf03\ud835\udc56 = 1\u00b0."
+          ]
+        },
+        {
+          "statement": "The guided mode resonance operating wavelength of the proposed 3D metasurface is 1565 nm.",
+          "reason": "the statement contains the number 3, which none of its quotes contain",
+          "quotes": [
+            "where the 1550 nm wavelength corresponds to the operating wavelength of the quasi-BIC, and the 1565 nm wavelength corresponds to that of the GM resonance.",
+            "Figure 4(f) shows the calculated reflection spectra for seven different 3D meta-atoms at \ud835\udf03\ud835\udc56 = 1\u00b0."
+          ]
+        },
+        {
+          "statement": "The 1D metasurface lattice constant a is 560 nm.",
+          "reason": "the statement contains the number 1, which none of its quotes contain",
+          "quotes": [
+            "where \ud835\udc4e = 560 nm is the lattice constant.",
+            "To elucidate the physical mechanism of the ultrahigh-Q resonance, we calculate the three-dimensional optical band structure of the metasurface in momentum space, as shown in Figure 2(a).",
+            "the meta-atom layer consists of infinitely long bars with height of \u210e\ud835\udc40 = \ud835\udc4e/2 and a width of \ud835\udc64 = 0.3\ud835\udc4e, where \ud835\udc4e = 560 nm is the lattice constant.",
+            "The thickness of the waveguide layer is \u210e\ud835\udc64 = 0.54\ud835\udc4e."
+          ]
+        },
+        {
+          "statement": "The 3D metasurface lattice constant a is 550 nm.",
+          "reason": "the statement contains the number 3, which none of its quotes contain",
+          "quotes": [
+            "where \ud835\udc4e = 550 nm is the lattice constant.",
+            "Figure 4 investigates the optical responses of the system consisting of meta-atoms layer with different unit-cell geometries and waveguide layer.",
+            "periodically arranged on the waveguide layer with a thickness of \u210e\ud835\udc64 = 0.4\ud835\udc4e, with the side length and height of each cube denoted as \ud835\udc59 = 0.45\ud835\udc4e and \u210e\ud835\udc40 = 0.45\ud835\udc4e, where \ud835\udc4e = 550 nm is the lattice constant.",
+            "with the side length and height of each cube denoted as \ud835\udc59 = 0.45\ud835\udc4e and \u210e\ud835\udc40 = 0.45\ud835\udc4e, where \ud835\udc4e = 550 nm is the lattice constant."
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0124",
+      "decision": "read",
+      "reason": "",
+      "chars": 46733,
+      "claims": [
+        "CLM-PKG-0013"
+      ],
+      "rejected": [
+        {
+          "statement": "The generated gem5 models match RTL execution cycle counts with a Pearson correlation of 0.979 across 45 workload configurations.",
+          "reason": "unit conversion refused: relative_deviation is dimensionless; unit '' is not one of ['%', 'dimensionless', 'fraction', 'percent', 'x']. Recording it as a bare number would hide a unit e",
+          "quotes": [
+            "As Figure 4 shows, checksums and operation counts match in all configurations, and cycle counts exhibit a 0.979 Pearson correlation with 8.84% mean absolute rel- ative error, indicating that the extracted model preserves functional behavior",
+            "We validate the SV2Gem5-generated gem5 model against Verilator RTL simulation (Section III-A), running both under different parti- tions over 45 workload configurations.",
+            "Figure 4. Verilator\u2013gem5 comparison of the eight-core design under different partitions across 45 workload configurations: operation counts (left) and execution cycles (right).",
+            "running both under different parti- tions over 45 workload configurations."
+          ]
+        },
+        {
+          "statement": "On the B8 design under a two-chiplet partition, SynerPart achieves a D2D cycle overhead of 550.",
+          "reason": "unit conversion refused: energy: cannot convert 550.0 cycles to J - Cannot convert from 'turn' (dimensionless) to 'joule' ([mass] * [length] ** 2 / [time] ** 2). A dimensional mismatch ",
+          "quotes": [
+            "SynerPart 2 550 1 69.4080 1 101 2,176 0.051",
+            "All final partitions are evaluated by COMPASS under the same cost model and normalization.",
+            "B8, T0 =333,942"
+          ]
+        },
+        {
+          "statement": "On the B16PL design under a 3-chiplet partition, SynerPart achieves a D2D cycle overhead of 8,972.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'SynerPart 3 8,972 1 74.5520 1 1,272 39,395 2.221'",
+          "quotes": [
+            "SynerPart 3 8,972 1 74.5520 1 1,272 39,395 2.221",
+            "All final partitions are evaluated by COMPASS under the same cost model and normalization.",
+            "B16PL, T0 =175,358"
+          ]
+        },
+        {
+          "statement": "On the B32PL design under a 7-chiplet partition, SynerPart achieves a D2D cycle overhead of 31,642.",
+          "reason": "anchor quote not found verbatim in the paper (or shorter than 25 characters): 'SynerPart 7 31,642 1 93.7409 1 3,411 300,171 7.465'",
+          "quotes": [
+            "SynerPart 7 31,642 1 93.7409 1 3,411 300,171 7.465",
+            "All final partitions are evaluated by COMPASS under the same cost model and normalization.",
+            "B32PL, T0 =113,904"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0123",
+      "decision": "out_of_scope",
+      "reason": "The paper studies the deformation and damage mechanisms of tungsten carbide-cobalt composites alloyed with chromium, which belongs to mechanical metallurgy and materials science rather than semiconductor research.",
+      "chars": 46747,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0122",
+      "decision": "no_claims",
+      "reason": "evidence type not established by a verifiable quote (or 'mixed'); no claims extracted, a human reader is needed",
+      "chars": 23309,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0121",
+      "decision": "too_long",
+      "reason": "132,738 characters exceeds the 120,000 budget; not truncated",
+      "chars": 132738,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0120",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on GNSS positioning and navigation algorithms in urban environments rather than semiconductor technology.",
+      "chars": 81010,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0119",
+      "decision": "out_of_scope",
+      "reason": "The paper is a review on ferroaxial order in crystalline materials, focusing on fundamental symmetry principles and physical properties, which is out of scope for semiconductor research.",
+      "chars": 91373,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0118",
+      "decision": "out_of_scope",
+      "reason": "This paper is a mathematical study of spiral lattices and phyllotaxis related to plant biology, which is out of scope for semiconductor research.",
+      "chars": 58897,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0117",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on forecasting the daily energy yield of a solar power plant using machine learning, which is out of scope for semiconductor research.",
+      "chars": 55874,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0116",
+      "decision": "read",
+      "reason": "",
+      "chars": 34282,
+      "claims": [
+        "CLM-EDA-0089",
+        "CLM-EDA-0090",
+        "CLM-EDA-0091",
+        "CLM-EDA-0092",
+        "CLM-EDA-0093",
+        "CLM-EDA-0094",
+        "CLM-EDA-0095",
+        "CLM-EDA-0096"
+      ],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0115",
+      "decision": "no_claims",
+      "reason": "the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader may do better",
+      "chars": 64087,
+      "claims": [],
+      "rejected": [
+        {
+          "statement": "For unweighted full aperiodic sidelobe energy across all N \u2265 3 and any QPSK/64-QAM mixture, the relative loss of OFDM remains below 3.48%.",
+          "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
+          "quotes": [
+            "these bounds show that OFDM\u2019s relative loss stays below 3.48% for all N \u2265 3 and any QPSK/64-QAM mixture",
+            "To obtain explicit guarantees across arbitrary block lengths, we derive closed-form upper bounds and convex relaxations over doubly stochastic matrices.",
+            "any QPSK/64-QAM mixture",
+            "N \u2265 3"
+          ]
+        },
+        {
+          "statement": "For unweighted full aperiodic sidelobe energy under equal counts of QPSK and 64-QAM symbols across all N \u2265 3, the relative loss of OFDM remains below 3.25%.",
+          "reason": "a claim with a number needs at least one verified condition saying what it is a value of (component, variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had its own quote containing its value",
+          "quotes": [
+            "these bounds show that OFDM\u2019s relative loss stays below 3.48% for all N \u2265 3 and any QPSK/64-QAM mixture (< 3.25% under equal counts)",
+            "To obtain explicit guarantees across arbitrary block lengths, we derive closed-form upper bounds and convex relaxations over doubly stochastic matrices.",
+            "QPSK/64-QAM mixture (< 3.25% under equal counts)",
+            "N \u2265 3"
+          ]
+        },
+        {
+          "statement": "For N = 64, K = 1, and equal-count QPSK/16-QAM mixture, the best attained relative EISL reduction is 2.0907%.",
+          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
+          "quotes": [
+            "64 1 QPSK/16-QAM 2.0907 2.0239 2.0439 2.888 2.884",
+            "Full unitary search performs Riemannian Polak\u2013Ribi`ere-plus conjugate-gradient ascent [26]",
+            "COLUMNS REPORT RELATIVE EISL REDUCTIONS \u03b7(U ) (%) FOR 10 FOURIER-SEEDED STARTS (BEST, MEDIAN)"
+          ]
+        },
+        {
+          "statement": "For N = 64, K = 63, and equal-count QPSK/64-QAM mixture, the dual-feasible DS-QP global upper bound on relative EISL reduction is 2.218%.",
+          "reason": "[compound_statement] statement appears to join two falsifiable assertions - split it",
+          "quotes": [
+            "64 63 QPSK/64-QAM 0.2033 0.1472 0.1620 3.115 2.218",
+            "The doubly stochastic concave QP (42) over the N \u00d7 M transportation polytope T is solved via accelerated projected gradient with adaptive restart",
+            "AND THE DUAL-FEASIBLE DS-QP GLOBAL UPPER BOUND (48)"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0114",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on wireless communications and antenna multiple access techniques, which are outside semiconductor research.",
+      "chars": 65142,
+      "claims": [],
+      "rejected": []
+    },
+    {
+      "candidate": "CAND-20261203-0113",
+      "decision": "read",
+      "reason": "",
+      "chars": 52396,
+      "claims": [
+        "CLM-EDA-0097",
+        "CLM-EDA-0098",
+        "CLM-EDA-0099",
+        "CLM-EDA-0100",
+        "CLM-EDA-0101"
+      ],
+      "rejected": [
+        {
+          "statement": "On Apple Silicon under arm64 macOS and Apple Clang 21.0, comment-only edits trigger early cutoff in 10 \u00b5s.",
+          "reason": "the statement contains the number 4, which none of its quotes contain",
+          "quotes": [
+            "On Apple Silicon (arm64 macOS, Apple Clang 21.0), all 14 C++23 test suites pass under Debug, ASan+UBSan, TSan, and Release; comment-only edits trigger early cutoff in 10 \u00b5s while holding steady RSS across 1,000 edit epochs; zero-copy Arrow ",
+            "On Apple Silicon (arm64 macOS, Apple Clang 21.0)",
+            "comment-only edits trigger early cutoff in 10 \u00b5s"
+          ]
+        },
+        {
+          "statement": "In C11-only export for 53,005 entities, Arrow C Data export finishes in 0.745 ms.",
+          "reason": "the statement contains the number 1, which none of its quotes contain",
+          "quotes": [
+            "53,005 0.745 7.128 0.899 33.544 6.16 37.3\u00d7",
+            "TABLE V ARROW C DATA INTERFACE VS. JSON EXPORT SCALING (MEDIAN OF 5 RUNS)",
+            "Entities N C Arrow (ms) C JSON (ms) Py+Arrow (ms) Py+JSON (ms) JSON Size (MiB) End-to-End Speedup"
+          ]
+        }
+      ]
+    },
+    {
+      "candidate": "CAND-20261203-0112",
+      "decision": "out_of_scope",
+      "reason": "The paper focuses on wireless communications and beamforming algorithms for reconfigurable intelligent surfaces, which is out of scope for semiconductor research.",
+      "chars": 31926,
+      "claims": [],
+      "rejected": []
     }
   ],
   "counts": {
-    "no_claims": 4,
-    "read": 5,
-    "out_of_scope": 30,
-    "too_long": 1
+    "out_of_scope": 17,
+    "too_long": 3,
+    "read": 11,
+    "no_claims": 3
   },
-  "claims_accepted": 7,
-  "claims_rejected": 37,
+  "claims_accepted": 43,
+  "claims_rejected": 34,
   "tokens": {
-    "input": 180728,
-    "output": 23729
+    "input": 237884,
+    "output": 35934
   },
-  "stop_reason": "paper_cap",
-  "seconds": 325.4,
-  "cost_usd": 0.205143,
+  "stop_reason": "budget",
+  "budget_note": "the next call could cost up to $0.0667 but only $0.0407 is left for today ($0.5022 of the $10.00 monthly cap is spent; today's even share is $0.3378)",
+  "seconds": 375.4,
+  "cost_usd": 0.297026,
   "budget": {
     "monthly_cap_usd": 10.0,
-    "spent_month_usd": 0.205143,
-    "spent_today_usd": 0.205143,
-    "allowance_today_usd": 0.333333,
-    "remaining_today_usd": 0.12819,
-    "run_usd": 0.205143,
-    "run_calls": 48,
+    "spent_month_usd": 0.502169,
+    "spent_today_usd": 0.297026,
+    "allowance_today_usd": 0.337754,
+    "remaining_today_usd": 0.040728,
+    "run_usd": 0.297026,
+    "run_calls": 46,
     "run_unknown_calls": 0,
     "price_table_retrieved": "2026-09-21",
-    "price_table_age_days": 72
+    "price_table_age_days": 73
   },
   "errors": 0
 }

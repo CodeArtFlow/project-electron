@@ -1,0 +1,87 @@
+id: SRC-00504
+title: 'svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification
+  and EDA'
+doi: null
+arxiv_id: 2612.03431v1
+url: https://arxiv.org/abs/2612.03431v1
+venue_id: arxiv_api
+authors:
+- name: Mayur Kubavat
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (52,396 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03431v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On Apple Silicon (arm64 macOS, Apple Clang 21.0), all 14 C++23 test suites pass under Debug,
+  ASan+UBSan, TSan, and Release; comment-only edits trigger early cutoff in 10 µs while holding steady
+  RSS across 1,000 edit epochs; zero-copy Arrow exports 53,005 entities in 0.9 ms (37.3× faster than JSON);
+  and four polyglot small-tool proofs each fit in under 150 lines.”
+
+  “zero-copy Arrow exports 53,005 entities in 0.9 ms”
+
+  “53,005 0.745 7.128 0.899 33.544 6.16 37.3×”
+
+  “TABLE V ARROW C DATA INTERFACE VS. JSON EXPORT SCALING (MEDIAN OF 5 RUNS)”
+
+  “Cold parsing and parent elaboration takes 615 µs.”
+
+  “We load 16 kHigh vendor/UVM packages plus one kLow leaf module (u_timer.sv) into AnalysisHost and take
+  median timings over 25 repetitions.”
+
+  “Adding a new port rst_n changes the interface hash and re-runs parent elaboration cleanly in 609 µs.”'
+method_summary: '“Every quantitative claim in this section is emitted directly into generated/numbers.tex
+  by bench/run_all_proofs.py on arm64 macOS, Apple Clang 21.0 (Python 3.13.5, PyArrow 21.0, Rust 1.100.0,
+  Node.js v26.13.1) against clean svlang commit 4b84cee6.”
+
+  “We load 16 kHigh vendor/UVM packages plus one kLow leaf module (u_timer.sv) into AnalysisHost and take
+  median timings over 25 repetitions.”
+
+  “We generate hierarchical SystemVerilog SoCs instantiating a 50-signal tile 20, 100, 200, 500, and 1,000
+  times (yielding 1,065 to 53,005 DesignGraph entities) and take the median of 5 runs for both C11-only
+  export and end-to-end Python ingestion (pa.array(g.entities_arrow()) versus g.export_entities() with
+  json.loads).”'
+limitations: '“InFormal (9be07d3) currently consumes our Rust svlang crates and .svkdb bundles; retiring
+  its 42,472 LOC of parallel UPF, structural-graph, and MCP crates onto the safe Rust svlang-sdk C11 bindings
+  is engineering work in progress, not yet merged.”
+
+  “RQ3 scales a realistic hierarchical 50-signal tile up to 53,005 entities to isolate ABI export cost
+  cleanly; full multi-million-gate industrial SoC elaboration benchmarks (and cross-process shared workspace
+  daemon latency) are left to the follow-on journal study.”
+
+  “Native C11 plugins run in-process via svsdk_plugin_descriptor_v1; WebAssembly Component Model (WIT)
+  isolation for untrusted third-party extensions remains future work.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18528
+    output: 3175
+  claims_accepted: 5
+  claims_rejected: 2
+  rejected:
+  - statement: On Apple Silicon under arm64 macOS and Apple Clang 21.0, comment-only edits trigger early
+      cutoff in 10 µs.
+    reason: the statement contains the number 4, which none of its quotes contain
+    quotes:
+    - 'On Apple Silicon (arm64 macOS, Apple Clang 21.0), all 14 C++23 test suites pass under Debug, ASan+UBSan,
+      TSan, and Release; comment-only edits trigger early cutoff in 10 µs while holding steady RSS across
+      1,000 edit epochs; zero-copy Arrow '
+    - On Apple Silicon (arm64 macOS, Apple Clang 21.0)
+    - comment-only edits trigger early cutoff in 10 µs
+  - statement: In C11-only export for 53,005 entities, Arrow C Data export finishes in 0.745 ms.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - 53,005 0.745 7.128 0.899 33.544 6.16 37.3×
+    - TABLE V ARROW C DATA INTERFACE VS. JSON EXPORT SCALING (MEDIAN OF 5 RUNS)
+    - Entities N C Arrow (ms) C JSON (ms) Py+Arrow (ms) Py+JSON (ms) JSON Size (MiB) End-to-End Speedup
+corrections: []

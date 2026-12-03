@@ -1,0 +1,92 @@
+id: SRC-00501
+title: Measuring the spin-splitter conductivity of altermagnets with light
+doi: null
+arxiv_id: 2612.03247v1
+url: https://arxiv.org/abs/2612.03247v1
+venue_id: arxiv_api
+authors:
+- name: Shun Zhou
+  affiliation: null
+  corresponding: null
+- name: Fangwei Han
+  affiliation: null
+  corresponding: null
+- name: Qi Zhang
+  affiliation: null
+  corresponding: null
+- name: Shen V. Chong
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (35,747 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03247v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: “In RuO2 the rms ratio of the SOC-free to the full Faraday angle is 0.27 in the near infrared,
+  0.45 when λRu is halved to 0.104 eV, and 0.02 in the visible.”
+method_summary: “In this work we compute the octupolar response of CrSb, RuO2, and KV2Se2O from first
+  principles, including all magnetization currents and bulk-truncated surfaces.”
+limitations: '“Spin–orbit-activated orbital currents take over in the visible. SOC adds a part that spin
+  conservation does not fix.”
+
+  “Faraday rotation of a film thin enough to transmit light is therefore dominated by the surface Hall
+  sheets, and the readout of ∆σ needs a geometry that forbids them.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14663
+    output: 2960
+  claims_accepted: 3
+  claims_rejected: 5
+  rejected:
+  - statement: Near 0.8 eV photon energy and at 60° incidence, the Kerr angles of C-type KV2Se2O(001)
+      reach 0.8–1.8 µrad.
+    reason: the statement contains the number 001, which none of its quotes contain
+    quotes:
+    - There, near 0.8 eV and at 60◦ incidence, the Kerr angles reach 0.8–1.8 µrad
+    - On KV2Se2O(001)
+    - near 0.8 eV
+    - at 60◦ incidence
+  - statement: At normal incidence and 100 nm film thickness, the bulk octupolar sheet conductance of
+      CrSb(01̄10) is smaller than the surface Hall sheet conductance of its two
+    reason: the statement contains the number 01, which none of its quotes contain
+    quotes:
+    - The bulk octupolar sheet conductance of a 100 nm film, the film thickness times σA zx at the wave
+      vector of the light, is smaller by factors from 1.4 at 2.45 eV to 66–1200 in the near infrared.
+    - In bulk-truncated slabs [End Matter] of CrSb(0¯110)
+    - 100 nm film
+    - 2.45 eV
+  - statement: For C-type KV2Se2O(001) at an incidence angle of 60° and photon energy of 0.8 eV, the moduli
+      of the Kerr angles Φs and Φp are 0.80 and 1.75 µrad.
+    reason: the statement contains the number 001, which none of its quotes contain
+    quotes:
+    - At θ = 60◦ and 0.8 eV their moduli are 0.80 and 1.75 µrad, with rotations of 0.76 and 0.36 µrad
+      [Fig. 4(a)].
+    - KV2Se2O(001)
+    - KV2Se2O(001), C-type
+    - θ = 60◦
+  - statement: At an incidence angle of 60° and photon energy of 0.8 eV, the rotations of the Kerr angles
+      Φs and Φp for C-type KV2Se2O(001) are 0.76 and 0.36 µrad.
+    reason: the statement contains the number 001, which none of its quotes contain
+    quotes:
+    - At θ = 60◦ and 0.8 eV their moduli are 0.80 and 1.75 µrad, with rotations of 0.76 and 0.36 µrad
+      [Fig. 4(a)].
+    - KV2Se2O(001)
+    - KV2Se2O(001), C-type
+    - θ = 60◦
+  - statement: In KV2Se2O, the rms ratio of the SOC-free to full Faraday angle is 1.02 in the near infrared
+      and 0.38 in the visible.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In KV2Se2O, whose SOC is weak, the ratio is 1.02 in the near infrared and 0.38 in the visible.
+    - In KV2Se2O
+corrections: []

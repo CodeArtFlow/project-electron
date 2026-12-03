@@ -1,0 +1,118 @@
+id: SRC-00502
+title: 'SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration'
+doi: null
+arxiv_id: 2612.03273v1
+url: https://arxiv.org/abs/2612.03273v1
+venue_id: arxiv_api
+authors:
+- name: Jinhong Huang
+  affiliation: null
+  corresponding: null
+- name: Boxiang Song
+  affiliation: null
+  corresponding: null
+- name: Chengkai Zhu
+  affiliation: null
+  corresponding: null
+- name: Yiyang Zhao
+  affiliation: null
+  corresponding: null
+- name: Liangji Wu
+  affiliation: null
+  corresponding: null
+- name: Xiao Tian
+  affiliation: null
+  corresponding: null
+- name: Keren Zhu
+  affiliation: null
+  corresponding: null
+- name: Rongliang Fu
+  affiliation: null
+  corresponding: null
+- name: Chen Bai
+  affiliation: null
+  corresponding: null
+- name: Changhao Yan
+  affiliation: null
+  corresponding: null
+- name: Xuan Zeng
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (46,733 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03273v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“As Figure 4 shows, checksums and operation counts match in all configurations, and cycle counts
+  exhibit a 0.979 Pearson correlation with 8.84% mean absolute rel- ative error, indicating that the extracted
+  model preserves functional behavior and execution-time trends.”
+
+  “running both under different parti- tions over 45 workload configurations.”
+
+  “We validate the SV2Gem5-generated gem5 model against Verilator RTL simulation (Section III-A), running
+  both under different parti- tions over 45 workload configurations.”'
+method_summary: '“Through automated RTL-to-gem5 mapping, we identify cross-chiplet communications and
+  configure die-to-die (D2D) delays from macro–chiplet co-placement onto the corresponding coherent links.
+  Architectural simulation then evaluates how each partition and its physical realization affect workload
+  execution time to guide partitioning, closing the loop between physical design and system performance.”
+
+  “COMPASS realizes each partition via GPU-accelerated macro–chiplet co-placement and linear programming
+  (LP)-based legalization. The resulting floorplan determines system cost and D2D link delays, configuring
+  coherent gem5 links to measure workload execution time.”'
+limitations: “All search methods use a total budget of 200 candidate evaluations per run”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 17502
+    output: 2232
+  claims_accepted: 1
+  claims_rejected: 4
+  rejected:
+  - statement: The generated gem5 models match RTL execution cycle counts with a Pearson correlation of
+      0.979 across 45 workload configurations.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit '''' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit e'
+    quotes:
+    - As Figure 4 shows, checksums and operation counts match in all configurations, and cycle counts
+      exhibit a 0.979 Pearson correlation with 8.84% mean absolute rel- ative error, indicating that the
+      extracted model preserves functional behavior
+    - We validate the SV2Gem5-generated gem5 model against Verilator RTL simulation (Section III-A), running
+      both under different parti- tions over 45 workload configurations.
+    - 'Figure 4. Verilator–gem5 comparison of the eight-core design under different partitions across
+      45 workload configurations: operation counts (left) and execution cycles (right).'
+    - running both under different parti- tions over 45 workload configurations.
+  - statement: On the B8 design under a two-chiplet partition, SynerPart achieves a D2D cycle overhead
+      of 550.
+    reason: 'unit conversion refused: energy: cannot convert 550.0 cycles to J - Cannot convert from ''turn''
+      (dimensionless) to ''joule'' ([mass] * [length] ** 2 / [time] ** 2). A dimensional mismatch '
+    quotes:
+    - SynerPart 2 550 1 69.4080 1 101 2,176 0.051
+    - All final partitions are evaluated by COMPASS under the same cost model and normalization.
+    - B8, T0 =333,942
+  - statement: On the B16PL design under a 3-chiplet partition, SynerPart achieves a D2D cycle overhead
+      of 8,972.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''SynerPart
+      3 8,972 1 74.5520 1 1,272 39,395 2.221'''
+    quotes:
+    - SynerPart 3 8,972 1 74.5520 1 1,272 39,395 2.221
+    - All final partitions are evaluated by COMPASS under the same cost model and normalization.
+    - B16PL, T0 =175,358
+  - statement: On the B32PL design under a 7-chiplet partition, SynerPart achieves a D2D cycle overhead
+      of 31,642.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''SynerPart
+      7 31,642 1 93.7409 1 3,411 300,171 7.465'''
+    quotes:
+    - SynerPart 7 31,642 1 93.7409 1 3,411 300,171 7.465
+    - All final partitions are evaluated by COMPASS under the same cost model and normalization.
+    - B32PL, T0 =113,904
+corrections: []

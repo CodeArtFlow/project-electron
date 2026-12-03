@@ -1,0 +1,101 @@
+id: SRC-00496
+title: Compressive Hyperspectral Imaging with Plasmonic Filters and Subspace Approximate Message Passing
+doi: null
+arxiv_id: 2612.03072v1
+url: https://arxiv.org/abs/2612.03072v1
+venue_id: arxiv_api
+authors:
+- name: Kausthubh Chandramouli
+  affiliation: null
+  corresponding: null
+- name: Edward Sachet
+  affiliation: null
+  corresponding: null
+- name: Christopher Shelton
+  affiliation: null
+  corresponding: null
+- name: Bojko N Bakalov
+  affiliation: null
+  corresponding: null
+- name: Dror Baron
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (24,676 characters, 5 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03072v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“In simulations on 42 test scenes from five datasets at 30 dB SNR, the adapted method improves
+  upon AMP-3D-Wiener on every image, by 4.9 dB on average.”
+
+  “the adapted method improves upon AMP-3D-Wiener on every image, by 4.9 dB on average.”
+
+  “In simulations on 42 test scenes from five datasets at 30 dB SNR”
+
+  “The 25 filters we use transmit 43% of the incident light on average, about 13 times more than an ideal
+  10 nm narrow-band filter.”
+
+  “about 13 times more than an ideal 10 nm narrow-band filter.”
+
+  “The 25-filter set is drawn from this validated library, but has not itself been fabricated yet.”'
+method_summary: '“Algorithm 1 runs AMP on the subspace coefficients a, with two changes from (2): damping
+  in place of the Onsager term, and a local Wiener denoiser.”
+
+  “We solve (3) with the Condat–V˜u primal–dual method [8], [9] for 200 iterations, starting from the
+  AMP output; the data term keeps the refinement consistent with y.”'
+limitations: “The CNN’s training noise and blur are not fully documented, so Table II may not give identical
+  measurements for both methods. We evaluated at one noise level and one noise draw. The 25-filter set
+  has not yet been fabricated. The TV step refines all 31 bands rather than the subspace, and occasionally
+  adds small band-to-band ripple.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 9861
+    output: 2356
+  claims_accepted: 2
+  claims_rejected: 4
+  rejected:
+  - statement: Without any training data, the adapted subspace AMP with TV refinement comes within 3.1
+      dB of a trained U-Net on the network's 17 validation scenes at 30 dB SNR
+    reason: the statement contains the number 17, which none of its quotes contain
+    quotes:
+    - Without any training data, it comes within 3.1 dB of a trained U-Net on the network’s own validation
+      scenes, and beats it on two of them.
+    - comes within 3.1 dB of a trained U-Net on the network’s own validation scenes
+    - on the network’s own validation scenes
+  - statement: The 25-filter plasmonic mosaic set transmits 43% of the incident light on average across
+      400-700 nm.
+    reason: the statement contains the number 400, which none of its quotes contain
+    quotes:
+    - The 25 filters we use transmit 43% of the incident light on average, about 13 times more than an
+      ideal 10 nm narrow-band filter.
+    - The 25-filter set is drawn from this validated library, but has not itself been fabricated yet.
+    - The 25 filters we use transmit 43% of the incident light on average
+    - across 400–700 nm.
+  - statement: Subspace AMP + TV (sigma = 1) achieves an average PSNR of 29.82 dB on the 17 CNN validation
+      scenes at 30 dB measurement SNR.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''dB'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Subspace AMP + TV, σ = 1 29.82 ± 3.58 0.89 7.2
+    - CNN VALIDATION SCENES (17 IMAGES, 30 DB)
+  - statement: Subspace AMP + TV achieves a mean PSNR of 31.85 dB across 25 scenes (five per dataset)
+      at 30 dB SNR with sigma = 1.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''dB'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - + TV 32.4 34.0 31.7 29.1 32.0 31.85
+    - TABLE III PSNR (DB) ON 25 SCENES, FIVE PER DATASET (30 DB, σ = 1)
+    - PSNR (DB) ON 25 SCENES, FIVE PER DATASET (30 DB, σ = 1)
+corrections: []

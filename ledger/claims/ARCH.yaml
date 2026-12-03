@@ -8586,3 +8586,72 @@ claims:
       problem: three-dimensional elasticity of a base-clamped Stanford bunny
       components: exact coefficient resistors and transistor buffers
       action: reprogramming the voltage polarities and element current scales
+- id: CLM-ARCH-0301
+  topic: ARCH
+  statement: On the Free Spoken Digit Dataset (FSDD), our near-sensor ASIC design achieves an end-to-end
+    latency of 774.1 µs.
+  sources:
+  - SRC-00500
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-02'
+  created: '2026-12-03'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    benchmark: FSDD
+    platform: Near-sensor ASIC
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 774.1
+      unit: µs
+    si_base:
+      value: 0.0007741
+      unit: s
+    display:
+      value: 774099.9999999999
+      unit: ns
+    conditions:
+      benchmark: FSDD
+      platform: Near-sensor ASIC
+- id: CLM-ARCH-0302
+  topic: ARCH
+  statement: Personalization adds about 8 ms to inference latency on the RPi 4B.
+  sources:
+  - SRC-00500
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-02'
+  created: '2026-12-03'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    platform: RPi 4B
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 8.0
+      unit: ms
+    si_base:
+      value: 0.008
+      unit: s
+    display:
+      value: 7999999.999999999
+      unit: ns
+    conditions:
+      platform: RPi 4B

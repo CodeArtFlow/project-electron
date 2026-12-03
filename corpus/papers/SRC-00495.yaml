@@ -1,0 +1,105 @@
+id: SRC-00495
+title: Large 18-GHz vacuum optomechanical coupling and radial Friedrich--Wintgen bound states in the continuum
+  in GaAs/air Bragg membrane micropillars
+doi: null
+arxiv_id: 2612.03062v1
+url: https://arxiv.org/abs/2612.03062v1
+venue_id: arxiv_api
+authors:
+- name: Qifeng Yao
+  affiliation: null
+  corresponding: null
+- name: Guanghui Ren
+  affiliation: null
+  corresponding: null
+- name: Xiaowen Li
+  affiliation: null
+  corresponding: null
+- name: Qirong Xiao
+  affiliation: null
+  corresponding: null
+- name: Jun Zhang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (74,624 characters, 23 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03062v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“limiting GaAs/AlAs micropillars to g0/2π ≈ 0.37 MHz at 18 GHz.”
+
+  “limiting GaAs/AlAs micropillars”'
+method_summary: '“The spacer, a GaAs slab of normalized thickness V = 1 2 k0tc √ n2 G − 1 = 1.52, guides
+  only two waves, the σz -even TE0 mode and the σz -odd TM0 mode, which has neff = 1.732 at the cavity
+  wavelength of 935 nm.”
+
+  “First-order perturbation theory including the moving-boundary and the photoelastic contributions [27,
+  29], with p11 = −0.29 and p12 = −0.27 at 950 nm [28], smaller in magnitude than at 907 nm because the
+  photoelastic dispersion is strong near the band edge, and p44 = −0.072 [29], gives a vacuum coupling
+  of this mode to the optical mode of g0/2π = 4.4 MHz at R = 1 µm, with moving-boundary and photoelastic
+  parts G/2π = −0.86 and −1.16 THz/nm and a zero-point amplitude xzpf = 2.2 fm.”
+
+  “All calculations use axisymmetric finite elements (COMSOL Multiphysics) with the azimuthal order m
+  as a parameter.”'
+limitations: “The results are based on axisymmetric simulations that omit the support bridges, which in
+  a three-dimensional simulation of a pillar with R = 1 µm reduced the quality factor of the HE11-like
+  mode by about 40%. The values of Q given here should therefore be regarded as upper bounds for a given
+  radius, although the positions of the maxima and the channel analysis are not affected. Fabrication
+  disorder, surface absorption and the mechanical dissipation of the bridges will further reduce the figures
+  of merit and remain to be assessed experimentally.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 26680
+    output: 2477
+  claims_accepted: 1
+  claims_rejected: 4
+  rejected:
+  - statement: At a radius of 1 µm, the vacuum optomechanical coupling frequency g0/2π of the confined
+      18-GHz breathing mode in the GaAs/air Bragg membrane micropillar is simu
+    reason: the statement contains the number 18, which none of its quotes contain
+    quotes:
+    - First-order perturbation theory including the moving-boundary and the photoelastic contributions
+      [27, 29], with p11 = −0.29 and p12 = −0.27 at 950 nm [28], smaller in magnitude than at 907 nm because
+      the photoelastic dispersion is strong ne
+    - at R = 1 µm
+    - vacuum coupling of this mode to the optical mode of g0/2π = 4.4 MHz
+  - statement: The zero-point amplitude xzpf of the breathing mode in the GaAs/air Bragg membrane micropillar
+      at R = 1 µm is simulated to be 2.2 fm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - First-order perturbation theory including the moving-boundary and the photoelastic contributions
+      [27, 29], with p11 = −0.29 and p12 = −0.27 at 950 nm [28], smaller in magnitude than at 907 nm because
+      the photoelastic dispersion is strong ne
+    - at R = 1 µm
+  - statement: The spacer disk supports a breathing mode at a simulated frequency fm of 17.8 GHz.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Because the vertical breathing frequency of a thin disk scales inversely with its thickness and
+      the GaAs/air interfaces reflect sound almost perfectly, the spacer supports a breathing mode at
+      fm = 17.8 GHz [Fig. 1(b)] that is not resonant i
+    - the spacer supports a breathing mode at fm = 17.8 GHz
+  - statement: A 60 nm reduction in the radius of the first mirror disk raises the l = 7 quality factor
+      maximum to 1.15 × 105.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''a reduction
+      by 60 nm raises the l = 7 maximum by a factor of 2.4 to Q '''
+    quotes:
+    - a reduction by 60 nm raises the l = 7 maximum by a factor of 2.4 to Q = 1.15 × 105 at frequencies
+      that change by less than 0.1 THz, whereas enlarging these disks or changing the GaAs fraction of
+      the first period lowers Q.
+    - a reduction by 60 nm
+    - the l = 7 maximum
+corrections: []

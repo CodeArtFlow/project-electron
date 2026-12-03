@@ -30,6 +30,49 @@ id: CAND-20261203-0125
 harvested_date: '2026-12-03'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-03'
+  reason: the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The quasi-BIC operating wavelength of the proposed 3D metasurface is 1550 nm.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - where the 1550 nm wavelength corresponds to the operating wavelength of the quasi-BIC, and the 1565
+      nm wavelength corresponds to that of the GM resonance.
+    - Figure 4(f) shows the calculated reflection spectra for seven different 3D meta-atoms at 𝜃𝑖 = 1°.
+  - statement: The guided mode resonance operating wavelength of the proposed 3D metasurface is 1565 nm.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - where the 1550 nm wavelength corresponds to the operating wavelength of the quasi-BIC, and the 1565
+      nm wavelength corresponds to that of the GM resonance.
+    - Figure 4(f) shows the calculated reflection spectra for seven different 3D meta-atoms at 𝜃𝑖 = 1°.
+  - statement: The 1D metasurface lattice constant a is 560 nm.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - where 𝑎 = 560 nm is the lattice constant.
+    - To elucidate the physical mechanism of the ultrahigh-Q resonance, we calculate the three-dimensional
+      optical band structure of the metasurface in momentum space, as shown in Figure 2(a).
+    - the meta-atom layer consists of infinitely long bars with height of ℎ𝑀 = 𝑎/2 and a width of 𝑤 =
+      0.3𝑎, where 𝑎 = 560 nm is the lattice constant.
+    - The thickness of the waveguide layer is ℎ𝑤 = 0.54𝑎.
+  - statement: The 3D metasurface lattice constant a is 550 nm.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - where 𝑎 = 550 nm is the lattice constant.
+    - Figure 4 investigates the optical responses of the system consisting of meta-atoms layer with different
+      unit-cell geometries and waveguide layer.
+    - periodically arranged on the waveguide layer with a thickness of ℎ𝑤 = 0.4𝑎, with the side length
+      and height of each cube denoted as 𝑙 = 0.45𝑎 and ℎ𝑀 = 0.45𝑎, where 𝑎 = 550 nm is the lattice constant.
+    - with the side length and height of each cube denoted as 𝑙 = 0.45𝑎 and ℎ𝑀 = 0.45𝑎, where 𝑎 = 550
+      nm is the lattice constant.
+  tokens:
+    input: 14955
+    output: 1762
+  fetched_chars: 50107

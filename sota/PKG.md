@@ -1,6 +1,6 @@
 # Packaging — state of the art
 
-Topic code `PKG`. Last reviewed 2026-12-02.
+Topic code `PKG`. Last reviewed 2026-12-03.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -51,6 +51,10 @@ Topic code `PKG`. Last reviewed 2026-12-02.
   - `CLM-PKG-0004` · process D-DLAT, device transferred chips · grade B · credibility unknown · measured · as of 2026-10-15
   - sources: SRC-00160
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **8.84 percent** — The generated gem5 models show a mean absolute relative error of 8.84% in cycle counts compared to Verilator RTL simulation across 45 workload configurations.
+  - `CLM-PKG-0013` · workload_configurations_count 45 · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00502
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -72,6 +76,6 @@ _None._
 
 ## Evidence base
 
-- claims: 12
-- grades: {'B': 12}
-- distinct sources: 4
+- claims: 13
+- grades: {'B': 13}
+- distinct sources: 5

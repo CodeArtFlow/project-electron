@@ -1,0 +1,61 @@
+id: SRC-00494
+title: 'TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall'
+doi: null
+arxiv_id: 2612.03056v1
+url: https://arxiv.org/abs/2612.03056v1
+venue_id: arxiv_api
+authors:
+- name: Kentaro Yoshioka
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (49,111 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03056v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“2-Stage Miller OTA 10 1,413 A0 = 77.0 dB (≥ 45), UGBW = 100.8 MHz (≥ 5), PM = 67.7◦ (≥ 45◦),
+  Vos = 0.32 mV”
+
+  “TABLE A2 REPRESENTATIVE POST-LAYOUT NGSPICE RC-PEX MEASUREMENTS (LOCAL TSUMIKI-27B -RL10, BASELINE
+  COMPILER, ALL 8/8 WIDE-POWER COMPLIANT, TYPICAL CORNER)”
+
+  “3-Stage Ring VCO 16 653 fosc = 280.4 MHz (50–1500 MHz), Vpp = 1.81 V (≥ 1.3 V)”
+
+  “CMOS Voltage Ref. 17 2,917 Vref = 0.884 V (0.75–1.25), line reg = 23.4 mV/V (≤ 40), IDD = 47.3 µA”'
+method_summary: '“Fine-tuned on 3,428 verified SKY130 layouts and repairs, a 27B model on two consumer
+  GPUs solves 155 of 164 held-out leaf blocks within four verifier-guided runs (66–76% in one run), statistically
+  indistinguishable from two frontier closed models (157, 154) and far ahead of non-LLM placers (54–55).”
+
+  “On 58–110-device subsystems, where flat synthesis fails for every model (≤4 of 16), composing verified
+  subcircuits recovers 12 of 16 locally (closed models: 15 and 10) and 6 of 6 on unseen holdouts.”
+
+  “Behind the foundry firewall, swapping only the compiler backend transfers a SKY130-trained checkpoint
+  with zero retraining to confidential commercial 65-nm planar CMOS (18/32 [56%] Calibre DRC+LVS+density
+  pass; 28/32 LVS) and 16-nm FinFET (11/32 [34%] pass with 0.35× compiler pitch rescaling), demonstrating
+  end-to-end analog layout generation across commercial nodes entirely on-premise.”
+
+  “TABLE A2 REPRESENTATIVE POST-LAYOUT NGSPICE RC-PEX MEASUREMENTS (LOCAL TSUMIKI-27B -RL10, BASELINE
+  COMPILER, ALL 8/8 WIDE-POWER COMPLIANT, TYPICAL CORNER)”'
+limitations: '“commercial evaluations cover block-level Calibre DRC/LVS/density without commercial fine-tuning
+  or controlled commercial baselines.”
+
+  “Training uses a single seed, and the 3,428-trajectory lab training set and NDA-protected commercial
+  PDK backends cannot be released.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 20182
+    output: 5630
+  claims_accepted: 7
+  claims_rejected: 0
+  rejected: []
+corrections: []

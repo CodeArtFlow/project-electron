@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-02.
+Topic code `ARCH`. Last reviewed 2026-12-03.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1271,6 +1271,14 @@ Topic code `ARCH`. Last reviewed 2026-12-02.
   - `CLM-ARCH-0277` · model Mini-Omni, mode Half-duplex · grade B · credibility unknown · measured · as of 2026-11-23
   - sources: SRC-00441
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **774100 ns** — On the Free Spoken Digit Dataset (FSDD), our near-sensor ASIC design achieves an end-to-end latency of 774.1 µs.
+  - `CLM-ARCH-0301` · benchmark FSDD, platform Near-sensor ASIC · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00500
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈8e+06 ns** — Personalization adds about 8 ms to inference latency on the RPi 4B.
+  - `CLM-ARCH-0302` · platform RPi 4B · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00500
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1348,6 +1356,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 300
-- grades: {'B': 300}
-- distinct sources: 107
+- claims: 302
+- grades: {'B': 302}
+- distinct sources: 108

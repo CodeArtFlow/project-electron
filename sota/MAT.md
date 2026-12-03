@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-02.
+Topic code `MAT`. Last reviewed 2026-12-03.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1652,6 +1652,26 @@ Topic code `MAT`. Last reviewed 2026-12-02.
   - `CLM-MAT-0515` · model TabDPT · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00492
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Bilayer Cr2NSCl exhibits a conduction band valley splitting of 40 meV at the Fermi level.
+  - `CLM-MAT-0516` · material bilayer Cr2NSCl · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00497
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Bilayer Cr2NSCl exhibits an MAE of 48 µeV with an out-of-plane easy axis.
+  - `CLM-MAT-0517` · material bilayer Cr2NSCl · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00497
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- In RuO2, the rms ratio of the spin-orbit-coupling-free to full Faraday angle is 0.27 in the near infrared.
+  - `CLM-MAT-0518` · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00501
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- When λRu is halved to 0.104 eV in RuO2, the rms ratio of the SOC-free to full Faraday angle is 0.45 in the near infrared.
+  - `CLM-MAT-0519` · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00501
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- In RuO2, the rms ratio of the SOC-free to full Faraday angle is 0.02 in the visible spectrum.
+  - `CLM-MAT-0520` · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00501
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2447,6 +2467,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 515
-- grades: {'B': 515}
-- distinct sources: 177
+- claims: 520
+- grades: {'B': 520}
+- distinct sources: 179

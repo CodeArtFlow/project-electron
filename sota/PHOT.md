@@ -1,10 +1,17 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-02.
+Topic code `PHOT`. Last reviewed 2026-12-03.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
 ## Current position
+
+### area die
+
+- **0.2 mm^2** — The antenna-based convolution core occupies an area footprint of 0.2 mm2.
+  - `CLM-PHOT-0231` · component antenna-based convolution core · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00499
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### current
 
@@ -124,6 +131,10 @@ Topic code `PHOT`. Last reviewed 2026-12-02.
 - **2.12e-05 GHz** — Simulated surface-contour displacement of a multilayered thin film system is shown at a frequency of 21.2 kHz.
   - `CLM-PHOT-0195` · device_structure ion-sliced single crystal z-cut LN (504 nm thick) deposited on platinized silica grown on an LN substrate (500 μ m thick) · grade B · credibility unknown · simulated · as of 2026-11-23
   - sources: SRC-00440
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ ≈0.00037 GHz** — The moving-boundary portion of the vacuum optomechanical coupling for a GaAs/AlAs micropillar reaches g0/2π ≈ 0.37 MHz at 18 GHz.
+  - `CLM-PHOT-0218` · material GaAs/AlAs · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00495
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
@@ -642,6 +653,58 @@ Topic code `PHOT`. Last reviewed 2026-12-02.
   - `CLM-PHOT-0215` · component spiral waveguides · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00483
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The adapted subspace AMP with TV refinement improves upon AMP-3D-Wiener by an average of 4.9 dB in simulations on 42 test scenes from five datasets at 30 dB SNR.
+  - `CLM-PHOT-0219` · method adapted method, baseline_method AMP-3D-Wiener, test_dataset 42 test scenes from five datasets, snr 30 dB · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00496
+  - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- The 25-filter plasmonic mosaic transmits about 13 times more light than an ideal 10 nm narrow-band filter.
+  - `CLM-PHOT-0220` · baseline_filter ideal 10 nm narrow-band filter · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00496
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Active feedback control suppresses intrinsic RAM by 39 dB at 10 MHz modulation frequency.
+  - `CLM-PHOT-0221` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The scheme achieves a RAM index of 10 ppm at 10 MHz modulation frequency.
+  - `CLM-PHOT-0222` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The scheme achieves a fractional RAM instability of 2.4 × 10−7 at τ = 1000 s.
+  - `CLM-PHOT-0223` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The unsuppressed RAM baseline fluctuates around M ≈ 900 ppm when modulating the ECDL injection current at 10 MHz.
+  - `CLM-PHOT-0224` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- In the unsuppressed filtered state, the frequency modulation index β is calculated to be 0.89.
+  - `CLM-PHOT-0225` · ram_suppression_state unsuppressed · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Engaging the complex modulation control loop at 20 dB gain increases the frequency modulation index β to 1.12.
+  - `CLM-PHOT-0226` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Engaging the complex modulation control loop at 80 dB gain increases the frequency modulation index β to 1.15.
+  - `CLM-PHOT-0227` · ram_suppression_gain 80 dB · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00498
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The metamaterial grating antenna array convolution core achieves an experimental visual classification accuracy of 94.8% on the MNIST benchmark.
+  - `CLM-PHOT-0228` · core_component metamaterial grating antenna array · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00499
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The system achieves an experimental visual classification accuracy of 86.1% on the CIFAR-10 benchmark.
+  - `CLM-PHOT-0229` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00499
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The system achieves an experimental accuracy of 94.5% on the vowel recognition benchmark.
+  - `CLM-PHOT-0230` · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00499
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The device-level projected computational density of the antenna-based convolution core is 45 TOPS/mm2.
+  - `CLM-PHOT-0232` · component antenna-based convolution core, footprint 0.2 mm2, modulation_rate 50 GHz · grade B · credibility unknown · projected · as of 2026-12-02
+  - sources: SRC-00499
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -969,6 +1032,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 217
-- grades: {'B': 210, 'A': 7}
-- distinct sources: 74
+- claims: 232
+- grades: {'B': 225, 'A': 7}
+- distinct sources: 78

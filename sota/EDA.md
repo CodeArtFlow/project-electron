@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-02.
+Topic code `EDA`. Last reviewed 2026-12-03.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -12,6 +12,10 @@ Topic code `EDA`. Last reviewed 2026-12-02.
   - `CLM-EDA-0018` · circuit BMR, corner tt · grade B · credibility unknown · simulated · as of 2026-10-29
   - sources: SRC-00254
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.0473 mA** — On the unseen CMOS Voltage Ref. circuit, measured post-layout ngspice RC-PEX simulation yields a supply current IDD of 47.3 µA.
+  - `CLM-EDA-0088` · circuit CMOS Voltage Ref., device_count 17, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
 
 ### frequency
 
@@ -23,6 +27,14 @@ Topic code `EDA`. Last reviewed 2026-12-02.
   - `CLM-EDA-0015` · configuration area-optimized · grade B · credibility unknown · measured · as of 2026-10-27
   - sources: SRC-00240
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.1008 GHz** — On the unseen 2-Stage Miller OTA circuit, measured post-layout ngspice RC-PEX simulation yields a UGBW of 100.8 MHz.
+  - `CLM-EDA-0083` · circuit 2-Stage Miller OTA, device_count 10, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
+- **0.2804 GHz** — On the unseen 3-Stage Ring VCO circuit, measured post-layout ngspice RC-PEX simulation yields an oscillation frequency fosc of 280.4 MHz.
+  - `CLM-EDA-0085` · circuit 3-Stage Ring VCO, device_count 16, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -205,6 +217,10 @@ Topic code `EDA`. Last reviewed 2026-12-02.
   - `CLM-EDA-0074` · method AgentDRC, metric pass@5 improvement, baseline best baseline based on GPT5-mini · grade B · credibility unknown · simulated · as of 2026-11-24
   - sources: SRC-00448
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- On the unseen 2-Stage Miller OTA circuit, measured post-layout ngspice RC-PEX simulation yields a DC gain A0 of 77.0 dB.
+  - `CLM-EDA-0082` · circuit 2-Stage Miller OTA, device_count 10, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -314,6 +330,40 @@ Topic code `EDA`. Last reviewed 2026-12-02.
   - `CLM-EDA-0080` · benchmark_scope arithmetic units · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00485
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **94.4 percent** — GRADUS closes an average of 94.4% of RISC-V processor coverage targets.
+  - `CLM-EDA-0089` · benchmark_category RISC-V processor targets, framework GRADUS · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **92.1 percent** — GRADUS closes an average of 92.1% of IP targets.
+  - `CLM-EDA-0090` · framework GRADUS · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ 48.5 percent** — GRADUS reduces token usage relative to state-of-the-art agentic baselines by up to 48.5%.
+  - `CLM-EDA-0091` · comparison_baseline state-of-the-art agentic baselines, metric token usage · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 40.9 percent** — GRADUS reduces runtime relative to state-of-the-art agentic baselines by up to 40.9%.
+  - `CLM-EDA-0092` · comparison_baseline state-of-the-art agentic baselines, metric runtime · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **48.5 percent** — On processors, GRADUS uses 48.5% fewer tokens than FLAME.
+  - `CLM-EDA-0093` · benchmark_category processors · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0186 — see the open register
+- **20.1 percent** — On processors, GRADUS uses 20.1% less runtime than FLAME.
+  - `CLM-EDA-0094` · benchmark_category processors · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0186 — see the open register
+- **57.5 percent** — Compared with w/o contracts, w/ contracts closes 79 more bins in 57.5% less cumulative time.
+  - `CLM-EDA-0095` · design CORE-V Wally, comparison_baseline w/o contracts, target_group 138 virtual-memory-related hard cross bins · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **57.9 percent** — Compared with w/o memory, w/ memory closes 16 more bins in 57.9% less cumulative time.
+  - `CLM-EDA-0096` · design OpenTitan USBDEV, comparison_baseline w/o memory, target_group all hard-to-hit bins in six selected OpenTitan USBDEV crosses (120 bins in total) · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00503
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -367,6 +417,44 @@ Topic code `EDA`. Last reviewed 2026-12-02.
   - `CLM-EDA-0081` · benchmark fadd · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00485
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **900000 ns** — Zero-copy Arrow exports 53,005 entities in 0.9 ms.
+  - `CLM-EDA-0097` · entity_count 53,005, export_method zero-copy Arrow · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0187 — see the open register
+- **899000 ns** — In Python + PyArrow end-to-end export, zero-copy Arrow C Data export for 53,005 entities completes in 0.899 ms, yielding a 37.3× speedup over JSON.
+  - `CLM-EDA-0098` · entity_count 53,005 · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0188 — see the open register
+- **3.3544e+07 ns** — In Python + JSON end-to-end export for 53,005 entities, execution takes 33.544 ms.
+  - `CLM-EDA-0099` · entity_count 53,005 · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0187, CFL-0188 — see the open register
+- **615000 ns** — Cold parsing and parent elaboration takes 615 µs.
+  - `CLM-EDA-0100` · mode Cold parsing and parent elaboration · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **609000 ns** — Adding a new port rst_n re-runs parent elaboration in 609 µs.
+  - `CLM-EDA-0101` · edit_type Adding a new port rst_n · grade B · credibility unknown · measured · as of 2026-12-02
+  - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+
+### voltage
+
+- **0.00032 V** — On the unseen 2-Stage Miller OTA circuit, measured post-layout ngspice RC-PEX simulation yields an offset voltage Vos of 0.32 mV.
+  - `CLM-EDA-0084` · circuit 2-Stage Miller OTA, device_count 10, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
+- **1.81 V** — On the unseen 3-Stage Ring VCO circuit, measured post-layout ngspice RC-PEX simulation yields a peak-to-peak voltage Vpp of 1.81 V.
+  - `CLM-EDA-0086` · circuit 3-Stage Ring VCO, device_count 16, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
+- **0.884 V** — On the unseen CMOS Voltage Ref. circuit, measured post-layout ngspice RC-PEX simulation yields a reference voltage Vref of 0.884 V.
+  - `CLM-EDA-0087` · circuit CMOS Voltage Ref., device_count 17, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
+  - sources: SRC-00494
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -420,9 +508,18 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0173` — time: _unexamined; classification pending_
   - claims: CLM-EDA-0077, CLM-EDA-0078
   - missing data: `not yet named`
+- `CFL-0186` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-EDA-0093, CLM-EDA-0094
+  - missing data: `not yet named`
+- `CFL-0187` — time: _unexamined; classification pending_
+  - claims: CLM-EDA-0097, CLM-EDA-0099
+  - missing data: `not yet named`
+- `CFL-0188` — time: _unexamined; classification pending_
+  - claims: CLM-EDA-0098, CLM-EDA-0099
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 81
-- grades: {'B': 81}
-- distinct sources: 22
+- claims: 101
+- grades: {'B': 101}
+- distinct sources: 25

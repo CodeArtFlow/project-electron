@@ -266,3 +266,37 @@ claims:
   conditions:
     system: OBM (DP-attn. + EP)
     model: DeepSeek-V4-Pro
+- id: CLM-PKG-0013
+  topic: PKG
+  statement: The generated gem5 models show a mean absolute relative error of 8.84% in cycle counts compared
+    to Verilator RTL simulation across 45 workload configurations.
+  sources:
+  - SRC-00502
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-02'
+  created: '2026-12-03'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    workload_configurations_count: '45'
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 8.84
+      unit: '%'
+    si_base:
+      value: 0.0884
+      unit: dimensionless
+    display:
+      value: 8.84
+      unit: percent
+    conditions:
+      workload_configurations_count: '45'

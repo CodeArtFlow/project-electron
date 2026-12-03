@@ -1,0 +1,101 @@
+id: SRC-00500
+title: Personalized and Efficient Speech Intelligence via Near-Sensor Hyperdimensional Computing
+doi: null
+arxiv_id: 2612.03244v1
+url: https://arxiv.org/abs/2612.03244v1
+venue_id: arxiv_api
+authors:
+- name: Chenyu Ge
+  affiliation: null
+  corresponding: null
+- name: Jinlin Wu
+  affiliation: null
+  corresponding: null
+- name: Carlos Lazcano
+  affiliation: null
+  corresponding: null
+- name: Brandon Sanchez
+  affiliation: null
+  corresponding: null
+- name: Minxuan Zhou
+  affiliation: null
+  corresponding: null
+- name: Xiaofan Yu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-02'
+retrieved_date: '2026-12-03'
+access: full_text
+read_scope: Automated reading. The full PDF text (27,837 characters, 5 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.03244v1 on
+  2026-12-03. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Near-sensor ASIC 774.1 µs (12.0× faster)”
+
+  “End-to-end latency breakdown on FSDD across the Raspberry Pi 4B and the near-sensor ASIC and PIM designs.”
+
+  “For near-sensor hardware, we evaluate (i) an ASIC with logic in the ASAP7 7 nm predictive PDK [26]
+  and SRAM modeled with P-CACTI [27]”
+
+  “adds only about 8 ms on the RPi 4B.”
+
+  “We measure software latency on a Raspberry Pi (RPi) 4B with a quad-core Arm Cortex-A72 CPU.”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 9130
+    output: 2147
+  claims_accepted: 2
+  claims_rejected: 5
+  rejected:
+  - statement: On the Free Spoken Digit Dataset (FSDD), our near-sensor PIM design achieves an end-to-end
+      latency of 157.8 µs.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - Near-sensor PIM 157.8 µs (59.0× faster)
+    - (ii) a 32 nm ReRAM-based PIM accelerator evaluated with the HDnn-PIM-Opt simulator [20].
+    - End-to-end latency breakdown on FSDD across the Raspberry Pi 4B and the near-sensor ASIC and PIM
+      designs.
+  - statement: On the Free Spoken Digit Dataset (FSDD), the Raspberry Pi 4B achieves an end-to-end latency
+      of 9.31 ms.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Raspberry
+      Pi 4B 9.31 ms'''
+    quotes:
+    - Raspberry Pi 4B 9.31 ms
+    - We measure software latency on a Raspberry Pi (RPi) 4B with a quad-core Arm Cortex-A72 CPU.
+    - End-to-end latency breakdown on FSDD across the Raspberry Pi 4B and the near-sensor ASIC and PIM
+      designs.
+  - statement: The estimated power of the near-sensor ASIC design is 2 mW.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Power 2 mW'''
+    quotes:
+    - Power 2 mW
+    - For near-sensor hardware, we evaluate (i) an ASIC with logic in the ASAP7 7 nm predictive PDK [26]
+      and SRAM modeled with P-CACTI [27]
+    - TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS.
+  - statement: The estimated area of the near-sensor ASIC design is 3.241 mm2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Area (mm2)
+      3.241'''
+    quotes:
+    - Area (mm2) 3.241
+    - For near-sensor hardware, we evaluate (i) an ASIC with logic in the ASAP7 7 nm predictive PDK [26]
+      and SRAM modeled with P-CACTI [27]
+    - TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS.
+  - statement: The estimated area of the near-sensor PIM design is 3.859 mm2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Area (mm2)
+      3.241 3.859'''
+    quotes:
+    - Area (mm2) 3.241 3.859
+    - (ii) a 32 nm ReRAM-based PIM accelerator evaluated with the HDnn-PIM-Opt simulator [20].
+    - TABLE I ESTIMATED HARDWARE COST AND END-TO-END LATENCY OF NEAR-SENSOR DESIGNS.
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  1). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

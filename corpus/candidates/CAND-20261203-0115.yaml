@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.03412v1
 doi: null
-title: Optimality and Robustness of OFDM for Aperiodic Ranging Under Unequal Symbol
-  Fourth Moments
+title: Optimality and Robustness of OFDM for Aperiodic Ranging Under Unequal Symbol Fourth Moments
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-02'
@@ -23,6 +22,57 @@ id: CAND-20261203-0115
 harvested_date: '2026-12-03'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-03'
+  reason: the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For unweighted full aperiodic sidelobe energy across all N ≥ 3 and any QPSK/64-QAM mixture,
+      the relative loss of OFDM remains below 3.48%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - these bounds show that OFDM’s relative loss stays below 3.48% for all N ≥ 3 and any QPSK/64-QAM
+      mixture
+    - To obtain explicit guarantees across arbitrary block lengths, we derive closed-form upper bounds
+      and convex relaxations over doubly stochastic matrices.
+    - any QPSK/64-QAM mixture
+    - N ≥ 3
+  - statement: For unweighted full aperiodic sidelobe energy under equal counts of QPSK and 64-QAM symbols
+      across all N ≥ 3, the relative loss of OFDM remains below 3.25%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - these bounds show that OFDM’s relative loss stays below 3.48% for all N ≥ 3 and any QPSK/64-QAM
+      mixture (< 3.25% under equal counts)
+    - To obtain explicit guarantees across arbitrary block lengths, we derive closed-form upper bounds
+      and convex relaxations over doubly stochastic matrices.
+    - QPSK/64-QAM mixture (< 3.25% under equal counts)
+    - N ≥ 3
+  - statement: For N = 64, K = 1, and equal-count QPSK/16-QAM mixture, the best attained relative EISL
+      reduction is 2.0907%.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - 64 1 QPSK/16-QAM 2.0907 2.0239 2.0439 2.888 2.884
+    - Full unitary search performs Riemannian Polak–Ribi`ere-plus conjugate-gradient ascent [26]
+    - COLUMNS REPORT RELATIVE EISL REDUCTIONS η(U ) (%) FOR 10 FOURIER-SEEDED STARTS (BEST, MEDIAN)
+  - statement: For N = 64, K = 63, and equal-count QPSK/64-QAM mixture, the dual-feasible DS-QP global
+      upper bound on relative EISL reduction is 2.218%.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - 64 63 QPSK/64-QAM 0.2033 0.1472 0.1620 3.115 2.218
+    - The doubly stochastic concave QP (42) over the N × M transportation polytope T is solved via accelerated
+      projected gradient with adaptive restart
+    - AND THE DUAL-FEASIBLE DS-QP GLOBAL UPPER BOUND (48)
+  tokens:
+    input: 28000
+    output: 2030
+  fetched_chars: 64087

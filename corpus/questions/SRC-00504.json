@@ -1,0 +1,71 @@
+{
+  "arxiv_id": "2612.03431v1",
+  "claims": {
+    "CLM-EDA-0097": {
+      "evidence_spans": [
+        "On Apple Silicon (arm64 macOS, Apple Clang 21.0), all 14 C++23 test suites pass under Debug, ASan+UBSan, TSan, and Release; comment-only edits trigger early cutoff in 10 µs while holding steady RSS across 1,000 edit epochs; zero-copy Arrow exports 53,005 entities in 0.9 ms (37.3× faster than JSON); and four polyglot small-tool proofs each fit in under 150 lines.",
+        "zero-copy Arrow exports 53,005 entities in 0.9 ms",
+        "zero-copy Arrow exports 53,005 entities in 0.9 ms",
+        "On Apple Silicon (arm64 macOS, Apple Clang 21.0), all 14 C++23 test suites pass under Debug, ASan+UBSan, TSan, and Release; comment-only edits trigger early cutoff in 10 µs while holding steady RSS across 1,000 edit epochs; zero-copy Arrow exports 53,005 entities in 0.9 ms (37.3× faster than JSON); and four polyglot small-tool proofs each fit in under 150 lines."
+      ],
+      "statement": "Zero-copy Arrow exports 53,005 entities in 0.9 ms.",
+      "terms": []
+    },
+    "CLM-EDA-0098": {
+      "evidence_spans": [
+        "53,005 0.745 7.128 0.899 33.544 6.16 37.3×",
+        "53,005 0.745 7.128 0.899 33.544 6.16 37.3×",
+        "TABLE V ARROW C DATA INTERFACE VS. JSON EXPORT SCALING (MEDIAN OF 5 RUNS)"
+      ],
+      "statement": "In Python + PyArrow end-to-end export, zero-copy Arrow C Data export for 53,005 entities completes in 0.899 ms, yielding a 37.3× speedup over JSON.",
+      "terms": [
+        "PyArrow"
+      ]
+    },
+    "CLM-EDA-0099": {
+      "evidence_spans": [
+        "53,005 0.745 7.128 0.899 33.544 6.16 37.3×",
+        "53,005 0.745 7.128 0.899 33.544 6.16 37.3×",
+        "TABLE V ARROW C DATA INTERFACE VS. JSON EXPORT SCALING (MEDIAN OF 5 RUNS)"
+      ],
+      "statement": "In Python + JSON end-to-end export for 53,005 entities, execution takes 33.544 ms.",
+      "terms": []
+    },
+    "CLM-EDA-0100": {
+      "evidence_spans": [
+        "Cold parsing and parent elaboration takes 615 µs.",
+        "Cold parsing and parent elaboration takes 615 µs.",
+        "We load 16 kHigh vendor/UVM packages plus one kLow leaf module (u_timer.sv) into AnalysisHost and take median timings over 25 repetitions."
+      ],
+      "statement": "Cold parsing and parent elaboration takes 615 µs.",
+      "terms": []
+    },
+    "CLM-EDA-0101": {
+      "evidence_spans": [
+        "Adding a new port rst_n changes the interface hash and re-runs parent elaboration cleanly in 609 µs.",
+        "Adding a new port rst_n changes the interface hash and re-runs parent elaboration cleanly in 609 µs.",
+        "We load 16 kHigh vendor/UVM packages plus one kLow leaf module (u_timer.sv) into AnalysisHost and take median timings over 25 repetitions."
+      ],
+      "statement": "Adding a new port rst_n re-runs parent elaboration in 609 µs.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "Every quantitative claim in this section is emitted directly into generated/numbers.tex by bench/run_all_proofs.py on arm64 macOS, Apple Clang 21.0 (Python 3.13.5, PyArrow 21.0, Rust 1.100.0, Node.js v26.13.1) against clean svlang commit 4b84cee6.",
+    "We load 16 kHigh vendor/UVM packages plus one kLow leaf module (u_timer.sv) into AnalysisHost and take median timings over 25 repetitions.",
+    "We generate hierarchical SystemVerilog SoCs instantiating a 50-signal tile 20, 100, 200, 500, and 1,000 times (yielding 1,065 to 53,005 DesignGraph entities) and take the median of 5 runs for both C11-only export and end-to-end Python ingestion (pa.array(g.entities_arrow()) versus g.export_entities() with json.loads).",
+    "InFormal (9be07d3) currently consumes our Rust svlang crates and .svkdb bundles; retiring its 42,472 LOC of parallel UPF, structural-graph, and MCP crates onto the safe Rust svlang-sdk C11 bindings is engineering work in progress, not yet merged.",
+    "RQ3 scales a realistic hierarchical 50-signal tile up to 53,005 entities to isolate ABI export cost cleanly; full multi-million-gate industrial SoC elaboration benchmarks (and cross-process shared workspace daemon latency) are left to the follow-on journal study.",
+    "Native C11 plugins run in-process via svsdk_plugin_descriptor_v1; WebAssembly Component Model (WIT) isolation for untrusted third-party extensions remains future work."
+  ],
+  "generated": "2026-12-03",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00504",
+  "text_chars": 52396,
+  "text_sha256": "dc5a523886ddd6185a7c86dcaec37735149bd4f3c67f37dd5b652df92f1c8385"
+}
