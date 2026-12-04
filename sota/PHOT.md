@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-03.
+Topic code `PHOT`. Last reviewed 2026-12-04.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -265,6 +265,14 @@ Topic code `PHOT`. Last reviewed 2026-12-03.
 - **1e+11 nm** — The passive single-mode fiber cavity used in the Ikeda-map simulation has a length of 100 m.
   - `CLM-PHOT-0201` · fiber_type standard single-mode fiber (SMF) · grade B · credibility unknown · simulated · as of 2026-11-24
   - sources: SRC-00452
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **3500 nm** — Displacing the pump stripe across its length reduces the spectrum response correlation halfway at 3.5 μm.
+  - `CLM-PHOT-0233` · readout_type spectra · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00508
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **9700 nm** — Displacing the pump stripe across its length reduces the camera image correlation halfway at 9.7 μm.
+  - `CLM-PHOT-0234` · readout_type camera images · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00508
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length die
@@ -1032,6 +1040,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 232
-- grades: {'B': 225, 'A': 7}
-- distinct sources: 78
+- claims: 234
+- grades: {'B': 227, 'A': 7}
+- distinct sources: 79

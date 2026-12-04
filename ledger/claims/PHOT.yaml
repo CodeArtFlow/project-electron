@@ -6398,3 +6398,71 @@ claims:
     component: antenna-based convolution core
     footprint: 0.2 mm2
     modulation_rate: 50 GHz
+- id: CLM-PHOT-0233
+  topic: PHOT
+  statement: Displacing the pump stripe across its length reduces the spectrum response correlation halfway
+    at 3.5 μm.
+  sources:
+  - SRC-00508
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    readout_type: spectra
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 3.5
+      unit: µm
+    si_base:
+      value: 3.5e-06
+      unit: m
+    display:
+      value: 3499.9999999999995
+      unit: nm
+    conditions:
+      readout_type: spectra
+- id: CLM-PHOT-0234
+  topic: PHOT
+  statement: Displacing the pump stripe across its length reduces the camera image correlation halfway
+    at 9.7 μm.
+  sources:
+  - SRC-00508
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    readout_type: camera images
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 9.7
+      unit: µm
+    si_base:
+      value: 9.699999999999999e-06
+      unit: m
+    display:
+      value: 9699.999999999998
+      unit: nm
+    conditions:
+      readout_type: camera images

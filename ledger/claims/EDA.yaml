@@ -2826,3 +2826,60 @@ claims:
       unit: ns
     conditions:
       edit_type: Adding a new port rst_n
+- id: CLM-EDA-0102
+  topic: EDA
+  statement: InFormal decides 782 properties across the 936 properties evaluation set.
+  sources:
+  - SRC-00506
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    tool: InFormal
+    total_properties: '936'
+- id: CLM-EDA-0103
+  topic: EDA
+  statement: On the synthesized designs benchmark, Ours using DeepSeek-V4-Flash achieves an overall design
+    rule violation reduction of 73.7%.
+  sources:
+  - SRC-00507
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 6
+  conditions:
+    benchmark: four synthesized designs (Synth1–Synth4)
+    llm_backbone: DeepSeek-V4-Flash
+    process_node: 7-nm ASAP7 process design kit (PDK)
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 73.7
+      unit: '%'
+    si_base:
+      value: 0.737
+      unit: dimensionless
+    display:
+      value: 73.7
+      unit: percent
+    conditions:
+      benchmark: four synthesized designs (Synth1–Synth4)
+      llm_backbone: DeepSeek-V4-Flash
+      process_node: 7-nm ASAP7 process design kit (PDK)

@@ -1,0 +1,97 @@
+id: SRC-00511
+title: Combined surface-potential mapping and photocurrent microscopy with finite-element simulations
+  reveal key electronic properties of CdS nanowires
+doi: null
+arxiv_id: 2612.05423v1
+url: https://arxiv.org/abs/2612.05423v1
+venue_id: arxiv_api
+authors:
+- name: Carlo Höhmann
+  affiliation: null
+  corresponding: null
+- name: Moritz Wehrmeister
+  affiliation: null
+  corresponding: null
+- name: Daniel Lengle
+  affiliation: null
+  corresponding: null
+- name: Christian Strelow
+  affiliation: null
+  corresponding: null
+- name: Alf Mews
+  affiliation: null
+  corresponding: null
+- name: Tobias Kipp
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (36,918 characters, 21 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05423v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The AFM image (Figure 1b) reveals a NW diameter of about 34 nm and a free space between the
+  contacts of about 6 µm.”
+
+  “The AFM image (Figure 1b) reveals a NW diameter of about 34 nm”
+
+  “At the illumination spot, the surface potential increases by about 0.8 V, caused by the local excess
+  of photogenerated holes.”
+
+  “when it is illuminated in the center without any applied bias.”
+
+  “Figure 2a shows surface-potential profiles along the NW when it is illuminated in the center without
+  any applied bias. The solid line represents the cross-section of the KPFM image shown in Figure 1d”'
+method_summary: '“A Kelvin-probe force microscope interfaced with a laser-scanning microscope enables
+  surface-potential mapping of the optoelectronic device under local laser illumination.”
+
+  “By combining these measurements with photocurrent microscopy and finite-element modeling, we obtain
+  a unique and self-consistent set of device parameters.”
+
+  “We performed simulations using the software COMSOL Multiphysics.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 11823
+    output: 2039
+  claims_accepted: 3
+  claims_rejected: 3
+  rejected:
+  - statement: Without illumination, the current through the CdS nanowire for voltages between -2 V and
+      +2 V is below 0.2 pA.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Without illumination, the currents occurring for voltages between -2 V and +2 V are below 0.2 pA.
+    - Without illumination
+    - for voltages between -2 V and +2 V
+  - statement: Simulation optimization yields a hole mobility of 7.69 · 10−11 cm2V−1s−1 for the CdS nanowire
+      model.
+    reason: 'unit conversion refused: mobility: could not parse 7.69e-11 ''cm2V−1s−1'': ''V−1'' is not
+      defined in the unit registry'
+    quotes:
+    - This procedure ultimately yields values of µh = 7.69 · 10−11 cm2V−1s−1 and C = 1.45 · 10−17 cm3s−1.
+    - 'The detailed fitting procedure for the surface-potential profile, including coarse variations of
+      µh and C followed by a numerical optimization process, is described in the SI (see Figure S3). This
+      procedure ultimately yields values of µh = '
+    - hole mobilities (µe and µh)
+    - We performed simulations using the software COMSOL Multiphysics.
+  - statement: Simulation optimization yields an electron mobility of 22.8 cm2V−1s−1 for the CdS nanowire
+      model.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The optimization procedure yields values of µe = 22.8 cm2V−1s−1 and Nd,eff = 9.66 · 1012 cm−3.
+    - Details of the fitting procedure of the I-V profile, including coarse variations of µe and Nd,eff
+      followed by a numerical optimization process, is described in the SI (see Figure S4). The optimization
+      procedure yields values of µe = 22.8 cm
+    - electron and hole mobilities (µe and µh)
+    - We performed simulations using the software COMSOL Multiphysics.
+corrections: []

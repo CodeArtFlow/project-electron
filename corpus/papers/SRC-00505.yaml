@@ -1,0 +1,117 @@
+id: SRC-00505
+title: 'The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications'
+doi: null
+arxiv_id: 2612.05139v1
+url: https://arxiv.org/abs/2612.05139v1
+venue_id: arxiv_api
+authors:
+- name: Smita Chaturvedi
+  affiliation: null
+  corresponding: null
+- name: Shivshankar Jokare
+  affiliation: null
+  corresponding: null
+- name: Shruti Kharadkar
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (112,107 characters, 31 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05139v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Large d₃₃ values (ZnO: 12.4 pC/N; BaTiO₃: ~190 pC/N) and high electromechanical coupling factors
+  are the primary materials selection criteria for PENGs [11].”
+
+  “Large d₃₃ values (ZnO: 12.4 pC/N; BaTiO₃: ~190 pC/N)”
+
+  “compared to 12.4 pC/N for bulk ZnO [1,43].”
+
+  “The BaTiO₃/ATO nanofiber PENG [59] disperses BaTiO₃ nanofibers in an antimony-doped tin oxide (ATO)
+  conductive network; the ATO conductive paths transfer charge to the surface, giving Voc ≈ 46 V and Isc
+  ≈ 14.5 µA at 12 wt% ATO (30 kPa).”
+
+  “The BaTiO₃/ATO nanofiber PENG [59]”
+
+  “giving Voc ≈ 46 V and Isc ≈ 14.5 µA at 12 wt% ATO (30 kPa).”
+
+  “Its peak output is 330 V, 10 µA and 150 nC under 100 N at 3.2 Hz, and its maximum power density is
+  about 3.0 W/m² at 10-20 MΩ.”
+
+  “The PVDF-ZnO NW/nylon-ZnO NW TENG [44]”
+
+  “and its maximum power density is about 3.0 W/m² at 10-20 MΩ.”'
+method_summary: “Table 1 presents verified materials data. Piezoelectric coefficients are bulk values
+  from standard references [11]; crystal structures are confirmed by space group symmetry. Open-circuit
+  voltages are the best-reported values from the specific references cited in this article.”
+limitations: '“Table 4 reveals a critical gap in the field: the longest cycling tests reported for TMO
+  nanogenerators remain below 10,000 cycles, far short of the millions of cycles required for practical
+  long-term deployment.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 37810
+    output: 2860
+  claims_accepted: 3
+  claims_rejected: 5
+  rejected:
+  - statement: Bulk BaTiO3 exhibits an approximate piezoelectric strain coefficient d33 of 190 pC/N.
+    reason: 'unit conversion refused: resistance: cannot convert 190.0 pC/N to ohm - Cannot convert from
+      ''picocoulomb / newton'' ([current] * [time] ** 3 / [mass] / [length]) to ''ohm'' ([mass] * [leng'
+    quotes:
+    - 'Large d₃₃ values (ZnO: 12.4 pC/N; BaTiO₃: ~190 pC/N) and high electromechanical coupling factors
+      are the primary materials selection criteria for PENGs [11].'
+    - 'Large d₃₃ values (ZnO: 12.4 pC/N; BaTiO₃: ~190 pC/N)'
+  - statement: A multiferroic hybrid nanogenerator based on a BTEFO/PDMS composite film achieves a maximum
+      open-circuit voltage of 320 V.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Its multi-unit device gives a maximum output of 320 V and 12 µA, compared with about 37 V for the
+      PENG and about 110 V for the TENG alone (Figure 4C). [4,58]
+    - The multiferroic hybrid nanogenerator (MF-HG) [4] combines a piezoelectric (1−x)BaTiO₃-xErFeO₃ (BTEFO)/PDMS
+      composite film with TENG and magnetostrictive elements. Its multi-unit device gives a maximum output
+      of 320 V and 12 µA
+  - statement: The multi-unit multiferroic hybrid nanogenerator produces a short-circuit current of 12
+      µA.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Its multi-unit device gives a maximum output of 320 V and 12 µA, compared with about 37 V for the
+      PENG and about 110 V for the TENG alone (Figure 4C). [4,58]
+    - The multiferroic hybrid nanogenerator (MF-HG) [4] combines a piezoelectric (1−x)BaTiO₃-xErFeO₃ (BTEFO)/PDMS
+      composite film with TENG and magnetostrictive elements. Its multi-unit device gives a maximum output
+      of 320 V and 12 µA
+  - statement: A POM-functionalised TiO2 nanoarray TENG generates an open-circuit voltage of 26.2 V.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The POM-functionalised
+      TiO₂ nanoarray TENG [48] uses Keplerate-type po'''
+    quotes:
+    - The POM-functionalised TiO₂ nanoarray TENG [48] uses Keplerate-type polyoxometalate films on TiO₂
+      nanoarrays; the best device gives 26.2 V, about five times the output of a device with an Ag-TNF
+      friction layer (Figure 4A). [48,65]
+    - the best device gives 26.2 V, about five times the output of a device with an Ag-TNF friction layer
+      (Figure 4A). [48,65]
+    - The POM-functionalised TiO₂ nanoarray TENG [48] uses Keplerate-type polyoxometalate films on TiO₂
+      nanoarrays; the best device gives 26.2 V
+  - statement: ZnO@MOP core-shell nanosphere piezo-triboelectric generators attain peak-to-peak voltages
+      up to 534 V.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Compared
+      with ZnO or MOP alone, the resulting piezo-triboelectric gene'''
+    quotes:
+    - Compared with ZnO or MOP alone, the resulting piezo-triboelectric generators give peak-to-peak voltages
+      up to 534 V, a maximum power density of 1.19 mW cm⁻² and durability over 30,000 cycles (Figure 6B).
+      [51]
+    - the resulting piezo-triboelectric generators give peak-to-peak voltages up to 534 V, a maximum power
+      density of 1.19 mW cm⁻² and durability over 30,000 cycles (Figure 6B). [51]
+    - The ZnO@MOP core-shell nanospheres [51]
+corrections: []

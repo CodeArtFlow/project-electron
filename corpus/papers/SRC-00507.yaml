@@ -1,0 +1,95 @@
+id: SRC-00507
+title: Physics-Grounded Graph Agents for Coordinated DRC Closure
+doi: null
+arxiv_id: 2612.05220v1
+url: https://arxiv.org/abs/2612.05220v1
+venue_id: arxiv_api
+authors:
+- name: Zihao Zeng
+  affiliation: null
+  corresponding: null
+- name: Xiaoyang Du
+  affiliation: null
+  corresponding: null
+- name: Haiyang Liu
+  affiliation: null
+  corresponding: null
+- name: Qing He
+  affiliation: null
+  corresponding: null
+- name: Yuyang Ye
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (34,964 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05220v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“TABLE II DRC repair results on four synthesized designs (Synth1–Synth4) with different LLM
+  backbones, including a commercial DeepSeek model and an open-source Qwen model deployed locally.”
+
+  “Overall 1373 1057 1718.21 1443 1334 7.6 1382 4.2 379 73.7 519 64.0”
+
+  “evaluates backbone portability using DeepSeek-V4-Flash [14]”
+
+  “We evaluate DRC Agent on two sets of block-level designs in the 7-nm ASAP7 process design kit (PDK)
+  [13].”
+
+  “All DRC verifications are performed with KLayout 0.30.1 [12], and we use the official DAC26 benchmark
+  evaluator for connectivity verification.”'
+method_summary: '“All DRC verifications are performed with KLayout 0.30.1 [12], and we use the official
+  DAC26 benchmark evaluator for connectivity verification.”
+
+  “We evaluate DRC Agent on two sets of block-level designs in the 7-nm ASAP7 process design kit (PDK)
+  [13].”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 11379
+    output: 2569
+  claims_accepted: 1
+  claims_rejected: 3
+  rejected:
+  - statement: On the DAC26 block-level benchmark, Ours using DeepSeek-V4-Flash reduces initial design
+      rule violations by 91.0% relative to the initial count across all blocks
+    reason: the statement contains the number 6, which none of its quotes contain
+    quotes:
+    - Experiments on the DAC26 DRC Benchmark [1] show 91.0% design rule violation (DRV) reduction while
+      preserving connectivity, demonstrating reliable DRC closure.
+    - TABLE I Overall DRC repair results on the DAC26 block-level benchmark.
+    - Overall 1,628 432 73.5 1152.23 677 58.4 41.1 791 51.4 33.0 485 70.2 46.2 146 91.0 51.8
+    - All DRC verifications are performed with KLayout 0.30.1 [12], and we use the official DAC26 benchmark
+      evaluator for connectivity verification.
+  - statement: Ours using DeepSeek-V4-Flash incurs an overall LLM inference cost of $51.8 on the DAC26
+      block-level benchmark.
+    reason: the statement contains the number 6, which none of its quotes contain
+    quotes:
+    - Overall 1,628 432 73.5 1152.23 677 58.4 41.1 791 51.4 33.0 485 70.2 46.2 146 91.0 51.8
+    - TABLE I Overall DRC repair results on the DAC26 block-level benchmark. “DRV” denotes the number
+      of remaining design rule violations after repair, “Red.” denotes the reduction relative to the initial
+      DRV count, and “Cost” denotes the LLM inf
+    - Our reported LLM inference cost in Table I is computed from cumulative cache-hit input, cache-miss
+      input, and output tokens across all LLM calls per design using the official DeepSeek-V4-Flash API
+      pricing
+    - TABLE I Overall DRC repair results on the DAC26 block-level benchmark.
+  - statement: On the synthesized designs benchmark, Ours using a locally deployed Qwen3.8-27B model achieves
+      an overall design rule violation reduction of 64.0%.
+    reason: the statement contains the number 8, which none of its quotes contain
+    quotes:
+    - TABLE II DRC repair results on four synthesized designs (Synth1–Synth4) with different LLM backbones,
+      including a commercial DeepSeek model and an open-source Qwen model deployed locally.
+    - Overall 1373 1057 1718.21 1443 1334 7.6 1382 4.2 379 73.7 519 64.0
+    - All DRC verifications are performed with KLayout 0.30.1 [12], and we use the official DAC26 benchmark
+      evaluator for connectivity verification.
+    - a locally deployed open-source Qwen3.8-27B [15] model
+corrections: []

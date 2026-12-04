@@ -1,6 +1,6 @@
 # Process — state of the art
 
-Topic code `PROC`. Last reviewed 2026-12-03.
+Topic code `PROC`. Last reviewed 2026-12-04.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -147,7 +147,7 @@ Topic code `PROC`. Last reviewed 2026-12-03.
   - `CLM-PROC-0065` · peak_fluence 603 ± 30 mJ/cm2, measurement_method AFM · grade B · credibility unknown · measured · as of 2026-11-05
   - sources: SRC-00308
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
-  - **live contradiction:** CFL-0115 — see the open register
+  - **live contradiction:** CFL-0115, CFL-0190, CFL-0191 — see the open register
 
 ### qualitative
 
@@ -453,6 +453,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
   - missing data: `not yet named`
 - `CFL-0115` — length_device: _unexamined; classification pending_
   - claims: CLM-PROC-0064, CLM-PROC-0065
+  - missing data: `not yet named`
+- `CFL-0190` — length_device: _unexamined; classification pending_
+  - claims: CLM-DEV-0131, CLM-PROC-0065
+  - missing data: `not yet named`
+- `CFL-0191` — length_device: _unexamined; classification pending_
+  - claims: CLM-DEV-0132, CLM-PROC-0065
   - missing data: `not yet named`
 
 ## Evidence base

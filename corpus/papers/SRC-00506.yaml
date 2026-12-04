@@ -1,0 +1,121 @@
+id: SRC-00506
+title: 'InFormal: An Open-Source Formal Verifier for SystemVerilog'
+doi: null
+arxiv_id: 2612.05161v1
+url: https://arxiv.org/abs/2612.05161v1
+venue_id: arxiv_api
+authors:
+- name: Mayur Kubavat
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (58,086 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05161v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across 936 properties on 167 SystemVerilog designs, InFormal reads 162 designs (97.0%) and
+  decides 782 properties”
+
+  “InFormal reads 162 designs (97.0%) and decides 782 properties”
+
+  “Across 936 properties on 167 SystemVerilog designs”
+
+  “All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB RAM)
+  pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).”'
+method_summary: '“Across 936 properties on 167 SystemVerilog designs, InFormal reads 162 designs (97.0%)
+  and decides 782 properties (versus 467 for SymbiYosys and 134 for EBMC), agreeing on 467/467 (100%)
+  with SymbiYosys and 599/602 (99.5%) overall.”
+
+  “Running lowering_bench.py three times over all 1,096 lowered tops (1.65 M compiled lines) finishes
+  parse through Btor2 emission in 37.7 s (43,773 lines/s).”'
+limitations: '“At the evaluated 0ce7ca7 baseline, property-level implies, unbounded always, unbounded
+  and/intersect/within, [->]/[=] over multi-cycle sequences, non-boolean until operands, and sequence
+  local-variable match items fail closed.”
+
+  “Large memories lowered to Btor2 arrays run through informal-wbmc without an unbounded array proof engine
+  in the evaluated baseline, and informal-wbmc counterexamples are not yet replayed.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 19402
+    output: 3137
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: At pinned baseline commits 2608cf9 and 0ce7ca7, svlang passes 1,024 out of 1,024 non-simulation
+      sv-tests.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At pinned
+      baseline commits (2608cf9 / 0ce7ca7), svlang passes 1,024/1,'''
+    quotes:
+    - At pinned baseline commits (2608cf9 / 0ce7ca7), svlang passes 1,024/1,024 non-simulation sv-tests
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - pinned baseline commits (2608cf9 / 0ce7ca7)
+    - 1,024/1,024 non-simulation sv-tests
+  - statement: svlang lowers 1,096 out of 1,567 open-RTL modules under strict defaults at commit 0ce7ca7.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - lowers 1,096/1,567 (69.9%) open-RTL modules strictly
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - svlang 0ce7ca7
+    - strictly
+  - statement: svlang lowers 1,360 out of 1,564 valid tops across open-RTL repositories when using explicit
+      waivers.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''With explicit
+      waivers (--skip-initial-checks --isunknown-is-false) rai'''
+    quotes:
+    - With explicit waivers (--skip-initial-checks --isunknown-is-false) raise lowering to 1,360 of 1,564
+      (87.0%)
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - With explicit waivers (--skip-initial-checks --isunknown-is-false)
+  - statement: InFormal reads 162 out of 167 SystemVerilog designs across the evaluation corpus.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across 936 properties on 167 SystemVerilog designs, InFormal reads 162 designs (97.0%)
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - pinned to InFormal 2608cf9
+    - InFormal reads 162 designs
+  - statement: InFormal agrees on 467 out of 467 decided properties with SymbiYosys.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - agreeing on 467/467 (100%) with SymbiYosys
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - pinned to InFormal 2608cf9
+    - with SymbiYosys
+  - statement: InFormal achieves 599 out of 602 overall agreement across deciding flow pairs.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - and 599/602 (99.5%) overall.
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - pinned to InFormal 2608cf9
+    - overall
+  - statement: Running lowering_bench.py over 1,096 lowered tops finishes parse through Btor2 emission
+      in 37.7 seconds.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - finishes parse through Btor2 emission in 37.7 s
+    - All measurements below come from local runs on one 16-core Linux host (AMD Ryzen 7 8745HS, 26 GB
+      RAM) pinned to InFormal 2608cf9 and svlang 0ce7ca7 (v0.2.0).
+    - svlang 0ce7ca7
+    - lowering_bench.py
+corrections: []

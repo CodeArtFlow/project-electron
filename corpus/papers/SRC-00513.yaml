@@ -1,0 +1,99 @@
+id: SRC-00513
+title: Superconductivity in reduced-thickness V$_3$Si films on silicon-on-insulator substrates
+doi: null
+arxiv_id: 2612.05494v1
+url: https://arxiv.org/abs/2612.05494v1
+venue_id: arxiv_api
+authors:
+- name: Elica Anne Heredia
+  affiliation: null
+  corresponding: null
+- name: Yin-Ju Chen
+  affiliation: null
+  corresponding: null
+- name: Ru-Ying Hung
+  affiliation: null
+  corresponding: null
+- name: Yu-Ting Hung
+  affiliation: null
+  corresponding: null
+- name: Yao-Jen Lee
+  affiliation: null
+  corresponding: null
+- name: Shao-Pin Chiu
+  affiliation: null
+  corresponding: null
+- name: Sheng-Shiuan Yeh
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (30,484 characters, 6 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05494v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Figure 2(b) shows the R(T ) curves of Samples A and B, with measured midpoint temperatures
+  Tmid of 11.5 and 12.5 K, respectively.”
+
+  “The resulting films are denoted Sample A and Sample B for the 8- and 18-nm SOI substrates, respectively.”
+
+  “measured midpoint temperatures Tmid of 11.5 and 12.5 K”
+
+  “Four-probe transport and magnetoresistance measurements were performed in liquid-He and cryogen-free
+  3He cryostats.”'
+method_summary: '“Four-probe transport and magnetoresistance measurements were performed in liquid-He
+  and cryogen-free 3He cryostats.”
+
+  “van der Pauw Rs(T ) measurements.”
+
+  “Using the Scherrer formula [28, 29], we estimate the V3Si crystallite sizes in both films to be approximately
+  7 nm from the FWHM of the V3Si (210) diffraction peak.”'
+limitations: '“Because secondary silicide phases are present, these values represent upper bounds on the
+  V3Si thicknesses.”
+
+  “However, the present 730 ◦C silicidation process is incompatible with conventional CMOS back-end processing
+  involving Cu interconnects and low-k dielectrics.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 10999
+    output: 1724
+  claims_accepted: 2
+  claims_rejected: 3
+  rejected:
+  - statement: The extracted zero-temperature upper critical field Hc2(0) for Sample A is 18.1 ± 0.7 T.
+    reason: 'unit conversion refused: temperature: cannot convert 18.1 T to K - Cannot convert from ''tesla''
+      ([mass] / [time] ** 2 / [current]) to ''kelvin'' ([temperature]). A dimensional mismatch mea'
+    quotes:
+    - Using Eq. (1), we obtain Hc2(0) = 18.1 ± 0.7 and 19.7 ± 1.7 T for Samples A and B, respectively
+    - Four-probe transport and magnetoresistance measurements were performed in liquid-He and cryogen-free
+      3He cryostats.
+    - for Samples A and B, respectively
+    - Hc2(0) = 18.1 ± 0.7
+  - statement: The extracted zero-temperature upper critical field Hc2(0) for Sample B is 19.7 ± 1.7 T.
+    reason: 'unit conversion refused: temperature: cannot convert 19.7 T to K - Cannot convert from ''tesla''
+      ([mass] / [time] ** 2 / [current]) to ''kelvin'' ([temperature]). A dimensional mismatch mea'
+    quotes:
+    - Using Eq. (1), we obtain Hc2(0) = 18.1 ± 0.7 and 19.7 ± 1.7 T for Samples A and B, respectively
+    - Four-probe transport and magnetoresistance measurements were performed in liquid-He and cryogen-free
+      3He cryostats.
+    - for Samples A and B, respectively
+    - 19.7 ± 1.7 T
+  - statement: The switching current density Jsw at 7 K has a lower bound of approximately 4 × 10^5 A/cm^2
+      for both samples.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - we obtain a lower bound of Jsw(7 K) ≈ 4 × 105 A/cm2 for both samples.
+    - Four-probe transport and magnetoresistance measurements were performed in liquid-He and cryogen-free
+      3He cryostats.
+    - Jsw(7 K)
+    - for both samples.
+corrections: []

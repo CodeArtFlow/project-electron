@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.05333v1
 doi: null
-title: Resonant terahertz absorption in a lateral AlGaAs/GaAs plasmonic crystal at
-  temperatures up to 200 K
+title: Resonant terahertz absorption in a lateral AlGaAs/GaAs plasmonic crystal at temperatures up to
+  200 K
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-03'
@@ -36,6 +36,80 @@ id: CAND-20261204-0158
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-04'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For the N = 2 plasmon mode at T = 10 K, the fitted resonance frequency is 0.79 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Mode 2 T
+      , K 10 νr, THz (cm−1) 0.79 (26.4)'''
+    quotes:
+    - Table I. Parameters obtained by ﬁtting the transmission resonances with Eq. (1).
+    - Mode 2 T , K 10 νr, THz (cm−1) 0.79 (26.4)
+    - The transmission spectra measured at 10, 50, 100, 150, and 200 K are shown in Fig. 2.
+    - Mode 2
+  - statement: For the N = 2 plasmon mode at T = 10 K, the full width at half maximum of the transmission
+      resonance is 0.23 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Mode 2 T
+      , K 10 ∆, THz (cm−1) 0.23 (7.6)'''
+    quotes:
+    - Table I. Parameters obtained by ﬁtting the transmission resonances with Eq. (1).
+    - Mode 2 T , K 10 ∆, THz (cm−1) 0.23 (7.6)
+    - The transmission spectra measured at 10, 50, 100, 150, and 200 K are shown in Fig. 2.
+    - Mode 2
+  - statement: For the N = 3 plasmon mode at T = 10 K, the fitted resonance frequency is 1.07 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''3 10 1.07
+      (35.7)'''
+    quotes:
+    - Table I. Parameters obtained by ﬁtting the transmission resonances with Eq. (1).
+    - 3 10 1.07 (35.7)
+    - The transmission spectra measured at 10, 50, 100, 150, and 200 K are shown in Fig. 2.
+    - '3'
+  - statement: For the N = 3 plasmon mode at T = 10 K, the full width at half maximum of the transmission
+      resonance is 0.14 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''3 10 1.07
+      (35.7) 0.14 (4.6)'''
+    quotes:
+    - Table I. Parameters obtained by ﬁtting the transmission resonances with Eq. (1).
+    - 3 10 1.07 (35.7) 0.14 (4.6)
+    - The transmission spectra measured at 10, 50, 100, 150, and 200 K are shown in Fig. 2.
+    - '3'
+  - statement: For the theoretical model of an LPC with grating period L = 8 µm and strip width W = 6.5
+      µm, the calculated mode 1 resonance frequency is 0.4 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Mode number
+      1 νr, THz (cm−1) 0.4 (13.4)'''
+    quotes:
+    - Table II. Theoretical plasmon resonance frequencies for an LPC with L = 8 µm and W = 6.5 µm calculated
+      using the model in Eqs. (3)-(5), (8).
+    - Mode number 1 νr, THz (cm−1) 0.4 (13.4)
+    - '1'
+    - L = 8 µm
+  - statement: For the theoretical model of an LPC with grating period L = 8 µm and strip width W = 6.5
+      µm, the calculated mode 2 resonance frequency is 0.76 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''2 0.76 (25.4)'''
+    quotes:
+    - Table II. Theoretical plasmon resonance frequencies for an LPC with L = 8 µm and W = 6.5 µm calculated
+      using the model in Eqs. (3)-(5), (8).
+    - 2 0.76 (25.4)
+    - '2'
+    - L = 8 µm
+  - statement: For the theoretical model of an LPC with grating period L = 8 µm and strip width W = 6.5
+      µm, the calculated mode 3 resonance frequency is 1.07 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''3 1.07 (35.8)'''
+    quotes:
+    - Table II. Theoretical plasmon resonance frequencies for an LPC with L = 8 µm and W = 6.5 µm calculated
+      using the model in Eqs. (3)-(5), (8).
+    - 3 1.07 (35.8)
+    - '3'
+    - L = 8 µm
+  tokens:
+    input: 12268
+    output: 2534
+  fetched_chars: 30167

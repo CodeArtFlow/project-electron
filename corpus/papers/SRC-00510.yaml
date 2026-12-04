@@ -1,0 +1,131 @@
+id: SRC-00510
+title: 'Mapping the rich exciton landscape in the layered BiI$_3$: Bright, Dark, and Defect-Bound States'
+doi: null
+arxiv_id: 2612.05300v1
+url: https://arxiv.org/abs/2612.05300v1
+venue_id: arxiv_api
+authors:
+- name: Valentina Gosetti
+  affiliation: null
+  corresponding: null
+- name: Halyna Okrepka
+  affiliation: null
+  corresponding: null
+- name: Lorenzo Franzini
+  affiliation: null
+  corresponding: null
+- name: Selene Mor
+  affiliation: null
+  corresponding: null
+- name: Matteo Cossetto
+  affiliation: null
+  corresponding: null
+- name: Jorge Cervantes-Villanueva
+  affiliation: null
+  corresponding: null
+- name: Fulvio Paleari
+  affiliation: null
+  corresponding: null
+- name: Davide Sangalli
+  affiliation: null
+  corresponding: null
+- name: Alejandro Molina-Sánchez
+  affiliation: null
+  corresponding: null
+- name: Simon Mellaerts
+  affiliation: null
+  corresponding: null
+- name: Jin Won Seo
+  affiliation: null
+  corresponding: null
+- name: Masaru Kuno
+  affiliation: null
+  corresponding: null
+- name: Stefania Pagliara
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (40,326 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05300v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“We find that in the smooth surface region (Spot 1), A is well fitted by a Voigt function centered
+  at (1.992 ± 0.001) eV with FWHM = (34 ± 1) meV (orange structure in Fig. 1(c)), suggesting coexisting
+  inhomogeneous and homogeneous broadening.”
+
+  “A is well fitted by a Voigt function”
+
+  “in the smooth surface region (Spot 1)”
+
+  “PL measurements were acquired under continuous-wave excitation at 3.06 eV and a temperature of 80 K.”
+
+  “for C we can only evaluate an upper limit of (50 ± 10) meV.”
+
+  “The analysis of the A, B, and C excitons was carried out following the same approach used for the bright
+  exciton, i.e. using Eq. 1.”
+
+  “The first absorption peak, at 2.12 eV, corresponds to a bright exciton with a binding energy of 140
+  meV relative to the direct GW gap, in agreement with Ref. [34].”
+
+  “phonon-assisted PL spectrum of bulk BiI3 calculated from first principles.”
+
+  “In Fig. 5 is depicted the calculated optical absorption and phonon-assisted PL spectra of BiI3”
+
+  “At 10 K, the calculated PL spectrum peaks near 2.06 eV and is dominated by the phonon-assisted recombination
+  of the lowest-energy dark exciton at center-of-mass momentum Q =L, reported in Ref. [34], via its coupling
+  with the low energy Eg phonon mode at approximately 4 meV [58].”
+
+  “At 10 K, the calculated PL spectrum peaks near 2.06 eV”
+
+  “calculated from first principles for bulk BiI3.”'
+method_summary: '“PL measurements were acquired under continuous-wave excitation at 3.06 eV and a temperature
+  of 80 K.”
+
+  “By modeling the reflectance spectrum with a Lorentz oscillator model (see details in the Supplemental
+  Materials [25] and references [26–28] therein), we disentangle the real (ϵ1) and imaginary (ϵ2) part
+  of the dielectric function and extract the absorption peak associated with the lowest-energy bright
+  exciton (labeled as X in Fig. 1 (c)).”'
+limitations: “for C we can only evaluate an upper limit of (50 ± 10) meV.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13736
+    output: 2356
+  claims_accepted: 4
+  claims_rejected: 2
+  rejected:
+  - statement: The overall photoluminescence intensity collected from the defective surface region (spot
+      2) is higher than that from the smooth surface region (spot 1) by a fa
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - The overall PL intensity collected from the defective region was significantly higher than the one
+      measured from the smooth surface (by a factor of 2.32), suggesting strong PL emission from defect
+      states.
+    - PL measurements were acquired under continuous-wave excitation at 3.06 eV and a temperature of 80
+      K.
+    - spot 1 (orange frame) corresponds to a smooth surface area;
+    - spot 2 (violet frame) shows flake edges and structural imperfections.
+  - statement: At 80 K, the bright exciton absorption peak X extracted from static reflectance of BiI3
+      is centered at 2.050 eV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''This bright
+      exciton feature dominates the ϵ2 response and is centered '''
+    quotes:
+    - This bright exciton feature dominates the ϵ2 response and is centered at (2.050 ± 0.005) eV, with
+      a width of (35 ± 1) meV, in agreement with the literature [24, 26, 29].
+    - The reflectance spectrum at 80 K is shown as green circular markers on the right axis in Fig. 1
+      (b).
+    - absorption peak associated with the lowest-energy bright exciton (labeled as X in Fig. 1 (c)).
+    - In order to shed light on the nature of the emissive features, the temperature evolution of the
+      PL and the static reflectance of BiI3 is shown in Fig. 2.
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, simulated:
+  2). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

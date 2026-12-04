@@ -24,6 +24,46 @@ id: CAND-20261204-0144
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-04'
+  reason: the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Device d1 achieves an extinction ratio of 15.5 dB.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''d1 30 38
+      25 0.06 0.145 3.1 15.5'''
+    quotes:
+    - d1 30 38 25 0.06 0.145 3.1 15.5
+    - The insertion loss (IL) and extinction ratio (ER) are the lowest and highest values from the optical
+      measurements respectively.
+  - statement: Device d1 exhibits an optical insertion loss of 3.1 dB.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''d1 30 38
+      25 0.06 0.145 3.1 15.5'''
+    quotes:
+    - d1 30 38 25 0.06 0.145 3.1 15.5
+    - The insertion loss (IL) and extinction ratio (ER) are the lowest and highest values from the optical
+      measurements respectively.
+  - statement: Device d2 achieves an extinction ratio of 7.1 dB.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''d2 40 32
+      110 0.08 0.125 2.1 7.1'''
+    quotes:
+    - d2 40 32 110 0.08 0.125 2.1 7.1
+    - The insertion loss (IL) and extinction ratio (ER) are the lowest and highest values from the optical
+      measurements respectively.
+  - statement: Device d2 exhibits an optical insertion loss of 2.1 dB.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''d2 40 32
+      110 0.08 0.125 2.1 7.1'''
+    quotes:
+    - d2 40 32 110 0.08 0.125 2.1 7.1
+    - The insertion loss (IL) and extinction ratio (ER) are the lowest and highest values from the optical
+      measurements respectively.
+  tokens:
+    input: 11525
+    output: 1538
+  fetched_chars: 38625

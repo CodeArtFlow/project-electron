@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-03.
+Topic code `DEV`. Last reviewed 2026-12-04.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -116,6 +116,16 @@ Topic code `DEV`. Last reviewed 2026-12-03.
   - `CLM-DEV-0130` · temperature 20 K, model ILP · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00493
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈34 nm** — The AFM image reveals a nanowire diameter of about 34 nm for the investigated CdS nanowire device.
+  - `CLM-DEV-0131` · measurement_method AFM · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00511
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0189, CFL-0190 — see the open register
+- **≈6000 nm** — The AFM image reveals a free space between the contacts of about 6 µm for the CdS nanowire device.
+  - `CLM-DEV-0132` · measurement_method AFM · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00511
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0189, CFL-0191 — see the open register
 
 ### power
 
@@ -559,6 +569,10 @@ Topic code `DEV`. Last reviewed 2026-12-03.
   - `CLM-DEV-0128` · voltage_type punch-through voltage (Vpt) · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00484
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.8 V** — Under local illumination at the center of the CdS nanowire without applied bias, the surface potential increases by about 0.8 V at the illumination spot.
+  - `CLM-DEV-0133` · illumination_position center · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00511
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -618,9 +632,18 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0136` — length_device: _unexamined; classification pending_
   - claims: CLM-DEV-0112, CLM-DEV-0113
   - missing data: `not yet named`
+- `CFL-0189` — length_device: _unexamined; classification pending_
+  - claims: CLM-DEV-0131, CLM-DEV-0132
+  - missing data: `not yet named`
+- `CFL-0190` — length_device: _unexamined; classification pending_
+  - claims: CLM-DEV-0131, CLM-PROC-0065
+  - missing data: `not yet named`
+- `CFL-0191` — length_device: _unexamined; classification pending_
+  - claims: CLM-DEV-0132, CLM-PROC-0065
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 127
-- grades: {'B': 127}
-- distinct sources: 54
+- claims: 130
+- grades: {'B': 130}
+- distinct sources: 55

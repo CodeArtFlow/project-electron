@@ -3645,3 +3645,105 @@ claims:
     conditions:
       temperature: 20 K
       model: ILP
+- id: CLM-DEV-0131
+  topic: DEV
+  statement: The AFM image reveals a nanowire diameter of about 34 nm for the investigated CdS nanowire
+    device.
+  sources:
+  - SRC-00511
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    measurement_method: AFM
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: true
+    as_published:
+      value: 34.0
+      unit: nm
+    si_base:
+      value: 3.4e-08
+      unit: m
+    display:
+      value: 33.99999999999999
+      unit: nm
+    conditions:
+      measurement_method: AFM
+- id: CLM-DEV-0132
+  topic: DEV
+  statement: The AFM image reveals a free space between the contacts of about 6 µm for the CdS nanowire
+    device.
+  sources:
+  - SRC-00511
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    measurement_method: AFM
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: true
+    as_published:
+      value: 6.0
+      unit: µm
+    si_base:
+      value: 6.0e-06
+      unit: m
+    display:
+      value: 5999.999999999999
+      unit: nm
+    conditions:
+      measurement_method: AFM
+- id: CLM-DEV-0133
+  topic: DEV
+  statement: Under local illumination at the center of the CdS nanowire without applied bias, the surface
+    potential increases by about 0.8 V at the illumination spot.
+  sources:
+  - SRC-00511
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-04'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    illumination_position: center
+  quantity:
+    quantity: voltage
+    bound: exact
+    approximate: true
+    as_published:
+      value: 0.8
+      unit: V
+    si_base:
+      value: 0.8
+      unit: V
+    display:
+      value: 0.8
+      unit: V
+    conditions:
+      illumination_position: center

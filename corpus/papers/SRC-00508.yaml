@@ -1,0 +1,114 @@
+id: SRC-00508
+title: Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers
+doi: null
+arxiv_id: 2612.05229v1
+url: https://arxiv.org/abs/2612.05229v1
+venue_id: arxiv_api
+authors:
+- name: Bahadır Utku Kesgin
+  affiliation: null
+  corresponding: null
+- name: Eren Akyol
+  affiliation: null
+  corresponding: null
+- name: Murat Kuşcu
+  affiliation: null
+  corresponding: null
+- name: Uğur Teğin
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (83,706 characters, 20 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05229v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Displacing the stripe across its length halves the correlation of the spectra after d1/2 =
+  3.5 µm and that of the camera images after 9.7 µm (Fig. S7).”
+
+  “correlation of the spectra after d1/2 = 3.5 µm”
+
+  “that of the camera images after 9.7 µm”'
+method_summary: '“An input x is written as a phase pattern φx on top of the fixed phase φ0 that focuses
+  the pump into the stripe.”
+
+  “The SLM displays the sum of a fixed stripe-forming phase φ0 and a data phase φx (Eq. (1)).”
+
+  “The optical features are the mean camera frame of each image, area-pooled to 60 × 60 = 3,600 values.”'
+limitations: '“Modes closer than its resolution produce proportional columns, so the rank of the spectral
+  readout is at most the number of occupied resolution bins.”
+
+  “The laser adds information only where its responses to different inputs differ by more than the shot-to-shot
+  fluctuations of the mode race.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 28613
+    output: 2714
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: The optofluidic random laser under stripe pump exhibits a lasing threshold fluence of 13.2
+      μJ/mm2 before benchmarks.
+    reason: 'unit conversion refused: pressure: cannot convert 13.2 µJ/mm2 to Pa - Cannot convert from
+      ''microjoule / millimeter ** 2'' ([mass] / [time] ** 2) to ''pascal'' ([mass] / [length] / [time]
+      *'
+    quotes:
+    - Under the stripe pump, the integrated spectrometer counts show a clear threshold at Fth = 13.2 µJ/mm2
+      before the benchmarks (Fig. 2b, Fig. S1 and Supplementary Note 2).
+    - Under the stripe pump
+    - before the benchmarks
+  - statement: The lasing threshold fluence of the laser moves to 12.6 μJ/mm2 after the benchmarks.
+    reason: 'unit conversion refused: pressure: cannot convert 12.6 µJ/mm2 to Pa - Cannot convert from
+      ''microjoule / millimeter ** 2'' ([mass] / [time] ** 2) to ''pascal'' ([mass] / [length] / [time]
+      *'
+    quotes:
+    - 'Their crossing gives Fth = 13.2 µJ/mm2 before and 12.6 µJ/mm2 after the benchmarks, so that full
+      pump is 4.1 Fth and 4.2 Fth: the threshold moved by 5% over the two and a half hours of the benchmarks.'
+    - Their crossing gives Fth = 13.2 µJ/mm2 before and 12.6 µJ/mm2 after the benchmarks
+    - 12.6 µJ/mm2 after the benchmarks
+  - statement: A narrow emission line above threshold has a full width at half maximum of 0.43 nm at 564.09
+      nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Above threshold, narrow lines appear on top of the broad emission from 24 µJ/mm2 on (Fig. S1b),
+      and a line at 564.09 nm has a full width at half maximum of 0.43 nm.
+    - and a line at 564.09 nm has a full width at half maximum of 0.43 nm.
+    - a line at 564.09 nm
+  - statement: The laser response achieves an effective signal dimension of 22 for coffee scenes.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''deff'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a un'
+    quotes:
+    - From the two passes, Eq. (7) gives a signal dimension of deff = 22 for coffee scenes, 19 for BreastMNIST
+      and 12 for KTH-TIPS (Fig. 5b and Fig. S3)
+    - deff = 22 for coffee scenes
+  - statement: A linear readout of the laser camera output achieves 82.7% accuracy on the BreastMNIST
+      official split.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - On BreastMNIST, the laser reaches 82.7% on the official split, on par with ResNet-18 (83.3%) on
+      the MedMNIST benchmark [56], with a readout of only 3,601 trainable parameters (Table I).
+    - On BreastMNIST, the laser reaches 82.7% on the official split
+    - On BreastMNIST
+    - official split
+  - statement: The average pump power measured after the SLM is 23 mW.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The average pump power after the SLM was 23 mW (2.56 µJ per pulse).
+    - after the SLM
+corrections: []

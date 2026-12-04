@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-03.
+Topic code `EDA`. Last reviewed 2026-12-04.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -221,6 +221,10 @@ Topic code `EDA`. Last reviewed 2026-12-03.
   - `CLM-EDA-0082` · circuit 2-Stage Miller OTA, device_count 10, model LOCAL TSUMIKI-27B -RL10, compiler BASELINE COMPILER, corner TYPICAL CORNER · grade B · credibility unknown · simulated · as of 2026-12-02
   - sources: SRC-00494
   - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
+- InFormal decides 782 properties across the 936 properties evaluation set.
+  - `CLM-EDA-0102` · tool InFormal, total_properties 936 · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00506
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -364,6 +368,10 @@ Topic code `EDA`. Last reviewed 2026-12-03.
   - `CLM-EDA-0096` · design OpenTitan USBDEV, comparison_baseline w/o memory, target_group all hard-to-hit bins in six selected OpenTitan USBDEV crosses (120 bins in total) · grade B · credibility unknown · measured · as of 2026-12-02
   - sources: SRC-00503
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **73.7 percent** — On the synthesized designs benchmark, Ours using DeepSeek-V4-Flash achieves an overall design rule violation reduction of 73.7%.
+  - `CLM-EDA-0103` · benchmark four synthesized designs (Synth1–Synth4), llm_backbone DeepSeek-V4-Flash, process_node 7-nm ASAP7 process design kit (PDK) · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00507
+  - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -520,6 +528,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 101
-- grades: {'B': 101}
-- distinct sources: 25
+- claims: 103
+- grades: {'B': 103}
+- distinct sources: 27

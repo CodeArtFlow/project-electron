@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-03.
+Topic code `MAT`. Last reviewed 2026-12-04.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -366,6 +366,41 @@ Topic code `MAT`. Last reviewed 2026-12-03.
   - `CLM-MAT-0477` · coupling_parameter t1B, exciton_pair IX1 and XB · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00473
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.000319154 fJ** — At 80 K, peak A in the photoluminescence spectrum from the smooth surface region (Spot 1) is centered at 1.992 eV.
+  - `CLM-MAT-0527` · feature A, location Spot 1, temperature 80 K · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00510
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≤ 8.01088e-06 fJ** — The exciton binding energy of exciton C has an upper limit of 50 meV.
+  - `CLM-MAT-0528` · exciton_feature C · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00510
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.000339661 fJ** — First-principles calculations for bulk BiI3 place the first optical absorption bright exciton peak at 2.12 eV.
+  - `CLM-MAT-0529` · material bulk BiI3, spectrum_type optical absorption · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00510
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈0.000330048 fJ** — First-principles calculations at 10 K show the phonon-assisted PL spectrum of bulk BiI3 peaks near 2.06 eV.
+  - `CLM-MAT-0530` · temperature 10 K, material bulk BiI3 · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00510
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **2.98005e-06 fJ** — The 1s-1s biexciton binding energy in WS2 is 18.6 meV with an uncertainty of 0.6 meV.
+  - `CLM-MAT-0531` · material WS2, state 1s-1s BX · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00512
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0192 — see the open register
+- **4.02146e-06 fJ** — The 2s-1s biexciton binding energy in WS2 is 25.1 meV with an uncertainty of 0.5 meV.
+  - `CLM-MAT-0532` · material WS2, state 2s-1s BX · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00512
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0193 — see the open register
+- **3.50877e-06 fJ** — The 1s-1s biexciton binding energy in MoS2 is 21.9 meV with an uncertainty of 1.4 meV.
+  - `CLM-MAT-0533` · material MoS2, state 1s-1s BX · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00512
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈9.61306e-07 fJ** — The measured 1s transition linewidth in WS2 is approximately 6 meV.
+  - `CLM-MAT-0534` · material WS2, transition 1s · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00512
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0192, CFL-0193 — see the open register
 
 ### frequency
 
@@ -785,6 +820,10 @@ Topic code `MAT`. Last reviewed 2026-12-03.
 - **≤ ≈1.4e+06 W/mm^2** — The maximum critical power density reached approximately 140 MW/cm2.
   - `CLM-MAT-0223` · material TiNx/Ti/TiNx · grade B · credibility unknown · measured · as of 2026-10-27
   - sources: SRC-00250
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ ≈3e-06 W/mm^2** — The PVDF-ZnO NW/nylon-ZnO NW TENG achieves a maximum power density of approximately 3.0 W/m2.
+  - `CLM-MAT-0523` · device PVDF-ZnO NW/nylon-ZnO NW TENG · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00505
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### pressure
@@ -1672,6 +1711,22 @@ Topic code `MAT`. Last reviewed 2026-12-03.
   - `CLM-MAT-0520` · grade B · credibility unknown · simulated · as of 2026-12-02
   - sources: SRC-00501
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Bulk ZnO exhibits a piezoelectric strain coefficient d33 of 12.4 pC/N.
+  - `CLM-MAT-0521` · material ZnO, form bulk · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00505
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The NbTiN thin film deposited at 5 × 10-3 mbar deposition pressure has a thickness of ~ 835 nm.
+  - `CLM-MAT-0524` · deposition_pressure 5 × 10-3 mbar, material NbTiN · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00509
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The NbTiN thin film deposited at 1 × 10-2 mbar deposition pressure has a thickness of ~ 930 nm.
+  - `CLM-MAT-0525` · deposition_pressure 1 × 10-2 mbar, material NbTiN · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00509
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The NbTiN thin film deposited at 1.5 × 10-2 mbar deposition pressure has a thickness of ~ 863 nm.
+  - `CLM-MAT-0526` · deposition_pressure 1.5 × 10-2 mbar, material NbTiN · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00509
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1957,6 +2012,14 @@ Topic code `MAT`. Last reviewed 2026-12-03.
   - `CLM-MAT-0507` · transition_type melting transition, measurement_method DSC · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00487
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **-261.65 degC** — Sample A shows a measured midpoint temperature Tmid of 11.5 K.
+  - `CLM-MAT-0535` · sample Sample A, metric Tmid · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00513
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **-260.65 degC** — Sample B exhibits a measured midpoint temperature Tmid of 12.5 K.
+  - `CLM-MAT-0536` · sample Sample B, metric Tmid · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00513
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### temperature delta
 
@@ -2190,6 +2253,10 @@ Topic code `MAT`. Last reviewed 2026-12-03.
   - `CLM-MAT-0508` · material AcPNB, measurement_method cyclic voltammetry, feature oxidation peak · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00487
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≈46 V** — The BaTiO3/ATO nanofiber PENG delivers an open-circuit voltage of approximately 46 V at an ATO loading of 12 wt%.
+  - `CLM-MAT-0522` · device BaTiO3/ATO nanofiber PENG · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00505
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -2464,9 +2531,15 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0185` — length_device: _unexamined; classification pending_
   - claims: CLM-MAT-0501, CLM-MAT-0502
   - missing data: `not yet named`
+- `CFL-0192` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0531, CLM-MAT-0534
+  - missing data: `not yet named`
+- `CFL-0193` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0532, CLM-MAT-0534
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 520
-- grades: {'B': 520}
-- distinct sources: 179
+- claims: 536
+- grades: {'B': 536}
+- distinct sources: 184

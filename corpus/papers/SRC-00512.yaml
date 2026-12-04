@@ -1,0 +1,82 @@
+id: SRC-00512
+title: Biexciton binding energies and exciton-exciton interaction strengths in Transition-Metal Dichalcogenide
+  Monolayers
+doi: null
+arxiv_id: 2612.05474v1
+url: https://arxiv.org/abs/2612.05474v1
+venue_id: arxiv_api
+authors:
+- name: Max Wegerhoff
+  affiliation: null
+  corresponding: null
+- name: Stefan Linden
+  affiliation: null
+  corresponding: null
+- name: Andrea Bergschneider
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-04'
+access: full_text
+read_scope: Automated reading. The full PDF text (75,033 characters, 19 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05474v1 on
+  2026-12-04. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“For WS2 we extract a 1s-1s BX binding energy of (18.6±0.6) meV.”
+
+  “Notably, WS2 also hosts a 2s-1s BX with a binding energy of (25.1 ± 0.5) meV.”
+
+  “For MoS2 we measure a 1s-1s BX binding energy of (21.9 ± 1.4) meV.”
+
+  “The linewidths of the 1s and 2s transitions are both approximately 6 meV in WS2, while they are 7 meV
+  and 9 meV, respectively, in MoS2.”'
+method_summary: '“We use femtosecond pump-probe spectroscopy to measure the interaction of excitons in
+  WS2 and MoS2 monolayers via the optical Stark effect.”
+
+  “The measurements of optical Stark shift are carried out in a time-resolved pump-probe scheme at cryogenic
+  temperature (T ≈ 15 K, see the SM for further details).”'
+limitations: '“While this is a hallmark of weak XX interaction, this also renders the isolation of the
+  XX contribution shown in Figure 3 more prone to errors.”
+
+  “The discrepancy between the two extracted values highlights the uncertainty of this determination,
+  which relies heavily on a few small-detuning data points.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 25539
+    output: 3161
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: The 2s-1s biexciton binding energy in MoS2 is 29.7 meV with an uncertainty of 1.0 meV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For the 2s-1s
+      BX, we obtain a binding energy of (29.7 ± 1.0) meV (Tabl'''
+    quotes:
+    - For the 2s-1s BX, we obtain a binding energy of (29.7 ± 1.0) meV (Table I).
+  - statement: The 1s-1s exciton-exciton interaction strength in WS2 is 0.39 µeV µm2 with an uncertainty
+      of 0.08 µeV µm2.
+    reason: 'unit conversion refused: energy: cannot convert 0.39 µeV µm2 to J - Cannot convert from ''microelectron_volt
+      * micrometer ** 2'' ([mass] * [length] ** 4 / [time] ** 2) to ''joule'' ([mass] '
+    quotes:
+    - In WS2 we measure a 1s-1s interaction strength of (0.39±0.08) µeV µm2, consistent with the value
+      measured in Ref. [52] and close to the value in WSe2 [36].
+  - statement: The 1s-1s exciton-exciton interaction strength in MoS2 is upper bounded by 0.1 µeV µm2.
+    reason: 'unit conversion refused: energy: cannot convert 0.1 µeV µm2 to J - Cannot convert from ''microelectron_volt
+      * micrometer ** 2'' ([mass] * [length] ** 4 / [time] ** 2) to ''joule'' ([mass] *'
+    quotes:
+    - Accordingly, we report a conservative upper bound of 0.1 µeV µm2 as given in Table I.
+    - TABLE I. Measured 1s-1s and 2s-1s BX binding energies E 1s,1s bind and E2s,1s bind , 1s-1s interaction
+      strength U1s1s and 2s-1s to 1s-1s interaction strength ratio U2s1s/U1s1s in WS2 and MoS2.
+  - statement: The measured 1s transition linewidth in MoS2 is 7 meV.
+    reason: the quote says the number is approximate but approximate is false
+    quotes:
+    - The linewidths of the 1s and 2s transitions are both approximately 6 meV in WS2, while they are
+      7 meV and 9 meV, respectively, in MoS2.
+corrections: []
