@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2612.05714v1",
+  "claims": {
+    "CLM-ARCH-0310": {
+      "evidence_spans": [
+        "Across 18 model–quantization pairs, shape-aware placement improves average prefill/decode throughput by 32.9%/20.2% over the shape-unaware first-come, first-served (FCFS) strategy",
+        "first-come, first-served (FCFS) strategy",
+        "18 model–quantization pairs",
+        "Across 18 model–quantization pairs on an Orange Pi 5 Pro, shape-aware placement improves prefill and decode throughput over shape-unaware FCFS by 32.9% and 20.2% on average and is faster in every pair."
+      ],
+      "statement": "Shape-aware placement improves average prefill throughput by 32.9% over the FCFS strategy.",
+      "terms": []
+    },
+    "CLM-ARCH-0311": {
+      "evidence_spans": [
+        "Across 18 model–quantization pairs, shape-aware placement improves average prefill/decode throughput by 32.9%/20.2% over the shape-unaware first-come, first-served (FCFS) strategy",
+        "first-come, first-served (FCFS) strategy",
+        "18 model–quantization pairs",
+        "Across 18 model–quantization pairs on an Orange Pi 5 Pro, shape-aware placement improves prefill and decode throughput over shape-unaware FCFS by 32.9% and 20.2% on average and is faster in every pair."
+      ],
+      "statement": "Shape-aware placement improves average decode throughput by 20.2% over the FCFS strategy.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "Experiments run on an Orange Pi 5 Pro with Ubuntu 22.04.5 LTS, Linux 6.1.43-rockchip-rk3588, RKNPU driver v0.9.8, and librknnrt v2.3.0.",
+    "For throughput measurements, prefill uses a 100-token prompt and generates two tokens, while decode uses the same prompt and generates 100 tokens.",
+    "Co-optimizing prefill and decode under a shared memory budget, or sequentially optimizing one phase while freezing the other, is left for future work.",
+    "Our microbenchmarks reveal an RKNN MM limitation on the evaluated RK3588s stack: for K > 8192, the API may return successfully while producing incorrect results, so such MMs are rejected.",
+    "The evaluated RKNPU stack provides a 4 GiB device-visible address space (Section II), so every NPU allocation counts against this budget."
+  ],
+  "generated": "2026-12-05",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00520",
+  "text_chars": 42619,
+  "text_sha256": "35c441a4d28d80a1198ae554fd8eeef77fe02880a22a60c4e306080cd150cf7c"
+}

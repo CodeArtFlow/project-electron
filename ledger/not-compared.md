@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**42619 pair(s)** as of 2026-12-04.
+**43369 pair(s)** as of 2026-12-05.
 
 ## `area_die` (44 pair(s))
 
@@ -100,7 +100,7 @@ _and 4 more_
 
 _and 28 more_
 
-## `energy` (4606 pair(s))
+## `energy` (4703 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -121,6 +121,7 @@ _and 28 more_
 | `CLM-MAT-0408` = -15.65 meV | `CLM-MAT-0471` = 15 meV | 196% | direction=Out-of-plane | orbital=Nb p orbitals |
 | `CLM-MAT-0413` = -1000 meV | `CLM-MAT-0488` = 1053 meV | 195% | system=square lattice | material=CrN, defect_type=mixed VCr-VN pairs, location=bulk |
 | `CLM-MAT-0313` = 130 meV | `CLM-MAT-0486` = -137 meV | 195% | material=SmNiO3 | heterostructure_type=Cr2O3/Fe2O3/Cr2O3 |
+| `CLM-MAT-0405` = -51.9 meV | `CLM-MAT-0548` = 49.08 meV | 195% | direction=In-plane | model=full saturation equation |
 | `CLM-MAT-0078` = 4810 meV | `CLM-MAT-0172` = -5090 meV | 194% | defect_complex=VAl(ON)3, model=DFT | material=MLBP |
 | `CLM-MAT-0201` = 370 meV | `CLM-MAT-0490` = -346 meV | 194% | band=2.3 eV emission, impurity_content=<0.1 ppm | material=TiN, defect_type=compact 2VTi + 2VN cluster, location=surface |
 | `CLM-MAT-0077` = 4330 meV | `CLM-MAT-0453` = -4640 meV | 193% | defect_complex=VAl(ON)3 | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
@@ -143,9 +144,8 @@ _and 28 more_
 | `CLM-MAT-0290` = 3000 meV | `CLM-MAT-0455` = -3460 meV | 187% | trap_type=isolated bi-Si3 | modification=Opening the cyclohexane ring of cyclohexanesulfonic acid, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0276` = 2994 meV | `CLM-MAT-0455` = -3460 meV | 187% | desorption_state=molecular | modification=Opening the cyclohexane ring of cyclohexanesulfonic acid, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0085` = 53.3 meV | `CLM-MAT-0406` = -61.8 meV | 186% | material=CrSiCN4, method=PBE+SOC | direction=In-plane |
-| `CLM-MAT-0394` = 1160 meV | `CLM-MAT-0413` = -1000 meV | 186% | functional=PBE | system=square lattice |
 
-_and 4566 more_
+_and 4663 more_
 
 ## `energy_advantage_ratio` (19 pair(s))
 
@@ -171,7 +171,7 @@ _and 4566 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (1608 pair(s))
+## `frequency` (1719 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -198,6 +198,7 @@ _and 4566 more_
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0001` = 18.98 GHz | 101% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | component=single ring cavity, parameter=FSR |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0003` = 15.41 GHz | 101% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | component=photonic molecule, mode_spacing=Ω2 |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0050` = 1.94e+05 GHz | 101% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | component=stabilized CW laser, frequency_offset=10 kHz |
+| `CLM-MAT-0298` = -1630 GHz | `CLM-MAT-0544` = 12 GHz | 101% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | target=ferron |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0136` = 8.234 GHz | 101% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | structure=coupled SSPP waveguides |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PROC-0032` = 7.9 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | holder_type=two-channel holder, chip_type=Si/Si3N4 chip, metric=-3 dB bandwidth |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0061` = 7.48 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | corner_radius=1.4 mm |
@@ -209,14 +210,13 @@ _and 4566 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0001` = 18.98 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | component=single ring cavity, parameter=FSR |
 | `CLM-MAT-0298` = -1630 GHz | `CLM-PHOT-0002` = 3.57 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P | component=photonic molecule, mode_spacing=Ω1 |
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0003` = 15.41 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | component=photonic molecule, mode_spacing=Ω2 |
+| `CLM-MAT-0299` = -7240 GHz | `CLM-MAT-0544` = 12 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | target=ferron |
 | `CLM-MAT-0228` = 2.5 GHz | `CLM-MAT-0298` = -1630 GHz | 100% | component=α-Fe2O3 microdisk | material=NbOI2, cell_type=4-atoms cell, mode=polar mode P |
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0136` = 8.234 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | structure=coupled SSPP waveguides |
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PROC-0032` = 7.9 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | holder_type=two-channel holder, chip_type=Si/Si3N4 chip, metric=-3 dB bandwidth |
 | `CLM-DEV-0072` = 7 GHz | `CLM-MAT-0299` = -7240 GHz | 100% | measurement_method=BLS spectra | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ |
-| `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0061` = 7.48 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | corner_radius=1.4 mm |
-| `CLM-MAT-0299` = -7240 GHz | `CLM-PHOT-0125` = 6 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | pump_detuning=27 MHz |
 
-_and 1568 more_
+_and 1679 more_
 
 ## `length_device` (9466 pair(s))
 
@@ -265,7 +265,7 @@ _and 1568 more_
 
 _and 9426 more_
 
-## `power` (570 pair(s))
+## `power` (643 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -274,43 +274,43 @@ _and 9426 more_
 | `CLM-ARCH-0007` = 40.4 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | component=1024-MAC Systolic Array, architecture=MiX-INT4g16, array_size=1024-MAC, process=28nm, frequency=500 MHz | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0007` = 40.4 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | component=1024-MAC Systolic Array, architecture=MiX-INT4g16, array_size=1024-MAC, process=28nm, frequency=500 MHz | device_type=drop-cast control devices |
 | `CLM-ARCH-0007` = 40.4 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=1024-MAC Systolic Array, architecture=MiX-INT4g16, array_size=1024-MAC, process=28nm, frequency=500 MHz | operating_point=3 mW total trapping-beam power |
+| `CLM-ARCH-0007` = 40.4 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | component=1024-MAC Systolic Array, architecture=MiX-INT4g16, array_size=1024-MAC, process=28nm, frequency=500 MHz | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0008` = 31.8 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0008` = 31.8 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0008` = 31.8 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0008` = 31.8 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | device_type=drop-cast control devices |
 | `CLM-ARCH-0008` = 31.8 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | operating_point=3 mW total trapping-beam power |
+| `CLM-ARCH-0008` = 31.8 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | architecture=MiX-INT4g16, array_size=512-MAC, process=28nm, frequency=500 MHz | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0009` = 26.8 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0009` = 26.8 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0009` = 26.8 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0009` = 26.8 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | device_type=drop-cast control devices |
 | `CLM-ARCH-0009` = 26.8 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | operating_point=3 mW total trapping-beam power |
+| `CLM-ARCH-0009` = 26.8 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | architecture=MiX-INT4, array_size=512-MAC, process=28nm, frequency=500 MHz | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0037` = 787 mW | `CLM-ARCH-0166` = 0.027 mW | 100% | component=synthesized SRAM-PIM subsystem | processor=TEXEL |
 | `CLM-ARCH-0037` = 787 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | component=synthesized SRAM-PIM subsystem | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0037` = 787 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | component=synthesized SRAM-PIM subsystem | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0037` = 787 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | component=synthesized SRAM-PIM subsystem | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0037` = 787 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | component=synthesized SRAM-PIM subsystem | device_type=drop-cast control devices |
+| `CLM-ARCH-0037` = 787 mW | `CLM-MAT-0539` = 0.0181 mW | 100% | component=synthesized SRAM-PIM subsystem | barrier_layer=PCBM, material=(BuA)2FAPb2Br7 |
 | `CLM-ARCH-0037` = 787 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=synthesized SRAM-PIM subsystem | operating_point=3 mW total trapping-beam power |
+| `CLM-ARCH-0037` = 787 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | component=synthesized SRAM-PIM subsystem | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-ARCH-0166` = 0.027 mW | 100% | component=added compute and buffer logic in HBM-PIM | processor=TEXEL |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-ARCH-0209` = 0.3 mW | 100% | component=added compute and buffer logic in HBM-PIM | process=28 nm |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | component=added compute and buffer logic in HBM-PIM | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | component=added compute and buffer logic in HBM-PIM | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | component=added compute and buffer logic in HBM-PIM | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | component=added compute and buffer logic in HBM-PIM | device_type=drop-cast control devices |
+| `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0539` = 0.0181 mW | 100% | component=added compute and buffer logic in HBM-PIM | barrier_layer=PCBM, material=(BuA)2FAPb2Br7 |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=added compute and buffer logic in HBM-PIM | operating_point=3 mW total trapping-beam power |
+| `CLM-ARCH-0038` = 9599 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | component=added compute and buffer logic in HBM-PIM | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0071` = 370.1 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | process_node=TSMC 28 nm | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0071` = 370.1 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | process_node=TSMC 28 nm | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0071` = 370.1 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | process_node=TSMC 28 nm | channel_material=(PEA)2PbI4 |
 | `CLM-ARCH-0071` = 370.1 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | process_node=TSMC 28 nm | device_type=drop-cast control devices |
-| `CLM-ARCH-0071` = 370.1 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | process_node=TSMC 28 nm | operating_point=3 mW total trapping-beam power |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-ARCH-0190` = 2.838e+05 mW | 100% | component=PIM Chunk List, location=DRAM chip | benchmark=DiT-256 workload, process=28nm |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-ARCH-0227` = 2.425e+05 mW | 100% | component=PIM Chunk List, location=DRAM chip | process=16 nm, frequency=1 GHz |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | component=PIM Chunk List, location=DRAM chip | benchmark_circuit=BGR, framework=AgenticSizing |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | component=PIM Chunk List, location=DRAM chip | channel_material=(PEA)2PbI4, vds=5 V |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | component=PIM Chunk List, location=DRAM chip | channel_material=(PEA)2PbI4 |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-MAT-0191` = 5e-08 mW | 100% | component=PIM Chunk List, location=DRAM chip | device_type=drop-cast control devices |
-| `CLM-ARCH-0114` = 3.55 mW | `CLM-MAT-0403` = 3e+05 mW | 100% | component=PIM Chunk List, location=DRAM chip | laser=fiber laser (AFS Jena) |
+| `CLM-ARCH-0071` = 370.1 mW | `CLM-MAT-0539` = 0.0181 mW | 100% | process_node=TSMC 28 nm | barrier_layer=PCBM, material=(BuA)2FAPb2Br7 |
 
-_and 530 more_
+_and 603 more_
 
 ## `power_density` (2 pair(s))
 
@@ -326,7 +326,7 @@ _and 530 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (18138 pair(s))
+## `relative_deviation` (18489 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -369,9 +369,9 @@ _and 530 more_
 | `CLM-ARCH-0210` = 48.24 percent | `CLM-MAT-0111` = -60 percent | 180% | metric=matrix-input storage | sample=B1-1 |
 | `CLM-EDA-0035` = 21.3 percent | `CLM-MAT-0481` = -17 percent | 180% | framework=Dr. RTL, design_count=20 human-written RTL designs | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-ARCH-0229` = 75.23 percent | `CLM-MAT-0111` = -60 percent | 180% | model=Qwen MoE | sample=B1-1 |
-| `CLM-MAT-0111` = -60 percent | `CLM-MEM-0026` = 75.7 percent | 179% | sample=B1-1 | placement=conventional |
+| `CLM-MAT-0111` = -60 percent | `CLM-MAT-0547` = 75.7 percent | 179% | sample=B1-1 | operating_point=reference point |
 
-_and 18098 more_
+_and 18449 more_
 
 ## `resistance` (5 pair(s))
 
@@ -508,7 +508,7 @@ _and 12 more_
 | `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 100% | data_type=metric packets | core_type=single computing core |
 | `CLM-PHOT-0027` = 8.64e+15 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 81% | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission | core_type=single computing core |
 
-## `time` (6449 pair(s))
+## `time` (6567 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -553,7 +553,7 @@ _and 12 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0119` = 0.00029 ns | 100% | device_type=FTJ, architecture=Naive | material=MAPbBr3, measurement_method=Time-resolved optical Kerr-effect measurements |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0120` = 0.0007 ns | 100% | device_type=FTJ, architecture=Naive | measurement_method=Time-resolved optical Kerr-effect measurements |
 
-_and 6409 more_
+_and 6527 more_
 
 ## `voltage` (278 pair(s))
 

@@ -1,0 +1,76 @@
+id: SRC-00517
+title: Design and Evaluation of Mamba Inference on a Programmable CGLA
+doi: null
+arxiv_id: 2612.05664v1
+url: https://arxiv.org/abs/2612.05664v1
+venue_id: arxiv_api
+authors:
+- name: Takuto Ando
+  affiliation: null
+  corresponding: null
+- name: Yasuhiko Nakashima
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (55,270 characters, 12 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05664v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across five matched blocks on the field-programmable gate array (FPGA) prototype, grouping
+  reduces CGLA calls by 92.5% for 128 generated tokens.”
+
+  “DMA-buffer weight reuse shortens model-compute time by a further 41.2% with the same number of calls.”
+
+  “Together, these changes reduced the median model-compute time for generating 128 tokens from 732 to
+  167 s on the prototype.”
+
+  “The projected efficiency of the CGLA application-specific integrated circuit (ASIC) subsystem is 0.64
+  tokens per joule, compared with 0.19 for the RTX 4090 system at nominal power.”
+
+  “CGLA application-specific integrated circuit (ASIC) subsystem”
+
+  “The CGLA value is 3.4× that of the RTX 4090 and close to the 0.63 tokens per joule of the Jetson AGX
+  Orin.”'
+method_summary: '“We implement Mamba-130M inference on a field-programmable gate array (FPGA) prototype
+  of the CGLA and evaluate token generation.”
+
+  “We project ASIC energy using Akabe and colleagues’ 64-PE CGLA subsystem power coefficient [5].”'
+limitations: “Using R60 for this projection would save 168 calls per forward but require an additional
+  6.28 MiB, exceeding the remaining arena capacity of 2.76 MiB.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 20222
+    output: 2166
+  claims_accepted: 6
+  claims_rejected: 2
+  rejected:
+  - statement: The projected energy per request for the CGLA ASIC subsystem is 201 J.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The projected energy per request is 201 J for the CGLA ASIC subsystem, compared with 676 J for the
+      RTX 4090 system at nominal power.
+    - CGLA ASIC subsystem
+  - statement: The energy per request for the RTX 4090 system at nominal power is 676 J.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The projected energy per request is 201 J for the CGLA ASIC subsystem, compared with 676 J for the
+      RTX 4090 system at nominal power.
+    - RTX 4090 system
+    - nominal power
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 5, projected:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

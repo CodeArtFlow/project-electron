@@ -8655,3 +8655,252 @@ claims:
       unit: ns
     conditions:
       platform: RPi 4B
+- id: CLM-ARCH-0303
+  topic: ARCH
+  statement: LOON delivers 1.31x to 3.94x the decode throughput of the fastest baseline in each configuration
+    across all 27 evaluated combinations.
+  sources:
+  - SRC-00514
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    eval_scope: 27 combinations of three commercial phones, three looped models, and three benchmarks
+- id: CLM-ARCH-0304
+  topic: ARCH
+  statement: Grouping independent projection rows reduces CGLA calls by 92.5% for 128 generated tokens
+    across five matched blocks on the FPGA prototype.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0305
+  topic: ARCH
+  statement: DMA-buffer weight reuse shortens model-compute time by 41.2% with the same number of calls.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0306
+  topic: ARCH
+  statement: The median model-compute time for generating 128 tokens on the CGLA FPGA prototype was reduced
+    from 732 to 167 s.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0307
+  topic: ARCH
+  statement: The projected energy efficiency of the CGLA ASIC subsystem is 0.64 tokens per joule.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: projected
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    device: CGLA application-specific integrated circuit (ASIC) subsystem
+- id: CLM-ARCH-0308
+  topic: ARCH
+  statement: The energy efficiency of the RTX 4090 system at nominal power is 0.19 tokens per joule.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0309
+  topic: ARCH
+  statement: The energy efficiency of the Jetson AGX Orin is 0.63 tokens per joule.
+  sources:
+  - SRC-00517
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0310
+  topic: ARCH
+  statement: Shape-aware placement improves average prefill throughput by 32.9% over the FCFS strategy.
+  sources:
+  - SRC-00520
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    baseline: FCFS
+    scope: 18 model–quantization pairs
+- id: CLM-ARCH-0311
+  topic: ARCH
+  statement: Shape-aware placement improves average decode throughput by 20.2% over the FCFS strategy.
+  sources:
+  - SRC-00520
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    baseline: FCFS
+    scope: 18 model–quantization pairs
+- id: CLM-ARCH-0312
+  topic: ARCH
+  statement: The two-stage fully differential operational amplifier layout occupies an area of 0.04 mm2.
+  sources:
+  - SRC-00521
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    component: fully differential operational amplifier
+- id: CLM-ARCH-0313
+  topic: ARCH
+  statement: The fully differential operational amplifier achieves a simulated DC gain of 100 dB under
+    post-layout simulation with a 0.5 pF capacitive load.
+  sources:
+  - SRC-00521
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    cl: 0.5 pF
+    component: fully differential amplifier
+- id: CLM-ARCH-0314
+  topic: ARCH
+  statement: The fully differential operational amplifier achieves a simulated unity-gain bandwidth of
+    2.3 MHz with a 0.5 pF capacitive load.
+  sources:
+  - SRC-00521
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    cl: 0.5 pF
+    component: fully differential amplifier
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: true
+    as_published:
+      value: 2.3
+      unit: MHz
+    si_base:
+      value: 2300000.0
+      unit: Hz
+    display:
+      value: 0.0023
+      unit: GHz
+    conditions:
+      cl: 0.5 pF
+      component: fully differential amplifier
+- id: CLM-ARCH-0315
+  topic: ARCH
+  statement: The operational amplifier demonstrates a post-layout simulated CMRR of 91 dB at 1 kHz.
+  sources:
+  - SRC-00521
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    frequency: 1 kHz

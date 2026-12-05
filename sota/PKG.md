@@ -1,10 +1,17 @@
 # Packaging — state of the art
 
-Topic code `PKG`. Last reviewed 2026-12-04.
+Topic code `PKG`. Last reviewed 2026-12-05.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
 ## Current position
+
+### power
+
+- **6.71e-12 W** — The CMOS inverter on flexible PI substrate exhibits an average static power consumption of 6.71 pW at VDD = 5 V.
+  - `CLM-PKG-0014` · circuit inverter, vdd 5 V · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00516
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -76,6 +83,6 @@ _None._
 
 ## Evidence base
 
-- claims: 13
-- grades: {'B': 13}
-- distinct sources: 5
+- claims: 14
+- grades: {'B': 14}
+- distinct sources: 6

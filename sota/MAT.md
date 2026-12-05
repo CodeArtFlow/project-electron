@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-04.
+Topic code `MAT`. Last reviewed 2026-12-05.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -401,6 +401,10 @@ Topic code `MAT`. Last reviewed 2026-12-04.
   - sources: SRC-00512
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0192, CFL-0193 — see the open register
+- **7.86348e-06 fJ** — At the reference point, the circular drive energy amplitude from the full saturation equation is 49.08 meV.
+  - `CLM-MAT-0548` · model full saturation equation · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00523
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### frequency
 
@@ -452,6 +456,10 @@ Topic code `MAT`. Last reviewed 2026-12-04.
   - `CLM-MAT-0514` · external_field absence of an external magnetic field, photoluminescence_band dominant 650 nm luminescence band · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00491
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **12 GHz** — An electric field applied to a prepoled domain at fixed strain shifts the ferron frequency by 12 GHz per 100 kVcm−1.
+  - `CLM-MAT-0544` · target ferron · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -810,6 +818,10 @@ Topic code `MAT`. Last reviewed 2026-12-04.
   - `CLM-MAT-0403` · laser fiber laser (AFS Jena) · grade B · credibility unknown · measured · as of 2026-11-19
   - sources: SRC-00407
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **1.81e-05 W** — The maximum power transfer in (BuA)2FAPb2Br7 piezoelectric devices reaches 18.1 µW after adding the PCBM layer.
+  - `CLM-MAT-0539` · barrier_layer PCBM, material (BuA)2FAPb2Br7 · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00515
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### power density
 
@@ -1727,6 +1739,34 @@ Topic code `MAT`. Last reviewed 2026-12-04.
   - `CLM-MAT-0526` · deposition_pressure 1.5 × 10-2 mbar, material NbTiN · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00509
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The n = 2 Ruddlesden-Popper phase (BuA)2FAPb2Br7 thin films exhibit a high piezoelectric coefficient of 70.7 pm V−1.
+  - `CLM-MAT-0537` · material (BuA)2FAPb2Br7, structure n = 2 Ruddlesden Popper phase · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00515
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The n = 2 Ruddlesden-Popper phase (BuA)2FAPb2Br7 thin films exhibit a pyroelectric coefficient of 0.1 nC cm-2 K-1.
+  - `CLM-MAT-0538` · material (BuA)2FAPb2Br7, structure n = 2 Ruddlesden Popper phase · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00515
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The total excitation dipole carried by the ferron (A mode) in bulk NbOI2 is 0.049 eÅ.
+  - `CLM-MAT-0540` · mode Ferron (A), domain Px < 0, mechanical_condition fixed strain · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The total excitation dipole of the B-symmetry antipolar partner mode at 2.798 THz in bulk NbOI2 is 0.047 eÅ.
+  - `CLM-MAT-0541` · mode Partner (B), domain Px < 0, mechanical_condition fixed strain · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The total excitation dipole of the B-symmetry Nb-O stretching mode at 14.038 THz in bulk NbOI2 is 0.461 eÅ.
+  - `CLM-MAT-0542` · mode Nb-O stretching (B), domain Px < 0, mechanical_condition fixed strain · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The total excitation dipole of the A-symmetry Nb-O stretching mode at 14.140 THz in bulk NbOI2 is 0.464 eÅ.
+  - `CLM-MAT-0543` · mode Nb-O stretching (A), domain Px < 0, mechanical_condition fixed strain · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- At fixed strain, the structural component of the ferron dipole is 0.0424 eÅ.
+  - `CLM-MAT-0545` · mode Ferron (A), domain Px < 0, mechanical_condition fixed strain, contribution structural · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1884,6 +1924,14 @@ Topic code `MAT`. Last reviewed 2026-12-04.
   - `CLM-MAT-0481` · excitation_energy 2.33 eV, phonon_mode G, material_stack t(2+1)LG · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00475
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≤ 3 percent** — With the TZV2P-MOLOPT basis, HGH SOC splittings across 88 benchmarked crystals agree with higher-level references with a mean relative deviation below 3%.
+  - `CLM-MAT-0546` · dataset 88 crystals · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00522
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **75.7 percent** — At the reference point, the linear steady state has 75.7% of the circular intensity.
+  - `CLM-MAT-0547` · operating_point reference point · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00523
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -2540,6 +2588,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 536
-- grades: {'B': 536}
-- distinct sources: 184
+- claims: 548
+- grades: {'B': 548}
+- distinct sources: 188

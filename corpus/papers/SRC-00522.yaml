@@ -1,0 +1,108 @@
+id: SRC-00522
+title: Spin-orbit coupling from Gaussian pseudopotentials for bulk crystals, topological surfaces and
+  moiré superlattices
+doi: null
+arxiv_id: 2612.05795v1
+url: https://arxiv.org/abs/2612.05795v1
+venue_id: arxiv_api
+authors:
+- name: Bibek Samal
+  affiliation: null
+  corresponding: null
+- name: Jan Wilhelm
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (75,871 characters, 22 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05795v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“With the TZV2P-MOLOPT basis, HGH SOC splittings agree with higher-level references with mean
+  absolute deviations below 20 meV and mean relative deviations below 3%.”
+
+  “benchmark the method for 88 crystals comprising alkali halides, elemental solids, and compound semiconductors”'
+method_summary: '“Here, we implement perturbative SOC from Hartwigsen-Goedecker-Hutter (HGH) pseudopotentials
+  in the program CP2K.”
+
+  “The SOC matrix elements are evaluated analytically in a Gaussian atomic-orbital basis, and their sparsity
+  enables linear-scaling construction with the number of atoms.”'
+limitations: “For Cs, all three standard MOLOPT-GTH basis sets used here have a largest Gaussian exponent
+  of only 1.0 a−2 0 and therefore lack sufficiently tight primitives to describe the near-core radial
+  variation of these states and feature a strongly increased MAE of 145 meV with TZV2P.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 31242
+    output: 2848
+  claims_accepted: 1
+  claims_rejected: 6
+  rejected:
+  - statement: With the TZV2P-MOLOPT basis, the mean absolute deviation of HGH SOC splittings for alkali
+      halides compared to ABINIT is 4 meV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''With the
+      largest Gaussian basis employed here, TZV2P-MOLOPT, the mean '''
+    quotes:
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT, the mean absolute deviations between
+      CP2K and ABINIT are 4, 12, and 16 meV for alkali halides, elemental materials, and compoundsemiconductors,
+      respectively
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT
+    - for alkali halides, elemental materials, and compoundsemiconductors, respectively
+    - the mean absolute deviations between CP2K and ABINIT
+  - statement: With the TZV2P-MOLOPT basis, the mean absolute deviation of HGH SOC splittings for elemental
+      materials compared to ABINIT is 12 meV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''With the
+      largest Gaussian basis employed here, TZV2P-MOLOPT, the mean '''
+    quotes:
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT, the mean absolute deviations between
+      CP2K and ABINIT are 4, 12, and 16 meV for alkali halides, elemental materials, and compoundsemiconductors,
+      respectively
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT
+    - for alkali halides, elemental materials, and compoundsemiconductors, respectively
+    - the mean absolute deviations between CP2K and ABINIT
+  - statement: With the TZV2P-MOLOPT basis, the mean absolute deviation of HGH SOC splittings for compound
+      semiconductors compared to ABINIT is 16 meV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''With the
+      largest Gaussian basis employed here, TZV2P-MOLOPT, the mean '''
+    quotes:
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT, the mean absolute deviations between
+      CP2K and ABINIT are 4, 12, and 16 meV for alkali halides, elemental materials, and compoundsemiconductors,
+      respectively
+    - With the largest Gaussian basis employed here, TZV2P-MOLOPT
+    - for alkali halides, elemental materials, and compoundsemiconductors, respectively
+    - the mean absolute deviations between CP2K and ABINIT
+  - statement: With the TZV2P-MOLOPT basis, HGH SOC splittings across 88 benchmarked crystals agree with
+      higher-level references with a mean absolute deviation below 20 meV.
+    reason: the value 0.02 does not appear in any of the claim's quotes
+    quotes:
+    - With the TZV2P-MOLOPT basis, HGH SOC splittings agree with higher-level references with mean absolute
+      deviations below 20 meV and mean relative deviations below 3%.
+    - With the TZV2P-MOLOPT basis
+    - benchmark the method for 88 crystals comprising alkali halides, elemental solids, and compound semiconductors
+  - statement: For a slab of Bi2Te3, HGH SOC in CP2K agrees within 15 meV with plane-wave results for
+      bands above and below the Dirac point.
+    reason: the value 0.015 does not appear in any of the claim's quotes
+    quotes:
+    - For a slab of the Bi2Te3, HGH SOC in CP2K reproduces the SOC-induced topological Dirac surface state,
+      with bands above and below the Dirac point agreeing within 15 meV with plane-wave results.
+    - For a slab of the Bi2Te3
+    - with plane-wave results
+  - statement: For twisted bilayer MoTe2 at a twist angle of 3.89°, the flat moiré valence bands computed
+      with HGH SOC agree with all-electron bands within 1.2 meV.
+    reason: the value 0.0012 does not appear in any of the claim's quotes
+    quotes:
+    - At 3.89◦, the bands agree with all-electron bands within 1.2 meV, and all-electron calculations
+      at 2.14◦ confirm our results.
+    - We then compute the flat moiré valence bands of twisted bilayer MoTe2 from a twist angle of θ =
+      3.89◦ (1302 atoms) down to θ = 1.25◦ (12642 atoms).
+    - At 3.89◦
+    - all-electron bands
+corrections: []

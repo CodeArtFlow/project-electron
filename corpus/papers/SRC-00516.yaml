@@ -1,0 +1,129 @@
+id: SRC-00516
+title: Three-dimensional integration of complementary metal-oxide-semiconductor circuits by stacking flexible
+  foils
+doi: null
+arxiv_id: 2612.05661v1
+url: https://arxiv.org/abs/2612.05661v1
+venue_id: arxiv_api
+authors:
+- name: Agata Piacentini
+  affiliation: null
+  corresponding: null
+- name: Dmitry K. Polyushkin
+  affiliation: null
+  corresponding: null
+- name: Fatemeh Khorramshahi
+  affiliation: null
+  corresponding: null
+- name: Burkay Uzlu
+  affiliation: null
+  corresponding: null
+- name: Alexander Löwen
+  affiliation: null
+  corresponding: null
+- name: Prabhat Kumar Dubey
+  affiliation: null
+  corresponding: null
+- name: Holger Kalisch
+  affiliation: null
+  corresponding: null
+- name: Michael Heuken
+  affiliation: null
+  corresponding: null
+- name: Andrei Vescan
+  affiliation: null
+  corresponding: null
+- name: Zhenxing Wang
+  affiliation: null
+  corresponding: null
+- name: Max C. Lemme
+  affiliation: null
+  corresponding: null
+- name: Gianluca Fiori
+  affiliation: null
+  corresponding: null
+- name: Tapio Mäkelä
+  affiliation: null
+  corresponding: null
+- name: Sanna Arpiainen
+  affiliation: null
+  corresponding: null
+- name: Karl-Magnus Persson
+  affiliation: null
+  corresponding: null
+- name: Thomas Mueller
+  affiliation: null
+  corresponding: null
+- name: Daniel Neumaier
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (39,457 characters, 28 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05661v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The VTC, measured at different supply voltages (from VDD = 2 V to VDD = 5 V), shows very good
+  input and output matching for all VDD with a gain of 27, a total noise margin of 0.64 and an average
+  static power consumption equal to 6.71 pW at VDD = 5 V.”
+
+  “Figure 2d shows the circuit schematic and voltage transfer characteristic (VTC) of a CMOS TMDC inverter”
+
+  “an average static power consumption equal to 6.71 pW at VDD = 5 V.”'
+method_summary: '“All electrical measurement were done in a needle probe station under ambient conditions
+  at room temperature.”
+
+  “During bonding, the flexible substrates remained on the Si carrier substrates as the flip-chip bonder
+  (Karl Suss FC150) allows for alignment via IR-camera even though the carrier substrates were not transparent
+  to visible light. The silicon carrier was removed after bonding. For the bonding process, the indium
+  was heated to 160 °C.”'
+limitations: “The oscillation frequency of this work is mainly limited by the long channel length (L =
+  4 µm), large parasitic capacitances caused by the overlaps in the design between the gate and source-drain,
+  as well as the mobility on the order of 1 cm†/Vs in the channel material.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 12194
+    output: 1633
+  claims_accepted: 1
+  claims_rejected: 3
+  rejected:
+  - statement: The flexible three-stage ring oscillator operates at an oscillation frequency of 52.4 kHz
+      at VDD = 9 V.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - At VDD = 9V, the oscillation frequency is 52.4 kHz, corresponding to a propagation delay of τpd
+      = 1/(2nf) = 3.2 µs per stage, where n is the number of stages and f is the fundamental oscillation
+      frequency.
+    - To further validate the circuit integration, we fabricated and experimentally characterized three-stage
+      ring oscillators.
+    - three-stage ring oscillators.
+    - At VDD = 9V, the oscillation frequency is 52.4 kHz
+  - statement: The propagation delay per stage of the flexible ring oscillator is 3.2 µs at VDD = 9 V.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - At VDD = 9V, the oscillation frequency is 52.4 kHz, corresponding to a propagation delay of τpd
+      = 1/(2nf) = 3.2 µs per stage, where n is the number of stages and f is the fundamental oscillation
+      frequency.
+    - To further validate the circuit integration, we fabricated and experimentally characterized three-stage
+      ring oscillators.
+    - three-stage ring oscillators.
+    - At VDD = 9V, the oscillation frequency is 52.4 kHz
+  - statement: The three-stage ring oscillator waveform frequency in Verilog-A simulation is 20.80 kHz
+      at a supply voltage of 5V.
+    reason: the value 20.8 does not appear in any of the claim's quotes
+    quotes:
+    - It can be observed that the frequency of the simulated waveform match with the experimental waveform
+      frequency at supply voltage 5V (20.80 kHz).
+    - We used extracted VA model to simulate ring oscillator circuit as presented in Fig 2 (e).
+    - three stage ring oscillator output waveform for a supply voltage of 5V.
+    - at supply voltage 5V (20.80 kHz).
+corrections: []

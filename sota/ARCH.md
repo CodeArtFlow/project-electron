@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-04.
+Topic code `ARCH`. Last reviewed 2026-12-05.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -159,6 +159,10 @@ Topic code `ARCH`. Last reviewed 2026-12-04.
   - `CLM-ARCH-0298` · clock_type system clock · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00477
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.0023 GHz** — The fully differential operational amplifier achieves a simulated unity-gain bandwidth of 2.3 MHz with a 0.5 pF capacitive load.
+  - `CLM-ARCH-0314` · cl 0.5 pF, component fully differential amplifier · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00521
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -790,6 +794,54 @@ Topic code `ARCH`. Last reviewed 2026-12-04.
   - `CLM-ARCH-0299` · circuit_components fixed-state memristor reads and transistor buffers · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00486
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- LOON delivers 1.31x to 3.94x the decode throughput of the fastest baseline in each configuration across all 27 evaluated combinations.
+  - `CLM-ARCH-0303` · eval_scope 27 combinations of three commercial phones, three looped models, and three benchmarks · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00514
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Grouping independent projection rows reduces CGLA calls by 92.5% for 128 generated tokens across five matched blocks on the FPGA prototype.
+  - `CLM-ARCH-0304` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- DMA-buffer weight reuse shortens model-compute time by 41.2% with the same number of calls.
+  - `CLM-ARCH-0305` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The median model-compute time for generating 128 tokens on the CGLA FPGA prototype was reduced from 732 to 167 s.
+  - `CLM-ARCH-0306` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The projected energy efficiency of the CGLA ASIC subsystem is 0.64 tokens per joule.
+  - `CLM-ARCH-0307` · device CGLA application-specific integrated circuit (ASIC) subsystem · grade B · credibility unknown · projected · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The energy efficiency of the RTX 4090 system at nominal power is 0.19 tokens per joule.
+  - `CLM-ARCH-0308` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The energy efficiency of the Jetson AGX Orin is 0.63 tokens per joule.
+  - `CLM-ARCH-0309` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00517
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Shape-aware placement improves average prefill throughput by 32.9% over the FCFS strategy.
+  - `CLM-ARCH-0310` · baseline FCFS, scope 18 model–quantization pairs · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00520
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Shape-aware placement improves average decode throughput by 20.2% over the FCFS strategy.
+  - `CLM-ARCH-0311` · baseline FCFS, scope 18 model–quantization pairs · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00520
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The two-stage fully differential operational amplifier layout occupies an area of 0.04 mm2.
+  - `CLM-ARCH-0312` · component fully differential operational amplifier · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00521
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The fully differential operational amplifier achieves a simulated DC gain of 100 dB under post-layout simulation with a 0.5 pF capacitive load.
+  - `CLM-ARCH-0313` · cl 0.5 pF, component fully differential amplifier · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00521
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The operational amplifier demonstrates a post-layout simulated CMRR of 91 dB at 1 kHz.
+  - `CLM-ARCH-0315` · frequency 1 kHz · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00521
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1356,6 +1408,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 302
-- grades: {'B': 302}
-- distinct sources: 108
+- claims: 315
+- grades: {'B': 315}
+- distinct sources: 112

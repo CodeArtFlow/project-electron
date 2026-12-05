@@ -300,3 +300,39 @@ claims:
       unit: percent
     conditions:
       workload_configurations_count: '45'
+- id: CLM-PKG-0014
+  topic: PKG
+  statement: The CMOS inverter on flexible PI substrate exhibits an average static power consumption of
+    6.71 pW at VDD = 5 V.
+  sources:
+  - SRC-00516
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-05'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    circuit: inverter
+    vdd: 5 V
+  quantity:
+    quantity: power
+    bound: exact
+    approximate: false
+    as_published:
+      value: 6.71
+      unit: pW
+    si_base:
+      value: 6.7099999999999995e-12
+      unit: W
+    display:
+      value: 6.7099999999999995e-12
+      unit: W
+    conditions:
+      circuit: inverter
+      vdd: 5 V

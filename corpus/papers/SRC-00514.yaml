@@ -1,0 +1,107 @@
+id: SRC-00514
+title: 'LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs'
+doi: null
+arxiv_id: 2612.05572v1
+url: https://arxiv.org/abs/2612.05572v1
+venue_id: arxiv_api
+authors:
+- name: Zhe Dong
+  affiliation: null
+  corresponding: null
+- name: Guanyu Cai
+  affiliation: null
+  corresponding: null
+- name: Jiliang Wang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (60,817 characters, 16 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05572v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Under the same speculative strategy, LOON delivers 1.31–3.94× the decode throughput of the
+  fastest baseline in each configuration, with no statistically significant accuracy loss and lower estimated
+  energy per request.”
+
+  “We evaluate all 27 combinations of three commercial phones, three looped models, and three benchmarks.”'
+method_summary: “We implement LOON on Qualcomm Hexagon and evaluate all 27 combinations of three commercial
+  phones, three looped models, and three benchmarks.”
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 23211
+    output: 2767
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: LOON reduces estimated whole-phone energy per request relative to LOON-Base by 5.8% on
+      Xiaomi 14.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''In our energy
+      measurements, LOON reduces estimated whole-phone energy '''
+    quotes:
+    - In our energy measurements, LOON reduces estimated whole-phone energy per request relative to LOON-Base
+      by 5.8% on Xiaomi 14 and 4.4% on OnePlus 15.
+    - 5.8% on Xiaomi 14
+    - relative to LOON-Base
+  - statement: LOON reduces estimated whole-phone energy per request relative to LOON-Base by 4.4% on
+      OnePlus 15.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''In our energy
+      measurements, LOON reduces estimated whole-phone energy '''
+    quotes:
+    - In our energy measurements, LOON reduces estimated whole-phone energy per request relative to LOON-Base
+      by 5.8% on Xiaomi 14 and 4.4% on OnePlus 15.
+    - 4.4% on OnePlus 15
+    - relative to LOON-Base
+  - statement: Serial decoding generates 7.17 tokens per second on the Xiaomi 14 NPU using Ouro.
+    reason: 'unit conversion refused: throughput_tool: could not parse 7.17 ''tokens per second'': ''tokens''
+      is not defined in the unit registry'
+    quotes:
+    - For example, Ouro generates 7.17 tokens per second with serial decoding on the Xiaomi 14 NPU.
+    - Ouro generates 7.17 tokens per second
+    - with serial decoding on the Xiaomi 14 NPU
+    - on the Xiaomi 14 NPU
+  - statement: On Ouro-1.4B GSM8K, LOON-Base achieves a decode throughput of 10.88 tokens per second on
+      Xiaomi 14.
+    reason: 'unit conversion refused: throughput_tool: could not parse 10.88 ''tokens/s'': ''tokens''
+      is not defined in the unit registry'
+    quotes:
+    - On Ouro-1.4B GSM8K, LOON-Base reaches 10.88 tokens/s on Xiaomi 14 and 19.50 tokens/s on OnePlus
+      15.
+    - On Ouro-1.4B GSM8K
+    - LOON-Base reaches 10.88 tokens/s
+    - 10.88 tokens/s on Xiaomi 14
+  - statement: On Ouro-1.4B GSM8K, LOON-Base achieves a decode throughput of 19.50 tokens per second on
+      OnePlus 15.
+    reason: the value 19.5 does not appear in any of the claim's quotes
+    quotes:
+    - On Ouro-1.4B GSM8K, LOON-Base reaches 10.88 tokens/s on Xiaomi 14 and 19.50 tokens/s on OnePlus
+      15.
+    - On Ouro-1.4B GSM8K
+    - LOON-Base reaches 10.88 tokens/s
+    - 19.50 tokens/s on OnePlus 15
+  - statement: On OnePlus 15 with Ouro-1.4B GSM8K, full LOON achieves a decode throughput of 29.83 tokens
+      per second.
+    reason: the statement contains the number 1.4, which none of its quotes contain
+    quotes:
+    - On OnePlus 15, the full system reaches 29.83 tokens/s and 4.82 seconds per request, compared with
+      19.50 tokens/s and 7.02 seconds for LOON-Base.
+    - On OnePlus 15
+    - the full system reaches 29.83 tokens/s
+  - statement: On OnePlus 15 with Ouro-1.4B GSM8K, full LOON achieves a request latency of 4.82 seconds.
+    reason: the statement contains the number 1.4, which none of its quotes contain
+    quotes:
+    - On OnePlus 15, the full system reaches 29.83 tokens/s and 4.82 seconds per request, compared with
+      19.50 tokens/s and 7.02 seconds for LOON-Base.
+    - On OnePlus 15
+    - the full system reaches 29.83 tokens/s and 4.82 seconds per request
+corrections: []

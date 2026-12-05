@@ -1,0 +1,94 @@
+id: SRC-00521
+title: An Open-Source CMOS ASIC for I/Q Based Electrode-Skin Impedance Mismatch Extraction
+doi: null
+arxiv_id: 2612.05793v1
+url: https://arxiv.org/abs/2612.05793v1
+venue_id: arxiv_api
+authors:
+- name: Imasha Nethmal
+  affiliation: null
+  corresponding: null
+- name: Lohan Atapattu
+  affiliation: null
+  corresponding: null
+- name: Erandee Jayathilaka
+  affiliation: null
+  corresponding: null
+- name: Sajitha Madugalle
+  affiliation: null
+  corresponding: null
+- name: Avishka Herath
+  affiliation: null
+  corresponding: null
+- name: Kithmin Wickremasinghe
+  affiliation: null
+  corresponding: null
+- name: Simon L. Kappel
+  affiliation: null
+  corresponding: null
+- name: Nilan Udayanga
+  affiliation: null
+  corresponding: null
+- name: Chamira U. S. Edussooriya
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (18,356 characters, 5 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05793v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Fig. 3(b) presents the detailed layout of the fully differential operational amplifier, occupying
+  a layout area of 0.04 mm2.”
+
+  “The proposed circuits are evaluated through schematic and post-layout simulations.”
+
+  “With a 0.5 pF capacitive load, the fully differential amplifier achieves approximately 100 dB DC gain,
+  2.3 MHz unity-gain bandwidth, and 52◦ phase margin, as shown in Fig. 4(a).”
+
+  “The post-layout CMRR is approximately 91 dB at 1 kHz.”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: '“No silicon measurements of the complete extraction path are reported.”
+
+  “Since the results are currently simulation-based, future work will focus on silicon characterization
+  and comparison with post-layout simulations.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 6763
+    output: 2280
+  claims_accepted: 4
+  claims_rejected: 3
+  rejected:
+  - statement: The complete SKY130 custom IC layout occupies an area of 0.24 mm2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The complete
+      SKY130 Application Specific IC (ASIC) layout is shown in '''
+    quotes:
+    - 'The complete SKY130 Application Specific IC (ASIC) layout is shown in Fig. 3(c), integrating two
+      fully differential amplifiers for the fourth-order BPF and two multipliers for the I/Q demodulation
+      channels, with a total layout area of 0.24 '
+    - The proposed circuits are evaluated through schematic and post-layout simulations.
+  - statement: The complete SKY130 signal path has an estimated power consumption of 2 mW at a 1.8 V supply.
+    reason: the statement contains the number 30, which none of its quotes contain
+    quotes:
+    - The complete SKY130 signal path has an estimated power consumption of 2 mW at 1.8 V.
+    - The SKY130 operational amplifier and fourth-order active-RC BPF were evaluated through post-layout
+      simulations in Ngspice using parasitic-extracted netlists, while the separately implemented IHP
+      130 nm multiplier underwent Monte Carlo and P
+  - statement: The fully differential operational amplifier consumes 500 µW in post-layout simulation
+      at 1.8 V.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''500'''
+    quotes:
+    - Table I compares the amplifier performance with prior designs.
+    - '500'
+    - VDD [V] ... 1.8
+    - Process [nm] ... 130 (SKY130)
+corrections: []

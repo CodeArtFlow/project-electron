@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.05652v1
 doi: null
-title: Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy
-  Storage Perovskite
+title: Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-03'
@@ -42,6 +41,79 @@ id: CAND-20261204-0131
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-05'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The optimized NN-0.16BCS lead-free perovskite achieves a recoverable energy storage density
+      of 12 J cm-3 and an energy storage efficiency of approximately 95%.
+    reason: the statement contains the number 0.16, which none of its quotes contain
+    quotes:
+    - The resulting lead-free perovskite achieves record η (≈ 95%) and Wrec (12 J cm-3), surpassing commercial
+      PLZT[30-31] while enabling high-demand applications like electric vehicle power electronics (validated
+      via high-field measurements; Fig
+    - validated via high-field measurements; Figure 1c
+    - NN-0.16BCS
+  - statement: The optimized NN-0.16BCS sample delivers 90% of its discharge energy to a 200 Ω load within
+      31.3 ns.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''90% of the
+      discharge energy was delivered to the resistor within 31.3 '''
+    quotes:
+    - 90% of the discharge energy was delivered to the resistor within 31.3 ns, confirming superior discharge
+      capability compared with state-of-the-art in the dielectric energy storage community (Figure S23,
+      Supporting Information).
+    - Discharge measurement was conducted on a commercial charge/discharge platform (CFD-003, TG Technology,
+      China).
+    - discharging through 200 Ω loads
+    - Practical validation employed x = 0.16
+  - statement: The NN-0.16BCS material exhibits a statistical breakdown strength of 729 kV cm-1 and a
+      discharge efficiency of 94.5%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Whereas in
+      the optimized samples with HRPNRs, fast response towards el'''
+    quotes:
+    - Whereas in the optimized samples with HRPNRs, fast response towards electric field enabled a 94.5%
+      discharge efficiency, alongside an enhanced Eb of 729 kV cm-1 (Figure 2b and Figure 5a).
+    - 'Weibull Distribution: Breakdown field values are analyzed with Weibull distribution function to
+      obtain data of statistical importance.'
+    - NN-0.16BCS
+  - statement: Thermal stability testing of the x = 0.16 capacitor shows peak discharge current fluctuations
+      within less than 4% across a temperature range of 25 °C to 150 °C.
+    reason: the statement contains the number 0.16, which none of its quotes contain
+    quotes:
+    - while peak discharge current maintained < 4% fluctuation (Figure 5f), demonstrating operational
+      robustness for demanding applications.
+    - 'Thermal stability testing revealed exceptional consistency: discharge energy density varied < 9.3%
+      from 25-150 ℃ (Figure 5e), while peak discharge current maintained < 4% fluctuation (Figure 5f),
+      demonstrating operational robustness for dem'
+    - x = 0.16
+    - 25-150 °C
+  - statement: Thermal stability testing shows that discharge energy density varies by less than 9.3%
+      from 25 °C to 150 °C for the x = 0.16 material.
+    reason: the statement contains the number 0.16, which none of its quotes contain
+    quotes:
+    - discharge energy density varied < 9.3% from 25-150 ℃ (Figure 5e)
+    - 'Thermal stability testing revealed exceptional consistency: discharge energy density varied < 9.3%
+      from 25-150 ℃ (Figure 5e)'
+    - x = 0.16
+    - 25-150 ℃
+  - statement: Pristine NN ceramic exhibits an energy storage efficiency of 35.6%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Pristine NN exhibited significant energy loss during charge-discharge cycle, leading to an η of
+      only 35.6%.
+    - Ferroelectric hysteresis loops and leakage current were measured with a ferroelectric tester (Precision
+      Multiferroic II, Radiant Technologies, USA).
+    - Pristine NN
+  tokens:
+    input: 16683
+    output: 2033
+  fetched_chars: 47740

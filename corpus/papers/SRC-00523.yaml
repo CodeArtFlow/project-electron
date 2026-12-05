@@ -1,0 +1,125 @@
+id: SRC-00523
+title: Spontaneous selection of optical-phonon handedness in population-inverted graphene
+doi: null
+arxiv_id: 2612.05809v1
+url: https://arxiv.org/abs/2612.05809v1
+venue_id: arxiv_api
+authors:
+- name: Ahmad R. T. Nugraha
+  affiliation: null
+  corresponding: null
+- name: S Solihin
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (49,613 characters, 12 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05809v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The linear steady state has 75.7% of the circular intensity.”
+
+  “At the reference point the circular state has the largest net gain”
+
+  “Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+  inversion.”
+
+  “At the reference point the circular amplitude from the cubic equation is 22.22 meV, while the full
+  saturation equation gives Ac = 49.08 meV.”
+
+  “full saturation equation gives Ac = 49.08 meV.”'
+method_summary: '“We study this question for an optical phonon, a vibration in which graphene’s two carbon
+  sublattices move relative to each other.”
+
+  “For a sustained inversion at a carrier temperature of 1000 K and a quasi-Fermi level of 250 meV, the
+  simulated field grows from noise to 95% of its steady intensity in about 36–41 ps for the specified
+  mode area and noise strength.”
+
+  “The energy integral in Eq. (13) uses a uniform midpoint grid up to Ec.”'
+limitations: '“Four assumptions limit the present results. First, we kept µ and Te fixed.”
+
+  “Second, we considered one spatial mode.”
+
+  “Third, the A′ 1 phonon at the K point couples roughly twice as strongly to the Dirac electrons (⟨D2
+  K ⟩F ≈ 2⟨D2 Γ⟩F [17]) and also gains from the inversion, although its anharmonic linewidth is correspondingly
+  larger [9].”
+
+  “Fourth, we treated saturation with a single energy-refilling rate, neglected angular momentum relaxation
+  in the full-model trajectories (Sec. IV), and kept only the dissipative Lorentzian part of the electronic
+  self-energy.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18028
+    output: 2772
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: At the reference carrier temperature of 1000 K and quasi-Fermi level of 250 meV, the steady
+      circular optical-phonon vibration opens a 23 meV gap at the Dirac po
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At the reference carrier temperature of 1000 K and quasi-Fermi level of 250 meV, the steady vibration
+      opens a 23 meV gap at the Dirac points.
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - reference carrier temperature of 1000 K
+    - quasi-Fermi level of 250 meV
+  - statement: The small-signal optical-phonon intensity grows by a factor of e in 1.30 ps at the reference
+      point.
+    reason: the value 1.3 does not appear in any of the claim's quotes
+    quotes:
+    - At the reference point, the small-signal intensity grows by a factor of e in 1.30 ps
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - At the reference point
+  - statement: Reaching 95% of the steady intensity takes about 36 to 41 ps in simulations for the specified
+      mode area and noise strength at a carrier temperature of 1000 K an
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - For a sustained inversion at a carrier temperature of 1000 K and a quasi-Fermi level of 250 meV,
+      the simulated field grows from noise to 95% of its steady intensity in about 36–41 ps for the specified
+      mode area and noise strength.
+    - carrier temperature of 1000 K
+    - quasi-Fermi level of 250 meV
+  - statement: The threshold quasi-Fermi level is 148.54 meV for a carrier temperature of 1000 K and a
+      dephasing energy of 20 meV.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At Te = 1000 K the threshold was µth = 148.54 meV, which corresponds to 3.93 × 1012 cm−2 carriers
+      of each type.
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - Te = 1000 K
+    - Figure 1(b) maps the gain for γ⊥ = 20 meV.
+  - statement: At µ = 250 meV and Te = 1000 K, the reference drive amplitude of 49.08 meV yields a Dirac
+      point gap of 23.21 meV.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At µ = 250 meV and Te = 1000 K, the reference amplitude A = 49.08 meV gives 2|mH | = 23.21 meV
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - µ = 250 meV
+    - Te = 1000 K
+  - statement: The coherent optical phonon at the reference point dissipates a power density of 2.5 x
+      10^5 W cm^-2 through anharmonic decay.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The coherent
+      phonon at the reference point dissipates the power Pph = '''
+    quotes:
+    - The coherent phonon at the reference point dissipates the power Pph = 2κ ℏω0 Auc |A/¯g|2 = 2.5 ×
+      105 W cm−2 through anharmonic decay
+    - Reaching 95% of the steady intensity takes about 36 to 41 ps in our simulations and requires sustained
+      inversion.
+    - reference point
+    - through anharmonic decay
+corrections: []

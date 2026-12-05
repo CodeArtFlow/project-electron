@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-04.
+Topic code `PHOT`. Last reviewed 2026-12-05.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -890,6 +890,10 @@ Topic code `PHOT`. Last reviewed 2026-12-04.
   - `CLM-PHOT-0217` · task optical convolution, input_size 2 × 2 image patch · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00483
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **6.8e+10 ns** — Stacking and transfer printing an eight-layer device takes 68 s.
+  - `CLM-PHOT-0235` · structure eight-layer device · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00519
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -1040,6 +1044,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 234
-- grades: {'B': 227, 'A': 7}
-- distinct sources: 79
+- claims: 235
+- grades: {'B': 228, 'A': 7}
+- distinct sources: 80

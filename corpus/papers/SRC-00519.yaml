@@ -1,0 +1,119 @@
+id: SRC-00519
+title: 3D Printing of Crystalline Silicon Nanostructures
+doi: null
+arxiv_id: 2612.05706v1
+url: https://arxiv.org/abs/2612.05706v1
+venue_id: arxiv_api
+authors:
+- name: M. G. Mikulicz
+  affiliation: null
+  corresponding: null
+- name: E. Semenova
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-05'
+access: full_text
+read_scope: Automated reading. The full PDF text (33,629 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05706v1 on
+  2026-12-05. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“an eight-layer device, including the final print, takes 68 s to print.”
+
+  “The stacking and printing of an eight-layer device were recorded through the microscope of the transfer
+  printer (Supplementary Video 1).”'
+method_summary: '“Individual cross-section layers are patterned in silicon-on-insulator by electron-beam
+  lithography and assembled into 3D structures by transfer printing.”
+
+  “Reflectance and transmission spectra were acquired with a UV-visible-NIR microspectrophotometer (20/30
+  PV, CRAIC Technologies) through a 40× objective (numerical aperture NA = 0.6) and a collection aperture
+  of 3 µm × 3 µm centred on the patterned region.”
+
+  “Transmission and polarization spectra were calculated by RCWA with grcwa [46] (Supplementary Note 4).
+  Band structures were calculated by plane-wave expansion with MPB [47].”'
+limitations: “We attribute the placement error mainly to the positioning accuracy of the motorized stages,
+  although deformation of the stamp during pick-up may also contribute.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 12771
+    output: 2743
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: 'The six-layer 3D photonic crystal on glass converts T90/(T0 +T90) = 0.47 of transmitted
+      light at 758 nm into the orthogonal polarization for input polarized at '
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For input
+      polarized at 45◦ to the lattice axes, a narrow resonance put'''
+    quotes:
+    - For input polarized at 45◦ to the lattice axes, a narrow resonance puts 47% of the light transmitted
+      by this crystal into the orthogonal polarization, T90/(T0 +T90) = 0.47 at 758 nm, where Tθ is the
+      transmission at analyser angle θ (Fig. 2i
+    - We measured reflection and transmission spectra of a second six-layer crystal, printed on a glass
+      slide (Fig. 2h,i).
+    - For input polarized at 45◦ to the lattice axes
+    - T90/(T0 +T90) = 0.47 at 758 nm
+  - statement: The DOLP of transmitted light for the six-layer crystal drops to 0.25 at 756 nm for input
+      polarized at 45° to the lattice axes.
+    reason: the statement contains the number 45, which none of its quotes contain
+    quotes:
+    - the degree of linear polarization (DOLP) drops from 0.68 at 736 nm to 0.25 at 756 nm (inset in Fig.
+      2i and Fig. 2j).
+    - We measured reflection and transmission spectra of a second six-layer crystal, printed on a glass
+      slide (Fig. 2h,i).
+    - polarized at 45◦ to the lattice axes
+    - 0.25 at 756 nm
+  - statement: A single membrane with the same lattice converts at most 0.067 of transmitted light into
+      orthogonal polarization at 751 nm.
+    reason: the statement contains the number 0.067, which none of its quotes contain
+    quotes:
+    - A single membrane with the same lattice converts at most 6.7%, at 751 nm close to this resonance
+    - We measured reflection and transmission spectra of a second six-layer crystal, printed on a glass
+      slide (Fig. 2h,i).
+    - A single membrane with the same lattice
+    - at 751 nm
+  - statement: At 622 nm, the six-layer crystal converts up to 0.50 of transmitted light into orthogonal
+      polarization.
+    reason: the statement contains the number 0.50, which none of its quotes contain
+    quotes:
+    - At shorter wavelengths the six-layer crystal converts up to 50% (at 622 nm)
+    - We measured reflection and transmission spectra of a second six-layer crystal, printed on a glass
+      slide (Fig. 2h,i).
+    - the six-layer crystal converts up to 50% (at 622 nm)
+    - at 622 nm
+  - statement: The standard deviation of layer placement errors over all 26 measured layers in three devices
+      is 53 nm.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''nm'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Over all 26 layers the placement error has a standard deviation of σ = 53 nm
+    - We measured the lateral position of each printed layer in tilted SEM images of three devices (Supplementary
+      Note 3)
+    - XYZ cube ( = 8)n WG ( = 10)n Metalens ( = 8)n
+  - statement: Plane-wave expansion calculations predict a complete photonic gap of 0.086 for a 110 nm
+      layer design with hole diameter 0.95a and lattice period a = 580 nm.
+    reason: the statement contains the number 0.086, which none of its quotes contain
+    quotes:
+    - A design for 110 nm layers, with a = 580 nm and a hole diameter of 0.95a, has a calculated complete
+      gap of 8.6%, between 1268 and 1382 nm (Fig. 2k).
+    - With the inputs of the RCWA model we calculated the photonic band structure of the fabricated crystal
+      by plane-wave expansion (Fig. 2l).
+    - A design for 110 nm layers
+    - a = 580 nm
+  - statement: Transfer printing of a single coupon takes an average of 8 s.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Printing one coupon takes on average 8 s
+    - The stacking and printing of an eight-layer device were recorded through the microscope of the transfer
+      printer (Supplementary Video 1).
+corrections: []
