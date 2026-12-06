@@ -1,0 +1,86 @@
+id: SRC-00525
+title: Causal Speed Limit, Self-Coherence and Locking Time of a Polariton Graph Simulator
+doi: null
+arxiv_id: 2612.05863v1
+url: https://arxiv.org/abs/2612.05863v1
+venue_id: arxiv_api
+authors:
+- name: D. Aristov
+  affiliation: null
+  corresponding: null
+- name: A. Alexandrov
+  affiliation: null
+  corresponding: null
+- name: P. G. Lagoudakis
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-06'
+access: full_text
+read_scope: Automated reading. The full PDF text (107,161 characters, 25 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05863v1 on
+  2026-12-06. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“In chains and triangular lattices of up to 81 condensates, graph-wide locking times do not
+  compound linearly with network size and remain below 150 ps.”
+
+  “In chains and triangular lattices of up to 81 condensates”
+
+  “the ideal triangular cell establishes mutual coherence ≈ 8 ps after local condensation”
+
+  “For the lattice constant used in the main comparison, lc = 5.6 µm”
+
+  “Moving one vertex by only ϵx = 0.5 µm or ϵy = 0.3 µm increases the delay to ≈ 12 ps”
+
+  “Moving one vertex by only ϵx = 0.5 µm”
+
+  “The reference nearest-neighbour spacing is d = 5.6 µm.”
+
+  “Moving one vertex by only ϵx = 0.5 µm or ϵy = 0.3 µm increases the delay to ≈ 12 ps while leaving the
+  real- and momentum-space mode patterns largely intact.”
+
+  “Figure 2(e) shows a broad increase from ≈ 9 ps at the smallest separations to a pronounced maximum
+  of 26–28 ps near d = 4.8–4.9 µm”
+
+  “Synchronization delay in a polariton dyad.”'
+method_summary: “Using time-resolved homodyne and heterodyne interferometry we separate three timescales
+  that are usually conflated”
+limitations: “A caveat is in order. The time-to-solution used to benchmark Ising machines [1, 19] combines
+  the anneal time with the probability that a single run reaches the ground state; what we measure is
+  the time at which the graph first acquires a reproducible relative phase, which need not be the XY ground
+  state.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 33435
+    output: 2254
+  claims_accepted: 4
+  claims_rejected: 2
+  rejected:
+  - statement: Phase information propagates through the polariton graph ballistically at a velocity of
+      2.8 ± 0.3 µm ps−1.
+    reason: 'unit conversion refused: mobility: could not parse 2.8 ''µm ps−1'': ''ps−1'' is not defined
+      in the unit registry'
+    quotes:
+    - Coherently seeding a single node images phase information traversingthegraphballisticallyat 2.8±0.3
+      µm ps−1, thecausalspeedlimitofthesimulator
+    - The phase-seeding measurements (Fig. 5) used a distinct configuration in which the graph was first
+      brought to a condensed steady state under continuous-wave non-resonant pumping and a phase was then
+      imposed on one node by a weak (< 0.01 Pth
+  - statement: The dyad establishes mutual coherence approximately 20 ps after local condensation at a
+      lattice constant of 5.6 µm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''the dyad
+      after ≈ 20 ps'''
+    quotes:
+    - the dyad after ≈ 20 ps
+    - the ideal triangular cell establishes mutual coherence ≈ 8 ps after local condensation, the dyad
+      after ≈ 20 ps
+    - For the lattice constant used in the main comparison, lc = 5.6 µm
+corrections: []

@@ -8904,3 +8904,145 @@ claims:
     verified_quotes: 3
   conditions:
     frequency: 1 kHz
+- id: CLM-ARCH-0316
+  topic: ARCH
+  statement: Graph-wide locking times in chains and triangular lattices of up to 81 condensates remain
+    below 150 ps.
+  sources:
+  - SRC-00525
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    network_size: up to 81 condensates
+    network_topology: chains and triangular lattices
+  quantity:
+    quantity: time
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 150.0
+      unit: ps
+    si_base:
+      value: 1.5e-10
+      unit: s
+    display:
+      value: 0.15
+      unit: ns
+    conditions:
+      network_size: up to 81 condensates
+      network_topology: chains and triangular lattices
+- id: CLM-ARCH-0317
+  topic: ARCH
+  statement: The ideal triangular cell achieves mutual coherence in approximately 8 ps after local condensation
+    at a lattice constant of 5.6 µm.
+  sources:
+  - SRC-00525
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    geometry: ideal triangular cell
+    lattice_constant: 5.6 µm
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 8.0
+      unit: ps
+    si_base:
+      value: 8.0e-12
+      unit: s
+    display:
+      value: 0.007999999999999998
+      unit: ns
+    conditions:
+      geometry: ideal triangular cell
+      lattice_constant: 5.6 µm
+- id: CLM-ARCH-0318
+  topic: ARCH
+  statement: Displacing one vertex of an ideal triangle by ϵx = 0.5 µm increases the synchronization delay
+    to approximately 12 ps.
+  sources:
+  - SRC-00525
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    displacement_x: 0.5 µm
+    reference_spacing: 5.6 µm
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 12.0
+      unit: ps
+    si_base:
+      value: 1.2e-11
+      unit: s
+    display:
+      value: 0.011999999999999999
+      unit: ns
+    conditions:
+      displacement_x: 0.5 µm
+      reference_spacing: 5.6 µm
+- id: CLM-ARCH-0319
+  topic: ARCH
+  statement: In a polariton dyad, the synchronization delay increases to a maximum of 26–28 ps near a
+    separation of d = 4.8–4.9 µm.
+  sources:
+  - SRC-00525
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    geometry: dyad
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 26.0
+      unit: ps
+    si_base:
+      value: 2.6e-11
+      unit: s
+    display:
+      value: 0.026
+      unit: ns
+    conditions:
+      geometry: dyad

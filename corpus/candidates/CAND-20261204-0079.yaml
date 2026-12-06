@@ -22,6 +22,81 @@ id: CAND-20261204-0079
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-06'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The checkpointed reverse adjoint reduces peak gradient memory by 16× relative to automatic
+      differentiation for 256 slices of 256 cells.
+    reason: 'unit conversion refused: energy_advantage_ratio is dimensionless; unit ''×'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a u'
+    quotes:
+    - The recursive adjoints need 16× less memory than automatic differentiation, and all derivatives
+      agree with finite differences.
+    - At Nx = 256 (Table 6, Fig. 3), checkpointing every √Nx slices reduces the memory by 16× relative
+      to autograd
+    - 256 slices
+    - 256 cells
+  - statement: For 256 slices of 256 cells at one energy, automatic differentiation requires 1821 MiB
+      of peak memory increase.
+    reason: 'unit conversion refused: energy: cannot convert 1821.0 MiB to J - Cannot convert from ''mebibyte''
+      (dimensionless) to ''joule'' ([mass] * [length] ** 2 / [time] ** 2). A dimensional mismatc'
+    quotes:
+    - 'Table 6: Checkpointing, M = 256, one energy: peak memory increase (MiB) / median forward+backward
+      time (s) over 3 runs.'
+    - 256 1821 / 15.19 563 / 3.76 (256) 114 / 4.46 (495) 563 / 3.64
+    - '256'
+    - M = 256
+  - statement: For 256 slices of 256 cells at one energy, the reverse adjoint with sqrt(Nx) checkpoints
+      requires 114 MiB of peak memory increase.
+    reason: 'unit conversion refused: energy: cannot convert 114.0 MiB to J - Cannot convert from ''mebibyte''
+      (dimensionless) to ''joule'' ([mass] * [length] ** 2 / [time] ** 2). A dimensional mismatch'
+    quotes:
+    - 'Table 6: Checkpointing, M = 256, one energy: peak memory increase (MiB) / median forward+backward
+      time (s) over 3 runs.'
+    - 256 1821 / 15.19 563 / 3.76 (256) 114 / 4.46 (495) 563 / 3.64
+    - '256'
+    - M = 256
+  - statement: In the resonant-tunnelling nanowire design study, optimising interface positions achieved
+      a median paired ratio of the objective of 3.3 compared to frozen geome
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''In a resonant-tunnelling
+      nanowire, optimising interface positions outp'''
+    quotes:
+    - In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only
+      optimisation in all 20 paired runs (median paired ratio of the objective 3.3), at a fraction of
+      the cost of finite differences.
+    - Across the 20 paired seeds the median J decreases from 5.7×10−3 with frozen geometry to 3.0×10−3
+      with the exact gradient. The ratio of group medians is 1.9, whereas the median of the paired per-seed
+      ratios is 3.3 (95% CI 1.7–5.0).
+    - resonant-tunnelling nanowire
+    - 20 paired runs
+  - statement: In Study B, the exact-gradient arm requires 55 s for 150 evaluations.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 'Table 10: Study B results (dense-oracle J of the final designs; 20 seeds shared by all arms).'
+    - Exact 3.0 × 10−3 – – – – – 55 s / 150
+    - Study B
+    - Exact
+  - statement: In Study B, the finite-differences arm requires 318 s for 3150 evaluations.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 'Table 10: Study B results (dense-oracle J of the final designs; 20 seeds shared by all arms).'
+    - FD (n = 5) 3.1 × 10−3 1.000 – – – – 318 s / 3150
+    - Study B
+    - FD
+  tokens:
+    input: 31938
+    output: 2779
+  fetched_chars: 91752

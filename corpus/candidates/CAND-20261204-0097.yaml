@@ -23,6 +23,40 @@ id: CAND-20261204-0097
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-06'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: 'At an emitter height of ze = 0.1a and a homogeneous broadening of γnr = 0.02 ΓH0, the
+      position-maximized Purcell factor reaches a maximum value of 2338 for the '
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At ze = 0.1a and homogeneous broadening ˜γnr = 0.02ΓH 0 , the strongest enhancement occurs away
+      from the material center and closer to the boundary region, reaching values of order 103 for both
+      square and circular geometries [Fig. 11(a)].
+    - Fmax P = 2338 for the square and 3191 for the disk
+    - We develop a light scattering theory for polaritonic metasurfaces formed by spatially patterned
+      two-dimensional excitonic materials.
+    - ze = 0.1a
+  - statement: 'At an emitter height of ze = 0.1a and a homogeneous broadening of γnr = 0.02 ΓH0, the
+      position-maximized Purcell factor reaches a maximum value of 3191 for the '
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At ze = 0.1a and homogeneous broadening ˜γnr = 0.02ΓH 0 , the strongest enhancement occurs away
+      from the material center and closer to the boundary region, reaching values of order 103 for both
+      square and circular geometries [Fig. 11(a)].
+    - Fmax P = 2338 for the square and 3191 for the disk
+    - We develop a light scattering theory for polaritonic metasurfaces formed by spatially patterned
+      two-dimensional excitonic materials.
+    - ze = 0.1a
+  tokens:
+    input: 29106
+    output: 1043
+  fetched_chars: 81737

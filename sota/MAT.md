@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-05.
+Topic code `MAT`. Last reviewed 2026-12-06.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -792,6 +792,14 @@ Topic code `MAT`. Last reviewed 2026-12-05.
 - **≈7 nm** — The calculated grain size La for the C-S7 layer is approximately 7 nm.
   - `CLM-MAT-0512` · sample C-S7, excitation_wavelength 473 nm · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00489
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈250 nm** — The electronic phase-coherence length determined from Hikami–Larkin–Nagaoka analysis of the vertically thinned layer is approximately 250 nm at 2 K.
+  - `CLM-MAT-0550` · temperature 2 K, thickness 25 nm · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00526
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ ≈200 nm** — The HLN analysis of the nano-Hall bars on the 8.5 at.% Sn heterostructure yields phase-coherence lengths approaching 200 nm at 1.6 K.
+  - `CLM-MAT-0551` · temperature 1.6 K, sn_content 8.5 at.% · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00526
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### power
@@ -1767,6 +1775,14 @@ Topic code `MAT`. Last reviewed 2026-12-05.
   - `CLM-MAT-0545` · mode Ferron (A), domain Px < 0, mechanical_condition fixed strain, contribution structural · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00518
   - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- At an operating wavelength of 4.47 nm, the reflectance of the sub/[Cr/C]200 structure is 0.128.
+  - `CLM-MAT-0549` · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00524
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Directly twisted bilayers of 2H-MoTe2 at twist angles of ±21.79° undergo a sign reversal of their radial Edelstein coefficient upon reversing the twist angle.
+  - `CLM-MAT-0552` · material 2H-MoTe2 · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00528
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2305,6 +2321,10 @@ Topic code `MAT`. Last reviewed 2026-12-05.
   - `CLM-MAT-0522` · device BaTiO3/ATO nanofiber PENG · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00505
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0 V** — The chemical potential of Td-WTe2 at 17 K is approximately 0 meV.
+  - `CLM-MAT-0553` · material Td-WTe2 · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00529
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -2588,6 +2608,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 548
-- grades: {'B': 548}
-- distinct sources: 188
+- claims: 553
+- grades: {'B': 553}
+- distinct sources: 192

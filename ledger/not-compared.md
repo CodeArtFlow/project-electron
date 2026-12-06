@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**43369 pair(s)** as of 2026-12-05.
+**44558 pair(s)** as of 2026-12-06.
 
 ## `area_die` (44 pair(s))
 
@@ -171,7 +171,7 @@ _and 4663 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (1719 pair(s))
+## `frequency` (2023 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -216,9 +216,9 @@ _and 4663 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PROC-0032` = 7.9 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | holder_type=two-channel holder, chip_type=Si/Si3N4 chip, metric=-3 dB bandwidth |
 | `CLM-DEV-0072` = 7 GHz | `CLM-MAT-0299` = -7240 GHz | 100% | measurement_method=BLS spectra | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ |
 
-_and 1679 more_
+_and 1983 more_
 
-## `length_device` (9466 pair(s))
+## `length_device` (9644 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -263,7 +263,7 @@ _and 1679 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0139` = 0.007 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0140` = 0.005 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 9426 more_
+_and 9604 more_
 
 ## `power` (643 pair(s))
 
@@ -508,7 +508,7 @@ _and 12 more_
 | `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 100% | data_type=metric packets | core_type=single computing core |
 | `CLM-PHOT-0027` = 8.64e+15 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 81% | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission | core_type=single computing core |
 
-## `time` (6567 pair(s))
+## `time` (7250 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -536,6 +536,8 @@ _and 12 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0089` = 0.007 ns | 100% | device_type=FTJ, architecture=Naive | sample=SESAM |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0111` = 4.16e+12 ns | 100% | device_type=FTJ, architecture=Naive | atom_count=10648 atoms, gpu=NVIDIA RTX 3090 Ti GPU (24 GB), system=Hg0.5Cd0.5Te cubic supercells |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0116` = 1.2e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=AI surrogate to perform 5000 MC fittings, parallelization=without any parallelization |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0139` = 5.4e+12 ns | 100% | device_type=FTJ, architecture=Naive | measurement_setup=Lakeshore SHI-950-LT 4-K cryostat |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0140` = 9e+11 ns | 100% | device_type=FTJ, architecture=Naive | sample_holder=optimized sample holder with a local heater and thermometer |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0011` = 1.35e+08 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=cache coherence module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
@@ -550,12 +552,10 @@ _and 12 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0099` = 3.354e+07 ns | 100% | device_type=FTJ, architecture=Naive | entity_count=53,005 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0007` = 2.17e+08 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_solves=144 solves, layer_matrix_size=578 × 578, hardware=RTX 5090, precision=single precision |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0008` = 2.04e+11 ns | 100% | device_type=FTJ, architecture=Naive | iterations=440 iterations, hardware=desktop processor, precision=double precision |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0119` = 0.00029 ns | 100% | device_type=FTJ, architecture=Naive | material=MAPbBr3, measurement_method=Time-resolved optical Kerr-effect measurements |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-MAT-0120` = 0.0007 ns | 100% | device_type=FTJ, architecture=Naive | measurement_method=Time-resolved optical Kerr-effect measurements |
 
-_and 6527 more_
+_and 7210 more_
 
-## `voltage` (278 pair(s))
+## `voltage` (302 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -578,29 +578,29 @@ _and 6527 more_
 | `CLM-DEV-0006` = 85 V | `CLM-EDA-0084` = 0.00032 V | 100% | incident_peak_electric_field=150 kV/cm | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
 | `CLM-DEV-0006` = 85 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | incident_peak_electric_field=150 kV/cm | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0006` = 85 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | incident_peak_electric_field=150 kV/cm | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0006` = 85 V | `CLM-MAT-0553` = 0 V | 100% | incident_peak_electric_field=150 kV/cm | material=Td-WTe2 |
 | `CLM-DEV-0026` = 12.65 V | `CLM-EDA-0084` = 0.00032 V | 100% | device_type=VO2 thin film device, temperature=330 K, transition_type=set | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
 | `CLM-DEV-0026` = 12.65 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | device_type=VO2 thin film device, temperature=330 K, transition_type=set | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0026` = 12.65 V | `CLM-MAT-0553` = 0 V | 100% | device_type=VO2 thin film device, temperature=330 K, transition_type=set | material=Td-WTe2 |
 | `CLM-DEV-0027` = 1.53 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | device_type=VO2 thin film device, temperature=330 K, transition_type=reset | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0027` = 1.53 V | `CLM-MAT-0553` = 0 V | 100% | device_type=VO2 thin film device, temperature=330 K, transition_type=reset | material=Td-WTe2 |
 | `CLM-DEV-0067` = 0.47 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | device_architecture=Gr/n-Si, illumination=AM 1.5G, 100 mW cm⁻² | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0067` = 0.47 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | device_architecture=Gr/n-Si, illumination=AM 1.5G, 100 mW cm⁻² | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0067` = 0.47 V | `CLM-MAT-0553` = 0 V | 100% | device_architecture=Gr/n-Si, illumination=AM 1.5G, 100 mW cm⁻² | material=Td-WTe2 |
 | `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | interlayer_distance=0.6 nm | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | interlayer_distance=0.6 nm | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0120` = 0.069 V | `CLM-MAT-0553` = 0 V | 100% | interlayer_distance=0.6 nm | material=Td-WTe2 |
 | `CLM-DEV-0128` = 42 V | `CLM-EDA-0084` = 0.00032 V | 100% | voltage_type=punch-through voltage (Vpt) | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
 | `CLM-DEV-0128` = 42 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | voltage_type=punch-through voltage (Vpt) | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0128` = 42 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | voltage_type=punch-through voltage (Vpt) | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0128` = 42 V | `CLM-MAT-0553` = 0 V | 100% | voltage_type=punch-through voltage (Vpt) | material=Td-WTe2 |
 | `CLM-DEV-0133` = 0.8 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | illumination_position=center | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
 | `CLM-DEV-0133` = 0.8 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | illumination_position=center | operating_condition=transverse open-circuit conditions |
+| `CLM-DEV-0133` = 0.8 V | `CLM-MAT-0553` = 0 V | 100% | illumination_position=center | material=Td-WTe2 |
 | `CLM-EDA-0084` = 0.00032 V | `CLM-MAT-0522` = 46 V | 100% | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | device=BaTiO3/ATO nanofiber PENG |
-| `CLM-EDA-0084` = 0.00032 V | `CLM-PROC-0076` = 250 V | 100% | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | material=Ta₂O₅, chamber_temperature=160 °C |
-| `CLM-EDA-0086` = 1.81 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | circuit=3-Stage Ring VCO, device_count=16, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
-| `CLM-EDA-0086` = 1.81 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | circuit=3-Stage Ring VCO, device_count=16, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | operating_condition=transverse open-circuit conditions |
-| `CLM-EDA-0087` = 0.884 V | `CLM-MAT-0064` = 1.5e-07 V | 100% | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 |
-| `CLM-EDA-0087` = 0.884 V | `CLM-MAT-0270` = 2.94e-06 V | 100% | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | operating_condition=transverse open-circuit conditions |
-| `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0099` = 0.53 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | charging_voltage=0.6 V versus Ag/AgCl |
-| `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0100` = 0.38 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | charging_voltage=0.6 V versus Ag/AgCl |
-| `CLM-MAT-0064` = 1.5e-07 V | `CLM-MAT-0240` = 0.9 V | 100% | temperature=250 K, vtg=6 V, vbg=8.5 V, device=D1 | substituent=−F |
+| `CLM-EDA-0084` = 0.00032 V | `CLM-MAT-0553` = 0 V | 100% | circuit=2-Stage Miller OTA, device_count=10, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | material=Td-WTe2 |
 
-_and 238 more_
+_and 262 more_
 
 ## `wavelength` (581 pair(s))
 

@@ -26,6 +26,68 @@ id: CAND-20261204-0087
 harvested_date: '2026-12-04'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-06'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: On the NVIDIA B300 GPU, Celeritas performs CKKS bootstrapping in 6.55 ms.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - On one B300 GPU, Celeritas reduces CKKS bootstrapping latency from 13.1 ms to 6.55 ms, a 2.0× speedup
+      over Cerium.
+  - statement: Celeritas achieves a 3.79 ms single-ciphertext bootstrapping latency on eight NVIDIA B300
+      GPUs.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - Celeritas executes CKKS bootstrapping in 6.55 ms on one B300, 3.79 ms with multi-GPU scaling, and
+      4.4 ms on the VR200.
+    - 'Table 4: Multi-GPU Scaling of Applications Using Celeritas'
+    - 8×
+    - Bootstrap (ms) 6.55 5.05 4.26 3.79
+  - statement: Celeritas runs CKKS bootstrapping in 4.37 ms on a VR200 GPU.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''VR200 4.37
+      9.40 9.38 13.7 –'''
+    quotes:
+    - VR200 4.37 9.40 9.38 13.7 –
+    - 'Table 2: Single-GPU Bootstrap Time (ms)'
+  - statement: Encrypted BERT-Base execution latency under Celeritas is 13.8 s on one B300 GPU.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - and encrypted BERT-Base executes in 13.8 s.
+    - On one B300 GPU, Celeritas reduces CKKS bootstrapping latency from 13.1 ms to 6.55 ms, a 2.0× speedup
+      over Cerium.
+  - statement: On eight B300 GPUs, ResNet-50 executes an encrypted ImageNet image classification in 0.887
+      s.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - ResNet-50 (s) 2.89 1.95 1.22 0.887
+    - 'Table 4: Multi-GPU Scaling of Applications Using Celeritas'
+    - B300 SXM
+    - 8×
+  - statement: Llama3-8B prefill takes 21.9 s on eight B300 GPUs.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - Llama3-8B Prefill (s) 140 72.7 38.6 21.9
+    - 'Table 4: Multi-GPU Scaling of Applications Using Celeritas'
+    - B300 SXM
+    - 8×
+  - statement: At the B300's default 1,100 W power limit, Celeritas consumes 7.2 J of energy per bootstrap.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - At the B300’s default 1,100 W limit, Celeritas consumes 7.2 J per bootstrap, 42% less than Cerium.
+  - statement: Energy consumption per bootstrap reaches 5.7 J on a B300 GPU at a 600 W power limit.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - Energy is lowest at 600 W (5.7 J).
+    - 'Figure 14: Bootstrap throughput and energy against board power.'
+  tokens:
+    input: 24982
+    output: 2900
+  fetched_chars: 77391

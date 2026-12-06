@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-05.
+Topic code `ARCH`. Last reviewed 2026-12-06.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1331,6 +1331,22 @@ Topic code `ARCH`. Last reviewed 2026-12-05.
   - `CLM-ARCH-0302` · platform RPi 4B · grade B · credibility unknown · measured · as of 2026-12-02
   - sources: SRC-00500
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ 0.15 ns** — Graph-wide locking times in chains and triangular lattices of up to 81 condensates remain below 150 ps.
+  - `CLM-ARCH-0316` · network_size up to 81 condensates, network_topology chains and triangular lattices · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00525
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈0.008 ns** — The ideal triangular cell achieves mutual coherence in approximately 8 ps after local condensation at a lattice constant of 5.6 µm.
+  - `CLM-ARCH-0317` · geometry ideal triangular cell, lattice_constant 5.6 µm · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00525
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈0.012 ns** — Displacing one vertex of an ideal triangle by ϵx = 0.5 µm increases the synchronization delay to approximately 12 ps.
+  - `CLM-ARCH-0318` · displacement_x 0.5 µm, reference_spacing 5.6 µm · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00525
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.026 ns** — In a polariton dyad, the synchronization delay increases to a maximum of 26–28 ps near a separation of d = 4.8–4.9 µm.
+  - `CLM-ARCH-0319` · geometry dyad · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00525
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1408,6 +1424,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 315
-- grades: {'B': 315}
-- distinct sources: 112
+- claims: 319
+- grades: {'B': 319}
+- distinct sources: 113

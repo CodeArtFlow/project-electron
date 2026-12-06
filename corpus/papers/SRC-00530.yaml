@@ -1,0 +1,66 @@
+id: SRC-00530
+title: Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling
+doi: null
+arxiv_id: 2612.06277v1
+url: https://arxiv.org/abs/2612.06277v1
+venue_id: arxiv_api
+authors:
+- name: Habitamu Y. Walelign
+  affiliation: null
+  corresponding: null
+- name: Lokendra S. Dhami
+  affiliation: null
+  corresponding: null
+- name: John M. Nichol
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-06'
+access: full_text
+read_scope: Automated reading. The full PDF text (24,186 characters, 6 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.06277v1 on
+  2026-12-06. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“For our setup, the entire process takes about 90 minutes per value of Vbc.”
+
+  “We cool the device in a Lakeshore SHI-950-LT 4-K cryostat with different bias cool voltages.”
+
+  “We have tested an optimized sample holder with a local heater and thermometer, and preliminary measurements
+  indicate that the cycle time can be reduced to about 15 minutes.”'
+method_summary: '“Here, we introduce an in situ method for determining the energy-dependent interface-trap
+  density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage
+  after cooling under different gate biases.”
+
+  “We validate our protocol both in simulation and by measuring the difference in interface defect density
+  of a Si/SiGe field-effect transistor before and after annealing.”
+
+  “We cool the device in a Lakeshore SHI-950-LT 4-K cryostat with different bias cool voltages. Once the
+  device reaches 4 K, we sweep the gate voltage with a small source-drain bias to find Vth.”'
+limitations: '“BCDE measures only charge that can equilibrate at elevated temperatures and that is frozen
+  at low temperature.”
+
+  “BCDE cannot also distinguish interface from oxide or bulk traps.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 9330
+    output: 1183
+  claims_accepted: 2
+  claims_rejected: 1
+  rejected:
+  - statement: Annealing the Si/SiGe FET for 15 minutes was performed at a temperature of 400 °C in forming
+      gas.
+    reason: 'unit conversion refused: temperature: could not parse 400.0 ''◦ C'': ''◦'' is not defined
+      in the unit registry'
+    quotes:
+    - We tested the same device before and after annealing for 15 minutes at 400◦ C in forming gas.
+    - We experimentally validate the BCDE process using a field-effect transistor (FET) device fabricated
+      on a Si/SiGe heterostructure.
+corrections: []

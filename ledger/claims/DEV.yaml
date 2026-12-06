@@ -3747,3 +3747,241 @@ claims:
       unit: V
     conditions:
       illumination_position: center
+- id: CLM-DEV-0134
+  topic: DEV
+  statement: At an external magnetic field of 0.61 T, the calculated minimum detectable rotation of a
+    graphene ring reaches 240 rad/s.
+  sources:
+  - SRC-00527
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    bext: 0.61 T
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: false
+    as_published:
+      value: 240.0
+      unit: rad/s
+    si_base:
+      value: 240.0
+      unit: Hz
+    display:
+      value: 2.4000000000000003e-07
+      unit: GHz
+    conditions:
+      bext: 0.61 T
+- id: CLM-DEV-0135
+  topic: DEV
+  statement: Applying Equation (6) to the low-field measurement data from Dauber et al. yields a calculated
+    minimum detectable rotation of approximately 6000 rad/s.
+  sources:
+  - SRC-00527
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    source_data: Dauber et al.
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: true
+    as_published:
+      value: 6000.0
+      unit: rad/s
+    si_base:
+      value: 6000.0
+      unit: Hz
+    display:
+      value: 6.0e-06
+      unit: GHz
+    conditions:
+      source_data: Dauber et al.
+- id: CLM-DEV-0136
+  topic: DEV
+  statement: For Bext ≈ 4.1 T applied to the measurement data from Dauber et al., Equation (6) yields
+    a calculated minimum detectable rotation of approximately 3000 rad/s.
+  sources:
+  - SRC-00527
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    source_data: Dauber et al.
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: true
+    as_published:
+      value: 3000.0
+      unit: rad/s
+    si_base:
+      value: 3000.0
+      unit: Hz
+    display:
+      value: 3.0e-06
+      unit: GHz
+    conditions:
+      source_data: Dauber et al.
+- id: CLM-DEV-0137
+  topic: DEV
+  statement: Applying Equation (6) to the data from Iwakiri et al. yields a calculated minimum detectable
+    rotation of approximately 2600 rad/s.
+  sources:
+  - SRC-00527
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    source_data: Iwakiri et al.
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: true
+    as_published:
+      value: 2600.0
+      unit: rad/s
+    si_base:
+      value: 2600.0
+      unit: Hz
+    display:
+      value: 2.6e-06
+      unit: GHz
+    conditions:
+      source_data: Iwakiri et al.
+- id: CLM-DEV-0138
+  topic: DEV
+  statement: Applying Equation (6) to high-field CVD-grown graphene ring data at T = 4 K from Tang et
+    al. yields a calculated minimum detectable rotation of approximately 2600 rad/s.
+  sources:
+  - SRC-00527
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    source_data: AB oscillations in CVD-grown graphene
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: true
+    as_published:
+      value: 2600.0
+      unit: rad/s
+    si_base:
+      value: 2600.0
+      unit: Hz
+    display:
+      value: 2.6e-06
+      unit: GHz
+    conditions:
+      source_data: AB oscillations in CVD-grown graphene
+- id: CLM-DEV-0139
+  topic: DEV
+  statement: For the experimental setup used, the bias-cool threshold measurement process takes about
+    90 minutes per Vbc value.
+  sources:
+  - SRC-00530
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    measurement_setup: Lakeshore SHI-950-LT 4-K cryostat
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 90.0
+      unit: minutes
+    si_base:
+      value: 5400.0
+      unit: s
+    display:
+      value: 5399999999999.999
+      unit: ns
+    conditions:
+      measurement_setup: Lakeshore SHI-950-LT 4-K cryostat
+- id: CLM-DEV-0140
+  topic: DEV
+  statement: With an optimized sample holder featuring a local heater and thermometer, preliminary measurements
+    indicate the cycle time can be reduced to about 15 minutes.
+  sources:
+  - SRC-00530
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-03'
+  created: '2026-12-06'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    sample_holder: optimized sample holder with a local heater and thermometer
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 15.0
+      unit: minutes
+    si_base:
+      value: 900.0
+      unit: s
+    display:
+      value: 899999999999.9999
+      unit: ns
+    conditions:
+      sample_holder: optimized sample holder with a local heater and thermometer

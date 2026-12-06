@@ -1,0 +1,111 @@
+id: SRC-00527
+title: Modeling and design of rotation sensors based on Sagnac interference in graphene
+doi: null
+arxiv_id: 2612.05943v1
+url: https://arxiv.org/abs/2612.05943v1
+venue_id: arxiv_api
+authors:
+- name: Aron W. Cummings
+  affiliation: null
+  corresponding: null
+- name: Grzegorz Hader
+  affiliation: null
+  corresponding: null
+- name: Zitao Tang
+  affiliation: null
+  corresponding: null
+- name: E. H. Yang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-06'
+access: full_text
+read_scope: Automated reading. The full PDF text (44,336 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.05943v1 on
+  2026-12-06. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“As indicated by the red symbol and marker lines, this happens at an external magnetic field
+  of Bext = 0.61 T, where the minimum detectable rotation reaches a value of ωmin = 240 rad/s.”
+
+  “external magnetic field of Bext = 0.61 T”
+
+  “Using quantum transport simulations, as well as by analyzing experimental measurements already in the
+  literature, we demonstrate that the conditions required to realize sensitive gyroscopes via quantum
+  interference in graphene are extremely demanding.”
+
+  “Applying Eq. (6) to their data, and using the same parameters as above, we find ωmin ≈ 6000 rad/s in
+  the low-field regime and ωmin ≈ 3000 rad/s for Bext ≈ 4.1 T.”
+
+  “In the first example, Dauber et al. measured an hBN-encapsulated graphene ring”
+
+  “Even so, applying Eq. (6) leads to ωmin ≈ 2600 rad/s.”
+
+  “Iwakiri et al. used electrostatic gating to define a ring in hBN-encapsulated bilayer graphene (BLG)
+  [41].”
+
+  “In a ring with r = 400 nm and wgr = 400 nm, at high fields they found conductance oscillations of G
+  ≈ 1.5 ± 0.05 e2/h. Using Eq. (6), this yields ωmin ≈ 2600 rad/s.”
+
+  “AB oscillations in CVD-grown graphene at an elevated temperature, T = 4 K [42].”'
+method_summary: '“To calculate the magnetoresistance of such structures, we construct the graphene Hamiltonian
+  at a given magnetic field B following Eqs. (7) and (8), and then build a ring with attached input and
+  output leads.”
+
+  “Next, we use the kwant [30] simulation package to calculate transport through the ring at a particular
+  carrier density n, characterized by the energy E.”'
+limitations: '“We find that in general, there are considerable material and engineering challenges that
+  must be overcome to use electron interference in graphene for gyroscope applications.”
+
+  “As shown here, the inclusion of dephasing degrades the sensing resolution; at r = 400 nm, this increases
+  ωmin from 9 → 32 rad/s.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15138
+    output: 3735
+  claims_accepted: 5
+  claims_rejected: 3
+  rejected:
+  - statement: For a 25-nm-wide ring at n ≈ 4.4×1011 cm−2 without disorder, the simulated minimum detectable
+      rotation is approximately 0.2 rad/s.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''In Fig. 3(b),
+      where we consider the case of the 25-nm-wide ring at n ≈'''
+    quotes:
+    - In Fig. 3(b), where we consider the case of the 25-nm-wide ring at n ≈ 4.4 × 1011 cm−2, for which
+      ωmin ≈ 0.2 rad/s in the absence of disorder (shown as the open red symbol).
+    - Using quantum transport simulations, as well as by analyzing experimental measurements already in
+      the literature, we demonstrate that the conditions required to realize sensitive gyroscopes via
+      quantum interference in graphene are extremely
+    - 25-nm-wide ring
+    - n ≈ 4.4 × 1011 cm−2
+  - statement: In a simulated clean graphene ring with wL = wgr = 100 nm, E = 0.1 eV, and r = 400 nm,
+      the minimum detectable rotation reaches 9 rad/s.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In panel (b) we consider the more easily fabricatable ring with wL = wgr = 100 nm at E = 0.1 eV.
+      In the clean case, this ring also exhibits 1/r2 improvement, reaching ωmin = 9 rad/s at r = 400
+      nm.
+    - Using quantum transport simulations, as well as by analyzing experimental measurements already in
+      the literature, we demonstrate that the conditions required to realize sensitive gyroscopes via
+      quantum interference in graphene are extremely
+    - wL = wgr = 100 nm
+    - E = 0.1 eV
+  - statement: Including dephasing with a dephasing length of 2 µm increases the simulated minimum detectable
+      rotation of the r = 400 nm ring from 9 rad/s to 32 rad/s.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - As shown here, the inclusion of dephasing degrades the sensing resolution; at r = 400 nm, this increases
+      ωmin from 9 → 32 rad/s.
+    - Using quantum transport simulations, as well as by analyzing experimental measurements already in
+      the literature, we demonstrate that the conditions required to realize sensitive gyroscopes via
+      quantum interference in graphene are extremely
+    - dephasing length of lϕ = 2 µm
+    - r = 400 nm
+corrections: []

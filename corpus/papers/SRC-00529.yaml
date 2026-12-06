@@ -1,0 +1,103 @@
+id: SRC-00529
+title: Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the
+  Weyl Semimetal WTe$_2$
+doi: null
+arxiv_id: 2612.06166v1
+url: https://arxiv.org/abs/2612.06166v1
+venue_id: arxiv_api
+authors:
+- name: Jinghang Dai
+  affiliation: null
+  corresponding: null
+- name: Han Huang
+  affiliation: null
+  corresponding: null
+- name: Gustavo Alvarez
+  affiliation: null
+  corresponding: null
+- name: Joyce Christiansen-Salameh
+  affiliation: null
+  corresponding: null
+- name: Danrui Ni
+  affiliation: null
+  corresponding: null
+- name: Ahmet Alatas
+  affiliation: null
+  corresponding: null
+- name: Mario Medina
+  affiliation: null
+  corresponding: null
+- name: Carla Slebodnick
+  affiliation: null
+  corresponding: null
+- name: Robert J. Cava
+  affiliation: null
+  corresponding: null
+- name: Zhiting Tian
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-03'
+retrieved_date: '2026-12-06'
+access: full_text
+read_scope: Automated reading. The full PDF text (39,664 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.06166v1 on
+  2026-12-06. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“According to Ref. [19], we set µ(297K) = 45meV and µ(17K) ∼= 0meV.”
+
+  “In this work, we report experimental measurements of phonon mode-resolved EPC in Weyl semimetal Td-WTe2”'
+method_summary: '“The crystals of WTe2 were synthesized by the vapor transport method [10].”
+
+  “We carried out the IXS measurement in the transmission geometry (Fig. 1 (a)) at Advanced Photon Source,
+  Argonne National Laboratory.”
+
+  “We fitted the IXS data with the damped harmonic oscillation (DHO) model to extract the phonon frequency
+  and linewidth [42–45].”
+
+  “First-principles calculations provide electronic band structure, phonon dispersion, lifetimes, and
+  lattice thermal conductivity [46–48].”
+
+  “Since ARPES can only access occupied bands, we used DFT calculations with the WIEN2K code [49], employing
+  FP-LAPW+LO method (detail included in SI), to obtain the electronic band structure containing both occupied
+  and unoccupied band information.”
+
+  “According to Ref. [19], we set µ(297K) = 45meV and µ(17K) ∼= 0meV.”
+
+  “we calculated the lattice thermal conductivity of WTe2 in both [100] direction and [010] direction
+  by solving the phonon Boltzmann transport equation using ShengBTE [51] (Fig. 6).”'
+limitations: '“While INS provides direct phonon dispersion measurements, it is unsuitable for very small
+  samples due to low cross sections.”
+
+  “Other methods like optical pump-probe and scanning tunneling microscopy offer high spatial or temporal
+  resolution yet lack comprehensive momentum-space information [25].”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13097
+    output: 1480
+  claims_accepted: 1
+  claims_rejected: 2
+  rejected:
+  - statement: The chemical potential of Td-WTe2 at 297 K is 45 meV.
+    reason: the value 0.045 does not appear in any of the claim's quotes
+    quotes:
+    - According to Ref. [19], we set µ(297K) = 45meV and µ(17K) ∼= 0meV.
+    - In this work, we report experimental measurements of phonon mode-resolved EPC in Weyl semimetal
+      Td-WTe2
+    - µ(297K) = 45meV
+  - statement: The thermal expansion of WTe2 between 17 K and 297 K is only 0.23%.
+    reason: the statement contains the number 17, which none of its quotes contain
+    quotes:
+    - Since the measured dispersion at both temperatures match well with each other and the thermal expansion
+      of WTe2 between these two temperatures is only 0.23% [7, 50], we conclude that there is no observable
+      phonon softening or hardening upon
+    - thermal expansion of WTe2 between these two temperatures is only 0.23%
+    - IXS data at both 297 K and 17 K
+corrections: []

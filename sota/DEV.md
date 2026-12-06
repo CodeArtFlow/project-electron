@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-05.
+Topic code `DEV`. Last reviewed 2026-12-06.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -72,6 +72,28 @@ Topic code `DEV`. Last reviewed 2026-12-05.
 - **3.04e-05 GHz** — The FEA simulation predicts a resonance frequency of 30.4 kHz for the thin-film TFE P3F LN transducer.
   - `CLM-DEV-0102` · device_type TFE P3F LN transducer · grade B · credibility unknown · simulated · as of 2026-11-09
   - sources: SRC-00356
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **2.4e-07 GHz** — At an external magnetic field of 0.61 T, the calculated minimum detectable rotation of a graphene ring reaches 240 rad/s.
+  - `CLM-DEV-0134` · bext 0.61 T · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00527
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈6e-06 GHz** — Applying Equation (6) to the low-field measurement data from Dauber et al. yields a calculated minimum detectable rotation of approximately 6000 rad/s.
+  - `CLM-DEV-0135` · source_data Dauber et al. · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00527
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0194 — see the open register
+- **≈3e-06 GHz** — For Bext ≈ 4.1 T applied to the measurement data from Dauber et al., Equation (6) yields a calculated minimum detectable rotation of approximately 3000 rad/s.
+  - `CLM-DEV-0136` · source_data Dauber et al. · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00527
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0194 — see the open register
+- **≈2.6e-06 GHz** — Applying Equation (6) to the data from Iwakiri et al. yields a calculated minimum detectable rotation of approximately 2600 rad/s.
+  - `CLM-DEV-0137` · source_data Iwakiri et al. · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00527
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈2.6e-06 GHz** — Applying Equation (6) to high-field CVD-grown graphene ring data at T = 4 K from Tang et al. yields a calculated minimum detectable rotation of approximately 2600 rad/s.
+  - `CLM-DEV-0138` · source_data AB oscillations in CVD-grown graphene · grade B · credibility unknown · simulated · as of 2026-12-03
+  - sources: SRC-00527
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
@@ -542,6 +564,14 @@ Topic code `DEV`. Last reviewed 2026-12-05.
   - `CLM-DEV-0129` · measurement_type full width at half maximum (FWHM) · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00484
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈5.4e+12 ns** — For the experimental setup used, the bias-cool threshold measurement process takes about 90 minutes per Vbc value.
+  - `CLM-DEV-0139` · measurement_setup Lakeshore SHI-950-LT 4-K cryostat · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00530
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈9e+11 ns** — With an optimized sample holder featuring a local heater and thermometer, preliminary measurements indicate the cycle time can be reduced to about 15 minutes.
+  - `CLM-DEV-0140` · sample_holder optimized sample holder with a local heater and thermometer · grade B · credibility unknown · measured · as of 2026-12-03
+  - sources: SRC-00530
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -641,9 +671,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0191` — length_device: _unexamined; classification pending_
   - claims: CLM-DEV-0132, CLM-PROC-0065
   - missing data: `not yet named`
+- `CFL-0194` — frequency: _unexamined; classification pending_
+  - claims: CLM-DEV-0135, CLM-DEV-0136
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 130
-- grades: {'B': 130}
-- distinct sources: 55
+- claims: 137
+- grades: {'B': 137}
+- distinct sources: 57
