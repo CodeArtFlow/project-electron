@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-06.
+Topic code `MAT`. Last reviewed 2026-12-07.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -405,6 +405,34 @@ Topic code `MAT`. Last reviewed 2026-12-06.
   - `CLM-MAT-0548` · model full saturation equation · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00523
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.0033149 fJ** — The calculated zero-crossing energy of the real part of the macroscopic dielectric tensor (Re εM) for bulk orthorhombic GeS along the x-axis is 20.69 eV.
+  - `CLM-MAT-0554` · material GeS · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0195 — see the open register
+- **0.00332131 fJ** — The calculated zero-crossing energy of Re εM for bulk orthorhombic GeS along the y-axis is 20.73 eV.
+  - `CLM-MAT-0555` · material GeS · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0196 — see the open register
+- **0.00332291 fJ** — The calculated zero-crossing energy of Re εM for bulk orthorhombic GeS along the z-axis is 20.74 eV.
+  - `CLM-MAT-0556` · material GeS · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0197 — see the open register
+- **0.00289834 fJ** — The calculated zero-crossing energy of Re εM for bulk orthorhombic GeSe along the x-axis is 18.09 eV.
+  - `CLM-MAT-0557` · material GeSe, axis x · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.00348313 fJ** — The calculated zero-crossing energy of Re εM for bulk orthorhombic black phosphorus along the x-axis is 21.74 eV.
+  - `CLM-MAT-0558` · material bP, axis x · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **8.01088e-06 fJ** — The calculated total ENZ energetic splitting for bulk orthorhombic GeS is 50 meV.
+  - `CLM-MAT-0559` · material GeS · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00533
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0195, CFL-0196, CFL-0197 — see the open register
 
 ### frequency
 
@@ -2605,9 +2633,18 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0193` — energy: _unexamined; classification pending_
   - claims: CLM-MAT-0532, CLM-MAT-0534
   - missing data: `not yet named`
+- `CFL-0195` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0554, CLM-MAT-0559
+  - missing data: `not yet named`
+- `CFL-0196` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0555, CLM-MAT-0559
+  - missing data: `not yet named`
+- `CFL-0197` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0556, CLM-MAT-0559
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 553
-- grades: {'B': 553}
-- distinct sources: 192
+- claims: 559
+- grades: {'B': 559}
+- distinct sources: 193

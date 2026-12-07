@@ -27,6 +27,73 @@ id: CAND-20261207-0088
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The 64-symbol-parallel proposed ASIC encoder reduces post-route cell area by 43.46% relative
+      to SelConst-FFT.
+    reason: the value -43.46 does not appear in any of the claim's quotes
+    quotes:
+    - The 64-symbol-parallel ASIC encoder reduces post-route cell area by 43.46%–60.14% and estimated
+      power by 47.02%–55.43% relative to these baselines.
+    - Relative to SelConst-FFT, cell area and estimated total power are reduced by 26.67% and 19.36% at
+      P = 32, respectively; at P = 64, the reductions increase to 43.46% and 47.02%.
+    - 64-symbol-parallel
+    - Relative to SelConst-FFT
+  - statement: ' relative to SelConst-FFT, estimated total power for the proposed ASIC encoder at 64-symbol
+      parallelism is reduced by 47.02%.'
+    reason: the value -47.02 does not appear in any of the claim's quotes
+    quotes:
+    - Relative to SelConst-FFT, cell area and estimated total power are reduced by 26.67% and 19.36% at
+      P = 32, respectively; at P = 64, the reductions increase to 43.46% and 47.02%.
+    - at P = 64
+    - Relative to SelConst-FFT
+    - proposed ASIC encoder
+  - statement: At 64-symbol parallelism, the proposed ASIC encoder achieves standard-cell area of 17471.678
+      µm2.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 64 Proposed MRMT+FFT 17471.678 5.161 0.010 6.2082 0.3560
+    - TABLE III POST-ROUTE ASIC ENCODER RESULTS AT 100 MHZ.
+    - '64'
+    - Proposed MRMT+FFT
+  - statement: At 64-symbol parallelism, the proposed ASIC encoder has an estimated total power of 6.2082
+      mW.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 64 Proposed MRMT+FFT 17471.678 5.161 0.010 6.2082 0.3560
+    - TABLE III POST-ROUTE ASIC ENCODER RESULTS AT 100 MHZ.
+    - '64'
+    - Proposed MRMT+FFT
+  - statement: For P = 64, the proposed ASIC encoder uses 58.81% less cell area than GenMul-FFT.
+    reason: the value -58.81 does not appear in any of the claim's quotes
+    quotes:
+    - For P = 64, the proposed ASIC encoder uses 58.81% less cell area and has 52.65% lower estimated
+      power than GenMul-FFT.
+    - P = 64
+    - than GenMul-FFT
+    - proposed ASIC encoder
+  - statement: For P = 64, the proposed ASIC encoder has 52.65% lower estimated power than GenMul-FFT.
+    reason: the value -52.65 does not appear in any of the claim's quotes
+    quotes:
+    - For P = 64, the proposed ASIC encoder uses 58.81% less cell area and has 52.65% lower estimated
+      power than GenMul-FFT.
+    - P = 64
+    - than GenMul-FFT
+    - proposed ASIC encoder
+  tokens:
+    input: 21843
+    output: 2360
+  fetched_chars: 61735

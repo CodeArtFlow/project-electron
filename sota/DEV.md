@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-06.
+Topic code `DEV`. Last reviewed 2026-12-07.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 

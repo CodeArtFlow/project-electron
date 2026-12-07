@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.06908v1
 doi: null
-title: Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$_3$ films
-  on Si substrate
+title: Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$_3$ films on Si substrate
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-04'
@@ -26,6 +25,53 @@ id: CAND-20261207-0105
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The thermal conductivity of crystalline SrTiO3 thin films is about 2 W m-1 K-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 2.0 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - The thermal conductivity of the c-SrTiO3 films is about 2 W m−1 K−1.
+    - We experimentally investigate crystallinity-dependent thermal transport across the SrTiO3 films
+      using the time-domain thermoreflectance technique13.
+  - statement: The thermal conductivity of amorphous SrTiO3 thin films is determined to be approximately
+      0.26 W m-1 K-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 0.26 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - Interestingly, the thermal conductivity of the a-SrTiO3 thin film is determined to be as low as
+      ~0.26 W m−1 K−1
+    - We experimentally investigate crystallinity-dependent thermal transport across the SrTiO3 films
+      using the time-domain thermoreflectance technique13.
+    - the thermal conductivity of the a-SrTiO3 thin film is determined to be as low as ~0.26 W m−1 K−1
+  - statement: The zero-thickness conductance Gd=0 of a-SrTiO3 is approximately 150 MW m-2 K-1.
+    reason: 'unit conversion refused: contact_resistivity: could not parse 150.0 ''MW m−2 K−1'': ''m−2''
+      is not defined in the unit registry'
+    quotes:
+    - The Gd=0 of a-SrTiO3 (~150 MW m−2 K−1) is approximately twice as large as that of c-SrTiO3 (~70
+      MW m−2 K−1).
+    - We experimentally investigate crystallinity-dependent thermal transport across the SrTiO3 films
+      using the time-domain thermoreflectance technique13.
+    - The Gd=0 of a-SrTiO3 (~150 MW m−2 K−1)
+  - statement: The zero-thickness conductance Gd=0 of c-SrTiO3 is approximately 70 MW m-2 K-1.
+    reason: 'unit conversion refused: contact_resistivity: could not parse 70.0 ''MW m−2 K−1'': ''m−2''
+      is not defined in the unit registry'
+    quotes:
+    - The Gd=0 of a-SrTiO3 (~150 MW m−2 K−1) is approximately twice as large as that of c-SrTiO3 (~70
+      MW m−2 K−1).
+    - We experimentally investigate crystallinity-dependent thermal transport across the SrTiO3 films
+      using the time-domain thermoreflectance technique13.
+    - c-SrTiO3 (~70 MW m−2 K−1)
+  tokens:
+    input: 11713
+    output: 1313
+  fetched_chars: 35018

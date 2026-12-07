@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.07031v1
 doi: null
-title: Ab initio calculations of the intrinsic anomalous Hall and Nernst conductivities
-  for itinerant ferromagnets based on quasiparticle self-consistent $GW$ method
+title: Ab initio calculations of the intrinsic anomalous Hall and Nernst conductivities for itinerant
+  ferromagnets based on quasiparticle self-consistent $GW$ method
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-04'
@@ -26,6 +26,75 @@ id: CAND-20261207-0094
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Calculations based on QSGW give an intrinsic anomalous Hall conductivity of 928 Ω−1 · cm−1
+      for BCC Fe.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 2.24
+      928 0.02'''
+    quotes:
+    - QSGW 2.24 928 0.02
+    - BCC Fe GGA 2.23 756 −0.26
+  - statement: Calculations based on GGA yield an intrinsic anomalous Hall conductivity of 756 Ω−1 · cm−1
+      for BCC Fe.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''BCC Fe GGA
+      2.23 756 −0.26'''
+    quotes:
+    - BCC Fe GGA 2.23 756 −0.26
+  - statement: QSGW calculations give an anomalous Nernst conductivity of 4.61 A · m−1 · K−1 for D03 Fe3Ga
+      at T = 300 K.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 6.12
+      1.45 2.16 620 4.61'''
+    quotes:
+    - QSGW 6.12 1.45 2.16 620 4.61
+    - Fe3Ga GGA 6.24 1.62 1.95 832 2.93
+    - ANC αxy at T = 300 K (in A · m−1 · K−1)
+  - statement: GGA calculations yield an anomalous Nernst conductivity of 2.93 A · m−1 · K−1 for D03 Fe3Ga
+      at T = 300 K.
+    reason: 'unit conversion refused: current: could not parse 2.93 ''A · m−1 · K−1'': ''m−1'' is not
+      defined in the unit registry'
+    quotes:
+    - Fe3Ga GGA 6.24 1.62 1.95 832 2.93
+    - ANC αxy at T = 300 K (in A · m−1 · K−1)
+  - statement: QSGW calculations give an intrinsic anomalous Hall conductivity of 620 Ω−1 · cm−1 for D03
+      Fe3Ga.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 6.12
+      1.45 2.16 620 4.61'''
+    quotes:
+    - QSGW 6.12 1.45 2.16 620 4.61
+    - Fe3Ga GGA 6.24 1.62 1.95 832 2.93
+  - statement: QSGW calculations give an intrinsic anomalous Hall conductivity of −1127 Ω−1 · cm−1 for
+      FCC Ni.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 0.80
+      −1127 10.78'''
+    quotes:
+    - QSGW 0.80 −1127 10.78
+    - FCC Ni GGA 0.61 −2082 −3.49
+  - statement: QSGW calculations yield an intrinsic anomalous Hall conductivity of 552 Ω−1 · cm−1 for
+      HCP Co.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 1.76
+      552 0.89'''
+    quotes:
+    - QSGW 1.76 552 0.89
+    - HCP Co GGA 1.60 490 0.10
+  - statement: QSGW calculations give an anomalous Nernst conductivity of 3.38 A · m−1 · K−1 for D03 Fe3Al
+      at T = 300 K.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''QSGW 6.06
+      1.46 2.12 364 3.38'''
+    quotes:
+    - QSGW 6.06 1.46 2.12 364 3.38
+    - Fe3Al GGA 6.02 1.56 1.95 268 2.02
+    - ANC αxy at T = 300 K (in A · m−1 · K−1)
+  tokens:
+    input: 37515
+    output: 2930
+  fetched_chars: 102533

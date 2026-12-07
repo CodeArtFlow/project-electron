@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.07184v1
 doi: null
-title: Hopf Criticality from the Static Current-Voltage Curve in a Memristive Oscillator
-  Model
+title: Hopf Criticality from the Static Current-Voltage Curve in a Memristive Oscillator Model
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-04'
@@ -26,6 +25,36 @@ id: CAND-20261207-0079
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For the NbOx memristor model reference point at bias Va = 9 V, the Hopf critical capacitance
+      is approximately 10.766846 pF and the frequency is approximately 6.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - The reference points are 𝑉𝑉𝑎𝑎 = 9 V (supercritical; equilibrium current 0.321946915 mA, static resistance
+      3.954919 kΩ, differential resistance −1.303662 kΩ, 𝐶𝐶𝐻𝐻 = 10.766846 pF and frequency 6.832444 MHz)
+    - 𝑉𝑉𝑎𝑎 = 9 V
+    - 𝑅𝑅 = 24 kΩ
+    - 𝜏𝜏𝑘𝑘 = 12.05054 ns
+  - statement: For the NbOx memristor model reference point at bias Va = 5 V, the Hopf critical capacitance
+      is approximately 39.330913 pF and the frequency is approximately 2.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - and 𝑉𝑉𝑎𝑎 = 5 V (subcritical; equilibrium current 0.146212560 mA, static resistance 10.196789 kΩ,
+      differential resistance −0.436563 kΩ, 𝐶𝐶𝐻𝐻 = 39.330913 pF and frequency 2.268464 MHz).
+    - 𝑉𝑉𝑎𝑎 = 5 V
+    - 𝑅𝑅 = 24 kΩ
+    - 𝜏𝜏𝑘𝑘 = 12.05054 ns
+  tokens:
+    input: 17202
+    output: 1260
+  fetched_chars: 41366

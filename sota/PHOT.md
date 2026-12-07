@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-06.
+Topic code `PHOT`. Last reviewed 2026-12-07.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -274,6 +274,16 @@ Topic code `PHOT`. Last reviewed 2026-12-06.
   - `CLM-PHOT-0234` · readout_type camera images · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00508
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **198 nm** — Fused nanoparticles in the C2v honeycomb moiré superlattice have a measured length of 198 nm.
+  - `CLM-PHOT-0237` · lattice_symmetry C2v, measurement_tool scanning electron microscope (SEM) · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00532
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0198 — see the open register
+- **≈1030 nm** — The horizontal intensity stripes of the C2v honeycomb moiré superlattice real-space lasing emission have a measured spacing of approximately 1.03 µm.
+  - `CLM-PHOT-0238` · lattice_symmetry C2v, polarization horizontal, pump_fluence 0.326mJ/cm2 · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00532
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0198 — see the open register
 
 ### length die
 
@@ -305,6 +315,22 @@ Topic code `PHOT`. Last reviewed 2026-12-06.
 - **≈0.12 W** — The maximum conversion in the periodic-poling waveguide requires an on-chip pump power of 120 mW.
   - `CLM-PHOT-0081` · device_type waveguide with periodic poling, operating_point maximum conversion · grade B · credibility unknown · measured · as of 2026-10-16
   - sources: SRC-00181
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈5.1e-07 W** — In the low-loss EELS evaluation, the simulated coupling strength |g| is approximately 7, corresponding to an estimated input power of 0.51 µW.
+  - `CLM-PHOT-0236` · regime low-loss · grade B · credibility unknown · simulated · as of 2026-12-04
+  - sources: SRC-00531
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≥ ≈0.0021 W** — The minimum steady-state on-chip spontaneous symmetry breaking onset power measured in the silicon microring circuit is approximately 2.1 mW.
+  - `CLM-PHOT-0244` · circuit_platform silicon microring · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00535
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.0028 W** — The upward-sweep switching threshold measured for resonator pair 1 in the discontinuous response is approximately 2.8 mW.
+  - `CLM-PHOT-0245` · laser_wavelength 1548.89 nm · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00535
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.0035 W** — The upward-sweep switching threshold measured for resonator pair 2 in the discontinuous response is 3.5 mW.
+  - `CLM-PHOT-0246` · laser_wavelength 1550.36 nm, sweep_direction upward · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00535
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### qualitative
@@ -713,6 +739,26 @@ Topic code `PHOT`. Last reviewed 2026-12-06.
   - `CLM-PHOT-0232` · component antenna-based convolution core, footprint 0.2 mm2, modulation_rate 50 GHz · grade B · credibility unknown · projected · as of 2026-12-02
   - sources: SRC-00499
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The measured degree of circular polarization of the pump laser is 43.8%.
+  - `CLM-PHOT-0239` · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00532
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The wafer-averaged responsivity of the O-band Ge-PDs at -1 V bias is 0.991 A/W.
+  - `CLM-PHOT-0240` · bias_voltage -1 V, optical_band O-band · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00534
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The wafer-averaged responsivity of the C-band Ge-PDs at -1 V bias is 0.992 A/W.
+  - `CLM-PHOT-0241` · bias_voltage -1 V, optical_band C-band · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00534
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The average dark current of the O-band Ge-PDs measured at -3 V bias is 3.85 nA.
+  - `CLM-PHOT-0242` · bias_voltage -3 V · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00534
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The average dark current of the C-band Ge-PDs measured at -3 V bias is 14.21 nA.
+  - `CLM-PHOT-0243` · bias_voltage -3 V · grade B · credibility unknown · measured · as of 2026-12-04
+  - sources: SRC-00534
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1041,9 +1087,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0144` — length_device: _unexamined; classification pending_
   - claims: CLM-PHOT-0159, CLM-PHOT-0160
   - missing data: `not yet named`
+- `CFL-0198` — length_device: _unexamined; classification pending_
+  - claims: CLM-PHOT-0237, CLM-PHOT-0238
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 235
-- grades: {'B': 228, 'A': 7}
-- distinct sources: 80
+- claims: 246
+- grades: {'B': 239, 'A': 7}
+- distinct sources: 84

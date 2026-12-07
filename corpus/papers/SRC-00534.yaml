@@ -1,0 +1,89 @@
+id: SRC-00534
+title: Germanium photodetectors with record-high bandwidth-efficiency product for O-band and C-band optical
+  receivers
+doi: null
+arxiv_id: 2612.07112v1
+url: https://arxiv.org/abs/2612.07112v1
+venue_id: arxiv_api
+authors:
+- name: Ting Xia
+  affiliation: null
+  corresponding: null
+- name: Yisheng Jin
+  affiliation: null
+  corresponding: null
+- name: Qifan Wang
+  affiliation: null
+  corresponding: null
+- name: Xiao Hu
+  affiliation: null
+  corresponding: null
+- name: Fengxin Yu
+  affiliation: null
+  corresponding: null
+- name: Baile Chen
+  affiliation: null
+  corresponding: null
+- name: Haiwen Cai
+  affiliation: null
+  corresponding: null
+- name: Wei Chu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-04'
+retrieved_date: '2026-12-07'
+access: full_text
+read_scope: Automated reading. The full PDF text (25,434 characters, 9 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.07112v1 on
+  2026-12-07. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“At −1 V, the wafer-averaged responsivities are 0.991 A/W at O-band”
+
+  “At −1 V, the wafer-averaged responsivities are 0.991 A/W at O-band and 0.992 A/W at C-band”
+
+  “The corresponding average dark currents measured at −3 V are 3.85 nA and 14.21 nA.”'
+method_summary: '“A 3D electromagnetic model incorporating the silicon substrate, BOX, multilayer metal
+  interconnects, and top-layer CPW electrode was established using the commercial software ANSYS HFSS.
+  The two-port S-parameters of the CPW electrode were extracted and subsequently incorporated into the
+  PD equivalent circuit to evaluate the impact of the electrode on the radiofrequency (RF) response.”
+
+  “For the optical heterodyne measurements over the 110-170 GHz range, a single die near the wafer center
+  was selected for both the O-band and C-band PDs, corresponding to die19 in Fig. 4(a) and die15 in Fig.
+  4(d).”'
+limitations: “At −3 V, the O-band PD achieves a 3-dB bandwidth of 170 GHz at 0.5 mA, limited by the maximum
+  measurement frequency of the optical heterodyne setup”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 9595
+    output: 2716
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: The 3-dB bandwidth of the O-band Ge-PD at -3 V bias and 0.5 mA photocurrent is 170 GHz.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Optical heterodyne measurements at a reverse bias of 3 V and a photocurrent of 0.5 mA yield 3-dB
+      bandwidths of 170 GHz in the O-band
+  - statement: The 3-dB bandwidth of the C-band Ge-PD at -3 V bias and 0.5 mA photocurrent is 135 GHz.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Optical heterodyne measurements at a reverse bias of 3 V and a photocurrent of 0.5 mA yield 3-dB
+      bandwidths of 170 GHz in the O-band and reaching 135 GHz in the C-band.
+  - statement: The 3-dB bandwidth of the O-band Ge-PD at 1.5 mA photocurrent is 115 GHz.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - Notably, the devices maintain bandwidths of 115 GHz at a photocurrent of 1.5 mA in the O-band
+  - statement: The 3-dB bandwidth of the C-band Ge-PD at 2 mA photocurrent is 125 GHz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''125 GHz at
+      2 mA in the C-band.'''
+    quotes:
+    - 125 GHz at 2 mA in the C-band.
+corrections: []

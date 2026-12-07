@@ -1,0 +1,106 @@
+id: SRC-00535
+title: Wavelength-addressable spontaneous symmetry breaking in an integrated silicon microring circuit
+doi: null
+arxiv_id: 2612.07123v1
+url: https://arxiv.org/abs/2612.07123v1
+venue_id: arxiv_api
+authors:
+- name: Ruqi Shi
+  affiliation: null
+  corresponding: null
+- name: Geza Kurczveil
+  affiliation: null
+  corresponding: null
+- name: Thomas Van Vaerenbergh
+  affiliation: null
+  corresponding: null
+- name: Peter Bienstman
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-04'
+retrieved_date: '2026-12-07'
+access: full_text
+read_scope: Automated reading. The full PDF text (38,351 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.07123v1 on
+  2026-12-07. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“We measure a minimum steady-state on-chip SSB onset of approximately 2.1 mW.”
+
+  “integrated silicon microring circuit”
+
+  “At the longer wavelength the output jumped and showed hysteresis, with upward switching at approximately
+  2.8 mW for pair 1 and 3.5 mW for pair 2 (Fig. 5b)”
+
+  “Pair 1 is measured at laser wavelengths of 1548.85 nm in (a) and 1548.89 nm in (b)”
+
+  “The upward-sweep switching threshold is approximately 2.8 mW for pair 1 and 3.5 mW for pair 2.”
+
+  “pair 2 is measured at 1550.33 nm in (a) and 1550.36 nm in (b).”
+
+  “upward-sweep switching threshold”'
+method_summary: '“We recorded the linear transmission spectra of the fabricated six-pair circuit at a
+  laser power of −10 dBm.”
+
+  “We slowly sweep the input power across the transition (32 s per ramp, 64 s per up–down cycle).”
+
+  “We shift PS3 away from its calibrated value to set an oblique projection and repeatedly ramp the power
+  from below to above the onset, recording the selected output level.”'
+limitations: '“At the low on-chip input powers used here, these nonlinearities were too weak to drive
+  SSB.”
+
+  “Thermal drift can bias the initial state when it shifts the two ring resonances unequally, since the
+  two fabricated rings may differ in their thermal response.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13116
+    output: 2301
+  claims_accepted: 3
+  claims_rejected: 4
+  rejected:
+  - statement: Resonator pair 1 has a loaded quality factor of approximately 10,832.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - The two pairs used for the SSB measurements had resonance midpoints of 1548.364 and 1549.718 nm,
+      loaded quality factors of approximately 10,832 and 9,748
+    - We recorded the linear transmission spectra of the fabricated six-pair circuit at a laser power
+      of −10 dBm.
+    - Resonator pair 1
+    - laser power of −10 dBm
+  - statement: Resonator pair 2 has a loaded quality factor of approximately 9,748.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - The two pairs used for the SSB measurements had resonance midpoints of 1548.364 and 1549.718 nm,
+      loaded quality factors of approximately 10,832 and 9,748
+    - We recorded the linear transmission spectra of the fabricated six-pair circuit at a laser power
+      of −10 dBm.
+    - Resonator pair 2
+    - laser power of −10 dBm
+  - statement: The thermal-only model predicts a minimum first-pitchfork power of 2.48 mW for resonator
+      pair 1.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - With this calibration and the extracted couplings, the minimum first-pitchfork power of the thermal-only
+      model is 2.48 and 5.67 mW for pairs 1 and 2.
+    - thermal-only model
+    - pairs 1 and 2
+  - statement: The thermal-only model predicts a minimum first-pitchfork power of 5.67 mW for resonator
+      pair 2.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - With this calibration and the extracted couplings, the minimum first-pitchfork power of the thermal-only
+      model is 2.48 and 5.67 mW for pairs 1 and 2.
+    - thermal-only model
+    - pairs 1 and 2
+corrections: []

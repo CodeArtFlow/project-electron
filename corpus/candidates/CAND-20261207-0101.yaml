@@ -29,6 +29,93 @@ id: CAND-20261207-0101
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The height of single layer TiSe2 film grown on BLG is measured to be approximately 0.6
+      nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The height of single layer film is measured to be 0.6 nm (Fig. 2(d)), consistent with the lattice
+      constant c in z direction.
+    - Single layer TiSe2 film grown on bilayer Graphene/SiC(0001) substrates.
+  - statement: The single layer TiSe2/BLG film starts to decompose at a temperature of approximately 350
+      °C.
+    reason: 'unit conversion refused: temperature: could not parse 350.0 ''\uf0b0C'': ''C'' is not defined
+      in the unit registry'
+    quotes:
+    - single layer TiSe2/BLG film which is 350C.
+    - Our experiments were conducted in an Omicron LT-STM (low-temperature scanning tunneling microscopy)
+      system connected with an MBE chamber for in-situ film deposition with a base pressure better than
+      2  10-10 mbar.
+    - Note that the single layer TiSe2/STO film starts to decompose at 550C, much higher than that in
+      single layer TiSe2/BLG film which is 350C.
+  - statement: The single layer TiSe2/STO film starts to decompose at a temperature of 550 °C.
+    reason: 'unit conversion refused: temperature: could not parse 550.0 ''\uf0b0C'': ''C'' is not defined
+      in the unit registry'
+    quotes:
+    - Note that the single layer TiSe2/STO film starts to decompose at 550C, much higher than that in
+      single layer TiSe2/BLG film which is 350C.
+    - Our experiments were conducted in an Omicron LT-STM (low-temperature scanning tunneling microscopy)
+      system connected with an MBE chamber for in-situ film deposition with a base pressure better than
+      2  10-10 mbar.
+  - statement: For single layer TiSe2/BLG film, the Ti 3d peak locates at 0.66 eV.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - This peak locates at 0.66 eV for single layer TiSe2/BLG film, in contrast to the 0.43 eV for the
+      as grown single layer TiSe2/STO film.
+    - Tunneling spectra were measured by disabling the feedback circuit, sweeping the sample bias V, and
+      then extracting the differential conductance dI/dV using a standard lock-in technique with a small
+      bias modulation of 20 meV at 987.5 Hz, unl
+    - A characteristic peak for the unoccupied state (marked by dashed lines) associate with Ti 3d orbitals19,26–28
+      is obvious.
+  - statement: For the as-grown single layer TiSe2/STO film, the Ti 3d peak locates at 0.43 eV.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - This peak locates at 0.66 eV for single layer TiSe2/BLG film, in contrast to the 0.43 eV for the
+      as grown single layer TiSe2/STO film.
+    - Tunneling spectra were measured by disabling the feedback circuit, sweeping the sample bias V, and
+      then extracting the differential conductance dI/dV using a standard lock-in technique with a small
+      bias modulation of 20 meV at 987.5 Hz, unl
+    - A characteristic peak for the unoccupied state (marked by dashed lines) associate with Ti 3d orbitals19,26–28
+      is obvious.
+  - statement: After annealing at 430 °C for 1 h, the Ti 3d peak shifts to 0.39 eV.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - After annealing at 430C for 1 h, it shifts to 0.39 eV.
+    - Tunneling spectra were measured by disabling the feedback circuit, sweeping the sample bias V, and
+      then extracting the differential conductance dI/dV using a standard lock-in technique with a small
+      bias modulation of 20 meV at 987.5 Hz, unl
+    - The as grown single layer TiSe2/STO(111) film is subsequently annealed at 430C, 480C and 530C.
+  - statement: Further annealing at 480 °C pushes the Ti 3d peak to 0.35 eV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Further annealing
+      at 480\uf0b0C and 530\uf0b0C pushes the peak to 0.35 eV and 0.'''
+    quotes:
+    - Further annealing at 480C and 530C pushes the peak to 0.35 eV and 0.29 eV, respectively.
+    - Tunneling spectra were measured by disabling the feedback circuit, sweeping the sample bias V, and
+      then extracting the differential conductance dI/dV using a standard lock-in technique with a small
+      bias modulation of 20 meV at 987.5 Hz, unl
+    - The as grown single layer TiSe2/STO(111) film is subsequently annealed at 430C, 480C and 530C.
+  - statement: Further annealing at 530 °C pushes the Ti 3d peak to 0.29 eV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Further annealing
+      at 480\uf0b0C and 530\uf0b0C pushes the peak to 0.35 eV and 0.'''
+    quotes:
+    - Further annealing at 480C and 530C pushes the peak to 0.35 eV and 0.29 eV, respectively.
+    - Tunneling spectra were measured by disabling the feedback circuit, sweeping the sample bias V, and
+      then extracting the differential conductance dI/dV using a standard lock-in technique with a small
+      bias modulation of 20 meV at 987.5 Hz, unl
+    - The as grown single layer TiSe2/STO(111) film is subsequently annealed at 430C, 480C and 530C.
+  tokens:
+    input: 12109
+    output: 3012
+  fetched_chars: 32249

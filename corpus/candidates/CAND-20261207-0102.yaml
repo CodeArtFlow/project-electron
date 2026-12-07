@@ -30,6 +30,100 @@ id: CAND-20261207-0102
 harvested_date: '2026-12-07'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-07'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The 300 nm thick YBCO/MgO film exhibits an onset superconducting transition temperature
+      (Tconset) of 86.57 K.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - In Fig. 1(g), the superconducting transition temperatures are extracted as Tconset=86.57 K, Tczero=81.34
+      K for the 300 nm YBCO/MgO film
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 300 nm YBCO/MgO film
+    - Tconset=86.57 K
+  - statement: The 300 nm thick YBCO/MgO film exhibits a zero-resistance superconducting transition temperature
+      (Tczero) of 81.34 K.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - In Fig. 1(g), the superconducting transition temperatures are extracted as Tconset=86.57 K, Tczero=81.34
+      K for the 300 nm YBCO/MgO film
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 300 nm YBCO/MgO film
+    - Tczero=81.34 K
+  - statement: The 15 nm thick YBCO/MgO film has an onset superconducting transition temperature (Tconset)
+      of 82.10 K.
+    reason: the value 82.1 does not appear in any of the claim's quotes
+    quotes:
+    - Tconset=82.10 K, Tczero=67.75 K for the 15 nm YBCO/MgO film.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 15 nm YBCO/MgO film
+    - Tconset=82.10 K
+  - statement: The 15 nm thick YBCO/MgO film has a zero-resistance superconducting transition temperature
+      (Tczero) of 67.75 K.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Tconset=82.10 K, Tczero=67.75 K for the 15 nm YBCO/MgO film.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 15 nm YBCO/MgO film
+    - Tczero=67.75 K
+  - statement: Under 532 nm laser illumination, the onset superconducting transition temperature Tconset
+      of the 300 nm YBCO film reaches a minimum of 71.2 K at a power density
+    reason: the statement contains the number 532, which none of its quotes contain
+    quotes:
+    - Further increasing the laser intensity suppresses Tconset to a minimum of 71.2 K at 155.9 mWcm-2.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 300 nm-thick YBCO film
+    - 532 nm laser illumination
+  - statement: For the 300 nm YBCO film under 532 nm laser illumination, increasing the power density
+      to 181.4 mW·cm-2 causes Tconset to recover to 81.6 K.
+    reason: the statement contains the number 300, which none of its quotes contain
+    quotes:
+    - Subsequently, upon increasing the intensity to 181.4 mWcm-2, Tconset rapidly recovers to 81.6 K.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 300 nm-thick YBCO film
+    - 532 nm laser illumination
+  - statement: Under 532 nm laser illumination, Tconset of the 15 nm thick YBCO/MgO film decreases to
+      75.9 K at a power intensity of 155.9 mW·cm-2.
+    reason: the statement contains the number 532, which none of its quotes contain
+    quotes:
+    - Tconset first increases slightly from 81.7 K to 82.1 K, then decreases rapidly to 75.9 K at a power
+      intensity of 155.9 mWcm-2.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 15 nm-thick YBCO/MgO film
+    - 532 nm laser light
+  - statement: Increasing the 532 nm laser power density to 241.8 mW·cm-2 for the 15 nm thick YBCO film
+      results in a second peak in Tconset of 79.1 K.
+    reason: the statement contains the number 532, which none of its quotes contain
+    quotes:
+    - Further increasing the laser intensity to 241.8 mWcm-2 leads to a recovery of Tconset, which reaches
+      a second peak of 79.1 K.
+    - In-plane four-point probe electrical transport measurements were performed in a PPMS DynaCool-14T
+      system using silver paint and Al wire contacts (Fig. S1).
+    - 15 nm-thick YBCO film
+    - 532 nm laser light
+  tokens:
+    input: 9940
+    output: 3238
+  fetched_chars: 28057
