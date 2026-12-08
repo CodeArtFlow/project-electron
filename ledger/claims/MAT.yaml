@@ -15745,3 +15745,37 @@ claims:
       unit: fJ
     conditions:
       material: GeS
+- id: CLM-MAT-0560
+  topic: MAT
+  statement: At the threshold fluence of 0.56 ± 0.04 mJ/cm2, the estimated equilibrium lattice temperature
+    rises by approximately 7 K.
+  sources:
+  - SRC-00537
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    threshold_fluence: 0.56 ± 0.04 mJ/cm2
+  quantity:
+    quantity: temperature_delta
+    bound: upper_bound
+    approximate: true
+    as_published:
+      value: 7.0
+      unit: K
+    si_base:
+      value: 7.0
+      unit: K
+    display:
+      value: 7.0
+      unit: K
+    conditions:
+      threshold_fluence: 0.56 ± 0.04 mJ/cm2

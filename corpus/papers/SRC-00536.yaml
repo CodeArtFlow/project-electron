@@ -1,0 +1,68 @@
+id: SRC-00536
+title: 'AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory
+  Infrastructure'
+doi: null
+arxiv_id: 2612.10291v1
+url: https://arxiv.org/abs/2612.10291v1
+venue_id: arxiv_api
+authors:
+- name: ' Guang'
+  affiliation: null
+  corresponding: null
+- name: ' Yuan'
+  affiliation: null
+  corresponding: null
+- name: ' Qisheng'
+  affiliation: null
+  corresponding: null
+- name: ' Yang'
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-07'
+retrieved_date: '2026-12-08'
+access: full_text
+read_scope: Automated reading. The full PDF text (52,085 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.10291v1 on
+  2026-12-08. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Prefill tok/s per node (computed) 32.2k 34.5k +7%”
+
+  “Our cross-layer analytical model expresses the architecture, system, and hardware layers in one set
+  of step- time, throughput, and cost equations, and derives cost per token from annuitized capital, operating
+  expense, and utilization.”
+
+  “Decode concurrency per GPU 88 99 +13%”
+
+  “Decode tok/s per node 14.8k 15.9k +7%”
+
+  “Fleet tok/s per GPU 1,072 1,148 +7%”
+
+  “$/Mtok(out) at $2 per GPU-hour 0.518 0.484 −7%”'
+method_summary: '“Our cross-layer analytical model expresses the architecture, system, and hardware layers
+  in one set of step- time, throughput, and cost equations, and derives cost per token from annuitized
+  capital, operating expense, and utilization.”
+
+  “We build the model in four steps: (i) reproduce baseline system performance from hardware, deployment,
+  and kernel measurements; (ii) derive the baseline cost; (iii) add each hardware extension as a term
+  in the step-time equation; and (iv) compute the resulting performance and cost.”'
+limitations: '“The laser and channel parameters remain unmeasured.”
+
+  “Contention with all-to-all traffic, network latency, and switch cost are not modeled.”
+
+  “We assume a maximum hit rate of 0.85 and a 300 s reuse window; neither is published for this workload.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 17289
+    output: 1657
+  claims_accepted: 5
+  claims_rejected: 0
+  rejected: []
+corrections: []

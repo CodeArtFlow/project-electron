@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**45436 pair(s)** as of 2026-12-07.
+**45621 pair(s)** as of 2026-12-08.
 
 ## `area_die` (44 pair(s))
 
@@ -171,7 +171,7 @@ _and 5128 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (2023 pair(s))
+## `frequency` (2079 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -216,7 +216,7 @@ _and 5128 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PROC-0032` = 7.9 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | holder_type=two-channel holder, chip_type=Si/Si3N4 chip, metric=-3 dB bandwidth |
 | `CLM-DEV-0072` = 7 GHz | `CLM-MAT-0299` = -7240 GHz | 100% | measurement_method=BLS spectra | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ |
 
-_and 1983 more_
+_and 2039 more_
 
 ## `length_device` (9935 pair(s))
 
@@ -441,7 +441,7 @@ _and 18449 more_
 
 _and 675 more_
 
-## `temperature_delta` (52 pair(s))
+## `temperature_delta` (56 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -476,6 +476,8 @@ _and 675 more_
 | `CLM-DEV-0096` = 0.96 K | `CLM-MAT-0297` = 50 K | 98% | component=Pt injector | dissipated_power=4 W mm-1 |
 | `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0098` = 0.71 K | 98% | gate_bias_vgs=-2.7 V | component=Pt injector |
 | `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0097` = 0.75 K | 98% | gate_bias_vgs=-2.7 V | component=Pt injector |
+| `CLM-MAT-0560` = 7 K | `CLM-PHOT-0091` = 281.6 K | 98% | threshold_fluence=0.56 ± 0.04 mJ/cm2 | device=microdisk, pump_power=12.4 mW |
+| `CLM-MAT-0560` = 7 K | `CLM-PHOT-0086` = 275.2 K | 97% | threshold_fluence=0.56 ± 0.04 mJ/cm2 | external_pump_power=300 μW |
 | `CLM-DEV-0095` = 1.35 K | `CLM-MAT-0297` = 50 K | 97% | component=Pt injector | dissipated_power=4 W mm-1 |
 | `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0096` = 0.96 K | 97% | gate_bias_vgs=-2.7 V | component=Pt injector |
 | `CLM-DEV-0034` = 3 K | `CLM-PHOT-0037` = 0.11 K | 96% | time_after_cooling_onset=10 s | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
@@ -483,10 +485,8 @@ _and 675 more_
 | `CLM-DEV-0034` = 3 K | `CLM-MAT-0297` = 50 K | 94% | time_after_cooling_onset=10 s | dissipated_power=4 W mm-1 |
 | `CLM-DEV-0095` = 1.35 K | `CLM-PHOT-0037` = 0.11 K | 92% | component=Pt injector | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
 | `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0034` = 3 K | 90% | gate_bias_vgs=-2.7 V | time_after_cooling_onset=10 s |
-| `CLM-MAT-0229` = 5 K | `CLM-MAT-0297` = 50 K | 90% | p_mw=128 mW, simulation_type=finite-element simulations | dissipated_power=4 W mm-1 |
-| `CLM-DEV-0024` = 30.4 K | `CLM-PHOT-0091` = 281.6 K | 89% | gate_bias_vgs=-2.7 V | device=microdisk, pump_power=12.4 mW |
 
-_and 12 more_
+_and 16 more_
 
 ## `thermal_conductivity` (7 pair(s))
 
@@ -508,7 +508,7 @@ _and 12 more_
 | `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 100% | data_type=metric packets | core_type=single computing core |
 | `CLM-PHOT-0027` = 8.64e+15 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 81% | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission | core_type=single computing core |
 
-## `time` (7250 pair(s))
+## `time` (7375 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -553,7 +553,7 @@ _and 12 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0007` = 2.17e+08 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_solves=144 solves, layer_matrix_size=578 × 578, hardware=RTX 5090, precision=single precision |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0008` = 2.04e+11 ns | 100% | device_type=FTJ, architecture=Naive | iterations=440 iterations, hardware=desktop processor, precision=double precision |
 
-_and 7210 more_
+_and 7335 more_
 
 ## `voltage` (302 pair(s))
 

@@ -23,6 +23,36 @@ id: CAND-20261208-0128
 harvested_date: '2026-12-08'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-08'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For an exciton gas in the channel model with initial peak density of 2.5×1010 cm−2, mass
+      0.4me, temperature 8 K, interaction strength 1000 meV nm2, potential de
+    reason: the statement contains the number 2.5, which none of its quotes contain
+    quotes:
+    - These give the initial values N0 ≃ 31, τXX ≃ 0.50 ps, and ℓXX/W ≃ 0.17.
+    - The quantum-corrected density nqc(x, y, t) is calculated with the same initial condition and potential,
+      but also includes the equilibrium ℏ2 pressure term in Eq. (6).
+    - npeak = 2.5×1010 cm−2
+    - m = 0.4me
+  - statement: For the same parameters of an exciton cloud funneled into the channel, the ratio of the
+      exciton-exciton mean free path to the channel width 50 nm is approximate
+    reason: the statement contains the number 50, which none of its quotes contain
+    quotes:
+    - These give the initial values N0 ≃ 31, τXX ≃ 0.50 ps, and ℓXX/W ≃ 0.17.
+    - The quantum-corrected density nqc(x, y, t) is calculated with the same initial condition and potential,
+      but also includes the equilibrium ℏ2 pressure term in Eq. (6).
+    - npeak = 2.5×1010 cm−2
+    - m = 0.4me
+  tokens:
+    input: 10663
+    output: 1509
+  fetched_chars: 27737

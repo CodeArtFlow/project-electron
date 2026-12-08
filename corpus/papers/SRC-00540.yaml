@@ -1,0 +1,93 @@
+id: SRC-00540
+title: 'All Roads Lead to Radix: Boosting Address Translation Locality with Accordion Page Tables'
+doi: null
+arxiv_id: 2612.10432v1
+url: https://arxiv.org/abs/2612.10432v1
+venue_id: arxiv_api
+authors:
+- name: Nevena Stojkovic
+  affiliation: null
+  corresponding: null
+- name: Kaiyang Zhao
+  affiliation: null
+  corresponding: null
+- name: Eliot Solomon
+  affiliation: null
+  corresponding: null
+- name: Patrick Coppock
+  affiliation: null
+  corresponding: null
+- name: Dimitrios Skarlatos
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-07'
+retrieved_date: '2026-12-08'
+access: full_text
+read_scope: Automated reading. The full PDF text (87,270 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.10432v1 on
+  2026-12-08. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across a range of workloads, Accordion reduces address translation overhead by 41%, yielding
+  an average 1.13× speedup over radix page tables.”
+
+  “yielding an average 1.13× speedup over radix page tables.”
+
+  “We prototype the OS support for Accordion in Linux and evaluate it via full-system hardware simulation.”
+
+  “Accordion increases power consumption by only 0.4% and area by 0.3%, while the PWC access latency increases
+  by 2 cycles (for the parent placement) compared to the baseline Radix design.”
+
+  “compared to the baseline Radix design.”
+
+  “We used CACTI [6] with 22nm process to model the power, area, and latency of the modified structures.”
+
+  “Compared to Radix, Accordion reduces the page walk memory traffic by 42.3% because it increases the
+  effective coverage of each PWC entry.”
+
+  “Compared to Radix, Accordion reduces the page walk memory traffic by 42.3%”
+
+  “By reducing the number of memory accesses during page walks, Accordion lowers the pressure on the L2
+  cache, achieving 34.4% lower L2 cache MPKI on average compared to Radix and 58.6% lower vs. ECPT.”
+
+  “achieving 34.4% lower L2 cache MPKI on average compared to Radix”'
+method_summary: '“We prototype the OS support for Accordion in Linux and evaluate it via full-system hardware
+  simulation.”
+
+  “We use full-system, cycle-level simulations and model a server with 8 cores and 64 GB of main memory.”
+
+  “We used CACTI [6] with 22nm process to model the power, area, and latency of the modified structures.”'
+limitations: “A limitation of this approach is that the OS must reserve the page table pages for all child
+  nodes under each parent or ensure that the required 4𝐾𝐵× 2𝑂𝐵 contiguous region is available at allocation.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 26991
+    output: 1934
+  claims_accepted: 6
+  claims_rejected: 2
+  rejected:
+  - statement: Accordion increases PWC access latency by 2 cycles for parent placement compared to the
+      baseline Radix design.
+    reason: 'unit conversion refused: time: cannot convert 2.0 cycles to s - Cannot convert from ''turn''
+      (dimensionless) to ''second'' ([time]). A dimensional mismatch means the value was recorded agai'
+    quotes:
+    - Accordion increases power consumption by only 0.4% and area by 0.3%, while the PWC access latency
+      increases by 2 cycles (for the parent placement) compared to the baseline Radix design.
+    - We used CACTI [6] with 22nm process to model the power, area, and latency of the modified structures.
+    - (for the parent placement)
+    - compared to the baseline Radix design.
+  - statement: Accordion-THP achieves an average speedup of 1.07x over Radix-THP.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Accordion-THP
+      consistently outperforms Radix-THP, achieving an average'''
+    quotes:
+    - Accordion-THP consistently outperforms Radix-THP, achieving an average speedup of 1.07× over Radix-THP.
+    - We prototype the OS support for Accordion in Linux and evaluate it via full-system hardware simulation.
+    - achieving an average speedup of 1.07× over Radix-THP.
+corrections: []

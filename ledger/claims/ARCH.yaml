@@ -9046,3 +9046,316 @@ claims:
       unit: ns
     conditions:
       geometry: dyad
+- id: CLM-ARCH-0320
+  topic: ARCH
+  statement: The model calculates a prefill throughput of 34.5k tokens per second per node, which deviates
+    by +7% from the published production figure.
+  sources:
+  - SRC-00536
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    quantity: Prefill tok/s per node (computed)
+- id: CLM-ARCH-0321
+  topic: ARCH
+  statement: The model calculates a decode concurrency per GPU of 99, which deviates by +13% from the
+    published production figure.
+  sources:
+  - SRC-00536
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    quantity: Decode concurrency per GPU
+- id: CLM-ARCH-0322
+  topic: ARCH
+  statement: The model calculates decode throughput of 15.9k tokens per second per node, which deviates
+    by +7% from the published production figure.
+  sources:
+  - SRC-00536
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    quantity: Decode tok/s per node
+- id: CLM-ARCH-0323
+  topic: ARCH
+  statement: The model calculates a fleet throughput of 1,148 tokens per second per GPU, which deviates
+    by +7% from the published production figure.
+  sources:
+  - SRC-00536
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    quantity: Fleet tok/s per GPU
+- id: CLM-ARCH-0324
+  topic: ARCH
+  statement: The model derives a cost per million output tokens of $0.484 at $2 per GPU-hour, which deviates
+    by -7% from the published production figure.
+  sources:
+  - SRC-00536
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    gpu_hourly_cost: $2 per GPU-hour
+- id: CLM-ARCH-0325
+  topic: ARCH
+  statement: Prism reduces overall mean error by 51.2% over pure black-box models.
+  sources:
+  - SRC-00538
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    framework: Prism
+- id: CLM-ARCH-0326
+  topic: ARCH
+  statement: Prism reduces overall mean error by 45.1% over predefined fixed hybrids.
+  sources:
+  - SRC-00538
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    framework: Prism
+    baseline: predefined fixed hybrids
+- id: CLM-ARCH-0327
+  topic: ARCH
+  statement: Prism cuts LLM calls by 66.7% compared with fixed dual-agent polling.
+  sources:
+  - SRC-00538
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    framework: Prism
+    baseline: fixed dual-agent polling
+- id: CLM-ARCH-0328
+  topic: ARCH
+  statement: Prism cuts token usage by 67.7% compared with fixed dual-agent polling.
+  sources:
+  - SRC-00538
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    framework: Prism
+    baseline: fixed dual-agent polling
+- id: CLM-ARCH-0329
+  topic: ARCH
+  statement: The SHARE CMOS logic operates at a clock frequency of 250 MHz.
+  sources:
+  - SRC-00539
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    component: CMOS logic
+  quantity:
+    quantity: frequency
+    bound: exact
+    approximate: false
+    as_published:
+      value: 250.0
+      unit: MHz
+    si_base:
+      value: 250000000.0
+      unit: Hz
+    display:
+      value: 0.25
+      unit: GHz
+    conditions:
+      component: CMOS logic
+- id: CLM-ARCH-0330
+  topic: ARCH
+  statement: Accordion reduces address translation overhead by 41% across a range of workloads.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    comparison_baseline: radix page tables
+- id: CLM-ARCH-0331
+  topic: ARCH
+  statement: Accordion yields an average 1.13x speedup over radix page tables across a range of workloads.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    comparison_baseline: radix page tables
+- id: CLM-ARCH-0332
+  topic: ARCH
+  statement: Accordion increases power consumption by 0.4% compared to the baseline Radix design.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    comparison_baseline: baseline Radix design
+    process_node: 22nm process
+- id: CLM-ARCH-0333
+  topic: ARCH
+  statement: Accordion increases area by 0.3% compared to the baseline Radix design.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    comparison_baseline: baseline Radix design
+    process_node: 22nm process
+- id: CLM-ARCH-0334
+  topic: ARCH
+  statement: Accordion reduces page walk memory traffic by 42.3% compared to Radix.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    comparison_baseline: Radix
+- id: CLM-ARCH-0335
+  topic: ARCH
+  statement: Accordion achieves 34.4% lower L2 cache MPKI on average compared to Radix.
+  sources:
+  - SRC-00540
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-07'
+  created: '2026-12-08'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    comparison_baseline: Radix

@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-07.
+Topic code `ARCH`. Last reviewed 2026-12-08.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -163,6 +163,10 @@ Topic code `ARCH`. Last reviewed 2026-12-07.
   - `CLM-ARCH-0314` · cl 0.5 pF, component fully differential amplifier · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00521
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.25 GHz** — The SHARE CMOS logic operates at a clock frequency of 250 MHz.
+  - `CLM-ARCH-0329` · component CMOS logic · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00539
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -842,6 +846,66 @@ Topic code `ARCH`. Last reviewed 2026-12-07.
   - `CLM-ARCH-0315` · frequency 1 kHz · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00521
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model calculates a prefill throughput of 34.5k tokens per second per node, which deviates by +7% from the published production figure.
+  - `CLM-ARCH-0320` · quantity Prefill tok/s per node (computed) · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00536
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model calculates a decode concurrency per GPU of 99, which deviates by +13% from the published production figure.
+  - `CLM-ARCH-0321` · quantity Decode concurrency per GPU · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00536
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model calculates decode throughput of 15.9k tokens per second per node, which deviates by +7% from the published production figure.
+  - `CLM-ARCH-0322` · quantity Decode tok/s per node · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00536
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model calculates a fleet throughput of 1,148 tokens per second per GPU, which deviates by +7% from the published production figure.
+  - `CLM-ARCH-0323` · quantity Fleet tok/s per GPU · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00536
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model derives a cost per million output tokens of $0.484 at $2 per GPU-hour, which deviates by -7% from the published production figure.
+  - `CLM-ARCH-0324` · gpu_hourly_cost $2 per GPU-hour · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00536
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Prism reduces overall mean error by 51.2% over pure black-box models.
+  - `CLM-ARCH-0325` · framework Prism · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00538
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Prism reduces overall mean error by 45.1% over predefined fixed hybrids.
+  - `CLM-ARCH-0326` · framework Prism, baseline predefined fixed hybrids · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00538
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Prism cuts LLM calls by 66.7% compared with fixed dual-agent polling.
+  - `CLM-ARCH-0327` · framework Prism, baseline fixed dual-agent polling · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00538
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Prism cuts token usage by 67.7% compared with fixed dual-agent polling.
+  - `CLM-ARCH-0328` · framework Prism, baseline fixed dual-agent polling · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00538
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Accordion reduces address translation overhead by 41% across a range of workloads.
+  - `CLM-ARCH-0330` · comparison_baseline radix page tables · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Accordion yields an average 1.13x speedup over radix page tables across a range of workloads.
+  - `CLM-ARCH-0331` · comparison_baseline radix page tables · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Accordion increases power consumption by 0.4% compared to the baseline Radix design.
+  - `CLM-ARCH-0332` · comparison_baseline baseline Radix design, process_node 22nm process · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Accordion increases area by 0.3% compared to the baseline Radix design.
+  - `CLM-ARCH-0333` · comparison_baseline baseline Radix design, process_node 22nm process · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Accordion reduces page walk memory traffic by 42.3% compared to Radix.
+  - `CLM-ARCH-0334` · comparison_baseline Radix · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Accordion achieves 34.4% lower L2 cache MPKI on average compared to Radix.
+  - `CLM-ARCH-0335` · comparison_baseline Radix · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00540
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1424,6 +1488,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 319
-- grades: {'B': 319}
-- distinct sources: 113
+- claims: 335
+- grades: {'B': 335}
+- distinct sources: 117

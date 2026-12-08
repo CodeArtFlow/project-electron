@@ -22,6 +22,32 @@ id: CAND-20261208-0139
 harvested_date: '2026-12-08'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-08'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: In silicon-doped BNNTs, the E2g Raman mode frequency shifts to 1371 cm-1.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - In case of doping with silicon, BNNTs exhibit a shift of the E2g Raman mode from 1376 cm−1 to 1371
+      cm−1.
+    - Seo et al. showed that h-BN has a large redshift of the E2g peak at high temperature... In case
+      of doping with silicon, BNNTs exhibit a shift of the E2g Raman mode from 1376 cm−1 to 1371 cm−1.
+  - statement: Enriched 10B causes a shift in the high-frequency optical mode to 1388 cm-1.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - Enriched 10B blueshifts the dominant high-frequency optical mode from ∼ 1351 cm−1 to ∼ 1388 cm−1
+      (shift of about 37 cm−1 from pure 11B) [Fig. 7(c)].
+    - To assess the effect of doping and isotope substitution on the vibrational spectra of (10, 10) BNNTs,
+      we calculate the RGDOS [24] [Fig. 7] within the mass-approximation method.
+  tokens:
+    input: 14861
+    output: 1047
+  fetched_chars: 43615

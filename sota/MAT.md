@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-07.
+Topic code `MAT`. Last reviewed 2026-12-08.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -2127,6 +2127,10 @@ Topic code `MAT`. Last reviewed 2026-12-07.
   - `CLM-MAT-0324` · field_cooling_field +9 T, current_density 5.38  108 A/m2, current_direction [001] · grade B · credibility unknown · measured · as of 2026-11-10
   - sources: SRC-00331
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≤ ≈7 K** — At the threshold fluence of 0.56 ± 0.04 mJ/cm2, the estimated equilibrium lattice temperature rises by approximately 7 K.
+  - `CLM-MAT-0560` · threshold_fluence 0.56 ± 0.04 mJ/cm2 · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00537
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### thermal conductivity
 
@@ -2645,6 +2649,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 559
-- grades: {'B': 559}
-- distinct sources: 193
+- claims: 560
+- grades: {'B': 560}
+- distinct sources: 194

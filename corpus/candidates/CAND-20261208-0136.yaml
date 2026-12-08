@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.10301v1
 doi: null
-title: How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical
-  Interconnects
+title: How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-07'
@@ -35,6 +34,91 @@ id: CAND-20261208-0136
 harvested_date: '2026-12-08'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-08'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: At 10.3125 Gb/s, an SOA-switched link without distributed timing achieved approximately
+      970 ns receiver/link recovery.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''State-handled
+      SOA link [1]'''
+    quotes:
+    - State-handled SOA link [1]
+    - 10.3125 Gb/s
+    - No distributed timing, distributed timing alone, distributed timing with transition filling
+    - ≈970, ≤6.206, 3.1 ns in separate modes
+  - statement: An SOA-switched link operating at 10.3125 Gb/s with distributed timing achieved link recovery
+      of at most 6.206 ns.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''State-handled
+      SOA link [1]'''
+    quotes:
+    - State-handled SOA link [1]
+    - 10.3125 Gb/s
+    - No distributed timing, distributed timing alone, distributed timing with transition filling
+    - ≈970, ≤6.206, 3.1 ns in separate modes
+  - statement: An SOA-switched link operating at 10.3125 Gb/s with distributed timing and transition filling
+      achieved a recovery time of 3.1 ns.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''State-handled
+      SOA link [1]'''
+    quotes:
+    - State-handled SOA link [1]
+    - 10.3125 Gb/s
+    - No distributed timing, distributed timing alone, distributed timing with transition filling
+    - ≈970, ≤6.206, 3.1 ns in separate modes
+  - statement: The Sirius nanosecond optical switching system configures a 3.84 ns interval for wavelength
+      tuning and cell preamble at 50 Gb/s PAM4.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Sirius [2]'''
+    quotes:
+    - Sirius [2]
+    - 50 Gb/s PAM4
+    - 3.84 ns guard-and-preamble interval
+    - Table I Evidence boundaries for usable optical reconfiguration
+  - statement: Equaliser state caching in a 112 Gb/s PAM4 offset test required 20 extra training symbols,
+      corresponding to approximately 0.36 ns.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Equaliser
+      caching [19]'''
+    quotes:
+    - Equaliser caching [19]
+    - 112 Gb/s PAM4
+    - 20 extra training symbols (≈0.36 ns) in the offset test
+    - Offline DSP at 50 Gb/s [28].
+  - statement: A transmitter-aware feed-forward equaliser achieved convergence in less than 4.5 ns at
+      100 Gb/s gross PAM4.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Transmitter-aware
+      FFE [35]'''
+    quotes:
+    - Transmitter-aware FFE [35]
+    - 100 Gb/s gross PAM4
+    - <4.5 ns convergence
+    - Controller-supplied FFE coefficients, offline DSP
+  - statement: A dual-mode burst receiver operating at 100 Gb/s PAM4 exhibits a reset pulse duration of
+      25.6 ns.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''100 Gb/s
+      PAM4'''
+    quotes:
+    - Dual-mode burst receiver [23]
+    - 100 Gb/s PAM4
+    - 25.6 ns reset pulse. 6.4 ns amplitude settling and 9.6 ns phase lock in the reported PAM4 condition
+    - Real-time integrated receiver with preloaded FFE
+  - statement: At an effective payload rate of 400 Gb/s per GPU interface per direction and 90% reference
+      payload duty, scale-out replays yield median interruption budgets per
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At an effective payload rate of 400 Gb/s per GPU interface per direction and 90% reference payload
+      duty, scale-out replays give median interruption budgets per charged circuit state of 38–139 ns
+      in decode and 23–221 μs in prefill and traini
+    - We reconstruct scale-out expert traffic from MoE traces to quantify the interruption budget, the
+      total added delay that would bring a circuit schedule to a reference payload duty.
+    - effective payload rate of 400 Gb/s per GPU interface per direction
+    - 90% reference payload duty
+  tokens:
+    input: 29194
+    output: 2901
+  fetched_chars: 105305

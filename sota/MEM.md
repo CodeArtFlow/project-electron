@@ -1,6 +1,6 @@
 # Memory — state of the art
 
-Topic code `MEM`. Last reviewed 2026-12-07.
+Topic code `MEM`. Last reviewed 2026-12-08.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -164,6 +164,14 @@ Topic code `MEM`. Last reviewed 2026-12-07.
   - `CLM-MEM-0062` · curriculum Curriculum A, levels 32 · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00488
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The calculated thermal stability at room temperature based on the parameters in Table I is 45.6.
+  - `CLM-MEM-0063` · temperature room temperature, table_i_parameters Table I · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00541
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- For Ku = 0 Jm-3, the out-of-plane anisotropy field takes -10750 Oe.
+  - `CLM-MEM-0064` · ku 0 Jm-3, direction OOP · grade B · credibility unknown · simulated · as of 2026-12-07
+  - sources: SRC-00541
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -281,6 +289,10 @@ Topic code `MEM`. Last reviewed 2026-12-07.
   - `CLM-MEM-0059` · material_phase 1Td, vb 0.33 mV, gamma 1.76×1011 s−1T−1, anisotropy_field 0.6 T · grade B · credibility unknown · simulated · as of 2026-11-19
   - sources: SRC-00403
   - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- **1.15e+09 ns** — The solution time (first-hit of ground state) for the 73-nucleotide alanine tRNA instance is 1.15 s.
+  - `CLM-MEM-0065` · metric solution time (first-hit of ground state) · grade B · credibility unknown · measured · as of 2026-12-07
+  - sources: SRC-00542
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -311,6 +323,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 62
-- grades: {'B': 62}
-- distinct sources: 25
+- claims: 65
+- grades: {'B': 65}
+- distinct sources: 27

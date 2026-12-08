@@ -1,0 +1,132 @@
+id: SRC-00539
+title: 'SHARE: A Stage-Aware Hybrid CAM Accelerator with Redundancy Exploitation for Hyperdimensional
+  Computing'
+doi: null
+arxiv_id: 2612.10378v1
+url: https://arxiv.org/abs/2612.10378v1
+venue_id: arxiv_api
+authors:
+- name: Tingting Gao
+  affiliation: null
+  corresponding: null
+- name: Yuhan He
+  affiliation: null
+  corresponding: null
+- name: Hao Ding
+  affiliation: null
+  corresponding: null
+- name: Qifei Liu
+  affiliation: null
+  corresponding: null
+- name: Jiye Li
+  affiliation: null
+  corresponding: null
+- name: Rui Qiao
+  affiliation: null
+  corresponding: null
+- name: Siheng Lei
+  affiliation: null
+  corresponding: null
+- name: Xiantong Qiu
+  affiliation: null
+  corresponding: null
+- name: Li-Rong Zheng
+  affiliation: null
+  corresponding: null
+- name: Zhuo Zou
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-07'
+retrieved_date: '2026-12-08'
+access: full_text
+read_scope: Automated reading. The full PDF text (40,282 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.10378v1 on
+  2026-12-08. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The CMOS logic is evaluated at 250 MHz with a 0.9-V supply under the TT process corner at
+  room temperature.”
+
+  “The CMOS logic is evaluated at 250 MHz”
+
+  “Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+  using Synopsys Design Compiler and PrimeTime, respectively.”'
+method_summary: '“We evaluate SHARE across five HDC workloads. FBP and MBP reduce encoding and querying
+  operation counts by 38.7% and 35.9%, respectively, and energy by 38.7% and 35.5%, respectively.”
+
+  “The 6T CAM is designed in Cadence Virtuoso using a 22-nm CMOS process design kit (PDK).”
+
+  “The two macros are then characterized at the circuit level in Cadence Spectre to extract their timing
+  and power models, which are incorporated as black-box modules into the synthesis flow.”
+
+  “Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+  using Synopsys Design Compiler and PrimeTime, respectively.”'
+limitations: “For MUTAG, SHARE reduces training energy by 2.3×, although its inference energy is 1.13×
+  higher than that reported in [8].”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14449
+    output: 2570
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: The fabricated IZO TFT device has a channel width of 5 µm and a channel length of 5 µm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''W/L=5um/5um'''
+    quotes:
+    - W/L=5um/5um
+    - (b) Measured transfer and retention characteristics.
+    - IZO thin-film transistor (TFT) structure and fabricated 4T0C CAM array.
+  - statement: The SHARE design occupies an area of 0.98 mm².
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''SHARE occupies
+      0.98 mm2'''
+    quotes:
+    - SHARE occupies 0.98 mm2
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+    - 22-nm CMOS logic
+  - statement: SHARE consumes an average power of 0.62 mW across five datasets.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - consumes 0.62 mW on average across the five datasets.
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+  - statement: The 6T CAM macro bit cell area is 0.47 µm²/bit.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''0.47 µm2/bit'''
+    quotes:
+    - 0.47 µm2/bit
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+    - 6T CAM 64×64-bit macro, 96 macros (all for PM), 0.47 µm2/bit, 0.29 fJ/bit/search
+  - statement: The 4T0C CAM macro bit cell area is 0.19 µm²/bit.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''0.19 µm2/bit'''
+    quotes:
+    - 0.19 µm2/bit
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+    - 4T0C CAM 64×32-bit macro, 192 macros (64 for OM and 128 for AM), 0.19 µm2/bit, 0.35 fJ/bit/search
+  - statement: For the MNIST task, SHARE consumes 2.81 nJ of training energy.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''MNIST: 2.81
+      / 2.84'''
+    quotes:
+    - 'MNIST: 2.81 / 2.84'
+    - SHARE consumes 2.81/2.84 nJ for training/inference
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+  - statement: For the MNIST task, SHARE achieves a training latency of 48.4 µs.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''MNIST: 48.4
+      / 49.1'''
+    quotes:
+    - 'MNIST: 48.4 / 49.1'
+    - Its corresponding latencies are 48.4/49.1 µs
+    - Functional simulation is performed using Synopsys VCS, while synthesis and power analysis are conducted
+      using Synopsys Design Compiler and PrimeTime, respectively.
+corrections: []

@@ -1,0 +1,109 @@
+id: SRC-00542
+title: A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimization
+  in Computational Biology
+doi: null
+arxiv_id: 2612.10587v1
+url: https://arxiv.org/abs/2612.10587v1
+venue_id: arxiv_api
+authors:
+- name: Yihan He
+  affiliation: null
+  corresponding: null
+- name: Shuhan Yang
+  affiliation: null
+  corresponding: null
+- name: Yingna Huang
+  affiliation: null
+  corresponding: null
+- name: Chao Fang
+  affiliation: null
+  corresponding: null
+- name: Youwei Bao
+  affiliation: null
+  corresponding: null
+- name: Xiao Gong
+  affiliation: null
+  corresponding: null
+- name: Jerald Yoo
+  affiliation: null
+  corresponding: null
+- name: Hyunsoo Yang
+  affiliation: null
+  corresponding: null
+- name: Gengchiau Liang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-07'
+retrieved_date: '2026-12-08'
+access: full_text
+read_scope: Automated reading. The full PDF text (61,231 characters, 34 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.10587v1 on
+  2026-12-08. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“We further apply the STT-MTJ-based PIM to a biologically relevant 73-nucleotide alanine tRNA
+  (tRNAAla) sequence containing 37 candidate stems.”
+
+  “The corresponding solution time (first-hit of ground state) is 1.15s, which can be further reduced
+  through appropriate annealing methods.”
+
+  “solution time (first-hit of ground state)”'
+method_summary: “We formulate RNA-SS folding as a maximum-weight independent set problem using a stem-graph
+  representation and directly implement it on an FPGA-controlled STT-MTJ PIM, where intrinsic stochastic
+  magnetization switching enables probabilistic exploration of the energy landscape.”
+limitations: “First, the current FPGA-MTJ implementation relies on digital calculation of coupling interactions,
+  which limits the achievable scalability as problem size increases.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18049
+    output: 1756
+  claims_accepted: 1
+  claims_rejected: 4
+  rejected:
+  - statement: The overall system consumes 0.2 W of dynamic power during the optimization process for
+      the 73-nucleotide alanine tRNA instance.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - We further apply the STT-MTJ-based PIM to a biologically relevant 73-nucleotide alanine tRNA (tRNAAla)
+      sequence containing 37 candidate stems.
+    - During the optimization process, the overall system consumes 0.2 W of dynamic power, with the MTJ
+      array itself accounting for 18.75 𝜇W.
+    - dynamic power
+    - overall system
+  - statement: The MTJ array itself consumes 18.75 𝜇W during the optimization process for the 73-nucleotide
+      alanine tRNA instance.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - We further apply the STT-MTJ-based PIM to a biologically relevant 73-nucleotide alanine tRNA (tRNAAla)
+      sequence containing 37 candidate stems.
+    - During the optimization process, the overall system consumes 0.2 W of dynamic power, with the MTJ
+      array itself accounting for 18.75 𝜇W.
+    - MTJ array itself
+    - 73-nucleotide alanine tRNA (tRNAAla) sequence containing 37 candidate stems
+  - statement: The experimental PIM platform is operated at a clock frequency of 12.5 kHz.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The PIM was operated at a clock frequency of 12.5 kHz.
+    - PIM
+  - statement: The experimental platform achieves an effective spin-update throughput of 3.125×106 spin
+      flips per second with 256 MTJs updating in parallel.
+    reason: 'unit conversion refused: throughput_tool: could not parse 3125000.0 ''spin flips per second'':
+      ''spin'' is not defined in the unit registry'
+    quotes:
+    - With 256 MTJs capable of updating in parallel, the experimental platform can achieve an effective
+      spin-update throughput of 3.125×106 spin flips per second.
+    - 256 MTJs
+corrections: []
