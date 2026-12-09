@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.12816v1
 doi: null
-title: 'Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO:
-  Role of Defect States and Excited State Absorption Processes'
+title: 'Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States
+  and Excited State Absorption Processes'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-08'
@@ -30,6 +30,84 @@ id: CAND-20261209-0112
 harvested_date: '2026-12-09'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-09'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Pristine ZnO has an optical band gap of 3.60 eV.
+    reason: the value 3.6 does not appear in any of the claim's quotes
+    quotes:
+    - UV–Vis absorption spectroscopy revealed a pronounced red shift and significant band-gap narrowing
+      from 3.60 eV for pristine ZnO to 2.57 eV for 1.0% Nd–ZnO–rGO.
+    - pristine ZnO
+  - statement: The 1.0% Nd-ZnO-rGO nanocomposite exhibits an optical band gap of 2.57 eV.
+    reason: 'unit conversion refused: voltage: cannot convert 2.57 eV to V - Cannot convert from ''electron_volt''
+      ([mass] * [length] ** 2 / [time] ** 2) to ''volt'' ([mass] * [length] ** 2 / [time] ** '
+    quotes:
+    - UV–Vis absorption spectroscopy revealed a pronounced red shift and significant band-gap narrowing
+      from 3.60 eV for pristine ZnO to 2.57 eV for 1.0% Nd–ZnO–rGO.
+    - 1.0% Nd–ZnO–rGO
+  - statement: DFT calculations using GGA give a band gap of 0.79 eV for rGO.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The band gap of rGO is determined to be 0.79 eV, as shown in Figure 14a, which is lower than the
+      experimental value.
+    - The computed electronic band structures and partial density of states (PDOS) for rGO, ZnO-rGO, and
+      Nd-doped ZnO-rGO are illustrated in Figure 14a-f.
+    - rGO
+    - DFT computations employing GGA
+  - statement: DFT+U calculation with a Hubbard U of 8 eV determines the band gap of pure ZnO to be 1.99
+      eV.
+    reason: 'unit conversion refused: voltage: cannot convert 1.99 eV to V - Cannot convert from ''electron_volt''
+      ([mass] * [length] ** 2 / [time] ** 2) to ''volt'' ([mass] * [length] ** 2 / [time] ** '
+    quotes:
+    - The band gap was determined to be 1.99 eV, with a Hubbard U value of 8 eV employed to enhance the
+      accuracy of the band gap approximation Figure 14g.
+    - We employed DFT+U to determine the band gap of pure ZnO before assessing the band gap of hetero
+      ZnO-rGO.
+    - pure ZnO
+    - Hubbard U value of 8 eV
+  - statement: DFT calculation gives a band gap of approximately 1.21 eV for the ZnO-rGO heterostructure.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The hybridization between Zn-4s, O-2p, and C-2p enhances the band gap for the heterostructure, and
+      it is almost 1.21 eV 87, Figure 14c.
+    - The computed electronic band structures and partial density of states (PDOS) for rGO, ZnO-rGO, and
+      Nd-doped ZnO-rGO are illustrated in Figure 14a-f.
+    - heterostructure
+  - statement: DFT calculation shows the band gap is reduced to 1.10 eV following Nd doping at the Zn
+      site.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - Following the doping of Nd at the Zn site, the Fermi energy level shifted towards the conduction
+      band as illustrated in Figure 14e, and the band gap reduced to 1.10 eV
+    - The computed electronic band structures and partial density of states (PDOS) for rGO, ZnO-rGO, and
+      Nd-doped ZnO-rGO are illustrated in Figure 14a-f.
+    - doping of Nd at the Zn site
+  - statement: Sample B exhibits an optical limiting onset threshold I_on of 0.40391 kW/cm2 at 650 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Sample B'''
+    quotes:
+    - Sample B
+    - '0.40391'
+    - Nonlinear absorption and optical limiting threshold experiments were carried out utilizing the Z-scan
+      method using a continuous-wave (CW) diode laser operating at 650 nm as the excitation source.
+    - at 650 nm
+  - statement: Sample B exhibits an optical limiting threshold I_th of 4.44 kW/cm2 at 650 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Sample B'''
+    quotes:
+    - Sample B
+    - 4.44 ± 0.02
+    - Nonlinear absorption and optical limiting threshold experiments were carried out utilizing the Z-scan
+      method using a continuous-wave (CW) diode laser operating at 650 nm as the excitation source.
+    - at 650 nm
+  tokens:
+    input: 30664
+    output: 2569
+  fetched_chars: 91050

@@ -3985,3 +3985,309 @@ claims:
       unit: ns
     conditions:
       sample_holder: optimized sample holder with a local heater and thermometer
+- id: CLM-DEV-0141
+  topic: DEV
+  statement: At 25 MHz, the predicted skyrmion radius tracks the MuMax3 ground truth with a mean absolute
+    percentage error of 0.24% ± 0.16%.
+  sources:
+  - SRC-00544
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    drive_frequency: 25 MHz
+    evaluated_parameter: skyrmion radius
+- id: CLM-DEV-0142
+  topic: DEV
+  statement: At 35 MHz, the predicted skyrmion radius tracks the ground truth with a mean absolute percentage
+    error of 0.27% ± 0.22%.
+  sources:
+  - SRC-00544
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    drive_frequency: 35 MHz
+    evaluated_parameter: skyrmion radius
+- id: CLM-DEV-0143
+  topic: DEV
+  statement: The average execution time per 1 ns simulation for the FNO surrogate is 0.093 sec.
+  sources:
+  - SRC-00544
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    simulated_time_step: 1 ns
+    hardware: NVIDIA RTX A6000
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.093
+      unit: sec
+    si_base:
+      value: 0.093
+      unit: s
+    display:
+      value: 92999999.99999999
+      unit: ns
+    conditions:
+      simulated_time_step: 1 ns
+      hardware: NVIDIA RTX A6000
+- id: CLM-DEV-0144
+  topic: DEV
+  statement: The average execution time per 1 ns simulation for MuMax3 is 22.28 sec.
+  sources:
+  - SRC-00544
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    simulated_time_step: 1 ns
+    hardware: NVIDIA RTX A6000
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 22.28
+      unit: sec
+    si_base:
+      value: 22.28
+      unit: s
+    display:
+      value: 22280000000.0
+      unit: ns
+    conditions:
+      simulated_time_step: 1 ns
+      hardware: NVIDIA RTX A6000
+- id: CLM-DEV-0145
+  topic: DEV
+  statement: At an extrapolated frequency of 50 MHz, the predicted topological charge tracks ground truth
+    with a mean absolute percentage error of 0.05% ± 0.02%.
+  sources:
+  - SRC-00544
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    drive_frequency: 50 MHz
+    evaluated_parameter: topological charge Q
+- id: CLM-DEV-0146
+  topic: DEV
+  statement: The multihead network achieves a mean target success rate of 96.7% across 2000 independent
+    target responses.
+  sources:
+  - SRC-00545
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    sample_size: 2000 independent COM targets
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 96.7
+      unit: '%'
+    si_base:
+      value: 0.9670000000000001
+      unit: dimensionless
+    display:
+      value: 96.7
+      unit: percent
+    conditions:
+      sample_size: 2000 independent COM targets
+- id: CLM-DEV-0147
+  topic: DEV
+  statement: A mixture-density network reaches a target success rate of 69.0% on 2000 independent target
+    responses.
+  sources:
+  - SRC-00545
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    eval_method: mixture-density network
+    sample_size: 2000 independent COM targets
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 69.0
+      unit: '%'
+    si_base:
+      value: 0.6900000000000001
+      unit: dimensionless
+    display:
+      value: 69.0
+      unit: percent
+    conditions:
+      eval_method: mixture-density network
+      sample_size: 2000 independent COM targets
+- id: CLM-DEV-0148
+  topic: DEV
+  statement: Gradient-boosted phase regression with half-wavelength enumeration reaches a target success
+    rate of 36.7% on 2000 independent target responses.
+  sources:
+  - SRC-00545
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    eval_method: gradient-boosted phase regression with half-wavelength enumeration
+    sample_size: 2000 independent COM targets
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 36.7
+      unit: '%'
+    si_base:
+      value: 0.36700000000000005
+      unit: dimensionless
+    display:
+      value: 36.7
+      unit: percent
+    conditions:
+      eval_method: gradient-boosted phase regression with half-wavelength enumeration
+      sample_size: 2000 independent COM targets
+- id: CLM-DEV-0149
+  topic: DEV
+  statement: The multihead network finds valid design candidates on at least two gap branches for at least
+    93.8% of the targets.
+  sources:
+  - SRC-00545
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    eval_method: multihead network
+    condition_type: at least two gap branches
+  quantity:
+    quantity: relative_deviation
+    bound: lower_bound
+    approximate: false
+    as_published:
+      value: 93.8
+      unit: '%'
+    si_base:
+      value: 0.938
+      unit: dimensionless
+    display:
+      value: 93.8
+      unit: percent
+    conditions:
+      eval_method: multihead network
+      condition_type: at least two gap branches
+- id: CLM-DEV-0150
+  topic: DEV
+  statement: The median time to generate twenty candidate layouts from a target spectrum is 1.1 ms on
+    a single CPU thread.
+  sources:
+  - SRC-00545
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-08'
+  created: '2026-12-09'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    hardware: one Apple M2 Pro CPU thread
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 1.1
+      unit: ms
+    si_base:
+      value: 0.0011
+      unit: s
+    display:
+      value: 1100000.0
+      unit: ns
+    conditions:
+      hardware: one Apple M2 Pro CPU thread

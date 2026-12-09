@@ -1,0 +1,87 @@
+id: SRC-00543
+title: 'XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq
+  UltraScale+ FPGA'
+doi: null
+arxiv_id: 2612.12488v1
+url: https://arxiv.org/abs/2612.12488v1
+venue_id: arxiv_api
+authors:
+- name: Yu-Chen Chao
+  affiliation: null
+  corresponding: null
+- name: Chi-Chia Tseng
+  affiliation: null
+  corresponding: null
+- name: How-Rern Lin
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-08'
+retrieved_date: '2026-12-09'
+access: full_text
+read_scope: Automated reading. The full PDF text (44,566 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.12488v1 on
+  2026-12-09. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The full system meets timing at 100 MHz with a worst negative slack of +1.979 ns.”
+
+  “worst negative slack of +1.979 ns”
+
+  “The full system (PS, AXI interconnect, memories, and CPU IP) was implemented in Vivado 2022.2 at 100
+  MHz.”'
+method_summary: '“Verification combines an independently written Python ISA reference model with 12 directed
+  testbenches, 64 riscv-arch-test cases, mutation testing, and cycle-by-cycle trace comparison on the
+  board”
+
+  “A controlled out-of-context ablation over 12 implementation runs shows that the instruction costs two
+  DSP48E2 slices, changes LUT and register counts by less than 1.5% at 100 MHz, and is not on the critical
+  path.”'
+limitations: '“The core implements only a subset of RV32I with 4 KB memories, which also keeps the benchmarks
+  small.”
+
+  “The benchmarks are integer kernels without saturation or quantization.”
+
+  “Passing these tests in simulation does not constitute RISC-V certification, and the Zbb references
+  come from QEMU rather than from official signatures.”
+
+  “Ten injected faults are not a complete fault model.”
+
+  “Power figures are tool estimates, the hold slack is small, and no formal verification has been performed.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 16251
+    output: 1621
+  claims_accepted: 1
+  claims_rejected: 3
+  rejected:
+  - statement: Per-repetition cycle counts measured on the board differ from simulation by at most 0.021%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - per-repetition cycle counts measured on the board differ from simulation by at most 0.021%.
+  - statement: The full system estimated total on-chip power is 2.641 W.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The total on-chip power estimated by Vivado is 2.641 W; this figure includes the PS and was not
+      measured.
+    - estimated by Vivado
+  - statement: The full system at 100 MHz achieves a worst hold slack of +0.015 ns.
+    reason: the statement contains the number 100, which none of its quotes contain
+    quotes:
+    - All user-specified timing constraints are met, with a worst negative slack (WNS) of +1.979 ns and
+      a worst hold slack (WHS) of +0.015 ns.
+    - The full system (PS, AXI interconnect, memories, and CPU IP) was implemented in Vivado 2022.2 at
+      100 MHz.
+    - 100 MHz
+    - worst hold slack (WHS) of +0.015 ns
+corrections: []

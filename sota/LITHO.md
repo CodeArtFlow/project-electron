@@ -1,6 +1,6 @@
 # Lithography — state of the art
 
-Topic code `LITHO`. Last reviewed 2026-12-08.
+Topic code `LITHO`. Last reviewed 2026-12-09.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -27,6 +27,14 @@ Topic code `LITHO`. Last reviewed 2026-12-08.
   - `CLM-LITHO-0006` · component lens · grade B · credibility unknown · measured · as of 2026-11-02
   - sources: SRC-00284
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.64 nm** — Sample S9 has an RMS roughness of 0.64 nm.
+  - `CLM-LITHO-0009` · sample S9 · grade B · credibility unknown · measured · as of 2026-12-08
+  - sources: SRC-00546
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **121 nm** — Sample S7 has a film thickness of 121.0 nm.
+  - `CLM-LITHO-0010` · sample S7 · grade B · credibility unknown · measured · as of 2026-12-08
+  - sources: SRC-00546
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -59,6 +67,6 @@ _None._
 
 ## Evidence base
 
-- claims: 8
-- grades: {'B': 8}
-- distinct sources: 3
+- claims: 10
+- grades: {'B': 10}
+- distinct sources: 4

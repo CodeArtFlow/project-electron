@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-08.
+Topic code `MAT`. Last reviewed 2026-12-09.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1811,6 +1811,10 @@ Topic code `MAT`. Last reviewed 2026-12-08.
   - `CLM-MAT-0552` · material 2H-MoTe2 · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00528
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The 1:1 GPTFF-metal model achieves a material-averaged phonon-frequency MAE of 0.0898 THz across eight representative systems compared with DFT.
+  - `CLM-MAT-0561` · reference DFT, model_weights 1:1 model · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00548
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2649,6 +2653,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 560
-- grades: {'B': 560}
-- distinct sources: 194
+- claims: 561
+- grades: {'B': 561}
+- distinct sources: 195

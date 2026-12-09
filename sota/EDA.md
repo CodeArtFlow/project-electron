@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-08.
+Topic code `EDA`. Last reviewed 2026-12-09.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -225,6 +225,10 @@ Topic code `EDA`. Last reviewed 2026-12-08.
   - `CLM-EDA-0102` · tool InFormal, total_properties 936 · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00506
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- In Task 1, removing the testplan component reduces the mutation kill rate to 3%.
+  - `CLM-EDA-0104` · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00547
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -528,6 +532,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 103
-- grades: {'B': 103}
-- distinct sources: 27
+- claims: 104
+- grades: {'B': 104}
+- distinct sources: 28

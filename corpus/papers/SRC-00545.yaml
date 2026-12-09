@@ -1,0 +1,64 @@
+id: SRC-00545
+title: Physics-Informed Learning for Degenerate Inverse Design of Surface Acoustic Wave Resonators
+doi: null
+arxiv_id: 2612.12738v1
+url: https://arxiv.org/abs/2612.12738v1
+venue_id: arxiv_api
+authors:
+- name: Zeji Li
+  affiliation: null
+  corresponding: null
+- name: Yu-Yuan Chen
+  affiliation: null
+  corresponding: null
+- name: Tie-Fu Li
+  affiliation: null
+  corresponding: null
+- name: Yu-xi Liu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-08'
+retrieved_date: '2026-12-09'
+access: full_text
+read_scope: Automated reading. The full PDF text (68,522 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.12738v1 on
+  2026-12-09. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On 2000 independent COM targets, mean target success is 96.7%, com- pared with 69.0% for a
+  mixture-density network and 36.7% for gradient-boosted phase regression with half-wavelength enumeration.”
+
+  “The multihead network finds valid designs on at least two gap branches for 93.8% of the targets.”
+
+  “At design time, a development fit generates twenty candidates from a tar- get spectrum, including descriptor
+  extraction and fabri- cation projection, in a median 1.1 ms on one Apple M2 Pro CPU thread.”'
+method_summary: “A coupling-of-modes (COM) model calibrated by finite-element calculations supplies the
+  training responses and verifies, after fabrication projection, the twenty candidate layouts returned
+  in one network evaluation.”
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 20681
+    output: 2446
+  claims_accepted: 5
+  claims_rejected: 1
+  rejected:
+  - statement: The reference frequency of the resonator device design is 877.81 MHz.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The reference frequency is the IDT band center, f0 = vIDT/ℓ = 877.81 MHz, where vIDT is the calibrated
+      IDT phase velocity.
+    - FEM calculations with pub- lished material constants [29] calibrate the COM coef- ficients of the
+      IDT, floating-reflector, and bare-gap sec- tions [30].
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  4). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

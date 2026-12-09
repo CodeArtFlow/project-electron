@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**45621 pair(s)** as of 2026-12-08.
+**47064 pair(s)** as of 2026-12-09.
 
 ## `area_die` (44 pair(s))
 
@@ -218,7 +218,7 @@ _and 5128 more_
 
 _and 2039 more_
 
-## `length_device` (9935 pair(s))
+## `length_device` (10191 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -235,6 +235,8 @@ _and 2039 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0132` = 6000 nm | 100% | component=fiber delay line | measurement_method=AFM |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0001` = 500 nm | 100% | component=fiber delay line | material=crystalline silicon membrane |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0005` = 3e+06 nm | 100% | component=fiber delay line | beam_profile=Gaussian |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0009` = 0.64 nm | 100% | component=fiber delay line | sample=S9 |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0010` = 121 nm | 100% | component=fiber delay line | sample=S7 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0017` = 0.284 nm | 100% | component=fiber delay line | material=Sb monolayer on SiC(0001) |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0018` = 0.327 nm | 100% | component=fiber delay line | material=Sb monolayer on SiC(0001) |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0020` = 6.4 nm | 100% | component=fiber delay line | regime=partially-reconstructed |
@@ -260,10 +262,8 @@ _and 2039 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0136` = 0.006 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0137` = 0.011 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0138` = 0.005 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0139` = 0.007 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0140` = 0.005 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 9895 more_
+_and 10151 more_
 
 ## `power` (765 pair(s))
 
@@ -326,7 +326,7 @@ _and 725 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (18489 pair(s))
+## `relative_deviation` (19214 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -355,6 +355,7 @@ _and 725 more_
 | `CLM-ARCH-0090` = 67.5 percent | `CLM-MAT-0111` = -60 percent | 189% | baseline=naive MX implementation baseline, technique=OBSR | sample=B1-1 |
 | `CLM-ARCH-0224` = 53 percent | `CLM-MAT-0111` = -60 percent | 188% | mode=greedy | sample=B1-1 |
 | `CLM-MAT-0111` = -60 percent | `CLM-MAT-0252` = 53 percent | 188% | sample=B1-1 | band=NNN, coupling=Λ A, correlation_length=ξ ¯kF = 4 |
+| `CLM-DEV-0147` = 69 percent | `CLM-MAT-0111` = -60 percent | 187% | eval_method=mixture-density network, sample_size=2000 independent COM targets | sample=B1-1 |
 | `CLM-MAT-0481` = -17 percent | `CLM-PHOT-0101` = 14.7 percent | 186% | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG | circuit_design=Design B |
 | `CLM-ARCH-0187` = 70 percent | `CLM-MAT-0111` = -60 percent | 186% | workload=elementwise graph, technique=Symbolic dynamic compilation | sample=B1-1 |
 | `CLM-EDA-0094` = 20.1 percent | `CLM-MAT-0481` = -17 percent | 185% | benchmark_category=processors | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
@@ -369,9 +370,8 @@ _and 725 more_
 | `CLM-ARCH-0210` = 48.24 percent | `CLM-MAT-0111` = -60 percent | 180% | metric=matrix-input storage | sample=B1-1 |
 | `CLM-EDA-0035` = 21.3 percent | `CLM-MAT-0481` = -17 percent | 180% | framework=Dr. RTL, design_count=20 human-written RTL designs | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-ARCH-0229` = 75.23 percent | `CLM-MAT-0111` = -60 percent | 180% | model=Qwen MoE | sample=B1-1 |
-| `CLM-MAT-0111` = -60 percent | `CLM-MAT-0547` = 75.7 percent | 179% | sample=B1-1 | operating_point=reference point |
 
-_and 18449 more_
+_and 19174 more_
 
 ## `resistance` (5 pair(s))
 
@@ -508,7 +508,7 @@ _and 16 more_
 | `CLM-ARCH-0280` = 6.48e+10 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 100% | data_type=metric packets | core_type=single computing core |
 | `CLM-PHOT-0027` = 8.64e+15 wph | `CLM-PHOT-0216` = 1.627e+15 wph | 81% | modulation_format=60-Gbaud PAM4, link_type=single-link WDM transmission | core_type=single computing core |
 
-## `time` (7375 pair(s))
+## `time` (7837 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -538,6 +538,8 @@ _and 16 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0116` = 1.2e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=AI surrogate to perform 5000 MC fittings, parallelization=without any parallelization |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0139` = 5.4e+12 ns | 100% | device_type=FTJ, architecture=Naive | measurement_setup=Lakeshore SHI-950-LT 4-K cryostat |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0140` = 9e+11 ns | 100% | device_type=FTJ, architecture=Naive | sample_holder=optimized sample holder with a local heater and thermometer |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0143` = 9.3e+07 ns | 100% | device_type=FTJ, architecture=Naive | simulated_time_step=1 ns, hardware=NVIDIA RTX A6000 |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0144` = 2.228e+10 ns | 100% | device_type=FTJ, architecture=Naive | simulated_time_step=1 ns, hardware=NVIDIA RTX A6000 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0011` = 1.35e+08 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=cache coherence module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
@@ -550,10 +552,8 @@ _and 16 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0079` = 3.79e+08 ns | 100% | device_type=FTJ, architecture=Naive | path_budget=64 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0081` = 2.5e+10 ns | 100% | device_type=FTJ, architecture=Naive | benchmark=fadd |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0099` = 3.354e+07 ns | 100% | device_type=FTJ, architecture=Naive | entity_count=53,005 |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0007` = 2.17e+08 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_solves=144 solves, layer_matrix_size=578 × 578, hardware=RTX 5090, precision=single precision |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-LITHO-0008` = 2.04e+11 ns | 100% | device_type=FTJ, architecture=Naive | iterations=440 iterations, hardware=desktop processor, precision=double precision |
 
-_and 7335 more_
+_and 7797 more_
 
 ## `voltage` (302 pair(s))
 

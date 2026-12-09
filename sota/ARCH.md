@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-08.
+Topic code `ARCH`. Last reviewed 2026-12-09.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1411,6 +1411,10 @@ Topic code `ARCH`. Last reviewed 2026-12-08.
   - `CLM-ARCH-0319` · geometry dyad · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00525
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **1.979 ns** — The full system at 100 MHz achieves a worst negative slack of +1.979 ns.
+  - `CLM-ARCH-0336` · parameter worst negative slack, system full system · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00543
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1488,6 +1492,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 335
-- grades: {'B': 335}
-- distinct sources: 117
+- claims: 336
+- grades: {'B': 336}
+- distinct sources: 118

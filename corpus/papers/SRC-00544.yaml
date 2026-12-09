@@ -1,0 +1,82 @@
+id: SRC-00544
+title: Fast and Physically Validated Fourier Neural Operator Surrogate for Skyrmion Breathing Dynamics
+doi: null
+arxiv_id: 2612.12522v1
+url: https://arxiv.org/abs/2612.12522v1
+venue_id: arxiv_api
+authors:
+- name: Saadi Sabyasachi
+  affiliation: null
+  corresponding: null
+- name: Md Mahadi Rajib
+  affiliation: null
+  corresponding: null
+- name: Jayasimha Atulasimha
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-08'
+retrieved_date: '2026-12-09'
+access: full_text
+read_scope: Automated reading. The full PDF text (39,115 characters, 24 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.12522v1 on
+  2026-12-09. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Within the defined rollout horizons, the mean absolute percentage errors (MAPE) between the
+  predicted and ground-truth values were 0.24% ± 0.16% and 0.27% ± 0.22% for skyrmion radius, 0.08% ±
+  0.04% and 0.07% ± 0.03% for topological charge, and 0.16% ± 0.11% and 0.25% ± 0.19% for total magnetic
+  energy at 25 and 35 MHz, respectively.”
+
+  “Unseen frequencies of 𝑓5 = 25 𝑀𝐻𝑧 and f6 =35 MHz were used to evaluate interpolation generalization.”
+
+  “were 0.24% ± 0.16% and 0.27% ± 0.22% for skyrmion radius”
+
+  “Average time per 1ns simulation 22.28 sec 0.093 sec”
+
+  “Hardware NVIDIA RTX A6000 NVIDIA RTX A6000”
+
+  “The computational performance of the proposed FNO surrogate was evaluated against MuMax3 using an NVIDIA
+  RTX A6000 GPU.”
+
+  “Within the rollout window, the FNO-predicted skyrmion radius and topological charge 𝑄 track ground
+  truth with mean absolute percentage errors (MAPE) of 0.49% ± 0.37% and 0.05% ± 0.02%, respectively.”
+
+  “The surrogate was further evaluated at 50 MHz, an excitation frequency beyond the training range.”
+
+  “the FNO-predicted skyrmion radius and topological charge 𝑄 track ground truth with mean absolute percentage
+  errors (MAPE) of 0.49% ± 0.37% and 0.05% ± 0.02%, respectively.”'
+method_summary: '“Here, we develop a Fourier Neural Operator (FNO) based machine learning model that learns
+  the complete magnetization evolution of skyrmion breathing dynamics under a time-varying perpendicular
+  magnetic anisotropy (PMA).”
+
+  “The full-field magnetization dynamics generated using MuMax333 serves as the ground truth for training
+  and evaluating the surrogate model.”
+
+  “The computational performance of the proposed FNO surrogate was evaluated against MuMax3 using an NVIDIA
+  RTX A6000 GPU.”'
+limitations: “This study does not consider thermal fluctuations.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14428
+    output: 2550
+  claims_accepted: 5
+  claims_rejected: 1
+  rejected:
+  - statement: The FNO surrogate achieves a computational speedup of approximately 240x compared to MuMax3
+      on an NVIDIA RTX A6000 GPU.
+    reason: the statement contains the number 000, which none of its quotes contain
+    quotes:
+    - Based on these average execution times, the proposed FNO surrogate achieves an approximately 240×
+      speedup over MuMax3, as summarized in Table 1.
+    - The computational performance of the proposed FNO surrogate was evaluated against MuMax3 using an
+      NVIDIA RTX A6000 GPU.
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, simulated:
+  3). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

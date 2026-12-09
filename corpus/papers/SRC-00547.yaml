@@ -1,0 +1,102 @@
+id: SRC-00547
+title: 'AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement'
+doi: null
+arxiv_id: 2612.12814v1
+url: https://arxiv.org/abs/2612.12814v1
+venue_id: arxiv_api
+authors:
+- name: Wenji Fang
+  affiliation: null
+  corresponding: null
+- name: Yuchao Wu
+  affiliation: null
+  corresponding: null
+- name: Zhiyuan Yan
+  affiliation: null
+  corresponding: null
+- name: Mengming Li
+  affiliation: null
+  corresponding: null
+- name: Min Li
+  affiliation: null
+  corresponding: null
+- name: Shang Liu
+  affiliation: null
+  corresponding: null
+- name: Junxian He
+  affiliation: null
+  corresponding: null
+- name: Fengbin Tu
+  affiliation: null
+  corresponding: null
+- name: Hongce Zhang
+  affiliation: null
+  corresponding: null
+- name: Zhiyao Xie
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-08'
+retrieved_date: '2026-12-09'
+access: full_text
+read_scope: Automated reading. The full PDF text (77,242 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.12814v1 on
+  2026-12-09. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“For Task 1, removing the skill library reduces mutation kill rate from 25% to 15%, while removing
+  the testplan further reduces it to 3%.”
+
+  “Generated assertions are evaluated using the JasperGold FPV engine.”'
+method_summary: '“We conduct extensive experiments on 20 RTL designs under a comprehensive industrial
+  evaluation environment, including FPV, coverage analysis, and mutation-based bug detection, demonstrating
+  the effectiveness, robustness, and scalability of AssertLLM-Agent.”
+
+  “Generated assertions are evaluated using the JasperGold FPV engine.”'
+limitations: '“This work assumes using a correct golden RTL code and focuses on assertion quality improvement.”
+
+  “While modern LLMs have demonstrated increasingly strong reasoning and code-generation capabilities,
+  they cannot recover information that is absent from the specification itself.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 21861
+    output: 1287
+  claims_accepted: 1
+  claims_rejected: 3
+  rejected:
+  - statement: For Task 1 pre-RTL single-shot SVA generation, AssertLLM-Agent achieves an average FPV
+      pass rate of 84%, COI coverage of 88%, proof coverage of 55%, formal cove
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In Task 1, AssertLLM-Agent generates 49 SVAs per design on average with an 84% pass rate.
+    - The generated assertions achieve 88% COI coverage on average when evaluated against the reference
+      RTL, showing that specification-only generation can still produce assertions connected to substantial
+      RTL logic.
+    - However, proof coverage, formal coverage, and mutation kill rate remain 55%, 54%, and 25%, respectively.
+    - Generated assertions are evaluated using the JasperGold FPV engine.
+  - statement: For Task 2 post-RTL iterative verification improvement, AssertLLM-Agent achieves an average
+      FPV pass rate of 100%, COI coverage of 95%, proof coverage of 76%, f
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In Task 2, AssertLLM-Agent operates in a different setting where both RTL context and formal-verification
+      feedback are available. Under this verification-quality-improvement setting, the agent generates
+      140 SVAs per design on average and ac
+    - The resulting assertion suites achieve 95% COI coverage, 76% proof coverage, 73% formal coverage,
+      and 92% mutation kill rate on average.
+    - Generated assertions are evaluated using the JasperGold FPV engine.
+    - 'Task 2: Post-RTL iterative verification improvement'
+  - statement: In Task 2, removing iterative refinement reduces the mutation kill rate to 42%.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - In contrast, removing iterative refinement leads to the largest performance drop, reducing mutation
+      kill rate from 92% to 42% and proof/formal coverage from 76%/73% to 61%/63%.
+    - Generated assertions are evaluated using the JasperGold FPV engine.
+    - For Task 2
+    - removing iterative refinement
+corrections: []

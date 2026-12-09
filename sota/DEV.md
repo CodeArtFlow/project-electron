@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-08.
+Topic code `DEV`. Last reviewed 2026-12-09.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -395,6 +395,18 @@ Topic code `DEV`. Last reviewed 2026-12-08.
   - `CLM-DEV-0125` · grade B · credibility unknown · measured · as of 2026-11-19
   - sources: SRC-00419
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- At 25 MHz, the predicted skyrmion radius tracks the MuMax3 ground truth with a mean absolute percentage error of 0.24% ± 0.16%.
+  - `CLM-DEV-0141` · drive_frequency 25 MHz, evaluated_parameter skyrmion radius · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00544
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- At 35 MHz, the predicted skyrmion radius tracks the ground truth with a mean absolute percentage error of 0.27% ± 0.22%.
+  - `CLM-DEV-0142` · drive_frequency 35 MHz, evaluated_parameter skyrmion radius · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00544
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- At an extrapolated frequency of 50 MHz, the predicted topological charge tracks ground truth with a mean absolute percentage error of 0.05% ± 0.02%.
+  - `CLM-DEV-0145` · drive_frequency 50 MHz, evaluated_parameter topological charge Q · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00544
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -437,6 +449,25 @@ Topic code `DEV`. Last reviewed 2026-12-08.
   - `CLM-DEV-0115` · architecture NanoStack CFFET, baseline FFET, vdd 0.7 V, loading without BEOL loading, circuit INVD2 based RO · grade B · credibility unknown · simulated · as of 2026-11-18
   - sources: SRC-00387
   - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
+- **96.7 percent** — The multihead network achieves a mean target success rate of 96.7% across 2000 independent target responses.
+  - `CLM-DEV-0146` · sample_size 2000 independent COM targets · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00545
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0200, CFL-0201 — see the open register
+- **69 percent** — A mixture-density network reaches a target success rate of 69.0% on 2000 independent target responses.
+  - `CLM-DEV-0147` · eval_method mixture-density network, sample_size 2000 independent COM targets · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00545
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0200 — see the open register
+- **36.7 percent** — Gradient-boosted phase regression with half-wavelength enumeration reaches a target success rate of 36.7% on 2000 independent target responses.
+  - `CLM-DEV-0148` · eval_method gradient-boosted phase regression with half-wavelength enumeration, sample_size 2000 independent COM targets · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00545
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0201 — see the open register
+- **≥ 93.8 percent** — The multihead network finds valid design candidates on at least two gap branches for at least 93.8% of the targets.
+  - `CLM-DEV-0149` · eval_method multihead network, condition_type at least two gap branches · grade B · credibility unknown · simulated · as of 2026-12-08
+  - sources: SRC-00545
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -572,6 +603,20 @@ Topic code `DEV`. Last reviewed 2026-12-08.
   - `CLM-DEV-0140` · sample_holder optimized sample holder with a local heater and thermometer · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00530
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **9.3e+07 ns** — The average execution time per 1 ns simulation for the FNO surrogate is 0.093 sec.
+  - `CLM-DEV-0143` · simulated_time_step 1 ns, hardware NVIDIA RTX A6000 · grade B · credibility unknown · measured · as of 2026-12-08
+  - sources: SRC-00544
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0199 — see the open register
+- **2.228e+10 ns** — The average execution time per 1 ns simulation for MuMax3 is 22.28 sec.
+  - `CLM-DEV-0144` · simulated_time_step 1 ns, hardware NVIDIA RTX A6000 · grade B · credibility unknown · measured · as of 2026-12-08
+  - sources: SRC-00544
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0199 — see the open register
+- **≈1.1e+06 ns** — The median time to generate twenty candidate layouts from a target spectrum is 1.1 ms on a single CPU thread.
+  - `CLM-DEV-0150` · hardware one Apple M2 Pro CPU thread · grade B · credibility unknown · measured · as of 2026-12-08
+  - sources: SRC-00545
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -674,9 +719,18 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0194` — frequency: _unexamined; classification pending_
   - claims: CLM-DEV-0135, CLM-DEV-0136
   - missing data: `not yet named`
+- `CFL-0199` — time: _unexamined; classification pending_
+  - claims: CLM-DEV-0143, CLM-DEV-0144
+  - missing data: `not yet named`
+- `CFL-0200` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-DEV-0146, CLM-DEV-0147
+  - missing data: `not yet named`
+- `CFL-0201` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-DEV-0146, CLM-DEV-0148
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 137
-- grades: {'B': 137}
-- distinct sources: 57
+- claims: 147
+- grades: {'B': 147}
+- distinct sources: 59
