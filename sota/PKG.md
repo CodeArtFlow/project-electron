@@ -1,6 +1,6 @@
 # Packaging — state of the art
 
-Topic code `PKG`. Last reviewed 2026-12-09.
+Topic code `PKG`. Last reviewed 2026-12-10.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -51,6 +51,18 @@ Topic code `PKG`. Last reviewed 2026-12-09.
   - `CLM-PKG-0012` · system OBM (DP-attn. + EP), model DeepSeek-V4-Pro · grade B · credibility unknown · simulated · as of 2026-11-12
   - sources: SRC-00352
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- An addition of 1% Zr to Cu results in a grain size of 57 nm.
+  - `CLM-PKG-0018` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00554
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- An addition of 1% Ta to Cu results in a grain size of 109 nm.
+  - `CLM-PKG-0019` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00554
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- An addition of 1% W to Cu leads to a grain size of 117 nm.
+  - `CLM-PKG-0020` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00554
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -62,6 +74,24 @@ Topic code `PKG`. Last reviewed 2026-12-09.
   - `CLM-PKG-0013` · workload_configurations_count 45 · grade B · credibility unknown · simulated · as of 2026-12-02
   - sources: SRC-00502
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+
+### throughput tool
+
+- **1.18656e+15 wph** — ASU achieves 41.2 GB/s of sequential read bandwidth.
+  - `CLM-PKG-0015` · system ASU, access_pattern sequential read · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00550
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0202 — see the open register
+- **1.16064e+15 wph** — ASU achieves 40.3 GB/s of sequential write bandwidth without replication.
+  - `CLM-PKG-0016` · system ASU, replication without replication, access_pattern sequential write · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00550
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0203 — see the open register
+- **5.7024e+14 wph** — ASU achieves 19.8 GB/s of sequential write bandwidth with replication enabled.
+  - `CLM-PKG-0017` · system ASU · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00550
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0202, CFL-0203 — see the open register
 
 ### time
 
@@ -79,10 +109,17 @@ Topic code `PKG`. Last reviewed 2026-12-09.
 
 ## Live contradictions in this layer
 
-_None._
+Shown here, not in an appendix: a reader of this page must see the disagreement without navigating elsewhere.
+
+- `CFL-0202` — throughput_tool: _unexamined; classification pending_
+  - claims: CLM-PKG-0015, CLM-PKG-0017
+  - missing data: `not yet named`
+- `CFL-0203` — throughput_tool: _unexamined; classification pending_
+  - claims: CLM-PKG-0016, CLM-PKG-0017
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 14
-- grades: {'B': 14}
-- distinct sources: 6
+- claims: 20
+- grades: {'B': 20}
+- distinct sources: 8

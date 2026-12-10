@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-09.
+Topic code `ARCH`. Last reviewed 2026-12-10.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1217,6 +1217,26 @@ Topic code `ARCH`. Last reviewed 2026-12-09.
   - `CLM-ARCH-0300` · problem three-dimensional elasticity of a base-clamped Stanford bunny, components exact coefficient resistors and transistor buffers, action reprogramming the voltage polarities and element current scales · grade B · credibility unknown · simulated · as of 2026-11-27
   - sources: SRC-00486
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **35.4 percent** — TRIM-C reduces simulated execution time by 35.4% on a 30-segment DVS Gesture replay, assuming zero hardware migration latency.
+  - `CLM-ARCH-0338` · variant TRIM-C, benchmark 30-segment dynamic vision sensor (DVS) Gesture replay, migration_latency zero hardware migration latency · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00553
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **11.3 percent** — TRIM-L reduces simulated network drain cycles by 11.3% on a 30-segment DVS Gesture replay, assuming zero hardware migration latency.
+  - `CLM-ARCH-0339` · variant TRIM-L, benchmark 30-segment dynamic vision sensor (DVS) Gesture replay, migration_latency zero hardware migration latency · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00553
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≤ 22 percent** — TRIM-L reduces peak link load of LeNet by 22.0% relative to Fixed.
+  - `CLM-ARCH-0340` · variant TRIM-L, network LeNet · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00553
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **34.7 percent** — Continuous refinement with TRIM-C reduces execution time by 34.7% in SANA-FE simulation with observation, solve wait, and migration included.
+  - `CLM-ARCH-0341` · simulator SANA-FE · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00553
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **9 percent** — Continuous refinement with TRIM-L reduces drain time by 9.0% in BookSim2 simulation with observation, solve wait, and migration included.
+  - `CLM-ARCH-0342` · simulator BookSim2 · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00553
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### sensitivity advantage ratio
 
@@ -1415,6 +1435,10 @@ Topic code `ARCH`. Last reviewed 2026-12-09.
   - `CLM-ARCH-0336` · parameter worst negative slack, system full system · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00543
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **800000 ns** — SEAL completes keypoint detection and tracking for a frame in 0.8 ms.
+  - `CLM-ARCH-0337` · task keypoint detection and tracking · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00549
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1492,6 +1516,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 336
-- grades: {'B': 336}
-- distinct sources: 118
+- claims: 342
+- grades: {'B': 342}
+- distinct sources: 120

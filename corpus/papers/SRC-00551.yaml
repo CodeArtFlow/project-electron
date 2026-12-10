@@ -1,0 +1,57 @@
+id: SRC-00551
+title: 'Asymptotic scaling of Q-factors near bound states in the continuum: A multipolar radiation perspective'
+doi: null
+arxiv_id: 2612.14624v1
+url: https://arxiv.org/abs/2612.14624v1
+venue_id: arxiv_api
+authors:
+- name: Jiang Hu
+  affiliation: null
+  corresponding: null
+- name: Chaofan Zhang
+  affiliation: null
+  corresponding: null
+- name: Wei Liu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-10'
+access: full_text
+read_scope: Automated reading. The full PDF text (31,948 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14624v1 on
+  2026-12-10. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Both slabs have a refractive index of n = 3.55, a lattice constant of a = 500 nm, and a thickness
+  of t = 0.34a (170 nm).”
+
+  “a lattice constant of a = 500 nm”
+
+  “a thickness of t = 0.34a (170 nm)”'
+method_summary: “calculate the corresponding eigen-fields (near fields) of the BIC through COMSOL; (ii)
+  extract the electric and magnetic multipole coefficients from the polarization current in one unit cell;
+  (iii) calculate the corresponding far-field radiations of the unit-cell, which includes radiation intensity
+  information Irad on the whole momentum sphere.”
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 11215
+    output: 849
+  claims_accepted: 1
+  claims_rejected: 1
+  rejected:
+  - statement: The hexagonal dielectric slab has a lattice constant of 500 nm and a thickness of 170 nm.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Both slabs have a refractive index of n = 3.55, a lattice constant of a = 500 nm, and a thickness
+      of t = 0.34a (170 nm).
+    - Both slabs have a refractive index of n = 3.55
+    - a lattice constant of a = 500 nm
+corrections: []

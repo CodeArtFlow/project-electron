@@ -1,0 +1,129 @@
+id: SRC-00552
+title: Versatile Parallel Image Processing with Single-Chip Optical Processor
+doi: null
+arxiv_id: 2612.14644v1
+url: https://arxiv.org/abs/2612.14644v1
+venue_id: arxiv_api
+authors:
+- name: Yan Zhang
+  affiliation: null
+  corresponding: null
+- name: Chenyi Tian
+  affiliation: null
+  corresponding: null
+- name: Ruizhe Zhao
+  affiliation: null
+  corresponding: null
+- name: Jianghong Liu
+  affiliation: null
+  corresponding: null
+- name: Yongyao Yin
+  affiliation: null
+  corresponding: null
+- name: Chen Zhou
+  affiliation: null
+  corresponding: null
+- name: Guangzhou Geng
+  affiliation: null
+  corresponding: null
+- name: Xin Li
+  affiliation: null
+  corresponding: null
+- name: Xiaowei Li
+  affiliation: null
+  corresponding: null
+- name: Yongtian Wang
+  affiliation: null
+  corresponding: null
+- name: Lingling Huang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-10'
+access: full_text
+read_scope: Automated reading. The full PDF text (41,568 characters, 23 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14644v1 on
+  2026-12-10. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Through systematic optimization of nanopillar dimensions, we identify an optimal geometry
+  that achieves over 95% polarization conversion efficiency (PCE) as a nano-scale half-wave plate.”
+
+  “The fabricated metasurface prototype (960 μm × 960 μm) exhibits structural uniformity across the entire
+  area, as confirmed by the optical micrograph and top-view SEM image in Figure 3c.”'
+method_summary: '“Through systematic optimization of nanopillar dimensions, we identify an optimal geometry
+  that achieves over 95% polarization conversion efficiency (PCE) as a nano-scale half-wave plate.”
+
+  “The fabricated metasurface prototype (960 μm × 960 μm) exhibits structural uniformity across the entire
+  area, as confirmed by the optical micrograph and top-view SEM image in Figure 3c. The metasurface, fabricated
+  via electron-beam lithography and reactive ion etching, implements complex-amplitude modulation through
+  a supercell-based architecture.”
+
+  “The metasurface’s complex-amplitude modulation capability for multifunctional image processing is confirmed
+  by measuring the system’s PSF at 800 nm, as detailed in Supplementary Materials S4.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 12439
+    output: 2252
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: The silicon nanopillar has a height of 600 nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Each unit cell incorporates a rectangular nanopillar with a height of 600 nm and a subwavelength
+      lattice period of 400 nm.
+    - rectangular nanopillar with a height of 600 nm
+  - statement: The unit cell lattice period is 400 nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Each unit cell incorporates a rectangular nanopillar with a height of 600 nm and a subwavelength
+      lattice period of 400 nm.
+    - lattice period of 400 nm
+  - statement: The optimized rectangular nanopillar width is 130 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Rigorous
+      coupled-wave analysis (RCWA) simulations are conducted to opt'''
+    quotes:
+    - Rigorous coupled-wave analysis (RCWA) simulations are conducted to optimize the nanopillar dimensions,
+      yielding an optimal width of 130 nm and length of 220 nm.
+    - Rigorous coupled-wave analysis (RCWA) simulations
+    - optimal width of 130 nm
+  - statement: The optimized rectangular nanopillar length is 220 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Rigorous
+      coupled-wave analysis (RCWA) simulations are conducted to opt'''
+    quotes:
+    - Rigorous coupled-wave analysis (RCWA) simulations are conducted to optimize the nanopillar dimensions,
+      yielding an optimal width of 130 nm and length of 220 nm.
+    - Rigorous coupled-wave analysis (RCWA) simulations
+    - length of 220 nm
+  - statement: The metasurface system achieves a numerical aperture of 0.377 for a wavelength of 800 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Designed
+      for λ = 800 nm, this architecture achieves NA=0.377 across a '''
+    quotes:
+    - Designed for λ = 800 nm, this architecture achieves NA=0.377 across a ±11.07° field-of-view while
+      maintaining diffraction-limited performance.
+    - λ = 800 nm
+    - across a ±11.07° field-of-view
+  - statement: The grating period along orthogonal axes Dx and Dy is 12 μm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The grating features identical periods Dx = Dy = 12 μm, with each period comprising a 15×15 supercell
+      lattice.
+    - grating features identical periods Dx = Dy = 12 μm
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  1). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

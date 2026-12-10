@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.14513v1
 doi: null
-title: Tunable Band Gap and Spin Transport in Heterogeneous Armchair Nanotubes through
-  Rashba Spin-Orbit Coupling
+title: Tunable Band Gap and Spin Transport in Heterogeneous Armchair Nanotubes through Rashba Spin-Orbit
+  Coupling
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-09'
@@ -25,6 +25,34 @@ id: CAND-20261210-0130
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-10'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: 'In the zigzag-zigzag configuration of a heterogeneous (15, 15) CNT with RSOC strength
+      𝜆𝑅 = 0.3𝑡0 and 𝑀 = 15, the separation of the frontier bands'' two crossing '
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In (a), the separation of the frontier bands’ two crossing points is 𝛥𝐾𝐷 = 0.041𝜋.
+    - For the zigzag-zigzag configuration (Fig. 2(a))
+    - The band structures of heterogeneous (15, 15) CNT of borderline configuration
+    - The RSOC strength is 𝜆𝑅 = 0.3𝑡0
+  - statement: In the bearded-bearded configuration of a heterogeneous (15, 15) CNT with RSOC strength
+      𝜆𝑅 = 0.3𝑡0 and 𝑀 = 15, the energy gap Δ𝐸gap is 0.021𝑡0.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - In (c), the energy gap is Δ𝐸gap = 0.021𝑡0.
+    - and (c) bearded-bearded.
+    - The band structures of heterogeneous (15, 15) CNT of borderline configuration
+    - The RSOC strength is 𝜆𝑅 = 0.3𝑡0
+  tokens:
+    input: 14743
+    output: 965
+  fetched_chars: 37229

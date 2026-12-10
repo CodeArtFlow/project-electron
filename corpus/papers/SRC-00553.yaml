@@ -1,0 +1,118 @@
+id: SRC-00553
+title: 'TRIM: Targeted Refinement of In-Service Mappings for Neuromorphic Processors'
+doi: null
+arxiv_id: 2612.14652v1
+url: https://arxiv.org/abs/2612.14652v1
+venue_id: arxiv_api
+authors:
+- name: Xinyi Wang
+  affiliation: null
+  corresponding: null
+- name: Kaiyuan Yang
+  affiliation: null
+  corresponding: null
+- name: Sichen Liu
+  affiliation: null
+  corresponding: null
+- name: Haotian Liu
+  affiliation: null
+  corresponding: null
+- name: Chunyi Song
+  affiliation: null
+  corresponding: null
+- name: Charith Abhayaratne
+  affiliation: null
+  corresponding: null
+- name: John Goodenough
+  affiliation: null
+  corresponding: null
+- name: Tiantai Deng
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-10'
+access: full_text
+read_scope: Automated reading. The full PDF text (36,621 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14652v1 on
+  2026-12-10. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On a 30-segment dynamic vision sensor (DVS) Gesture replay, TRIM-C reduces simulated execution
+  time by 35.4% and TRIM-L reduces network drain cycles by 11.3%, including solve time and assuming zero
+  hardware migration latency.”
+
+  “TRIM-C reduces simulated execution time by 35.4%”
+
+  “On a 30-segment dynamic vision sensor (DVS) Gesture replay”
+
+  “assuming zero hardware migration latency”
+
+  “TRIM-L reduces network drain cycles by 11.3%”
+
+  “TRIM-C reduces Cmax by 30.4% on average and by up to 53.3% (VGG11), and TRIM-L reduces Lmax by 14.8%
+  on average and by up to 22.0% (LeNet).”
+
+  “TRIM-L reduces Lmax by 14.8% on average and by up to 22.0% (LeNet).”
+
+  “With observation, solve wait, and migration included, continuous refinement reduces the execution time
+  in SANA-FE by 34.7% (TRIM-C, 1.53×) and the drain time in BookSim2 by 9.0% (TRIM-L).”
+
+  “reduces the execution time in SANA-FE by 34.7%”
+
+  “With observation, solve wait, and migration included, continuous refinement reduces the execution time
+  in SANA-FE by 34.7% (TRIM-C, 1.53×)”
+
+  “and the drain time in BookSim2 by 9.0%”
+
+  “and the drain time in BookSim2 by 9.0% (TRIM-L).”'
+method_summary: '“The target metrics Cmax and Lmax are mapping-level proxies, computed per evaluation
+  unit (an image or a clip), summed, and compared with Fixed.”
+
+  “For TRIM-C, SANA-FE [8] reports the execution time from per-packet and per-synaptic-event costs.”'
+limitations: “As a new input does not always move the bottleneck enough for an update to be worthwhile,
+  we plan to add a monitor that calls TRIM only when activity shifts significantly and (9) predicts a
+  net gain.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13483
+    output: 3400
+  claims_accepted: 5
+  claims_rejected: 3
+  rejected:
+  - statement: TRIM-C reduces peak core load by 30.4% on average across four spiking neural networks compared
+      to fixed mappings.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Across four
+      SNNs with 6.5k–240k neurons, medium-strength TRIM-C and TR'''
+    quotes:
+    - Across four SNNs with 6.5k–240k neurons, medium-strength TRIM-C and TRIM-L reduce peak core and
+      link loads by 30.4% and 14.8% on average, respectively, versus fixed mappings, moving 0.7–2.6% of
+      neurons.
+    - TRIM-C and TRIM-L reduce peak core and link loads by 30.4% and 14.8% on average, respectively
+    - medium-strength TRIM-C and TRIM-L reduce peak core and link loads by 30.4% and 14.8% on average
+    - versus fixed mappings
+  - statement: TRIM-L reduces peak link load by 14.8% on average across four spiking neural networks compared
+      to fixed mappings.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Across four
+      SNNs with 6.5k–240k neurons, medium-strength TRIM-C and TR'''
+    quotes:
+    - Across four SNNs with 6.5k–240k neurons, medium-strength TRIM-C and TRIM-L reduce peak core and
+      link loads by 30.4% and 14.8% on average, respectively, versus fixed mappings, moving 0.7–2.6% of
+      neurons.
+    - TRIM-C and TRIM-L reduce peak core and link loads by 30.4% and 14.8% on average, respectively
+    - medium-strength TRIM-C and TRIM-L reduce peak core and link loads by 30.4% and 14.8% on average
+    - versus fixed mappings
+  - statement: TRIM-C reduces peak core load of VGG11 by 53.3% relative to Fixed.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - TRIM-C reduces Cmax by 30.4% on average and by up to 53.3% (VGG11), and TRIM-L reduces Lmax by 14.8%
+      on average and by up to 22.0% (LeNet).
+    - TRIM-C reduces Cmax by 30.4% on average and by up to 53.3% (VGG11)
+    - TABLE II RESULTS RELATIVE TO FIXED (TRIM AT MEDIUM STRENGTH)
+corrections: []

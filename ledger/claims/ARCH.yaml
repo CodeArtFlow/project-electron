@@ -9394,3 +9394,215 @@ claims:
     conditions:
       parameter: worst negative slack
       system: full system
+- id: CLM-ARCH-0337
+  topic: ARCH
+  statement: SEAL completes keypoint detection and tracking for a frame in 0.8 ms.
+  sources:
+  - SRC-00549
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    task: keypoint detection and tracking
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.8
+      unit: ms
+    si_base:
+      value: 0.0008
+      unit: s
+    display:
+      value: 800000.0
+      unit: ns
+    conditions:
+      task: keypoint detection and tracking
+- id: CLM-ARCH-0338
+  topic: ARCH
+  statement: TRIM-C reduces simulated execution time by 35.4% on a 30-segment DVS Gesture replay, assuming
+    zero hardware migration latency.
+  sources:
+  - SRC-00553
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    variant: TRIM-C
+    benchmark: 30-segment dynamic vision sensor (DVS) Gesture replay
+    migration_latency: zero hardware migration latency
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 35.4
+      unit: '%'
+    si_base:
+      value: 0.354
+      unit: dimensionless
+    display:
+      value: 35.4
+      unit: percent
+    conditions:
+      variant: TRIM-C
+      benchmark: 30-segment dynamic vision sensor (DVS) Gesture replay
+      migration_latency: zero hardware migration latency
+- id: CLM-ARCH-0339
+  topic: ARCH
+  statement: TRIM-L reduces simulated network drain cycles by 11.3% on a 30-segment DVS Gesture replay,
+    assuming zero hardware migration latency.
+  sources:
+  - SRC-00553
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    variant: TRIM-L
+    benchmark: 30-segment dynamic vision sensor (DVS) Gesture replay
+    migration_latency: zero hardware migration latency
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 11.3
+      unit: '%'
+    si_base:
+      value: 0.113
+      unit: dimensionless
+    display:
+      value: 11.3
+      unit: percent
+    conditions:
+      variant: TRIM-L
+      benchmark: 30-segment dynamic vision sensor (DVS) Gesture replay
+      migration_latency: zero hardware migration latency
+- id: CLM-ARCH-0340
+  topic: ARCH
+  statement: TRIM-L reduces peak link load of LeNet by 22.0% relative to Fixed.
+  sources:
+  - SRC-00553
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    variant: TRIM-L
+    network: LeNet
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 22.0
+      unit: '%'
+    si_base:
+      value: 0.22
+      unit: dimensionless
+    display:
+      value: 22.0
+      unit: percent
+    conditions:
+      variant: TRIM-L
+      network: LeNet
+- id: CLM-ARCH-0341
+  topic: ARCH
+  statement: Continuous refinement with TRIM-C reduces execution time by 34.7% in SANA-FE simulation with
+    observation, solve wait, and migration included.
+  sources:
+  - SRC-00553
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    simulator: SANA-FE
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 34.7
+      unit: '%'
+    si_base:
+      value: 0.34700000000000003
+      unit: dimensionless
+    display:
+      value: 34.7
+      unit: percent
+    conditions:
+      simulator: SANA-FE
+- id: CLM-ARCH-0342
+  topic: ARCH
+  statement: Continuous refinement with TRIM-L reduces drain time by 9.0% in BookSim2 simulation with
+    observation, solve wait, and migration included.
+  sources:
+  - SRC-00553
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    simulator: BookSim2
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 9.0
+      unit: '%'
+    si_base:
+      value: 0.09
+      unit: dimensionless
+    display:
+      value: 9.0
+      unit: percent
+    conditions:
+      simulator: BookSim2

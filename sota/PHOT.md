@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-09.
+Topic code `PHOT`. Last reviewed 2026-12-10.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -284,6 +284,10 @@ Topic code `PHOT`. Last reviewed 2026-12-09.
   - sources: SRC-00532
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0198 — see the open register
+- **500 nm** — The square-lattice dielectric slab has a refractive index of 3.55.
+  - `CLM-PHOT-0247` · lattice_constant 500 nm, thickness 0.34a (170 nm) · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00551
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### length die
 
@@ -759,6 +763,14 @@ Topic code `PHOT`. Last reviewed 2026-12-09.
   - `CLM-PHOT-0243` · bias_voltage -3 V · grade B · credibility unknown · measured · as of 2026-12-04
   - sources: SRC-00534
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The metasurface nano-scale half-wave plate achieves over 95% polarization conversion efficiency (PCE).
+  - `CLM-PHOT-0248` · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00552
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The fabricated metasurface prototype has dimensions of 960 μm × 960 μm.
+  - `CLM-PHOT-0249` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00552
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1093,6 +1105,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 246
-- grades: {'B': 239, 'A': 7}
-- distinct sources: 84
+- claims: 249
+- grades: {'B': 242, 'A': 7}
+- distinct sources: 86

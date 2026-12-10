@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.14656v1
 doi: null
-title: Measurement of two and four-photon absorption coefficient of [100] $β$-Ga$_2$O$_3$
-  at TW/cm$^2$ intensity regime
+title: Measurement of two and four-photon absorption coefficient of [100] $β$-Ga$_2$O$_3$ at TW/cm$^2$
+  intensity regime
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-09'
@@ -29,6 +29,59 @@ id: CAND-20261210-0120
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-10'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The optical bandgap of [100] β-Ga2O3 along an orientation at 45° to the b-axis is 4.76
+      eV with an uncertainty of 0.27 eV.
+    reason: the statement contains the number 100, which none of its quotes contain
+    quotes:
+    - An optical bandgap of 4.76 ± 0.27 eV was estimated along this orientation, as shown in Fig. 1(b).
+    - single-crystal 𝛽-Ga2O3
+    - aligning the electric field at an angle of 45° with respect to the crystalline 𝑏 axis.
+  - statement: The two-photon absorption coefficient α2 of [100] β-Ga2O3 is 2.16 cm/GW (+0.18/-0.17) at
+      an input peak intensity of 0.04 TW/cm2.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - 3.5± 0.28 0.04± 0.003 2.16+0.18 −0.17
+    - The fit for the different input energy (i.e. input peak intensity) are given in the following plot
+      3 and the values of𝛼2 calculated from the fit are given in table 1
+    - single-crystal 𝛽-Ga2O3
+    - Our measured value along the new direction [100]
+  - statement: The two-photon absorption coefficient α2 of [100] β-Ga2O3 is 0.25 cm/GW (+0.01/-0.01) at
+      a peak intensity of 0.71 TW/cm2.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - 68± 1.68 0.71± 0.017 0.25+0.01 −0.01
+    - The fit for the different input energy (i.e. input peak intensity) are given in the following plot
+      3 and the values of𝛼2 calculated from the fit are given in table 1
+    - single-crystal 𝛽-Ga2O3
+    - Our measured value along the new direction [100]
+  - statement: The four-photon absorption coefficient α4 of [100] β-Ga2O3 is 3.5 (+0.7/-0.6) × 10^-5 cm5/GW3
+      at a peak intensity of 0.54 TW/cm2.
+    reason: the statement contains the number 4, which none of its quotes contain
+    quotes:
+    - 12± 0.74 0.54± 0.04 3.5+0.7 −0.6 × 10−5
+    - the values of 𝛼4 for different peak intensities has been given in table 2
+    - single-crystal 𝛽-Ga2O3
+    - two and four-photon absorption coefficients of [100]-oriented 𝛽-Ga2O3
+  - statement: The four-photon absorption coefficient α4 of [100] β-Ga2O3 is 4.2 (+0.6/-0.6) × 10^-5 cm5/GW3
+      at a peak intensity of 2.39 TW/cm2.
+    reason: the statement contains the number 4, which none of its quotes contain
+    quotes:
+    - 52.8± 2.52 2.39± 0.12 4.2+0.6 −0.6 × 10−5
+    - the values of 𝛼4 for different peak intensities has been given in table 2
+    - single-crystal 𝛽-Ga2O3
+    - two and four-photon absorption coefficients of [100]-oriented 𝛽-Ga2O3
+  tokens:
+    input: 11137
+    output: 2231
+  fetched_chars: 26583

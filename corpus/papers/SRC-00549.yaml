@@ -1,0 +1,145 @@
+id: SRC-00549
+title: 'SEAL: A Single-Event Architecture for In-Sensor Visual Localization'
+doi: null
+arxiv_id: 2612.14425v1
+url: https://arxiv.org/abs/2612.14425v1
+venue_id: arxiv_api
+authors:
+- name: Ryan Hou
+  affiliation: null
+  corresponding: null
+- name: Thomas Twomey
+  affiliation: null
+  corresponding: null
+- name: Vasileios Milionis
+  affiliation: null
+  corresponding: null
+- name: Evangelos Dikopoulos
+  affiliation: null
+  corresponding: null
+- name: Tianrui Ma
+  affiliation: null
+  corresponding: null
+- name: Yuhao Zhu
+  affiliation: null
+  corresponding: null
+- name: Georgios Tzimpragos
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-10'
+access: full_text
+read_scope: Automated reading. The full PDF text (97,701 characters, 16 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14425v1 on
+  2026-12-10. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Starting from the moment the image is captured by the pixel array, SEAL completes keypoint
+  detection and tracking (KD and KT) for a frame in 0.8 ms at frame rates up to 1,250 fps—a detailed timing
+  breakdown is available in Table 7.”
+
+  “keypoint detection and tracking (KD and KT)”
+
+  “verified through VCS cycle-accurate simulation and FPGA prototyping”'
+method_summary: '“The proposed ATC implementation (Sec. 3.1), the only SEAL component requiring customization
+  at the analog level, was developed in Cadence Virtuoso and simulated with Cadence Spectre X in the TSMC
+  28 nm process.”
+
+  “The temporal (Sec. 3) and frontend (Sec. 4) processors were synthesized in the TSMC 22 nm process using
+  Synopsys Design Compiler and verified through VCS cycle-accurate simulation and FPGA prototyping (Intel/Altera
+  10 GX development kit).”
+
+  “Energy consumption was estimated using Synopsys PrimeTime PX with fully annotated switching activity
+  data.”'
+limitations: “Obtaining the ATC area would require a layout under specific pixel size and sensor requirements,
+  which is beyond the scope of this paper.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 31779
+    output: 2850
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: The proposed SEAL ATC consumes 6.75 pJ of energy per pixel per frame under a 100 ns timeline.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 'Table 2: Comparison between a conventional SS-ADC and the proposed ATC, operating on 100 µs and
+      100 ns timelines, respectively.'
+    - Energy/pixel/frame 28.4𝑝𝐽 6.75𝑝𝐽
+    - The proposed ATC implementation (Sec. 3.1), the only SEAL component requiring customization at the
+      analog level, was developed in Cadence Virtuoso and simulated with Cadence Spectre X in the TSMC
+      28 nm process.
+    - SEAL ATC
+  - statement: The proposed SEAL ATC consumes 2.44 µJ per frame on a 752 x 480 frame size under a 100
+      ns timeline.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Energy/frame
+      10.3𝜇𝐽 2.44𝜇𝐽'''
+    quotes:
+    - 'Table 2: Comparison between a conventional SS-ADC and the proposed ATC, operating on 100 µs and
+      100 ns timelines, respectively. The frame size assumed is 752 × 480, typical for localization datasets.'
+    - Energy/frame 10.3𝜇𝐽 2.44𝜇𝐽
+    - The proposed ATC implementation (Sec. 3.1), the only SEAL component requiring customization at the
+      analog level, was developed in Cadence Virtuoso and simulated with Cadence Spectre X in the TSMC
+      28 nm process.
+    - SEAL ATC
+  - statement: The baseline SS-ADC consumes 28.4 pJ of energy per pixel per frame under a 100 µs timeline.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 'Table 2: Comparison between a conventional SS-ADC and the proposed ATC, operating on 100 µs and
+      100 ns timelines, respectively.'
+    - Energy/pixel/frame 28.4𝑝𝐽 6.75𝑝𝐽
+    - Results were obtained using Cadence Spectre X in the TSMC 28 nm process.
+    - SS-ADC
+  - statement: The baseline SS-ADC consumes 10.3 µJ per frame on a 752 x 480 frame size under a 100 µs
+      timeline.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Energy/frame
+      10.3𝜇𝐽 2.44𝜇𝐽'''
+    quotes:
+    - 'Table 2: Comparison between a conventional SS-ADC and the proposed ATC, operating on 100 µs and
+      100 ns timelines, respectively. The frame size assumed is 752 × 480, typical for localization datasets.'
+    - Energy/frame 10.3𝜇𝐽 2.44𝜇𝐽
+    - Results were obtained using Cadence Spectre X in the TSMC 28 nm process.
+    - SS-ADC
+  - statement: The SEAL DPS total energy consumption is 18.9 pJ per pixel per frame.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''SEAL DPS
+      Total 18.9 0.8'''
+    quotes:
+    - 'Table 7: Energy-per-pixel-per-frame and latency comparison between a baseline DPS, without processing
+      capabilities, and our proposed DPS with SEAL.'
+    - SEAL DPS Total 18.9 0.8
+    - Energy consumption was estimated using Synopsys PrimeTime PX with fully annotated switching activity
+      data.
+    - SEAL DPS Total
+  - statement: The SEAL frontend processor occupies an area of 0.33 mm2.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The SEAL frontend processor occupies 0.33 mm2, an area comparable to recent approaches such as BlissCam
+      [13], which uses 0.5 mm2 in a 22 nm process.
+    - The temporal (Sec. 3) and frontend (Sec. 4) processors were synthesized in the TSMC 22 nm process
+      using Synopsys Design Compiler
+    - SEAL frontend processor
+    - 22 nm process.
+  - statement: The base DPS total energy consumption is 132.0 pJ per pixel per frame.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Base DPS
+      Total 132.0 0.7'''
+    quotes:
+    - 'Table 7: Energy-per-pixel-per-frame and latency comparison between a baseline DPS, without processing
+      capabilities, and our proposed DPS with SEAL.'
+    - Base DPS Total 132.0 0.7
+    - Energy consumption was estimated using Synopsys PrimeTime PX with fully annotated switching activity
+      data.
+    - Base DPS Total
+corrections: []

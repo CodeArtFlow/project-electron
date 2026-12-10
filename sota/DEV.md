@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-09.
+Topic code `DEV`. Last reviewed 2026-12-10.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -148,6 +148,10 @@ Topic code `DEV`. Last reviewed 2026-12-09.
   - sources: SRC-00511
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0189, CFL-0191 — see the open register
+- **130000 nm** — The graphene nanoribbon length is set to 130 µm in all calculations.
+  - `CLM-DEV-0151` · material graphene nanoribbon · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -407,6 +411,26 @@ Topic code `DEV`. Last reviewed 2026-12-09.
   - `CLM-DEV-0145` · drive_frequency 50 MHz, evaluated_parameter topological charge Q · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00544
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The graphene substrate permittivity is 4.5.
+  - `CLM-DEV-0152` · substrate_material boron nitride · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The Fermi energy of charge carriers in graphene is set to 150 meV.
+  - `CLM-DEV-0153` · carrier_type electrons · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The calculated resonance frequency ratio of the fundamental NEP mode to the 2DP sheet mode is approximately 0.9.
+  - `CLM-DEV-0155` · mode fundamental NEP mode (px = 1), reference_mode fundamental 2DP sheet mode · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The quasi-electrostatic model yields a NEP frequency factor α equal to approximately 0.906 relative to the 2DP mode frequency.
+  - `CLM-DEV-0156` · method quasi-electrostatic approach · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- A simplified effective permittivity model yields an edge plasmon frequency equal to approximately 0.7 times the 2DP mode frequency.
+  - `CLM-DEV-0157` · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -617,6 +641,10 @@ Topic code `DEV`. Last reviewed 2026-12-09.
   - `CLM-DEV-0150` · hardware one Apple M2 Pro CPU thread · grade B · credibility unknown · measured · as of 2026-12-08
   - sources: SRC-00545
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.002 ns** — The scattering time of momentum for charge carriers in graphene is set to 2 ps.
+  - `CLM-DEV-0154` · material graphene · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00555
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -731,6 +759,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 147
-- grades: {'B': 147}
-- distinct sources: 59
+- claims: 154
+- grades: {'B': 154}
+- distinct sources: 60

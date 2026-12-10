@@ -336,3 +336,156 @@ claims:
     conditions:
       circuit: inverter
       vdd: 5 V
+- id: CLM-PKG-0015
+  topic: PKG
+  statement: ASU achieves 41.2 GB/s of sequential read bandwidth.
+  sources:
+  - SRC-00550
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    system: ASU
+    access_pattern: sequential read
+  quantity:
+    quantity: throughput_tool
+    bound: exact
+    approximate: false
+    as_published:
+      value: 41.2
+      unit: GB/s
+    si_base:
+      value: 329600000000.0
+      unit: 1/s
+    display:
+      value: 1186560000000000.0
+      unit: wph
+    conditions:
+      system: ASU
+      access_pattern: sequential read
+- id: CLM-PKG-0016
+  topic: PKG
+  statement: ASU achieves 40.3 GB/s of sequential write bandwidth without replication.
+  sources:
+  - SRC-00550
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    system: ASU
+    replication: without replication
+    access_pattern: sequential write
+  quantity:
+    quantity: throughput_tool
+    bound: exact
+    approximate: false
+    as_published:
+      value: 40.3
+      unit: GB/s
+    si_base:
+      value: 322400000000.0
+      unit: 1/s
+    display:
+      value: 1160640000000000.0
+      unit: wph
+    conditions:
+      system: ASU
+      replication: without replication
+      access_pattern: sequential write
+- id: CLM-PKG-0017
+  topic: PKG
+  statement: ASU achieves 19.8 GB/s of sequential write bandwidth with replication enabled.
+  sources:
+  - SRC-00550
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    system: ASU
+  quantity:
+    quantity: throughput_tool
+    bound: exact
+    approximate: false
+    as_published:
+      value: 19.8
+      unit: GB/s
+    si_base:
+      value: 158400000000.0
+      unit: 1/s
+    display:
+      value: 570240000000000.0
+      unit: wph
+    conditions:
+      system: ASU
+- id: CLM-PKG-0018
+  topic: PKG
+  statement: An addition of 1% Zr to Cu results in a grain size of 57 nm.
+  sources:
+  - SRC-00554
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-PKG-0019
+  topic: PKG
+  statement: An addition of 1% Ta to Cu results in a grain size of 109 nm.
+  sources:
+  - SRC-00554
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-PKG-0020
+  topic: PKG
+  statement: An addition of 1% W to Cu leads to a grain size of 117 nm.
+  sources:
+  - SRC-00554
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-10'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2

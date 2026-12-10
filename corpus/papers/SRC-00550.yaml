@@ -1,0 +1,109 @@
+id: SRC-00550
+title: 'Jumpin'' Jack Flash: Enabling Long-context Decoding at Scale with ASU'
+doi: null
+arxiv_id: 2612.14543v1
+url: https://arxiv.org/abs/2612.14543v1
+venue_id: arxiv_api
+authors:
+- name: Chenxuan Yao
+  affiliation: null
+  corresponding: null
+- name: Longfei Luo
+  affiliation: null
+  corresponding: null
+- name: Erci Xu
+  affiliation: null
+  corresponding: null
+- name: Yuchong Hu
+  affiliation: null
+  corresponding: null
+- name: Yixiao Gao
+  affiliation: null
+  corresponding: null
+- name: Jun Liu
+  affiliation: null
+  corresponding: null
+- name: Gong Zhang
+  affiliation: null
+  corresponding: null
+- name: Shai Aviram Bergman
+  affiliation: null
+  corresponding: null
+- name: Ji Zhang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-10'
+access: full_text
+read_scope: Automated reading. The full PDF text (68,887 characters, 15 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14543v1 on
+  2026-12-10. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“ASU achieves 41.2 GB/s of sequential read bandwidth”
+
+  “We use fio [6] to measure random-read IOPS, tail latency, and sequential write/read bandwidth.”
+
+  “40.3 GB/s of sequential write bandwidth without replication”
+
+  “ASU achieves 41.2 GB/s of sequential read bandwidth and 40.3 GB/s of sequential write bandwidth without
+  replication”
+
+  “Enabling replication halves the effective write bandwidth to 19.8 GB/s”'
+method_summary: '“We use fio [6] to measure random-read IOPS, tail latency, and sequential write/read
+  bandwidth.”
+
+  “We fix the context length at 256K tokens and vary the serving batch size from 1 to 64 on GLM-5.2 and
+  DeepSeek V3.2.”'
+limitations: “Enabling replication halves the effective write bandwidth to 19.8 GB/s because each KV write
+  is issued to both copies”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 21491
+    output: 2778
+  claims_accepted: 3
+  claims_rejected: 5
+  rejected:
+  - statement: ASU achieves a maximum random-read performance of 8 MIOPS.
+    reason: 'unit conversion refused: throughput_tool: could not parse 8.0 ''MIOPS'': ''MIOPS'' is not
+      defined in the unit registry'
+    quotes:
+    - Microbenchmarks show that ASU sustains up to 8 MIOPS
+    - We use fio [6] to measure random-read IOPS, tail latency, and sequential write/read bandwidth.
+    - ASU sustains up to 8 MIOPS
+    - ASU sustains approximately 8 MIOPS at 1-2 KiB
+  - statement: ASU maintains a P99.99 read latency below 289 μs.
+    reason: the statement contains the number 9.99, which none of its quotes contain
+    quotes:
+    - while keeping P99.99 read latency below 289 𝜇s.
+    - We use fio [6] to measure random-read IOPS, tail latency, and sequential write/read bandwidth.
+    - ASU sustains up to 8 MIOPS while keeping P99.99 read latency below 289 𝜇s.
+  - statement: Under 1M-context workloads on GLM-5.2, ASU achieves 54 tokens/s throughput.
+    reason: 'unit conversion refused: throughput_tool: could not parse 54.0 ''tokens/s'': ''tokens'' is
+      not defined in the unit registry'
+    quotes:
+    - At 1M tokens, ASU achieves 54 and 50 tokens/s on GLM-5.2 and DeepSeek V3.2, respectively
+    - We evaluate ASU on GLM-5.2 [15] and DeepSeek V3.2 [39] using LongBench [8] workloads under W4A8
+      quantization.
+  - statement: Under 1M-context workloads on DeepSeek V3.2, ASU achieves 50 tokens/s throughput.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - At 1M tokens, ASU achieves 54 and 50 tokens/s on GLM-5.2 and DeepSeek V3.2, respectively
+    - We evaluate ASU on GLM-5.2 [15] and DeepSeek V3.2 [39] using LongBench [8] workloads under W4A8
+      quantization.
+  - statement: Increasing the batch size from 1 to 128 in BATCH_KV_RETRIEVE reduces submission latency
+      to 95 μs.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - At batch size 128, the latency reaches 95 𝜇s
+    - We vary the number of KV requests carried by each BATCH_KV_RETRIEVE command and measure the time
+      required to submit the same number of requests from the serving runtime to ASU.
+    - carried by each BATCH_KV_RETRIEVE command
+corrections: []
