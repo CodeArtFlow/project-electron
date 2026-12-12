@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.16626v1
 doi: null
-title: Relaxation of the electron excitation energy in a quantum well in a tilted
-  quantizing magnetic field
+title: Relaxation of the electron excitation energy in a quantum well in a tilted quantizing magnetic
+  field
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -24,6 +24,28 @@ id: CAND-20261211-0078
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-12'
+  reason: the verifier rejected all 1 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For the modeled GaAs/Al0.3Ga0.7As quantum well at a crystal lattice temperature of 4.2
+      K and a perpendicular magnetic field component of 3.5 T, the Landau level
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - with a Landau-level width  of 1 meV, which is typical for the type of structures and magnetic fields
+      under consideration.
+    - We modeled the intersubband relaxation of electronic excitation energy in a quantum well subjected
+      to a quantizing magnetic field tilted with respect to the structure's layers.
+    - a 25 nm-wide GaAs/Al 0.3Ga0.7As quantum well
+    - B⊥ = 3.5 T.
+  tokens:
+    input: 13738
+    output: 763
+  fetched_chars: 36321

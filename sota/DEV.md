@@ -152,6 +152,14 @@ Topic code `DEV`. Last reviewed 2026-12-12.
   - `CLM-DEV-0151` · material graphene nanoribbon · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00555
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈8.29 nm** — The monoclinic VO2 (011) crystallites exhibit an estimated crystallite size of approximately 8.29 nm.
+  - `CLM-DEV-0166` · reflection VO2 (011) · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00566
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **500 nm** — For the drift-diffusion simulations of Figure 1, the perovskite layer thickness is 500 nm.
+  - `CLM-DEV-0167` · simulation_type simplified drift-diffusion simulations of Figure 1 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00567
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -435,6 +443,30 @@ Topic code `DEV`. Last reviewed 2026-12-12.
   - `CLM-DEV-0164` · modulation_frequency 0.1 to 20 MHz · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00564
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The classification accuracy of the physical reservoir is 100% for 3 or fewer classes of math symbols.
+  - `CLM-DEV-0169` · num_classes less than or equal to 3 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The physical reservoir achieves a mean squared error of 0.0073 for predicting the x variable in the Lorenz time series system.
+  - `CLM-DEV-0170` · task Lorenz time series prediction · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The physical reservoir achieves a mean squared error of 0.0146 for predicting the y variable in the Lorenz time series system.
+  - `CLM-DEV-0171` · task Lorenz time series prediction · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The physical reservoir achieves a mean squared error of 0.0027 for predicting the z variable in the Lorenz time series system.
+  - `CLM-DEV-0172` · task Lorenz time series prediction · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The physical reservoir achieves a normalized root mean square error of 0.0672 on the NARMA-2 task.
+  - `CLM-DEV-0173` · task NARMA-2 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The physical reservoir achieves a normalized root mean square error of 0.17 on the NARMA-10 task.
+  - `CLM-DEV-0174` · task NARMA-10 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00568
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -673,6 +705,14 @@ Topic code `DEV`. Last reviewed 2026-12-12.
   - `CLM-DEV-0154` · material graphene · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00555
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **1.7334e+08 ns** — The Ag/VO2/n++-Si memristive device exhibits a characteristic paired-pulse facilitation (PPF) relaxation time constant of 173.34 ms.
+  - `CLM-DEV-0165` · v_pulse -2.5 V · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00566
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **1e+10 ns** — A rest interval of 10 s at 0 V was applied between consecutive precondition voltage steps in TIC measurements.
+  - `CLM-DEV-0168` · measurement_step between consecutive Vpre steps · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00567
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -787,6 +827,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 161
-- grades: {'B': 161}
-- distinct sources: 63
+- claims: 171
+- grades: {'B': 171}
+- distinct sources: 66

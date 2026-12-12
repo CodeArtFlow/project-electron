@@ -1823,6 +1823,30 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - `CLM-MAT-0562` · substrate MgO(111), capping_layer MgO protection layer, scan_area 5 × 5 μm² · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00560
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The piezoelectric stress coefficient e₃₁ of Janus Cr₂STeO monolayer is calculated to be 90.26 pC/m.
+  - `CLM-MAT-0564` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The piezoelectric strain coefficient d₃₁ of Janus Cr₂STeO monolayer is calculated to be 0.81 pm/V.
+  - `CLM-MAT-0565` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Under strain, the anomalous Hall conductivity of Cr₂STeO reaches up to 302 S cm⁻¹ under −4% uniaxial strain.
+  - `CLM-MAT-0566` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The valley polarization produced by uniaxial strain reaches up to 272 meV in Cr₂STeO.
+  - `CLM-MAT-0567` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- In Cr₂SeTeO with hole doping, strain saturates the net magnetization at 0.02 μB per unit cell.
+  - `CLM-MAT-0568` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The magnetocrystalline anisotropy energy (MAE) of the Cr₂SeTeO monolayer is calculated to be 1.51 meV/f.u.
+  - `CLM-MAT-0569` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00565
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2661,6 +2685,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 563
-- grades: {'B': 563}
-- distinct sources: 197
+- claims: 569
+- grades: {'B': 569}
+- distinct sources: 198

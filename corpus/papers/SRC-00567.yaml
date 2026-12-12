@@ -1,0 +1,132 @@
+id: SRC-00567
+title: Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free"
+  voltage
+doi: null
+arxiv_id: 2612.16765v1
+url: https://arxiv.org/abs/2612.16765v1
+venue_id: arxiv_api
+authors:
+- name: Miguel Torre Cachafeiro
+  affiliation: null
+  corresponding: null
+- name: Sharun P. Shaji
+  affiliation: null
+  corresponding: null
+- name: Huagui Lai
+  affiliation: null
+  corresponding: null
+- name: Fuxiang Ji
+  affiliation: null
+  corresponding: null
+- name: Matthias Diethelm
+  affiliation: null
+  corresponding: null
+- name: Wolfgang Tress
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-12'
+access: full_text
+read_scope: Automated reading. The full PDF text (38,186 characters, 16 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16765v1 on
+  2026-12-12. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Thickness, 𝑑 [nm] 5–50 (sweep) 500 5–50 (sweep)”
+
+  “Table S1: Parameters used for the simplified drift-diffusion simulations of Figure 1, carried out using
+  Setfos 6.0.”
+
+  “Furthermore, a 10 s rest interval at 0 V was used between consecutive 𝑉pre steps.”
+
+  “between consecutive 𝑉pre steps”
+
+  “Transient ion current (TIC) measurements were acquired using a Keithley 2636B SourceMeter”'
+method_summary: '“Table S1: Parameters used for the simplified drift-diffusion simulations of Figure 1,
+  carried out using Setfos 6.0.”
+
+  “Patterned indium tin oxide (ITO)-coated glass substrates were sequentially cleaned by ultrasonication
+  in detergent, deionized water, and isopropanol, dried under compressed air flow and treated with UV–ozone
+  for 40 min.”
+
+  “Transient ion current (TIC) measurements were acquired using a Keithley 2636B SourceMeter, interfaced
+  via TestScript Processor (TSP) and automated using custom Python scripts.”
+
+  “Stabilise and pulse 𝐽–𝑉 (SaP 𝐽–𝑉) measurements were conducted under 1-sun AM1.5G illumination using
+  a Keithley 2636B SMU controlled via Python and TSP.”'
+limitations: '“However, since this approach relies on ionic modulation of surface recombination, it may
+  not be equally reliable across different device architectures (such as well-passivated devices), and
+  it remains important to determine 𝑉IF independently of recombination properties.”
+
+  “For thin TLs, the capacitance is already high such that most of 𝑉pre already drops across the PSK below
+  𝑉IF; as a result 𝜎app becomes closer to the true ionic conductivity (𝜎ion), and the slope change may
+  become harder to distinguish. In such cases, 𝑉50% becomes less accurate to identify 𝑉IF, as seen in
+  Fig.1e.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14764
+    output: 2269
+  claims_accepted: 2
+  claims_rejected: 5
+  rejected:
+  - statement: The copper electrode active area is approximately 0.1 cm2.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Cu (165 nm, 0.1–2 s−1) were subsequently deposited by thermal evaporation, with the Cu electrodes
+      evaporated through a shadow mask defining an active area of ≈ 0.1 cm2.
+    - All four device types were fabricated in the same batch, with two substrates per condition.
+    - Cu electrodes
+  - statement: The preconditioning duration pulse applied for transient ion current measurements is 100
+      ms.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - For each measurement, a 100 ms preconditioning pulse (𝑉pre) was applied before sampling the transient
+      current at 0 V for 2 s with a 50 𝜇s (0.05 ms) temporal resolution.
+    - Transient ion current (TIC) measurements were acquired using a Keithley 2636B SourceMeter
+    - preconditioning pulse (𝑉pre) was applied before sampling the transient current
+  - statement: The relaxation period at short-circuit (0 V) prior to TIC data acquisition is 100 s.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - To eliminate potential history effects or electrical stress induced during autoranging, a 100 s
+      relaxation period at short-circuit (0 V) was applied prior to data acquisition.
+    - Transient ion current (TIC) measurements were acquired using a Keithley 2636B SourceMeter
+    - short-circuit (0 V)
+    - relaxation period at short-circuit (0 V) was applied prior to data acquisition
+  - statement: The pulse width used in the pulse J-V measurements is 5 ms.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Subsequently, pulsed sweeps (5 ms pulse width, 50 ms period) were applied across the same potential
+      span to reconstruct 𝐽–𝑉 curves for varied 𝑉pre.
+    - Stabilise and pulse 𝐽–𝑉 (SaP 𝐽–𝑉) measurements were conducted under 1-sun AM1.5G illumination using
+      a Keithley 2636B SMU controlled via Python and TSP.
+    - pulsed sweeps (5 ms pulse width, 50 ms period) were applied across the same potential span to reconstruct
+      𝐽–𝑉 curves for varied 𝑉pre.
+  - statement: The pulse period for pulsed J-V measurements is 50 ms.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Subsequently, pulsed sweeps (5 ms pulse width, 50 ms period) were applied across the same potential
+      span to reconstruct 𝐽–𝑉 curves for varied 𝑉pre.
+    - Stabilise and pulse 𝐽–𝑉 (SaP 𝐽–𝑉) measurements were conducted under 1-sun AM1.5G illumination using
+      a Keithley 2636B SMU controlled via Python and TSP.
+    - pulsed sweeps (5 ms pulse width, 50 ms period) were applied across the same potential span to reconstruct
+      𝐽–𝑉 curves for varied 𝑉pre.
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  1). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

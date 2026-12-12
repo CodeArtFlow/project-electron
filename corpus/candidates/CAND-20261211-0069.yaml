@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.16719v1
 doi: null
-title: Polarization-mediated correlations and threshold sensitivity to truncation
-  in nanolasers
+title: Polarization-mediated correlations and threshold sensitivity to truncation in nanolasers
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -24,6 +23,70 @@ id: CAND-20261211-0069
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-12'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: At r/γnr = 2.8, the three-particle residual of ⟨b†b n⟩ is equal to 10.30.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''1'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - TABLE I. Truncation residual of the two-particle lasing solution evaluated in the M = 3 hierarchy
+      (N = 25, Ccoll = 1.225).
+    - 2.8 0.065 1.30 10.30 2.21 10.3
+    - N = 25
+    - Ccoll = 1.225
+  - statement: In the three-particle hierarchy, the nonlasing solution first becomes unstable at a pump
+      value of approximately 0.92 γnr via a correlation mode.
+    reason: 'unit conversion refused: frequency: could not parse 0.92 ''γnr'': ''γnr'' is not defined
+      in the unit registry'
+    quotes:
+    - the nonlasing solution first becomes unstable at r ≈ 0.92 γnr via a correlation mode
+    - The system first becomes unstable at r ≈ 0.92 γnr (blue, correlation mode)
+    - Stability spectrum of the M = 3 nonlasing solution. The system first becomes unstable at r ≈ 0.92
+      γnr (blue, correlation mode), earlier than the M = 2 saddle-node (r ≈ 2.8 γnr); the B-mode crossing
+      at r ≈ 21.6 γnr denotes the later classica
+    - M = 3
+  - statement: The classical coherent-field B-mode threshold is pushed to a pump rate of approximately
+      21.6 γnr in the M = 3 hierarchy.
+    reason: the statement contains the number 3, which none of its quotes contain
+    quotes:
+    - while the classical coherent-field threshold is pushed to r ≈ 21.6 γnr.
+    - the B-mode crossing at r ≈ 21.6 γnr denotes the later classical threshold.
+    - Stability spectrum of the M = 3 nonlasing solution. The system first becomes unstable at r ≈ 0.92
+      γnr (blue, correlation mode), earlier than the M = 2 saddle-node (r ≈ 2.8 γnr); the B-mode crossing
+      at r ≈ 21.6 γnr denotes the later classica
+    - M = 3
+  - statement: The M = 2 model predicts a first-order saddle-node lasing transition at a pump rate of
+      approximately 2.8 γnr.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - showing the first-order saddle-node at r ≈ 2.8 γnr.
+    - the lasing branch exhibits the saddle-node at r/γnr ≈ 2.8 reported in Ref. 11.
+    - (a) Two-particle lasing amplitude |B| versus pump, showing the first-order saddle-node at r ≈ 2.8
+      γnr.
+    - M = 2
+  - statement: The four-particle (M = 4) closure test demonstrates that the three-particle slow-variable
+      relative residual drops to approximately 1%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Furthermore,
+      a four-particle (M = 4) closure test demonstrates that th'''
+    quotes:
+    - Furthermore, a four-particle (M = 4) closure test demonstrates that the three-particle slow-variable
+      closure is accurate to ~ 1%
+    - the M = 2 residual of ⟨b†bn⟩ is ∼ 100%, while the M = 3 residual of the dominant slow correlation
+      is ∼ 1%.
+    - '(a) Relative residual ϵ of the closure test: the M = 2 residual of ⟨b†bn⟩ is ∼ 100%, while the
+      M = 3 residual of the dominant slow correlation is ∼ 1%.'
+    - M = 3 residual of the dominant slow correlation is ∼ 1%
+  tokens:
+    input: 9642
+    output: 2244
+  fetched_chars: 25613

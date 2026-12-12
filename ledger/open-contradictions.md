@@ -8,7 +8,7 @@ A contradiction appears here if and only if the data to resolve it is absent, an
 
 ## Status — 2026-12-12
 
-> 50647 pair(s) of claims disagree numerically but share no subject context, so they were **not compared** and opened no conflict (`ledger/not-compared.md`). Listed, not hidden: a real disagreement behind mismatched condition keys would show there.
+> 51220 pair(s) of claims disagree numerically but share no subject context, so they were **not compared** and opened no conflict (`ledger/not-compared.md`). Listed, not hidden: a real disagreement behind mismatched condition keys would show there.
 
 > **190 conflict(s) in `live:unexamined`.** This is an error state, not a category of contradiction: it means reconciliation is unfinished. Publication is blocked until they are classified.
 

@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.16672v1
 doi: null
-title: Group-theoretical Hamiltonian framework for Q-factor scaling and classification
-  of bound states in the continuum
+title: Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states
+  in the continuum
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -23,6 +23,33 @@ id: CAND-20261211-0072
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-12'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: In the C2 symmetric Hamiltonian model, for EA = -EB = 0.5, the real energy value of the
+      modes is evaluated.
+    reason: 'unit conversion refused: energy: could not parse 0.5 ''a.u.'': unknown operator ''.'''
+    quotes:
+    - The real (c) and imaginary (d) energies of the modes as function of the asymmetry factor calculated
+      with Eq. 2 EA = −EB = 0.5 and γB = −0.2.
+    - EA = −EB = 0.5
+    - γB = −0.2
+  - statement: In the C2 symmetric Hamiltonian model, the decay parameter γB is set to -0.2.
+    reason: 'unit conversion refused: energy: could not parse -0.2 ''a.u.'': unknown operator ''.'''
+    quotes:
+    - The real (c) and imaginary (d) energies of the modes as function of the asymmetry factor calculated
+      with Eq. 2 EA = −EB = 0.5 and γB = −0.2.
+    - EA = −EB = 0.5
+    - γB = −0.2
+  tokens:
+    input: 16527
+    output: 893
+  fetched_chars: 39981

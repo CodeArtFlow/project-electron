@@ -23,6 +23,76 @@ id: CAND-20261211-0075
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-12'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For a planar (001) interface between a polarizable medium and vacuum with parameters a
+      = 0.3 nm, σ = 0.15 nm, A = 1, and ε1 = 2, the surface parameter W is appr
+    reason: the statement contains the number 0.3, which none of its quotes contain
+    quotes:
+    - In the first example, with parameters ε1 = 2, σ = a/2 = 0.15 nm [Fig. 6(a)], W becomes independent
+      of the interface width 2d for d > dmin ≈ 0.2 nm and takes the values W001 ≈ −0.05 eV·nm, W011 ≈
+      0.02 eV·nm, and W111 ≈ 0.05 eV·nm for the (00
+    - whereas for systems with planar and spherical boundaries the induced-charge distribution and the
+      electron self-interaction potential are calculated numerically.
+    - for the (001), (011), and (111) orientations, respectively.
+    - ε1 = 2
+  - statement: For a planar (011) interface with parameters a = 0.3 nm, σ = 0.15 nm, A = 1, and ε1 = 2,
+      the surface parameter W is approximately 0.02 eV·nm.
+    reason: the statement contains the number 0.3, which none of its quotes contain
+    quotes:
+    - In the first example, with parameters ε1 = 2, σ = a/2 = 0.15 nm [Fig. 6(a)], W becomes independent
+      of the interface width 2d for d > dmin ≈ 0.2 nm and takes the values W001 ≈ −0.05 eV·nm, W011 ≈
+      0.02 eV·nm, and W111 ≈ 0.05 eV·nm for the (00
+    - whereas for systems with planar and spherical boundaries the induced-charge distribution and the
+      electron self-interaction potential are calculated numerically.
+    - for the (001), (011), and (111) orientations, respectively.
+    - ε1 = 2
+  - statement: For a planar (111) interface with parameters a = 0.3 nm, σ = 0.15 nm, A = 1, and ε1 = 2,
+      the surface parameter W is approximately 0.05 eV·nm.
+    reason: the statement contains the number 0.3, which none of its quotes contain
+    quotes:
+    - In the first example, with parameters ε1 = 2, σ = a/2 = 0.15 nm [Fig. 6(a)], W becomes independent
+      of the interface width 2d for d > dmin ≈ 0.2 nm and takes the values W001 ≈ −0.05 eV·nm, W011 ≈
+      0.02 eV·nm, and W111 ≈ 0.05 eV·nm for the (00
+    - whereas for systems with planar and spherical boundaries the induced-charge distribution and the
+      electron self-interaction potential are calculated numerically.
+    - for the (001), (011), and (111) orientations, respectively.
+    - ε1 = 2
+  - statement: For a planar (001) interface with parameters a = 0.3 nm, σ = 0.3 nm, A = 1, and ε1 = 2,
+      the surface parameter W is approximately 0.02 eV·nm.
+    reason: 'unit conversion refused: resistance: cannot convert 0.02 eV·nm to ohm - Cannot convert from
+      ''electron_volt * nanometer'' ([mass] * [length] ** 3 / [time] ** 2) to ''ohm'' ([mass] * [length'
+    quotes:
+    - In the second example, with ε1 = 2 and σ = a = 0.3 nm [Fig. 6(b)], W becomes essentially independent
+      of 2d for d > dmin ≈ 0.3 nm and takes the values W001 ≈ 0.02 eV·nm, W011 ≈ 0.06 eV·nm, and W111
+      ≈ 0.07 eV·nm for the respective orientation
+    - whereas for systems with planar and spherical boundaries the induced-charge distribution and the
+      electron self-interaction potential are calculated numerically.
+    - takes the values W001 ≈ 0.02 eV·nm, W011 ≈ 0.06 eV·nm, and W111 ≈ 0.07 eV·nm for the respective
+      orientations.
+    - ε1 = 2
+  - statement: For a planar (001) interface with parameters a = 0.3 nm, σ = 0.3 nm, A = 0.2, and ε1 =
+      6, the surface parameter W is approximately -0.18 eV·nm.
+    reason: the statement contains the number 0.2, which none of its quotes contain
+    quotes:
+    - In the third example, with ε1 = 6 and σ = a = 0.3 nm [Fig. 6(c)], W becomes essentially independent
+      of 2d for d > dmin ≈ 0.3 nm and takes the values W001 ≈ −0.18 eV·nm, W011 ≈ −0.1 eV·nm, and W111
+      ≈ −0.07 eV·nm for the respective orientatio
+    - whereas for systems with planar and spherical boundaries the induced-charge distribution and the
+      electron self-interaction potential are calculated numerically.
+    - takes the values W001 ≈ −0.18 eV·nm, W011 ≈ −0.1 eV·nm, and W111 ≈ −0.07 eV·nm for the respective
+      orientations.
+    - ε1 = 6
+  tokens:
+    input: 20302
+    output: 3017
+  fetched_chars: 62014

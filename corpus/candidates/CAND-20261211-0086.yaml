@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.16515v1
 doi: null
-title: 'OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal
-  Specifications'
+title: 'OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -26,6 +25,88 @@ id: CAND-20261211-0086
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-12'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The adversarial evaluation finds completion-bound violations in 7 of the 12 simulation-admitted
+      designs under contract C1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The subsequent
+      adversarial evaluation identifies completion-bound viol'''
+    quotes:
+    - The subsequent adversarial evaluation identifies completion-bound violations in 7 of the 12 simulation-admitted
+      designs, including the best design.
+    - C1, base case
+    - 7 of the 12 simulation-admitted designs
+  - statement: For the starting design under contract C1, the proved completion bound Bc is 1000 cycles.
+    reason: 'unit conversion refused: time: cannot convert 1000.0 cycles to s - Cannot convert from ''turn''
+      (dimensionless) to ''second'' ([time]). A dimensional mismatch means the value was recorded a'
+    quotes:
+    - The starting design issues one request at a time and uses 64 multipliers; its proof establishes
+      Bc = 48 · 20 + 40 = 1000.
+    - C1, base case
+    - The starting design issues one request at a time and uses 64 multipliers
+    - ¯Bs = 20
+  - statement: Under contract C1, the best simulation-admitted design achieves an area of 166.0 µm².
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''C1, base
+      case'''
+    quotes:
+    - C1, base case
+    - simulation
+    - '166.0'
+    - Table IV, block “C1, base case”, reports the best design from each track.
+  - statement: Under contract C1, the best simulation-admitted design has a critical-path delay of 205
+      ps.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''C1, base
+      case'''
+    quotes:
+    - C1, base case
+    - simulation
+    - '205'
+    - Table IV, block “C1, base case”, reports the best design from each track.
+  - statement: Under contract C1, the best Lean-admitted design has an area of 259.3 µm².
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''C1, base
+      case'''
+    quotes:
+    - C1, base case
+    - Lean
+    - '259.3'
+    - Table IV, block “C1, base case”, reports the best design from each track.
+  - statement: Under contract C1, the best Lean-admitted design has a critical-path delay of 547 ps.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''C1, base
+      case'''
+    quotes:
+    - C1, base case
+    - Lean
+    - '547'
+    - Table IV, block “C1, base case”, reports the best design from each track.
+  - statement: Under contract C1, the best Lean-admitted design has a proved completion bound Bc of 888
+      cycles.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''C1, base
+      case'''
+    quotes:
+    - C1, base case
+    - Lean
+    - Bc = 888
+    - Table IV, block “C1, base case”, reports the best design from each track.
+  - statement: In the second round of contract optimization with assumed service bound 10, the core completion
+      bound Bc is reduced to 494 cycles.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - a buffer for a finished row of Y lets the next row be computed while the write waits, and the clock
+      period that the buffer first cost is restored, which gives Bc = 494 and a warp of 19.2
+    - In a second round of the Lean track, we first optimize the core, assuming the service bound proved
+      in the first round, ¯Bs = 10 (Table IV), and then the router.
+    - ¯Bs = 10
+    - second round of the Lean track
+  tokens:
+    input: 21153
+    output: 2656
+  fetched_chars: 67025

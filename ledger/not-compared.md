@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**50647 pair(s)** as of 2026-12-12.
+**51220 pair(s)** as of 2026-12-12.
 
 ## `area_die` (44 pair(s))
 
@@ -218,7 +218,7 @@ _and 5128 more_
 
 _and 2039 more_
 
-## `length_device` (11190 pair(s))
+## `length_device` (11497 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -234,6 +234,8 @@ _and 2039 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0131` = 34 nm | 100% | component=fiber delay line | measurement_method=AFM |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0132` = 6000 nm | 100% | component=fiber delay line | measurement_method=AFM |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0151` = 1.3e+05 nm | 100% | component=fiber delay line | material=graphene nanoribbon |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0166` = 8.29 nm | 100% | component=fiber delay line | reflection=VO2 (011) |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0167` = 500 nm | 100% | component=fiber delay line | simulation_type=simplified drift-diffusion simulations of Figure 1 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0001` = 500 nm | 100% | component=fiber delay line | material=crystalline silicon membrane |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0005` = 3e+06 nm | 100% | component=fiber delay line | beam_profile=Gaussian |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0009` = 0.64 nm | 100% | component=fiber delay line | sample=S9 |
@@ -260,10 +262,8 @@ _and 2039 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0133` = 41 nm | 100% | component=fiber delay line | sample_alias=CoB/Pt, imaging_mode=DPC |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0134` = 0.558 nm | 100% | component=fiber delay line | method=LDA-relaxed |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0135` = 0.013 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0136` = 0.006 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0137` = 0.011 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 11150 more_
+_and 11457 more_
 
 ## `power` (765 pair(s))
 
@@ -520,7 +520,7 @@ _and 38 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (8339 pair(s))
+## `time` (8605 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -553,6 +553,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0143` = 9.3e+07 ns | 100% | device_type=FTJ, architecture=Naive | simulated_time_step=1 ns, hardware=NVIDIA RTX A6000 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0144` = 2.228e+10 ns | 100% | device_type=FTJ, architecture=Naive | simulated_time_step=1 ns, hardware=NVIDIA RTX A6000 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0154` = 0.002 ns | 100% | device_type=FTJ, architecture=Naive | material=graphene |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0165` = 1.733e+08 ns | 100% | device_type=FTJ, architecture=Naive | v_pulse=-2.5 V |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0168` = 1e+10 ns | 100% | device_type=FTJ, architecture=Naive | measurement_step=between consecutive Vpre steps |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0011` = 1.35e+08 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=cache coherence module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
@@ -562,10 +564,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0076` = 4.363e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0077` = 1.752e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0078` = 4.576e+11 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0079` = 3.79e+08 ns | 100% | device_type=FTJ, architecture=Naive | path_budget=64 |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0081` = 2.5e+10 ns | 100% | device_type=FTJ, architecture=Naive | benchmark=fadd |
 
-_and 8299 more_
+_and 8565 more_
 
 ## `voltage` (302 pair(s))
 
