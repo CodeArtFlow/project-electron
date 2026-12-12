@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**48481 pair(s)** as of 2026-12-10.
+**50647 pair(s)** as of 2026-12-12.
 
 ## `area_die` (44 pair(s))
 
@@ -218,7 +218,7 @@ _and 5128 more_
 
 _and 2039 more_
 
-## `length_device` (10458 pair(s))
+## `length_device` (11190 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -263,7 +263,7 @@ _and 2039 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0136` = 0.006 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0137` = 0.011 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 10418 more_
+_and 11150 more_
 
 ## `power` (765 pair(s))
 
@@ -326,7 +326,7 @@ _and 725 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (20113 pair(s))
+## `relative_deviation` (21262 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -358,6 +358,7 @@ _and 725 more_
 | `CLM-DEV-0147` = 69 percent | `CLM-MAT-0111` = -60 percent | 187% | eval_method=mixture-density network, sample_size=2000 independent COM targets | sample=B1-1 |
 | `CLM-MAT-0481` = -17 percent | `CLM-PHOT-0101` = 14.7 percent | 186% | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG | circuit_design=Design B |
 | `CLM-ARCH-0187` = 70 percent | `CLM-MAT-0111` = -60 percent | 186% | workload=elementwise graph, technique=Symbolic dynamic compilation | sample=B1-1 |
+| `CLM-EDA-0106` = 70.9 percent | `CLM-MAT-0111` = -60 percent | 185% | benchmark_set=340 SystemVerilog liveness benchmarks | sample=B1-1 |
 | `CLM-EDA-0094` = 20.1 percent | `CLM-MAT-0481` = -17 percent | 185% | benchmark_category=processors | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-ARCH-0174` = 71.3 percent | `CLM-MAT-0111` = -60 percent | 184% | system=ARM2GC, benchmark_set=nine benchmarks | sample=B1-1 |
 | `CLM-ARCH-0044` = 14.3 percent | `CLM-MAT-0481` = -17 percent | 184% | process=IHP 130 nm, channel_count=8 | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
@@ -369,11 +370,10 @@ _and 725 more_
 | `CLM-EDA-0093` = 48.5 percent | `CLM-MAT-0111` = -60 percent | 181% | benchmark_category=processors | sample=B1-1 |
 | `CLM-ARCH-0210` = 48.24 percent | `CLM-MAT-0111` = -60 percent | 180% | metric=matrix-input storage | sample=B1-1 |
 | `CLM-EDA-0035` = 21.3 percent | `CLM-MAT-0481` = -17 percent | 180% | framework=Dr. RTL, design_count=20 human-written RTL designs | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
-| `CLM-ARCH-0229` = 75.23 percent | `CLM-MAT-0111` = -60 percent | 180% | model=Qwen MoE | sample=B1-1 |
 
-_and 20073 more_
+_and 21222 more_
 
-## `resistance` (5 pair(s))
+## `resistance` (8 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -382,6 +382,9 @@ _and 20073 more_
 | `CLM-DEV-0119` = 8604 ohm | `CLM-MAT-0281` = 6.59 ohm | 100% | device=experimental device | interface=IrMn3/Pt, temperature=10 K, dc_current=0.1 mA |
 | `CLM-MAT-0281` = 6.59 ohm | `CLM-MEM-0001` = 900 ohm | 99% | interface=IrMn3/Pt, temperature=10 K, dc_current=0.1 mA | resistance_state=high-resistance state |
 | `CLM-DEV-0119` = 8604 ohm | `CLM-MEM-0001` = 900 ohm | 90% | device=experimental device | resistance_state=high-resistance state |
+| `CLM-DEV-0159` = 7900 ohm | `CLM-MEM-0001` = 900 ohm | 89% | direction=reverse, temperature=Room-temperature, heterostructure=Al/Mo/n-Si | resistance_state=high-resistance state |
+| `CLM-DEV-0119` = 8604 ohm | `CLM-DEV-0158` = 2000 ohm | 77% | device=experimental device | direction=forward, temperature=Room-temperature, heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0158` = 2000 ohm | `CLM-MEM-0001` = 900 ohm | 55% | direction=forward, temperature=Room-temperature, heterostructure=Al/Mo/n-Si | resistance_state=high-resistance state |
 
 ## `sensitivity_advantage_ratio` (6 pair(s))
 
@@ -441,7 +444,7 @@ _and 20073 more_
 
 _and 675 more_
 
-## `temperature_delta` (56 pair(s))
+## `temperature_delta` (78 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -453,40 +456,40 @@ _and 675 more_
 | `CLM-DEV-0034` = 3 K | `CLM-MAT-0324` = -0.008 K | 100% | time_after_cooling_onset=10 s | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] |
 | `CLM-DEV-0024` = 30.4 K | `CLM-MAT-0324` = -0.008 K | 100% | gate_bias_vgs=-2.7 V | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] |
 | `CLM-MAT-0297` = 50 K | `CLM-MAT-0324` = -0.008 K | 100% | dissipated_power=4 W mm-1 | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] |
+| `CLM-DEV-0160` = 315.8 K | `CLM-MAT-0324` = -0.008 K | 100% | heterostructure=Al/Mo/n-Si | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] |
+| `CLM-DEV-0161` = 309.4 K | `CLM-MAT-0324` = -0.008 K | 100% | heterostructure=Al/Mo/n-Si | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] |
 | `CLM-MAT-0324` = -0.008 K | `CLM-PHOT-0086` = 275.2 K | 100% | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] | external_pump_power=300 μW |
 | `CLM-MAT-0324` = -0.008 K | `CLM-PHOT-0091` = 281.6 K | 100% | field_cooling_field=+9 T, current_density=5.38  108 A/m2, current_direction=[001] | device=microdisk, pump_power=12.4 mW |
+| `CLM-DEV-0160` = 315.8 K | `CLM-PHOT-0037` = 0.11 K | 100% | heterostructure=Al/Mo/n-Si | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
+| `CLM-DEV-0161` = 309.4 K | `CLM-PHOT-0037` = 0.11 K | 100% | heterostructure=Al/Mo/n-Si | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
 | `CLM-PHOT-0037` = 0.11 K | `CLM-PHOT-0086` = 275.2 K | 100% | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW | external_pump_power=300 μW |
 | `CLM-PHOT-0037` = 0.11 K | `CLM-PHOT-0091` = 281.6 K | 100% | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW | device=microdisk, pump_power=12.4 mW |
+| `CLM-DEV-0098` = 0.71 K | `CLM-DEV-0160` = 315.8 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
 | `CLM-MAT-0297` = 50 K | `CLM-PHOT-0037` = 0.11 K | 100% | dissipated_power=4 W mm-1 | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
+| `CLM-DEV-0098` = 0.71 K | `CLM-DEV-0161` = 309.4 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0097` = 0.75 K | `CLM-DEV-0160` = 315.8 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0097` = 0.75 K | `CLM-DEV-0161` = 309.4 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
 | `CLM-DEV-0098` = 0.71 K | `CLM-PHOT-0091` = 281.6 K | 100% | component=Pt injector | device=microdisk, pump_power=12.4 mW |
 | `CLM-DEV-0098` = 0.71 K | `CLM-PHOT-0086` = 275.2 K | 100% | component=Pt injector | external_pump_power=300 μW |
 | `CLM-DEV-0097` = 0.75 K | `CLM-PHOT-0086` = 275.2 K | 100% | component=Pt injector | external_pump_power=300 μW |
 | `CLM-DEV-0097` = 0.75 K | `CLM-PHOT-0091` = 281.6 K | 100% | component=Pt injector | device=microdisk, pump_power=12.4 mW |
+| `CLM-DEV-0096` = 0.96 K | `CLM-DEV-0160` = 315.8 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0096` = 0.96 K | `CLM-DEV-0161` = 309.4 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
 | `CLM-DEV-0096` = 0.96 K | `CLM-PHOT-0091` = 281.6 K | 100% | component=Pt injector | device=microdisk, pump_power=12.4 mW |
 | `CLM-DEV-0096` = 0.96 K | `CLM-PHOT-0086` = 275.2 K | 100% | component=Pt injector | external_pump_power=300 μW |
 | `CLM-DEV-0024` = 30.4 K | `CLM-PHOT-0037` = 0.11 K | 100% | gate_bias_vgs=-2.7 V | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
+| `CLM-DEV-0095` = 1.35 K | `CLM-DEV-0160` = 315.8 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0095` = 1.35 K | `CLM-DEV-0161` = 309.4 K | 100% | component=Pt injector | heterostructure=Al/Mo/n-Si |
 | `CLM-DEV-0095` = 1.35 K | `CLM-PHOT-0091` = 281.6 K | 100% | component=Pt injector | device=microdisk, pump_power=12.4 mW |
 | `CLM-DEV-0095` = 1.35 K | `CLM-PHOT-0086` = 275.2 K | 100% | component=Pt injector | external_pump_power=300 μW |
+| `CLM-DEV-0034` = 3 K | `CLM-DEV-0160` = 315.8 K | 99% | time_after_cooling_onset=10 s | heterostructure=Al/Mo/n-Si |
+| `CLM-DEV-0034` = 3 K | `CLM-DEV-0161` = 309.4 K | 99% | time_after_cooling_onset=10 s | heterostructure=Al/Mo/n-Si |
 | `CLM-DEV-0034` = 3 K | `CLM-PHOT-0091` = 281.6 K | 99% | time_after_cooling_onset=10 s | device=microdisk, pump_power=12.4 mW |
 | `CLM-DEV-0034` = 3 K | `CLM-PHOT-0086` = 275.2 K | 99% | time_after_cooling_onset=10 s | external_pump_power=300 μW |
 | `CLM-DEV-0098` = 0.71 K | `CLM-MAT-0297` = 50 K | 99% | component=Pt injector | dissipated_power=4 W mm-1 |
 | `CLM-DEV-0097` = 0.75 K | `CLM-MAT-0297` = 50 K | 98% | component=Pt injector | dissipated_power=4 W mm-1 |
-| `CLM-MAT-0229` = 5 K | `CLM-PHOT-0091` = 281.6 K | 98% | p_mw=128 mW, simulation_type=finite-element simulations | device=microdisk, pump_power=12.4 mW |
-| `CLM-MAT-0229` = 5 K | `CLM-PHOT-0086` = 275.2 K | 98% | p_mw=128 mW, simulation_type=finite-element simulations | external_pump_power=300 μW |
-| `CLM-DEV-0096` = 0.96 K | `CLM-MAT-0297` = 50 K | 98% | component=Pt injector | dissipated_power=4 W mm-1 |
-| `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0098` = 0.71 K | 98% | gate_bias_vgs=-2.7 V | component=Pt injector |
-| `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0097` = 0.75 K | 98% | gate_bias_vgs=-2.7 V | component=Pt injector |
-| `CLM-MAT-0560` = 7 K | `CLM-PHOT-0091` = 281.6 K | 98% | threshold_fluence=0.56 ± 0.04 mJ/cm2 | device=microdisk, pump_power=12.4 mW |
-| `CLM-MAT-0560` = 7 K | `CLM-PHOT-0086` = 275.2 K | 97% | threshold_fluence=0.56 ± 0.04 mJ/cm2 | external_pump_power=300 μW |
-| `CLM-DEV-0095` = 1.35 K | `CLM-MAT-0297` = 50 K | 97% | component=Pt injector | dissipated_power=4 W mm-1 |
-| `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0096` = 0.96 K | 97% | gate_bias_vgs=-2.7 V | component=Pt injector |
-| `CLM-DEV-0034` = 3 K | `CLM-PHOT-0037` = 0.11 K | 96% | time_after_cooling_onset=10 s | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
-| `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0095` = 1.35 K | 96% | gate_bias_vgs=-2.7 V | component=Pt injector |
-| `CLM-DEV-0034` = 3 K | `CLM-MAT-0297` = 50 K | 94% | time_after_cooling_onset=10 s | dissipated_power=4 W mm-1 |
-| `CLM-DEV-0095` = 1.35 K | `CLM-PHOT-0037` = 0.11 K | 92% | component=Pt injector | cavity_length=20 µm, beam_shape=circular, incident_power=1.09 mW |
-| `CLM-DEV-0024` = 30.4 K | `CLM-DEV-0034` = 3 K | 90% | gate_bias_vgs=-2.7 V | time_after_cooling_onset=10 s |
 
-_and 16 more_
+_and 38 more_
 
 ## `thermal_conductivity` (7 pair(s))
 
@@ -517,7 +520,7 @@ _and 16 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (8079 pair(s))
+## `time` (8339 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -562,7 +565,7 @@ _and 16 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0079` = 3.79e+08 ns | 100% | device_type=FTJ, architecture=Naive | path_budget=64 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0081` = 2.5e+10 ns | 100% | device_type=FTJ, architecture=Naive | benchmark=fadd |
 
-_and 8039 more_
+_and 8299 more_
 
 ## `voltage` (302 pair(s))
 

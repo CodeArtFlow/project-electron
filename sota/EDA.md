@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-10.
+Topic code `EDA`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -376,6 +376,20 @@ Topic code `EDA`. Last reviewed 2026-12-10.
   - `CLM-EDA-0103` · benchmark four synthesized designs (Synth1–Synth4), llm_backbone DeepSeek-V4-Flash, process_node 7-nm ASAP7 process design kit (PDK) · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00507
   - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- **99.4 percent** — Vigil resolves 338 of 340 benchmarks across the benchmark corpus.
+  - `CLM-EDA-0105` · benchmark_set 340 SystemVerilog liveness benchmarks · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00557
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0204 — see the open register
+- **70.9 percent** — nuXmv resolves 241 of 340 benchmarks across the benchmark corpus.
+  - `CLM-EDA-0106` · benchmark_set 340 SystemVerilog liveness benchmarks · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00557
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0204 — see the open register
+- **28.6 percent** — SymbiYosys resolves 8 of the 28 baseline-supported multi-module designs.
+  - `CLM-EDA-0107` · verifier SymbiYosys · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00557
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -451,6 +465,14 @@ Topic code `EDA`. Last reviewed 2026-12-10.
 - **609000 ns** — Adding a new port rst_n re-runs parent elaboration in 609 µs.
   - `CLM-EDA-0101` · edit_type Adding a new port rst_n · grade B · credibility unknown · measured · as of 2026-12-02
   - sources: SRC-00504
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **8.17e+10 ns** — Vigil achieves a median runtime of 81.7 s across the benchmark suite.
+  - `CLM-EDA-0108` · verifier Vigil, metric median runtime · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00557
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈4.4e+08 ns** — The median per-task checking time for reduction checking in Vigil is 0.44 s.
+  - `CLM-EDA-0109` · phase reduction checking · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00557
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
@@ -529,9 +551,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0188` — time: _unexamined; classification pending_
   - claims: CLM-EDA-0098, CLM-EDA-0099
   - missing data: `not yet named`
+- `CFL-0204` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-EDA-0105, CLM-EDA-0106
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 104
-- grades: {'B': 104}
-- distinct sources: 28
+- claims: 109
+- grades: {'B': 109}
+- distinct sources: 29

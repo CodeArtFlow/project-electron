@@ -1815,3 +1815,37 @@ claims:
       unit: ns
     conditions:
       metric: solution time (first-hit of ground state)
+- id: CLM-MEM-0066
+  topic: MEM
+  statement: Under max-abs calibration with 4-bit M2S2N2 ASIQ, ViT-Base achieves an ImageNet Top-1 accuracy
+    of 77.75%.
+  sources:
+  - SRC-00558
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    model: ViT-Base
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 77.75
+      unit: '%'
+    si_base:
+      value: 0.7775
+      unit: dimensionless
+    display:
+      value: 77.75
+      unit: percent
+    conditions:
+      model: ViT-Base

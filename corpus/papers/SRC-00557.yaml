@@ -1,0 +1,105 @@
+id: SRC-00557
+title: 'Vigil: Scalable Deductive Liveness Verification for RTL'
+doi: null
+arxiv_id: 2612.16181v1
+url: https://arxiv.org/abs/2612.16181v1
+venue_id: arxiv_api
+authors:
+- name: Jingyu Ke
+  affiliation: null
+  corresponding: null
+- name: Boxuan Liang
+  affiliation: null
+  corresponding: null
+- name: Jingyang Li
+  affiliation: null
+  corresponding: null
+- name: Guoqiang Li
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-11'
+access: full_text
+read_scope: Automated reading. The full PDF text (95,176 characters, 32 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16181v1 on
+  2026-12-11. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and
+  PULP, Vigil resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99
+  of 101 (98.0%) multi-module designs, including all 28 (100%) supported by baseline frontends versus
+  8 (28.6%) for SymbiYosys and 7 (25.0%) for nuXmv.”
+
+  “Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP”
+
+  “versus 8 (28.6%) for SymbiYosys”
+
+  “Overall, Vigil resolves 338 of 340 tasks, comprising 322 proofs and 16 certified refutations, with
+  a median runtime of 81.7s and a 90th-percentile runtime of 253.5s, while the remaining two multi-module
+  tasks time out at 1800s.”
+
+  “Overall, Vigil resolves 338 of 340 tasks”
+
+  “with a median runtime of 81.7s”
+
+  “Independent certificate checking runs orders of magnitude faster than end-to-end certificate search,
+  averaging 0.44s for reduction checking and 4.27s for full certificate checking against 135.5s for end-to-end
+  search.”
+
+  “averaging 0.44s for reduction checking”'
+method_summary: '“We realize this calculus in Vigil1, pairing an independent SystemVerilog certificate
+  checker with an LLM-driven counterexample-guided refinement loop.”
+
+  “Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP, Vigil
+  resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99 of 101 (98.0%)
+  multi-module designs, including all 28 (100%) supported by baseline frontends versus 8 (28.6%) for SymbiYosys
+  and 7 (25.0%) for nuXmv.”'
+limitations: '“nuXmv-klive, bit-level IC3 k-liveness [6,12] in nuXmv 2.2.0 [10]; nuXmv-rlive, bit-level
+  IC3 recursive shoal blocking (rlive) [41] in nuXmv 2.2.0; SBY, SymbiYosys with ABC’s suprove liveness
+  portfolio [8]; and EBMC 6.2 [30] BDD LTL model checking”
+
+  “Both unresolved tasks validate Stage 1 on the first check and time out during Stage-2 search under
+  the 1800s budget.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 38717
+    output: 4156
+  claims_accepted: 5
+  claims_rejected: 3
+  rejected:
+  - statement: Vigil resolves 99 of 101 multi-module benchmarks.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP,
+      Vigil resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99 of
+      101 (98.0%) multi-module designs, including all
+    - and 99 of 101 (98.0%) multi-module designs
+    - 99 of 101 (98.0%) multi-module designs
+  - statement: nuXmv resolves 7 of the 28 baseline-supported multi-module designs.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP,
+      Vigil resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99 of
+      101 (98.0%) multi-module designs, including all
+    - and 7 (25.0%) for nuXmv
+    - including all 28 (100%) supported by baseline frontends
+  - statement: Vigil consumes a total of 90.0M LLM tokens across all 338 resolved tasks.
+    reason: 'unit conversion refused: throughput_tool: could not parse 90.0 ''M tokens'': ''tokens'' is
+      not defined in the unit registry'
+    quotes:
+    - 'In total, Vigil consumes 90.0M tokens across all 338 tasks, with a per-task median of 95.3k tokens:
+      87.5k on Counter Kernels, 108.5k on Standalone Modules, and 378.7k on Multi-Module Designs.'
+    - In total, Vigil consumes 90.0M tokens
+    - across all 338 tasks
+corrections: []

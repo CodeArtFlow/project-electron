@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-10.
+Topic code `MAT`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -829,6 +829,10 @@ Topic code `MAT`. Last reviewed 2026-12-10.
   - `CLM-MAT-0551` · temperature 1.6 K, sn_content 8.5 at.% · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00526
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈15 nm** — The phase coherence length lϕ extracted from the Lu-Shen analysis is approximately 15 nm across the angular range.
+  - `CLM-MAT-0563` · model Lu-Shen framework · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00563
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -1815,6 +1819,10 @@ Topic code `MAT`. Last reviewed 2026-12-10.
   - `CLM-MAT-0561` · reference DFT, model_weights 1:1 model · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00548
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The root-mean-square surface roughness Sq of the 5-nm-thick FeMn film capped with a MgO protection layer on MgO(111) is approximately 0.93 nm over a 5 x 5 µm² scan area.
+  - `CLM-MAT-0562` · substrate MgO(111), capping_layer MgO protection layer, scan_area 5 × 5 μm² · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00560
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2653,6 +2661,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 561
-- grades: {'B': 561}
-- distinct sources: 195
+- claims: 563
+- grades: {'B': 563}
+- distinct sources: 197

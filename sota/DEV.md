@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-10.
+Topic code `DEV`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -431,6 +431,10 @@ Topic code `DEV`. Last reviewed 2026-12-10.
   - `CLM-DEV-0157` · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00555
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Increasing the DC reverse bias shifts the sensitivity window position by 35 to 38 nm across modulation frequencies from 0.1 to 20 MHz.
+  - `CLM-DEV-0164` · modulation_frequency 0.1 to 20 MHz · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00564
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -492,6 +496,14 @@ Topic code `DEV`. Last reviewed 2026-12-10.
   - `CLM-DEV-0149` · eval_method multihead network, condition_type at least two gap branches · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00545
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 2.5 percent** — For a fitted bath with 16 modes per electrode, the relative L2 curve error for the equilibrium current-phase relation is below 2.5%.
+  - `CLM-DEV-0162` · modes_per_electrode 16, observable equilibrium current–phase relation · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00561
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 2 percent** — For a fitted bath with 16 modes per electrode, the relative L2 curve error for the period-averaged MAR current over 0.5 <= eV/∆ <= 2 is below 2%.
+  - `CLM-DEV-0163` · modes_per_electrode 16, observable period-averaged MAR current · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00561
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -499,6 +511,14 @@ Topic code `DEV`. Last reviewed 2026-12-10.
   - `CLM-DEV-0119` · device experimental device · grade B · credibility unknown · measured · as of 2026-11-19
   - sources: SRC-00412
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **2000 ohm** — The average electrical resistance of the Al/Mo/n-Si heterostructure is 2.0 ± 0.9 kΩ in the forward direction at room temperature.
+  - `CLM-DEV-0158` · direction forward, temperature Room-temperature, heterostructure Al/Mo/n-Si · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00556
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **7900 ohm** — The average electrical resistance of the Al/Mo/n-Si heterostructure is 7.9 ± 2.3 kΩ in the reverse direction at room temperature.
+  - `CLM-DEV-0159` · direction reverse, temperature Room-temperature, heterostructure Al/Mo/n-Si · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00556
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### temperature
 
@@ -557,6 +577,14 @@ Topic code `DEV`. Last reviewed 2026-12-10.
   - sources: SRC-00325
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0120, CFL-0122, CFL-0123 — see the open register
+- **≈315.75 K** — The fitted steady-state temperature difference across the Al/Mo/n-Si heterostructure is approximately 42.6 °C when heated from the Al side.
+  - `CLM-DEV-0160` · heterostructure Al/Mo/n-Si · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00556
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈309.45 K** — The fitted steady-state temperature difference across the Al/Mo/n-Si heterostructure is approximately 36.3 °C when heated from the Si side.
+  - `CLM-DEV-0161` · heterostructure Al/Mo/n-Si · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00556
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -759,6 +787,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 154
-- grades: {'B': 154}
-- distinct sources: 60
+- claims: 161
+- grades: {'B': 161}
+- distinct sources: 63

@@ -4449,3 +4449,238 @@ claims:
     model: gemini-3.6-flash
     prompt_version: reader-v5
     verified_quotes: 2
+- id: CLM-DEV-0158
+  topic: DEV
+  statement: The average electrical resistance of the Al/Mo/n-Si heterostructure is 2.0 ± 0.9 kΩ in the
+    forward direction at room temperature.
+  sources:
+  - SRC-00556
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    direction: forward
+    temperature: Room-temperature
+    heterostructure: Al/Mo/n-Si
+  quantity:
+    quantity: resistance
+    bound: exact
+    approximate: false
+    as_published:
+      value: 2.0
+      unit: kΩ
+    si_base:
+      value: 2000.0
+      unit: ohm
+    display:
+      value: 2000.0
+      unit: ohm
+    conditions:
+      direction: forward
+      temperature: Room-temperature
+      heterostructure: Al/Mo/n-Si
+- id: CLM-DEV-0159
+  topic: DEV
+  statement: The average electrical resistance of the Al/Mo/n-Si heterostructure is 7.9 ± 2.3 kΩ in the
+    reverse direction at room temperature.
+  sources:
+  - SRC-00556
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    direction: reverse
+    temperature: Room-temperature
+    heterostructure: Al/Mo/n-Si
+  quantity:
+    quantity: resistance
+    bound: exact
+    approximate: false
+    as_published:
+      value: 7.9
+      unit: kΩ
+    si_base:
+      value: 7900.0
+      unit: ohm
+    display:
+      value: 7900.0
+      unit: ohm
+    conditions:
+      direction: reverse
+      temperature: Room-temperature
+      heterostructure: Al/Mo/n-Si
+- id: CLM-DEV-0160
+  topic: DEV
+  statement: The fitted steady-state temperature difference across the Al/Mo/n-Si heterostructure is approximately
+    42.6 °C when heated from the Al side.
+  sources:
+  - SRC-00556
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    heterostructure: Al/Mo/n-Si
+  quantity:
+    quantity: temperature_delta
+    bound: exact
+    approximate: true
+    as_published:
+      value: 42.6
+      unit: °C
+    si_base:
+      value: 315.75
+      unit: K
+    display:
+      value: 315.75
+      unit: K
+    conditions:
+      heterostructure: Al/Mo/n-Si
+- id: CLM-DEV-0161
+  topic: DEV
+  statement: The fitted steady-state temperature difference across the Al/Mo/n-Si heterostructure is approximately
+    36.3 °C when heated from the Si side.
+  sources:
+  - SRC-00556
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    heterostructure: Al/Mo/n-Si
+  quantity:
+    quantity: temperature_delta
+    bound: exact
+    approximate: true
+    as_published:
+      value: 36.3
+      unit: °C
+    si_base:
+      value: 309.45
+      unit: K
+    display:
+      value: 309.45
+      unit: K
+    conditions:
+      heterostructure: Al/Mo/n-Si
+- id: CLM-DEV-0162
+  topic: DEV
+  statement: For a fitted bath with 16 modes per electrode, the relative L2 curve error for the equilibrium
+    current-phase relation is below 2.5%.
+  sources:
+  - SRC-00561
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    modes_per_electrode: '16'
+    observable: equilibrium current–phase relation
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 2.5
+      unit: '%'
+    si_base:
+      value: 0.025
+      unit: dimensionless
+    display:
+      value: 2.5
+      unit: percent
+    conditions:
+      modes_per_electrode: '16'
+      observable: equilibrium current–phase relation
+- id: CLM-DEV-0163
+  topic: DEV
+  statement: For a fitted bath with 16 modes per electrode, the relative L2 curve error for the period-averaged
+    MAR current over 0.5 <= eV/∆ <= 2 is below 2%.
+  sources:
+  - SRC-00561
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    modes_per_electrode: '16'
+    observable: period-averaged MAR current
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 2.0
+      unit: '%'
+    si_base:
+      value: 0.02
+      unit: dimensionless
+    display:
+      value: 2.0
+      unit: percent
+    conditions:
+      modes_per_electrode: '16'
+      observable: period-averaged MAR current
+- id: CLM-DEV-0164
+  topic: DEV
+  statement: Increasing the DC reverse bias shifts the sensitivity window position by 35 to 38 nm across
+    modulation frequencies from 0.1 to 20 MHz.
+  sources:
+  - SRC-00564
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    modulation_frequency: 0.1 to 20 MHz

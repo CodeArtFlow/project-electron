@@ -15799,3 +15799,58 @@ claims:
   conditions:
     reference: DFT
     model_weights: 1:1 model
+- id: CLM-MAT-0562
+  topic: MAT
+  statement: The root-mean-square surface roughness Sq of the 5-nm-thick FeMn film capped with a MgO protection
+    layer on MgO(111) is approximately 0.93 nm over a 5 x 5 µm² scan area.
+  sources:
+  - SRC-00560
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    substrate: MgO(111)
+    capping_layer: MgO protection layer
+    scan_area: 5 × 5 μm²
+- id: CLM-MAT-0563
+  topic: MAT
+  statement: The phase coherence length lϕ extracted from the Lu-Shen analysis is approximately 15 nm
+    across the angular range.
+  sources:
+  - SRC-00563
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    model: Lu-Shen framework
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: true
+    as_published:
+      value: 15.0
+      unit: nm
+    si_base:
+      value: 1.5000000000000002e-08
+      unit: m
+    display:
+      value: 15.0
+      unit: nm
+    conditions:
+      model: Lu-Shen framework

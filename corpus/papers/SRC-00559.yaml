@@ -1,0 +1,112 @@
+id: SRC-00559
+title: Physics-Informed Electron-Probe Metrology for Quantitative Performance Assessment in Scanning Electron
+  Microscopy
+doi: null
+arxiv_id: 2612.16231v1
+url: https://arxiv.org/abs/2612.16231v1
+venue_id: arxiv_api
+authors:
+- name: Kevin Mogere Nyaburi
+  affiliation: null
+  corresponding: null
+- name: Surya Kamal
+  affiliation: null
+  corresponding: null
+- name: Harshkumar Prajapati
+  affiliation: null
+  corresponding: null
+- name: Richard K. Hailstone
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-11'
+access: full_text
+read_scope: Automated reading. The full PDF text (75,506 characters, 17 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16231v1 on
+  2026-12-11. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“GRIP yields horizontal and vertical full widths at half maximum (FWHMs) of 3.80 and 3.54 nm,
+  respectively”
+
+  “Images were acquired using a TESCAN MIRA3 SEM with a Schottky field-emission source at an accelerating
+  voltage of 20 kV.”
+
+  “compared with 11.47 and 6.76 nm for RL”
+
+  “GRIP yields horizontal and vertical full widths at half maximum (FWHMs) of 3.80 and 3.54 nm, respectively,
+  compared with 11.47 and 6.76 nm for RL”
+
+  “the theoretical curve reaches a minimum near 3.11 nm at 𝛼 ≃ 8.1 mrad”
+
+  “The calculation uses the experimental accelerating voltage (20 kV)”
+
+  “The calculation uses the experimental accelerating voltage (20 kV) and probe current (1 nA), and the
+  TESCAN MIRA3 Schottky-source specifications for reduced brightness (𝐵𝑟 = 5×107 A m−2 sr−1 V−1) and energy
+  spread (∆𝐸 = 0.7 eV). Only the spherical- and chromatic-aberration coefficients are assumed, 𝐶𝑠 = 5
+  mm and 𝐶𝑐 = 4 mm, respectively.”'
+method_summary: '“Images were acquired using a TESCAN MIRA3 SEM with a Schottky field-emission source
+  at an accelerating voltage of 20 kV. Each 2048 × 2048-pixel image covered a 2.048 × 2.048 𝜇m2 field
+  of view, corresponding to 1 nm specimen-plane sampling.”
+
+  “The reference response 𝑆MC was computed using CASINO [16] for the specified particle geometry and carbon
+  support, with a nominally aberration-free incident probe of approximately 0.1 nm width.”
+
+  “GRIP yields horizontal and vertical full widths at half maximum (FWHMs) of 3.80 and 3.54 nm, respectively,
+  compared with 11.47 and 6.76 nm for RL, 15.34 and 12.10 nm for Wiener, and 8.97 and 5.62 nm for the
+  Cho-inspired approach.”'
+limitations: '“The simulated response is not an experimental ground truth; its accuracy remains conditional
+  on specimen geometry, electron-transport physics, and detection assumptions [16, 12, 6].”
+
+  “Agreement in width also cannot validate asymmetry, displaced current, or low-intensity tails in the
+  recovered two-dimensional distribution.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 20704
+    output: 3074
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: The GRIP electron-probe reconstruction method achieves a horizontal full width at half
+      maximum (FWHM) of 3.80 nm on the experimental backscattered-electron imag
+    reason: the value 3.8 does not appear in any of the claim's quotes
+    quotes:
+    - GRIP yields horizontal and vertical full widths at half maximum (FWHMs) of 3.80 and 3.54 nm, respectively
+    - Images were acquired using a TESCAN MIRA3 SEM with a Schottky field-emission source at an accelerating
+      voltage of 20 kV.
+  - statement: Wiener deconvolution yields a horizontal FWHM of 15.34 nm for the reconstructed probe.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''15.34 and
+      12.10 nm for Wiener'''
+    quotes:
+    - 15.34 and 12.10 nm for Wiener
+    - Images were acquired using a TESCAN MIRA3 SEM with a Schottky field-emission source at an accelerating
+      voltage of 20 kV.
+    - GRIP yields horizontal and vertical full widths at half maximum (FWHMs) of 3.80 and 3.54 nm, respectively,
+      compared with 11.47 and 6.76 nm for RL, 15.34 and 12.10 nm for Wiener
+  - statement: The core-to-total centroid displacement of the compact reconstructed probe (Probe 1) is
+      approximately 0.12 nm.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - The compact probe has a core-to-total displacement of approximately 0.12 nm
+    - Five reconstructed probes exhibit distinct current localization, elongation, and peripheral structure,
+      quantified through fractional-current containment, grouped Zernike intensity moments, and core-to-total
+      centroid displacements of 0.12–4.
+  - statement: The vertically elongated reconstructed probe exhibits a core-to-total centroid displacement
+      of approximately 4.69 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''whereas the
+      vertically elongated probe gives approximately 4.69 nm'''
+    quotes:
+    - whereas the vertically elongated probe gives approximately 4.69 nm
+    - Five reconstructed probes exhibit distinct current localization, elongation, and peripheral structure,
+      quantified through fractional-current containment, grouped Zernike intensity moments, and core-to-total
+      centroid displacements of 0.12–4.
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 3, simulated:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

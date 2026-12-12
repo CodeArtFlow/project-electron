@@ -1,0 +1,91 @@
+id: SRC-00561
+title: Statistical consistency of finite baths for equilibrium and real-time Josephson transport
+doi: null
+arxiv_id: 2612.16345v1
+url: https://arxiv.org/abs/2612.16345v1
+venue_id: arxiv_api
+authors:
+- name: Ruixin Zhou
+  affiliation: null
+  corresponding: null
+- name: Yiyan Wang
+  affiliation: null
+  corresponding: null
+- name: Bing Dong
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-12'
+access: full_text
+read_scope: Automated reading. The full PDF text (117,477 characters, 35 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16345v1 on
+  2026-12-12. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“A fitted bath with 16 modes per electrode gives relative L2 curve errors below 2.5% for the
+  equilibrium current–phase relation and below 2% for the period-averaged MAR current over 0.5 ≤ eV/∆
+  ≤ 2.”
+
+  “A fitted bath with 16 modes per electrode gives relative L2 curve errors below 2.5% for the equilibrium
+  current–phase relation”
+
+  “equilibrium current–phase relation”
+
+  “period-averaged MAR current”'
+method_summary: “For a quadratic junction Hamiltonian, the resulting covariance dynamics does not require
+  a periodic drive.”
+limitations: “Whole-curve accuracy does not imply a pointwise current bound, and accurate DC transport
+  does not by itself validate instantaneous continuum harmonics.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 39757
+    output: 2460
+  claims_accepted: 2
+  claims_rejected: 4
+  rejected:
+  - statement: At ϵd = 0, three principal N = 16 RLF baths give steady-state CPR errors between 1.38%
+      and 2.40%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At ϵd = 0,
+      their steady-state CPR errors are 1.38–2.40% and MAR-curren'''
+    quotes:
+    - At ϵd = 0, their steady-state CPR errors are 1.38–2.40% and MAR-current errors are 1.35–1.88% on
+      0.5 ≤eV/∆ ≤ 2 (Fig. 5).
+    - At ϵd = 0
+    - All three principal g = 3 RLF fits with N = 16 modes per electrode reproduce both transport regimes
+      without bath-size or damping extrapolation.
+    - steady-state CPR errors are 1.38–2.40%
+  - statement: At ϵd = 0, three principal N = 16 RLF baths give MAR-current errors between 1.35% and 1.88%
+      on 0.5 <= eV/∆ <= 2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At ϵd = 0,
+      their steady-state CPR errors are 1.38–2.40% and MAR-curren'''
+    quotes:
+    - At ϵd = 0, their steady-state CPR errors are 1.38–2.40% and MAR-current errors are 1.35–1.88% on
+      0.5 ≤eV/∆ ≤ 2 (Fig. 5).
+    - At ϵd = 0
+    - on 0.5 ≤eV/∆ ≤ 2
+    - All three principal g = 3 RLF fits with N = 16 modes per electrode reproduce both transport regimes
+      without bath-size or damping extrapolation.
+  - statement: At ϵd = 0, the three principal N = 16 RLF baths give 100-node conductance errors between
+      6.93% and 8.21%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The corresponding
+      100-node conductance errors are 6.93–8.21%.'''
+    quotes:
+    - The corresponding 100-node conductance errors are 6.93–8.21%.
+    - At ϵd = 0
+    - All three principal g = 3 RLF fits with N = 16 modes per electrode reproduce both transport regimes
+      without bath-size or damping extrapolation.
+    - 100-node conductance errors are 6.93–8.21%
+  - statement: At 7th order MAR, residual peak-height suppression reaches between 21.74% and 25.54%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Resid-ual
+      peak-height suppression increases with MAR order, reaching 2'''
+    quotes:
+    - Resid-ual peak-height suppression increases with MAR order, reaching 21.74–25.54% at n = 7.
+    - at n = 7
+corrections: []

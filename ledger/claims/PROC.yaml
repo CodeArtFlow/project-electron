@@ -2591,3 +2591,146 @@ claims:
     conditions:
       method: Joint-endpoint watershed selection (WS / joint)
       test_set: confirmation set of 25 images from 9 additional source papers
+- id: CLM-PROC-0081
+  topic: PROC
+  statement: The GRIP electron-probe reconstruction method achieves a vertical full width at half maximum
+    (FWHM) of 3.54 nm on the experimental backscattered-electron image acquired at 20 kV.
+  sources:
+  - SRC-00559
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    method: GRIP
+    orientation: vertical
+    voltage: 20 kV
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 3.54
+      unit: nm
+    si_base:
+      value: 3.54e-09
+      unit: m
+    display:
+      value: 3.5399999999999996
+      unit: nm
+    conditions:
+      method: GRIP
+      orientation: vertical
+      voltage: 20 kV
+- id: CLM-PROC-0082
+  topic: PROC
+  statement: Richardson-Lucy deconvolution yields a horizontal FWHM of 11.47 nm for the reconstructed
+    probe.
+  sources:
+  - SRC-00559
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    method: RL
+    orientation: horizontal
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 11.47
+      unit: nm
+    si_base:
+      value: 1.1470000000000001e-08
+      unit: m
+    display:
+      value: 11.47
+      unit: nm
+    conditions:
+      method: RL
+      orientation: horizontal
+- id: CLM-PROC-0083
+  topic: PROC
+  statement: Richardson-Lucy deconvolution yields a vertical FWHM of 6.76 nm for the reconstructed probe.
+  sources:
+  - SRC-00559
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    method: RL
+    orientation: vertical
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 6.76
+      unit: nm
+    si_base:
+      value: 6.76e-09
+      unit: m
+    display:
+      value: 6.759999999999999
+      unit: nm
+    conditions:
+      method: RL
+      orientation: vertical
+- id: CLM-PROC-0084
+  topic: PROC
+  statement: The first-order electron-optical model theoretical curve reaches a minimum probe scale of
+    approximately 3.11 nm near a convergence semi-angle of 8.1 mrad.
+  sources:
+  - SRC-00559
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    voltage: 20 kV
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: true
+    as_published:
+      value: 3.11
+      unit: nm
+    si_base:
+      value: 3.1100000000000002e-09
+      unit: m
+    display:
+      value: 3.11
+      unit: nm
+    conditions:
+      voltage: 20 kV

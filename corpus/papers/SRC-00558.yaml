@@ -1,0 +1,130 @@
+id: SRC-00558
+title: 'ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate
+  Low-Bit Transformer Inference'
+doi: null
+arxiv_id: 2612.16186v1
+url: https://arxiv.org/abs/2612.16186v1
+venue_id: arxiv_api
+authors:
+- name: Wenshuai Yao
+  affiliation: null
+  corresponding: null
+- name: Wenyong Zhou
+  affiliation: null
+  corresponding: null
+- name: Zhiyuan Ning
+  affiliation: null
+  corresponding: null
+- name: Runteng Zhu
+  affiliation: null
+  corresponding: null
+- name: Yizhe Chen
+  affiliation: null
+  corresponding: null
+- name: Yuannuo Feng
+  affiliation: null
+  corresponding: null
+- name: Yuang Ma
+  affiliation: null
+  corresponding: null
+- name: Hanyong Shao
+  affiliation: null
+  corresponding: null
+- name: Ru Huang
+  affiliation: null
+  corresponding: null
+- name: Kechao Tang
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-11'
+access: full_text
+read_scope: Automated reading. The full PDF text (39,732 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16186v1 on
+  2026-12-11. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“4 Max-abs M2S2N2 27.34 19.20 76.11 77.75”
+
+  “ViT-Base: ImageNet Top-1 (%) ↑”
+
+  “TABLE I EFFECT OF CLIPPING ON WEIGHT ERROR AND TASK PERFORMANCE.”'
+method_summary: '“We evaluate ASIQ across 28 models spanning vision, language, and multimodal tasks.”
+
+  “Our robustness and hardware evaluations combine measured FeFET characteristics [35] with an adapted
+  simulation framework based on NeuroSim [36] and CiMLoop [37]. We estimate area, latency, and dynamic
+  energy at 45 nm and 200 MHz.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15975
+    output: 2888
+  claims_accepted: 1
+  claims_rejected: 6
+  rejected:
+  - statement: Under a 5-bit weight budget, ASIQ reduces relative L2 quantization error by 24.5% on ViT-Base
+      compared to INT5.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Under a 5-bit weight budget, ASIQ reduces L2 quantization error by 24.5% on ViT-Base and 28.4% on
+      Qwen2.5-7B relative to INT5
+    - We evaluate ASIQ across 28 models spanning vision, language, and multimodal tasks.
+    - ViT-Base
+    - relative to INT5
+  - statement: Under a 5-bit weight budget, ASIQ reduces relative L2 quantization error by 28.4% on Qwen2.5-7B
+      compared to INT5.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Under a 5-bit weight budget, ASIQ reduces L2 quantization error by 24.5% on ViT-Base and 28.4% on
+      Qwen2.5-7B relative to INT5
+    - We evaluate ASIQ across 28 models spanning vision, language, and multimodal tasks.
+    - Qwen2.5-7B
+    - relative to INT5
+  - statement: On ViT-Base at σ = 15% conductance variation and an on/off ratio of 8, ASIQ M3S2N2 achieves
+      an ImageNet accuracy of 77.05% with a normalized EDAP of 1.24 relati
+    reason: the statement contains the number 15, which none of its quotes contain
+    quotes:
+    - At this array size, M3S2N2 achieves 77.05% accuracy versus 74.36% for INT5, with an EDAP of 1.24.
+    - Fig. 12(a) compares full-model ImageNet accuracy at σ = 15% and an on/off ratio of eight with the
+      aggregate energy–delay–area product (EDAP).
+    - M3S2N2
+    - ViT-Base
+  - statement: Under max-abs calibration with 5-bit M3S2N2 ASIQ, Qwen2.5-7B achieves a relative L2 weight
+      quantization error of 10.11%.
+    reason: the statement contains the number 7, which none of its quotes contain
+    quotes:
+    - 5 Max-abs M3S2N2 13.39 10.11 78.60 78.79
+    - TABLE I EFFECT OF CLIPPING ON WEIGHT ERROR AND TASK PERFORMANCE.
+    - 'ViT-Base: ImageNet Top-1 (%) ↑'
+    - Max-abs
+  - statement: Under RRAM conductance variation of σ = 30% and an on/off ratio of 8, ASIQ M3S2N2 retains
+      69.54% ImageNet accuracy on ViT-Base.
+    reason: the statement contains the number 8, which none of its quotes contain
+    quotes:
+    - For conductance variation with a relative standard deviation of σ = 30% and an on/off ratio of eight,
+      M3S2N2 retains 69.54% accuracy, compared with 33.32% for INT5 and 54.70% for 1-bit-sliced INT5 (Fig.
+      11(a)).
+    - Fig. 11 compares simulated ViT-Base Top-1 accuracy on ImageNet under RRAM nonidealities.
+    - ViT-Base
+    - M3S2N2
+  - statement: Under conductance variation of σ = 15% and an on/off ratio of 4, ASIQ M2S1N4 achieves 76.18%
+      ImageNet accuracy on ViT-Base.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At an on/off ratio of four and σ = 15%, M2S1N4 achieves 76.18% accuracy versus 43.44% for INT5 (Fig.
+      11(b)).
+    - Fig. 11 compares simulated ViT-Base Top-1 accuracy on ImageNet under RRAM nonidealities.
+    - ViT-Base
+    - M2S1N4
+corrections: []

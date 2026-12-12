@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-10.
+Topic code `ARCH`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -906,6 +906,18 @@ Topic code `ARCH`. Last reviewed 2026-12-10.
   - `CLM-ARCH-0335` · comparison_baseline Radix · grade B · credibility unknown · simulated · as of 2026-12-07
   - sources: SRC-00540
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- All four model–target pairs scoring at least 95% on unassisted HAB pass 100% of unassisted GPU matrix tasks.
+  - `CLM-ARCH-0343` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00562
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Raw vendor manuals answer 0% of execution-only contract questions across all eight tested models.
+  - `CLM-ARCH-0344` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00562
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Alloy's SFPU lowering achieves a maximum absolute error of 3.05 x 10^-7 on Blackhole silicon log_tile.
+  - `CLM-ARCH-0345` · hardware Blackhole silicon · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00562
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1516,6 +1528,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 342
-- grades: {'B': 342}
-- distinct sources: 120
+- claims: 345
+- grades: {'B': 345}
+- distinct sources: 121

@@ -1,0 +1,51 @@
+{
+  "arxiv_id": "2612.16421v1",
+  "claims": {
+    "CLM-ARCH-0343": {
+      "evidence_spans": [
+        "and all four pairs that score ≥ 95% go on to pass 100% of unassisted GPU matrix tasks.",
+        "On all four pairs reaching ≥ 95% recall (Claude Haiku 5.5 and Sonnet 5.5 on GH200 and MI300A), every unassisted matrix episode passes",
+        "all four pairs that score ≥ 95% go on to pass 100% of unassisted GPU matrix tasks."
+      ],
+      "statement": "All four model–target pairs scoring at least 95% on unassisted HAB pass 100% of unassisted GPU matrix tasks.",
+      "terms": [
+        "HAB"
+      ]
+    },
+    "CLM-ARCH-0344": {
+      "evidence_spans": [
+        "On two RISC-V many-PE accelerators, raw vendor manuals answer none of the execution-only contract questions",
+        "Across all eight tested models, raw vendor manuals yield 0% accuracy on our execution-only contract questions (Table 1).",
+        "Raw vendor manuals leave execution-only accuracy (HAB-Exec) at 0% for all eight models",
+        "Raw vendor manuals leave execution-only accuracy (HAB-Exec) at 0% for all eight models"
+      ],
+      "statement": "Raw vendor manuals answer 0% of execution-only contract questions across all eight tested models.",
+      "terms": []
+    },
+    "CLM-ARCH-0345": {
+      "evidence_spans": [
+        "whereas Alloy’s SFPU lowering cuts the error 54,000-fold to 3.05 × 10−7 (3.79 ulp).",
+        "On Blackhole silicon (tt-metal 0.63)",
+        "whereas Alloy’s SFPU lowering cuts the error 54,000-fold to 3.05 × 10−7 (3.79 ulp)."
+      ],
+      "statement": "Alloy's SFPU lowering achieves a maximum absolute error of 3.05 x 10^-7 on Blackhole silicon log_tile.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "HAB evaluates 17 architectural questions per target with no kernel execution or LLM judge.",
+    "Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals or via an interactive lookup tool that replaces them.",
+    "To separate hardware knowledge from search, agents synthesize kernels blind (no target execution) and an external judge grades submissions offline (Section 4).",
+    "Five methodological limits bound our evaluation: (i) ttsim reports no Tensix timing (restricting Tensix to functional Pass@1) and leaves 73 of 480 Tensix matrix episodes undecided; (ii) stochastic run-to-run variance exceeds single-run Fisher intervals (Kimi K3.1 alloy-lookup passed 6/20 and 15/20 SoftHier GEMM episodes across two repetitions); (iii) HAB correlations rank model–target pairs without establishing causation, and HAB-Exec audits three contracts explicitly encoded in Alloy’s catalog; (iv) SoftHier’s catalog, reference outputs, and judge share authors; and (v) all results isolate blind synthesis rather than Alloy embedded inside an execution-feedback loop."
+  ],
+  "generated": "2026-12-12",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00562",
+  "text_chars": 84266,
+  "text_sha256": "af9f88d785706c789093ab288b19345a44dba87ac0d1a4d5c8ae60edc24789d5"
+}

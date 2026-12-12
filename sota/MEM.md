@@ -1,6 +1,6 @@
 # Memory — state of the art
 
-Topic code `MEM`. Last reviewed 2026-12-10.
+Topic code `MEM`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -250,6 +250,10 @@ Topic code `MEM`. Last reviewed 2026-12-10.
   - `CLM-MEM-0061` · baseline reading it from HBF whenever HBM is full · grade B · credibility unknown · simulated · as of 2026-11-24
   - sources: SRC-00454
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **77.75 percent** — Under max-abs calibration with 4-bit M2S2N2 ASIQ, ViT-Base achieves an ImageNet Top-1 accuracy of 77.75%.
+  - `CLM-MEM-0066` · model ViT-Base · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00558
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -323,6 +327,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 65
-- grades: {'B': 65}
-- distinct sources: 27
+- claims: 66
+- grades: {'B': 66}
+- distinct sources: 28

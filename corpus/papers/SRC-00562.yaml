@@ -1,0 +1,129 @@
+id: SRC-00562
+title: 'Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents'
+doi: null
+arxiv_id: 2612.16421v1
+url: https://arxiv.org/abs/2612.16421v1
+venue_id: arxiv_api
+authors:
+- name: Yakup Koray Budanaz
+  affiliation: null
+  corresponding: null
+- name: Shriram Chandran
+  affiliation: null
+  corresponding: null
+- name: Alexandru Calotoiu
+  affiliation: null
+  corresponding: null
+- name: Torsten Hoefler
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-12'
+access: full_text
+read_scope: Automated reading. The full PDF text (84,266 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16421v1 on
+  2026-12-12. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“and all four pairs that score ≥ 95% go on to pass 100% of unassisted GPU matrix tasks.”
+
+  “On all four pairs reaching ≥ 95% recall (Claude Haiku 5.5 and Sonnet 5.5 on GH200 and MI300A), every
+  unassisted matrix episode passes”
+
+  “all four pairs that score ≥ 95% go on to pass 100% of unassisted GPU matrix tasks.”
+
+  “On two RISC-V many-PE accelerators, raw vendor manuals answer none of the execution-only contract questions”
+
+  “Across all eight tested models, raw vendor manuals yield 0% accuracy on our execution-only contract
+  questions (Table 1).”
+
+  “Raw vendor manuals leave execution-only accuracy (HAB-Exec) at 0% for all eight models”
+
+  “whereas Alloy’s SFPU lowering cuts the error 54,000-fold to 3.05 × 10−7 (3.79 ulp).”
+
+  “On Blackhole silicon (tt-metal 0.63)”'
+method_summary: '“HAB evaluates 17 architectural questions per target with no kernel execution or LLM
+  judge.”
+
+  “Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals
+  or via an interactive lookup tool that replaces them.”
+
+  “To separate hardware knowledge from search, agents synthesize kernels blind (no target execution) and
+  an external judge grades submissions offline (Section 4).”'
+limitations: '“Five methodological limits bound our evaluation: (i) ttsim reports no Tensix timing (restricting
+  Tensix to functional Pass@1) and leaves 73 of 480 Tensix matrix episodes undecided; (ii) stochastic
+  run-to-run variance exceeds single-run Fisher intervals (Kimi K3.1 alloy-lookup passed 6/20 and 15/20
+  SoftHier GEMM episodes across two repetitions); (iii) HAB correlations rank model–target pairs without
+  establishing causation, and HAB-Exec audits three contracts explicitly encoded in Alloy’s catalog; (iv)
+  SoftHier’s catalog, reference outputs, and judge share authors; and (v) all results isolate blind synthesis
+  rather than Alloy embedded inside an execution-feedback loop.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 30880
+    output: 3171
+  claims_accepted: 3
+  claims_rejected: 5
+  rejected:
+  - statement: Unassisted HAB-Recall scores correlate with blind matrix Pass@1 across 17 model–target
+      pairs with a Spearman rank correlation coefficient of 0.62.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Across the
+      17 evaluated (model, target) pairs (four or five models per'''
+    quotes:
+    - Across 17 model–target pairs, unassisted HAB scores track matrix pass rates without target execution
+      (Spearman 𝜌 = 0.62)
+    - Across the 17 evaluated (model, target) pairs (four or five models per target, using the 643 task
+      on SoftHier; Qwen3.8 27B’s unassisted-only GH200 run is omitted from Figure 7), unassisted HAB-Recall
+      correlates with blind matrix Pass@1 (Spe
+    - Across 17 model–target pairs
+    - 𝑝 = 0.008
+  - statement: Alloy increases the share of Kimi K3.1's GEMM and Dual-GEMM kernels on the RISC-V research
+      accelerator that are correct and run at least 80% as fast as the best
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''whereas Alloy
+      supplies the missing rules and lifts the share of Kimi K'''
+    quotes:
+    - whereas Alloy supplies the missing rules and lifts the share of Kimi K3.1’s GEMM and Dual-GEMM kernels
+      on the RISC-V research accelerator that are correct and run at least 80% as fast as the best-known
+      implementation from 5% to 55%.
+    - On SoftHier GEMM and Dual-GEMM, alloy-docs lifts the share of Kimi K3.1’s kernels that are correct
+      and run at least 80% as fast as the best-known implementation (fast0.8 [44]) from 5% using only
+      vendor manuals to 55%
+    - lifts the share of Kimi K3.1’s GEMM and Dual-GEMM kernels on the RISC-V research accelerator that
+      are correct and run at least 80% as fast as the best-known implementation from 5% to 55%.
+    - Kimi K3.1
+  - statement: Interactive lookup cuts Kimi K3.1's weighted token cost per passing kernel by 4.9x over
+      the appended catalog on matrix kernels.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - while interactive lookup cuts Kimi K3.1’s weighted token cost per passing kernel by 4.9× over the
+      appended catalog on matrix kernels
+    - 'On GEMM and Dual-GEMM alone, alloy-docs costs 0.97M per passing kernel versus 0.20M for the same-build
+      alloy-lookup control: a 4.9× cost reduction at matched fast0.8 (22/40 vs. 23/40).'
+    - interactive lookup cuts Kimi K3.1’s weighted token cost per passing kernel by 4.9× over the appended
+      catalog on matrix kernels
+    - Kimi K3.1
+  - statement: Interactive lookup reduces Kimi K3.1's weighted token cost per passing kernel by 12.1x
+      over vendor manuals on the research accelerator's matrix and attention ke
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - and 12.1× over vendor manuals on the research accelerator’s matrix and attention kernels.
+    - Across 60 SoftHier GEMM, Dual-GEMM, and Attention episodes, alloy-lookup cuts Kimi K3.1’s weighted
+      token cost 𝐶𝑤 per passing kernel by 12.1× relative to docs-md
+    - alloy-lookup cuts Kimi K3.1’s weighted token cost 𝐶𝑤 per passing kernel by 12.1× relative to docs-md
+    - Kimi K3.1
+  - statement: Alloy cuts Kimi K3.1 SoftHier kernel hangs from 73% to 8%.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - alloy-lookup cuts Kimi K3.1’s hangs from 73% to 8% (𝑝 = 1.3 × 10−13)
+    - Kimi K3.1
+    - On SoftHier
+    - docs-md
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  2). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

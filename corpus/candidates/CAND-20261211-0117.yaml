@@ -23,6 +23,48 @@ id: CAND-20261211-0117
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-11'
+  reason: the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: 'A thermistor memristive device model was simulated with a driving voltage amplitude of
+      1 V, a driving frequency of 0.1 Hz, a baseline resistance R0 of 100 Ω, a '
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - v 0 = 1 V, T0 = 300 K, Tenv = 300 K, R0 = 100 Ω, Ch = 0.1 J K, δ = 0.1 J s · K, β = 5 · 105 K, ω
+      = 0.1 Hz.
+    - In Fig. 2(a) and A1(a), the following parameters were used with a sinusoidal driving voltage, V
+      (t) = v 0sin(2πωt)
+    - v 0 = 1 V
+    - T0 = 300 K
+  - statement: The threshold-type memristive device model was simulated with a positive voltage threshold
+      of 0.8 V and a negative voltage threshold of -0.95 V.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''v + = 0.8
+      V, v − = −0.95 V, v 0 = 1 V,'''
+    quotes:
+    - v + = 0.8 V, v − = −0.95 V, v 0 = 1 V,
+    - The parameters used for the simulations in Fig. 2(b) and A1(b) are
+    - v + = 0.8 V
+    - v − = −0.95 V
+  - statement: A ferroelectric memcapacitor device was measured with a total thickness of 260 nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - ferroelectric memca- pacitor (20/80 PZT capacitor of a thickness of 260 nm and 105 µm2 area with
+      platinum electrodes, Radiant Technologies, Inc.).
+    - Experimentally measured charge-voltage ( < ←−O >) and current-voltage (inset) curves of a ferroelectric
+      memca- pacitor
+    - 20/80 PZT capacitor
+    - 105 µm2 area
+  tokens:
+    input: 10816
+    output: 1042
+  fetched_chars: 29643

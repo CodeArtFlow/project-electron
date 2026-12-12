@@ -2899,3 +2899,170 @@ claims:
     model: gemini-3.6-flash
     prompt_version: reader-v5
     verified_quotes: 2
+- id: CLM-EDA-0105
+  topic: EDA
+  statement: Vigil resolves 338 of 340 benchmarks across the benchmark corpus.
+  sources:
+  - SRC-00557
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    benchmark_set: 340 SystemVerilog liveness benchmarks
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 99.4
+      unit: '%'
+    si_base:
+      value: 0.9940000000000001
+      unit: dimensionless
+    display:
+      value: 99.4
+      unit: percent
+    conditions:
+      benchmark_set: 340 SystemVerilog liveness benchmarks
+- id: CLM-EDA-0106
+  topic: EDA
+  statement: nuXmv resolves 241 of 340 benchmarks across the benchmark corpus.
+  sources:
+  - SRC-00557
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    benchmark_set: 340 SystemVerilog liveness benchmarks
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 70.9
+      unit: '%'
+    si_base:
+      value: 0.7090000000000001
+      unit: dimensionless
+    display:
+      value: 70.9
+      unit: percent
+    conditions:
+      benchmark_set: 340 SystemVerilog liveness benchmarks
+- id: CLM-EDA-0107
+  topic: EDA
+  statement: SymbiYosys resolves 8 of the 28 baseline-supported multi-module designs.
+  sources:
+  - SRC-00557
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    verifier: SymbiYosys
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 28.6
+      unit: '%'
+    si_base:
+      value: 0.28600000000000003
+      unit: dimensionless
+    display:
+      value: 28.6
+      unit: percent
+    conditions:
+      verifier: SymbiYosys
+- id: CLM-EDA-0108
+  topic: EDA
+  statement: Vigil achieves a median runtime of 81.7 s across the benchmark suite.
+  sources:
+  - SRC-00557
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    verifier: Vigil
+    metric: median runtime
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 81.7
+      unit: s
+    si_base:
+      value: 81.7
+      unit: s
+    display:
+      value: 81700000000.0
+      unit: ns
+    conditions:
+      verifier: Vigil
+      metric: median runtime
+- id: CLM-EDA-0109
+  topic: EDA
+  statement: The median per-task checking time for reduction checking in Vigil is 0.44 s.
+  sources:
+  - SRC-00557
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-11'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    phase: reduction checking
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 0.44
+      unit: s
+    si_base:
+      value: 0.44
+      unit: s
+    display:
+      value: 439999999.99999994
+      unit: ns
+    conditions:
+      phase: reduction checking

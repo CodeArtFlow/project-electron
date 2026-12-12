@@ -1,0 +1,108 @@
+id: SRC-00564
+title: Bias-Tunable Single-Photodiode Computational Spectrometer
+doi: null
+arxiv_id: 2612.16483v1
+url: https://arxiv.org/abs/2612.16483v1
+venue_id: arxiv_api
+authors:
+- name: Endalamaw Ewnu Kassa
+  affiliation: null
+  corresponding: null
+- name: Ziv Glasser
+  affiliation: null
+  corresponding: null
+- name: Uttama K. Saint
+  affiliation: null
+  corresponding: null
+- name: Roi Yozevitch
+  affiliation: null
+  corresponding: null
+- name: Shmuel Sternklar
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-12'
+access: full_text
+read_scope: Automated reading. The full PDF text (42,361 characters, 19 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.16483v1 on
+  2026-12-12. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The shift, 35–38 nm, is the same at all seven frequencies from 0.1 to 20 MHz (Supplementary
+  Table 1).”
+
+  “at all seven frequencies from 0.1 to 20 MHz”'
+method_summary: '“An AC/DC splitter sent the RF response to VNA port 2, which recorded 𝐻 = |𝐻|𝑒𝑖𝜃, and
+  the DC voltage 𝑉meas, which increases monotonically with the photocurrent, to an oscilloscope (DSOX1204A,
+  Keysight);”
+
+  “Reconstruction wavelengths were referenced to an OSA (86142A, Hewlett-Packard; resolution bandwidth
+  0.06 nm)”'
+limitations: “This work reports single- and dual-wavelength reconstruction in the C band; broadband and
+  arbitrary spectra remain to be demonstrated.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14993
+    output: 2617
+  claims_accepted: 1
+  claims_rejected: 5
+  rejected:
+  - statement: The Gaussian-process regression ensemble estimates single laser line wavelengths with a
+      root-mean-square error of 0.102 nm against an optical spectrum analyser.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''nm'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Against the OSA, it estimates the line wavelength with a root-mean-square error (RMSE) of 0.102
+      nm (95% confidence interval 0.084–0.116 nm), a mean absolute error of 0.085 nm and a largest error
+      of 0.175 nm (Fig. 4a-d).
+    - The decoder is an ensemble of the ten best Gaussian-process regressors (GPRs)47
+    - Against the OSA, it estimates the line wavelength with a root-mean-square error (RMSE) of 0.102
+      nm
+    - Sample sizes are 𝑛 = 36 lines
+  - statement: The mean absolute error of the single laser line wavelength reconstruction is 0.085 nm.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''nm'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Against the OSA, it estimates the line wavelength with a root-mean-square error (RMSE) of 0.102
+      nm (95% confidence interval 0.084–0.116 nm), a mean absolute error of 0.085 nm and a largest error
+      of 0.175 nm (Fig. 4a-d).
+    - The decoder is an ensemble of the ten best Gaussian-process regressors (GPRs)47
+    - Against the OSA, it estimates the line wavelength with a root-mean-square error (RMSE) of 0.102
+      nm
+  - statement: Both line centres are identified in 98.9% of held-out measurements for line pairs separated
+      by at least 2.5 nm.
+    reason: '[qualifier_dropped] the statement is a bound but quantity.bound is ''exact''. Record the
+      qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).'
+    quotes:
+    - This holds in 17% of the measurements at 𝛥𝜆 = 0.5 nm, 53% at 1 nm and 98.9% at 𝛥𝜆 ≥ 2.5 nm (643
+      of 650; Fig. 5c; representative examples in Fig. 5d).
+    - at 𝛥𝜆 ≥ 2.5 nm
+    - (643 of 650; Fig. 5c; representative examples in Fig. 5d)
+  - statement: The peak optoelectronic chromatic dispersion sensitivity saturates at 6.5 to 7.1 °/nm above
+      5 MHz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''the peak
+      𝑆OED rises about sevenfold, from 0.99 to 6.66 °/nm, between 0'''
+    quotes:
+    - the peak 𝑆OED rises about sevenfold, from 0.99 to 6.66 °/nm, between 0.1 and 5 MHz and saturates
+      at 6.5–7.1 °/nm above (Fig. 3b,c and Supplementary Fig. 3a).
+    - saturates at 6.5–7.1 °/nm above
+  - statement: The laser-off response gives a built-in voltage Vbi of 0.31 V with an uncertainty of 0.03
+      V.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - '𝐻0 is the displacement current: it behaves as a capacitance of 2.97 pF at 1.0 V, constant within
+      ±1% from 0.5 to 20 MHz, and its bias dependence gives 𝑉bi = 0.31 ± 0.03 V (Supplementary Fig. 1c
+      and Methods),'
+    - The laser-off response 𝐻0
+corrections: []

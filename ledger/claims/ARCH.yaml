@@ -9606,3 +9606,56 @@ claims:
       unit: percent
     conditions:
       simulator: BookSim2
+- id: CLM-ARCH-0343
+  topic: ARCH
+  statement: All four model–target pairs scoring at least 95% on unassisted HAB pass 100% of unassisted
+    GPU matrix tasks.
+  sources:
+  - SRC-00562
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+- id: CLM-ARCH-0344
+  topic: ARCH
+  statement: Raw vendor manuals answer 0% of execution-only contract questions across all eight tested
+    models.
+  sources:
+  - SRC-00562
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+- id: CLM-ARCH-0345
+  topic: ARCH
+  statement: Alloy's SFPU lowering achieves a maximum absolute error of 3.05 x 10^-7 on Blackhole silicon
+    log_tile.
+  sources:
+  - SRC-00562
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-12'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    hardware: Blackhole silicon

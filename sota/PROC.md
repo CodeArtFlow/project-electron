@@ -1,6 +1,6 @@
 # Process — state of the art
 
-Topic code `PROC`. Last reviewed 2026-12-10.
+Topic code `PROC`. Last reviewed 2026-12-12.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -148,6 +148,22 @@ Topic code `PROC`. Last reviewed 2026-12-10.
   - sources: SRC-00308
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0115, CFL-0190, CFL-0191 — see the open register
+- **3.54 nm** — The GRIP electron-probe reconstruction method achieves a vertical full width at half maximum (FWHM) of 3.54 nm on the experimental backscattered-electron image acquired at 20 kV.
+  - `CLM-PROC-0081` · method GRIP, orientation vertical, voltage 20 kV · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00559
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **11.47 nm** — Richardson-Lucy deconvolution yields a horizontal FWHM of 11.47 nm for the reconstructed probe.
+  - `CLM-PROC-0082` · method RL, orientation horizontal · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00559
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **6.76 nm** — Richardson-Lucy deconvolution yields a vertical FWHM of 6.76 nm for the reconstructed probe.
+  - `CLM-PROC-0083` · method RL, orientation vertical · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00559
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈3.11 nm** — The first-order electron-optical model theoretical curve reaches a minimum probe scale of approximately 3.11 nm near a convergence semi-angle of 8.1 mrad.
+  - `CLM-PROC-0084` · voltage 20 kV · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00559
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -463,6 +479,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 80
-- grades: {'B': 80}
-- distinct sources: 26
+- claims: 84
+- grades: {'B': 84}
+- distinct sources: 27
