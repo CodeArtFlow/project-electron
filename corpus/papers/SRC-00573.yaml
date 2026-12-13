@@ -1,0 +1,89 @@
+id: SRC-00573
+title: Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots
+doi: null
+arxiv_id: 2612.17341v1
+url: https://arxiv.org/abs/2612.17341v1
+venue_id: arxiv_api
+authors:
+- name: Lille Børresen
+  affiliation: null
+  corresponding: null
+- name: Zhenyao Jiang
+  affiliation: null
+  corresponding: null
+- name: Rowena Davies
+  affiliation: null
+  corresponding: null
+- name: Shijie Zhu
+  affiliation: null
+  corresponding: null
+- name: Ishaan Lohia
+  affiliation: null
+  corresponding: null
+- name: Caterina Ducati
+  affiliation: null
+  corresponding: null
+- name: Jeremy J. Baumberg
+  affiliation: null
+  corresponding: null
+- name: Rakesh Arul
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-13'
+access: full_text
+read_scope: Automated reading. The full PDF text (55,712 characters, 16 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.17341v1 on
+  2026-12-13. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Under CW excitation at pump wavelength 𝜆p = 785 nm, the NPoMs exhibit strong asPL centred
+  at 639 ± 5 nm (SI Figure 1b-e) corresponding to a large anti-Stokes shift of Δ𝐸= 360 ± 15 meV or 2906
+  ± 121 cm-1 (Figure 1f).”
+
+  “the NPoMs exhibit strong asPL”
+
+  “Photoluminescence excitation spectroscopy (PLE) reveals an exponential increase towards the band edge
+  and a distinct resonance at 𝜆𝑑 = 783 ± 1 nm, approximately 360 meV below the QD exciton with a linewidth
+  of 14 ± 4 meV (Figure 2b,c, 𝑅2 = 0.97).”
+
+  “Independently, photothermal-deflection spectroscopy gives an Urbach energy of 20.8 ± 1.8 meV for these
+  QD films (SI Figure S6), indicating a relatively sharp absorption edge49,51.”
+
+  “photothermal-deflection spectroscopy gives an Urbach energy of 20.8 ± 1.8 meV for these QD films”'
+method_summary: '“The PL and scattering measurements on single NPoMs are obtained in a home-built automatic
+  particle tracking set-up.”
+
+  “Time-resolved photoluminescence was recorded on the home-built microscope with a 520 nm pulsed excitation
+  source”'
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 20606
+    output: 1756
+  claims_accepted: 3
+  claims_rejected: 2
+  rejected:
+  - statement: Anti-Stokes photoluminescence of quantum dots in an NPoM under 780 nm excitation exhibits
+      a prompt decay lifetime component of 0.9 ns.
+    reason: the statement contains the number 780, which none of its quotes contain
+    quotes:
+    - 'For asPL in the NPoM, the components are 0.9 ± 0.2 ns and 8.8 ± 0.3 ns: the prompt component shortens,
+      while the slow component lengthens relative to sPL.'
+    - For asPL in the NPoM
+    - 𝜆𝑝 = 780 nm
+  - statement: Exciton-polariton mode dispersion in quantum dot NPoMs yields a Rabi splitting of 139 meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The extracted Rabi splitting is Ω = 139 ± 4 meV (Figure 6a, SI Section S3).
+    - The nanocavity also supports exciton–polariton formation
+corrections: []

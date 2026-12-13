@@ -1,0 +1,74 @@
+{
+  "arxiv_id": "2612.14951v1",
+  "claims": {
+    "CLM-ARCH-0354": {
+      "evidence_spans": [
+        "For volumetric streaming, CONVA achieves up to ∼ 4× higher throughput and reduces access latency by up to 75% compared to DPDK/SPDK.",
+        "For volumetric streaming, CONVA achieves up to ∼ 4× higher throughput and reduces access latency by up to 75% compared to DPDK/SPDK.",
+        "For volumetric streaming, CONVA achieves up to ∼ 4× higher throughput and reduces access latency by up to 75% compared to DPDK/SPDK.",
+        "We prototype CONVA on an FPGA-based SmartNIC and evaluate it using two representative applications: volumetric live streaming and MoE inference."
+      ],
+      "statement": "For volumetric streaming, CONVA reduces access latency by up to 75% compared to DPDK/SPDK.",
+      "terms": []
+    },
+    "CLM-ARCH-0355": {
+      "evidence_spans": [
+        "For MoE inference, CONVA reduces overall inference time by up to 26%.",
+        "For MoE inference, CONVA reduces overall inference time by up to 26%.",
+        "We prototype CONVA on an FPGA-based SmartNIC and evaluate it using two representative applications: volumetric live streaming and MoE inference."
+      ],
+      "statement": "For MoE inference, CONVA reduces overall inference time by up to 26%.",
+      "terms": []
+    },
+    "CLM-ARCH-0356": {
+      "evidence_spans": [
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "Fig. 7 shows violin plots for the read latency along with the corresponding maximum throughput",
+        "As the read size increases, CONVA benefits from the larger NVMe/DMA transfer granularity and reaches 105 Gbps at 512 KiB.",
+        "Figure 7: NVMe read performance across command sizes.",
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "To evaluate the NVMe access datapath independently of the application workloads, we compare CONVA against the DPDK baseline (§7.1) given exactly the same configuration."
+      ],
+      "statement": "At 512 KiB NVMe read command size, CONVA reaches a throughput of 105 Gbps.",
+      "terms": []
+    },
+    "CLM-ARCH-0357": {
+      "evidence_spans": [
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "Figure 7: NVMe read performance across command sizes.",
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared to the DPDK baseline.",
+        "To evaluate the NVMe access datapath independently of the application workloads, we compare CONVA against the DPDK baseline (§7.1) given exactly the same configuration."
+      ],
+      "statement": "At 512 KiB NVMe read command size, CONVA reduces average read latency by 63.5 % compared to the DPDK baseline.",
+      "terms": []
+    },
+    "CLM-ARCH-0358": {
+      "evidence_spans": [
+        "Table 2: Raw 3DGS streaming performance.",
+        "L3 11.17 44.55 74.9% 103.50 25.95 3.99× 3.05",
+        "Table 2: Raw 3DGS streaming performance.",
+        "L3 11.17 44.55 74.9% 103.50 25.95 3.99× 3.05",
+        "To isolate CONVA’s NVMe read path, we stream 103 requests for the layers that are not in the HBM cache."
+      ],
+      "statement": "For 3DGS raw streaming of layer L3, CONVA achieves a latency of 11.17 ms.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "We prototype CONVA on an AMD Alveo U55C and instantiate customizations for the considered workloads (§7).",
+    "We timestamp requests and their corresponding responses at the switch with nanosecond accuracy and track packet counts to derive the network metrics, i.e., request latency, throughput, and packet drops.",
+    "As the Alveo U55C only supports PCIe Gen3 x16, the SmartNIC–host PCIe interface limits the DMA bandwidth available to CONVA."
+  ],
+  "generated": "2026-12-13",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00576",
+  "text_chars": 78565,
+  "text_sha256": "360c691be33a7fa8c5120bedcdce87668db2b6e5c65da0dac65f30c353ffb272"
+}

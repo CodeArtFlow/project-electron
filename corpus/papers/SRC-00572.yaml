@@ -1,0 +1,85 @@
+id: SRC-00572
+title: Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a
+  Single GPU
+doi: null
+arxiv_id: 2612.17137v1
+url: https://arxiv.org/abs/2612.17137v1
+venue_id: arxiv_api
+authors:
+- name: Hakam Atassi
+  affiliation: null
+  corresponding: null
+- name: Noa Zilberman
+  affiliation: null
+  corresponding: null
+- name: Amro Awad
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-13'
+access: full_text
+read_scope: Automated reading. The full PDF text (80,658 characters, 13 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.17137v1 on
+  2026-12-13. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“HBFetch therefore enables a single GPU to serve up to 5.8× larger models at 15 to 52 tokens
+  per second, improving decode throughput by a geometric mean of 1.21× over back-end prefetching, 1.17×
+  over a naive copy engine and 7.96× over expert offloading over PCIe.”
+
+  “1.21× over back-end prefetching”
+
+  “We evaluate HBFetch on a simulated H200 with four HBM and two HBF stacks.”
+
+  “1.17× over a naive copy engine”
+
+  “7.96× over expert offloading over PCIe.”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: '“However, since flash reads sense pages through long, high-capacitance bitlines, often over
+  multiple sensing iterations due to read-retry or multi-level cell (MLC) schemes, HBF incurs a read latency
+  (𝑡R) of 3 𝜇s to 100 𝜇s [22, 45], with commodity SLC NAND flash incurring 20 𝜇s [22], in contrast to
+  the tens of nanoseconds of DRAM.”
+
+  “Moreover, programming a flash page incurs a latency (𝑡PROG) of hundreds of microseconds [47], while
+  each cell tolerates only a few thousand program/erase cycles before its data becomes unrecoverable [13].
+  As a result, HBF is poorly suited to write-intensive data structures such as the KV cache and, as in
+  prior work [22, 43], is limited to read-only data such as model weights.”
+
+  “As a result, the advantage of middle-end approaches over back-end prefetching narrows as the batch
+  size grows, with our design outperforming CE by 1.04× to 1.27× at every batch size. Therefore, back-end
+  prefetching outperforms our design on GLM-4.7 and Qwen3.5-397B, which require the most migration, by
+  1.17× and 1.10× at a batch of 2 and by 1.42× and 1.28× at a batch of 4, respectively”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 26366
+    output: 2323
+  claims_accepted: 3
+  claims_rejected: 2
+  rejected:
+  - statement: The HBFetch Migration Engine block table occupies 8 KiB of directly indexed SRAM.
+    reason: 'unit conversion refused: area_die: cannot convert 8.0 KiB to m^2 - Cannot convert from ''kibibyte''
+      (dimensionless) to ''meter ** 2'' ([length] ** 2). A dimensional mismatch means the value'
+    quotes:
+    - Instead, each request is tagged with the 10-bit index of its tracking entry, which its response
+      returns3 and uses to directly look up the buffered destination of its HBM write. As a result, we
+      introduce the block table, a directly indexed S
+    - We evaluate HBFetch on a simulated H200 with four HBM and two HBF stacks.
+    - we introduce the block table, a directly indexed SRAM
+    - 1024 entries
+  - statement: The host round trip of data-dependent copy commands takes a median latency of 25 us.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Implementing
+      this sequence in PyTorch and sampling it 20K times, we fi'''
+    quotes:
+    - Implementing this sequence in PyTorch and sampling it 20K times, we find that this round trip, commonly
+      residing on the critical path of execution, takes a median of 25 𝜇s per layer, ranging from 19 𝜇s
+      to 44 𝜇s (Figure 4)
+    - takes a median of 25 𝜇s per layer
+    - sampling it 20K times
+corrections: []

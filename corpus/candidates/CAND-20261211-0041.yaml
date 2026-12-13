@@ -22,6 +22,58 @@ id: CAND-20261211-0041
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-13'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: When synthesizing counterexample cex1, Cadence Genus infers 31 flip-flops.
+    reason: 'unit conversion refused: transistor_density: could not parse 31.0 ''flip-flops'': Cannot
+      add or subtract units in a unit expression'
+    quotes:
+    - The first one, named cex1, serves as a baseline and is a simple 30-bit adder that requires 31 flip-flops
+      to store its results.
+    - All counterexamples and curated designs are validated (i.e., synthesized) with Cadence Genus v21.18.
+    - cex1.v 31
+  - statement: GPT-5.6 Sol predicts 203 flip-flops for the cex2 counterexample after synthesis.
+    reason: 'unit conversion refused: transistor_density: could not parse 203.0 ''flip-flops'': Cannot
+      add or subtract units in a unit expression'
+    quotes:
+    - cex2.v 204 223 (+19) 203 (-1) 223 (+19) 223 (+19)
+    - Table I lists the four models evaluated in this report, along with the short aliases used later
+      when reporting results.
+    - GPT† corresponds to GPT-5.6 Sol.
+  - statement: Under synthesis with Cadence Genus, design rsa1.sv results in 2,190 inferred flip-flops.
+    reason: the value 2190 does not appear in any of the claim's quotes
+    quotes:
+    - The most challenging design is rsa1, for which the three more capable models all reported 24,787
+      FFs, more than 11× the 2,190 FFs inferred by Genus.
+    - All counterexamples and curated designs are validated (i.e., synthesized) with Cadence Genus v21.18.
+  - statement: GPT-6 Astra predicts 2,216 flip-flops for the rsa1.sv design, which is 1.2% higher than
+      the count inferred by Genus.
+    reason: the statement contains the number 6, which none of its quotes contain
+    quotes:
+    - After prompt refinement, instructing the model to offer its best estimate, it answered 2,216 FFs,
+      1.2% above the 2,190 FFs inferred by Genus.
+    - 'We submitted all ten counterexamples to it with Prompt #1, and it returned the correct flip-flop
+      count for every one of them.'
+    - We then took the worst performing results from Table V, i.e., the rsa1.sv design, and evaluated
+      it as well using GPT-6 Astra.
+  - statement: GPT-6 Astra required 799 tokens to reason and predict the flip-flop count for counterexample
+      cex2.v.
+    reason: the statement contains the number 6, which none of its quotes contain
+    quotes:
+    - for instance, the query for cex2 consumed 799 tokens to produce a single number.
+    - Table X shows the four counterexamples that GPT-5.6 Sol had answered incorrectly (Table IV), together
+      with the number of tokens GPT-6 Astra consumed per query.
+    - cex2.v 204 203 204 799
+  tokens:
+    input: 16478
+    output: 1818
+  fetched_chars: 48969

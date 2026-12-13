@@ -1,0 +1,91 @@
+id: SRC-00576
+title: SmartNIC-Accelerated Object Access for Distributed NVMe Storage
+doi: null
+arxiv_id: 2612.14951v1
+url: https://arxiv.org/abs/2612.14951v1
+venue_id: arxiv_api
+authors:
+- name: Nehal Baganal Krishna
+  affiliation: null
+  corresponding: null
+- name: Kenny Albes
+  affiliation: null
+  corresponding: null
+- name: Daniel Lohmann
+  affiliation: null
+  corresponding: null
+- name: Amr Rizk
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-13'
+access: full_text
+read_scope: Automated reading. The full PDF text (78,565 characters, 16 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14951v1 on
+  2026-12-13. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“For volumetric streaming, CONVA achieves up to ∼ 4× higher throughput and reduces access latency
+  by up to 75% compared to DPDK/SPDK.”
+
+  “We prototype CONVA on an FPGA-based SmartNIC and evaluate it using two representative applications:
+  volumetric live streaming and MoE inference.”
+
+  “For MoE inference, CONVA reduces overall inference time by up to 26%.”
+
+  “At 512 KiB, CONVA provides 3.75× higher throughput and reduces average read latency by 63.5 % compared
+  to the DPDK baseline.”
+
+  “Fig. 7 shows violin plots for the read latency along with the corresponding maximum throughput”
+
+  “As the read size increases, CONVA benefits from the larger NVMe/DMA transfer granularity and reaches
+  105 Gbps at 512 KiB.”
+
+  “Figure 7: NVMe read performance across command sizes.”
+
+  “To evaluate the NVMe access datapath independently of the application workloads, we compare CONVA against
+  the DPDK baseline (§7.1) given exactly the same configuration.”
+
+  “Table 2: Raw 3DGS streaming performance.”
+
+  “L3 11.17 44.55 74.9% 103.50 25.95 3.99× 3.05”
+
+  “To isolate CONVA’s NVMe read path, we stream 103 requests for the layers that are not in the HBM cache.”'
+method_summary: '“We prototype CONVA on an AMD Alveo U55C and instantiate customizations for the considered
+  workloads (§7).”
+
+  “We timestamp requests and their corresponding responses at the switch with nanosecond accuracy and
+  track packet counts to derive the network metrics, i.e., request latency, throughput, and packet drops.”'
+limitations: “As the Alveo U55C only supports PCIe Gen3 x16, the SmartNIC–host PCIe interface limits the
+  DMA bandwidth available to CONVA.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 23135
+    output: 2781
+  claims_accepted: 5
+  claims_rejected: 2
+  rejected:
+  - statement: For volumetric streaming, CONVA achieves up to ~ 4x higher throughput compared to DPDK/SPDK.
+    reason: 'unit conversion refused: throughput_tool: could not parse 4.0 ''x'': ''x'' is not defined
+      in the unit registry'
+    quotes:
+    - For volumetric streaming, CONVA achieves up to ∼ 4× higher throughput and reduces access latency
+      by up to 75% compared to DPDK/SPDK.
+    - 'We prototype CONVA on an FPGA-based SmartNIC and evaluate it using two representative applications:
+      volumetric live streaming and MoE inference.'
+  - statement: For 3DGS raw streaming of layer L3, CONVA achieves a throughput of 103.50 Gbps.
+    reason: the statement contains the number 103.50, which none of its quotes contain
+    quotes:
+    - For L3, CONVA provides approximately 4× higher streaming throughput (103.5 vs. 25.95 Gbps) while
+      reducing the average fetch latency by approx. 75 % (44.5 to 11.2 ms).
+    - 'Table 2: Raw 3DGS streaming performance.'
+    - To isolate CONVA’s NVMe read path, we stream 103 requests for the layers that are not in the HBM
+      cache.
+corrections: []

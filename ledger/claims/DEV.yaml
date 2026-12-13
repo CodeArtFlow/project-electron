@@ -4933,3 +4933,188 @@ claims:
     verified_quotes: 3
   conditions:
     task: NARMA-10
+- id: CLM-DEV-0175
+  topic: DEV
+  statement: Linear regression of numerically simulated open-circuit voltage against the analytical calculation
+    yields a slope of 1.0023.
+  sources:
+  - SRC-00570
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-DEV-0176
+  topic: DEV
+  statement: At a low-lifetime fraction of p = 0.2, the material quality loss is 47 mV.
+  sources:
+  - SRC-00570
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-DEV-0177
+  topic: DEV
+  statement: At a low-lifetime fraction of p = 0.2, the disorder-induced open-circuit voltage penalty
+    is 107 mV.
+  sources:
+  - SRC-00570
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-DEV-0178
+  topic: DEV
+  statement: The numerical simulation of a phosphorus-doped Cd(Se,Te) doping distribution yields an open-circuit
+    voltage loss of 15.9 mV.
+  sources:
+  - SRC-00570
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    material: phosphorus-doped Cd(Se,Te)
+- id: CLM-DEV-0179
+  topic: DEV
+  statement: The numerical simulation of a phosphorus-doped Cd(Se,Te) device doping distribution yields
+    an absolute efficiency loss of 0.48%.
+  sources:
+  - SRC-00570
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    material: phosphorus-doped Cd(Se,Te)
+- id: CLM-DEV-0180
+  topic: DEV
+  statement: The overall intensity produced by the blue LED illuminating an area of 330um x 330um at an
+    optical power of 1.1 mW is 1.0 W/cm2.
+  sources:
+  - SRC-00571
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    illuminated_area: 330um x 330um
+    optical_power: 1.1 mW
+  quantity:
+    quantity: power_density
+    bound: exact
+    approximate: false
+    as_published:
+      value: 1.0
+      unit: W/cm2
+    si_base:
+      value: 10000.0
+      unit: W/m^2
+    display:
+      value: 0.01
+      unit: W/mm^2
+    conditions:
+      illuminated_area: 330um x 330um
+      optical_power: 1.1 mW
+- id: CLM-DEV-0181
+  topic: DEV
+  statement: The reservoir system achieves 3.5 bits of transient memory from 10 Hz to 1 MHz.
+  sources:
+  - SRC-00571
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    frequency_min: 10 Hz
+    frequency_max: 1 MHz
+- id: CLM-DEV-0182
+  topic: DEV
+  statement: The optimized input encoding on spoken-digit recognition benchmark data achieves an accuracy
+    of about 0.83.
+  sources:
+  - SRC-00571
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    dataset: Free Spoken Digit Dataset (FSDD)
+    encoding: optimized encoding (16 channels, 10 time bins, g = 1, one burst per channel, Tr = 162 µs,
+      Tw = 79 µs)
+- id: CLM-DEV-0183
+  topic: DEV
+  statement: The baseline input encoding achieves a cross-validated accuracy of about 0.47 on the spoken-digit
+    recognition benchmark.
+  sources:
+  - SRC-00571
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    dataset: Free Spoken Digit Dataset (FSDD)
+    encoding: baseline encoding (8 channels, 8 time bins, write grouping g = 4, bursts along time, Tr
+      = 50 µs, Tw = 20 µs)

@@ -22,6 +22,73 @@ id: CAND-20261211-0031
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-13'
+  reason: the verifier rejected all 5 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The power factor of bulk Ni0.1Au0.9 reaches up to 34 mW m-1 K-2 above room temperature.
+    reason: the statement contains the number 9, which none of its quotes contain
+    quotes:
+    - These materials also exhibit the highest thermoelectric PF reported to date for bulk materials above
+      room temperature (see Figure 1b), reaching up to 34 mW m−1 K−2
+    - The largest Seebeck coefficients and zT values achieved through this approach are found in simple
+      binary Ni–Au alloys (yellow circle in Figure 1a) [24]. These materials also exhibit the highest
+      thermoelectric PF reported to date for bulk ma
+    - highest thermoelectric PF reported to date for bulk materials
+    - above room temperature (see Figure 1b)
+  - statement: The ordered metallic compound Ni3Ge exhibits a power factor of up to 11 mW m-1 K-2.
+    reason: 'unit conversion refused: power: cannot convert 11.0 mW m-1 K-2 to W - Cannot convert from
+      ''milliwatt / meter / kelvin ** 2'' ([mass] * [length] / [time] ** 3 / [temperature] ** 2) to ''wa'
+    quotes:
+    - 'we recently found that the ordered metallic compound Ni3Ge, which crystallizes in the L12-ordered
+      Cu3Au structure, exhibits an enhanced Seebeck coefficient, S ≈ −80 µV K−1, and a power factor of
+      up to 11 mW m−1 K−2 due to intrinsic carrier '
+    - ordered metallic compound Ni3Ge
+    - crystallizes in the L12-ordered Cu3Au structure
+    - due to intrinsic carrier filtering arising from phonon-mediated interband scattering
+  - statement: Assuming a fundamental conductivity Σ0 equal to the room-temperature electrical conductivity
+      of Cu (6 · 107 Ω-1 m-1), an ideal step-function transport distribut
+    reason: 'unit conversion refused: power: cannot convert 550.0 mW m-1 K-2 to W - Cannot convert from
+      ''milliwatt / meter / kelvin ** 2'' ([mass] * [length] / [time] ** 3 / [temperature] ** 2) to ''w'
+    quotes:
+    - Assuming Σ0 = 6 · 107 Ω−1 m−1, corresponding to the room-temperature electrical conductivity of
+      Cu, one of the best metallic conductors, yields a hypothetical upper bound of PF ≈ 550 mW m−1 K−2.
+    - For an ideal step function that drops instantaneously to exactly zero below an energy Eedge, we
+      obtain a maximum power factor of P F ≈ 550 mW m−1 K−2.
+    - Figure 6b illustrates this hypothetical scenario, for which we choose Σ0 = 6 · 107 Ω−1 m−1, corresponding
+      to the experimental room-temperature electrical conductivity of Cu [99]. For an ideal step function
+      that drops instantaneously to exac
+    - Assuming Σ0 = 6 · 107 Ω−1 m−1
+  - statement: For a relative conductivity reduction Σmin/Σ0 = 0.1, the maximum power factor reaches around
+      360 mW m-1 K-2.
+    reason: 'unit conversion refused: power: cannot convert 360.0 mW m-1 K-2 to W - Cannot convert from
+      ''milliwatt / meter / kelvin ** 2'' ([mass] * [length] / [time] ** 3 / [temperature] ** 2) to ''w'
+    quotes:
+    - For a relative conductivity reduction Σmin/Σ0 = 0.1, which is realistic for Ni3In (see Figure 5c)
+      based on its τ(E) ∼ D−1(E), P Fmax would still reach around 360 mW m−1 K−2.
+    - In the following, we therefore assess the implications of this residual conductivity by calculating
+      the thermoelectric properties for a “pseudo” step function, as summarized in Figure 7.
+    - For a relative conductivity reduction Σmin/Σ0 = 0.1
+    - calculating the thermoelectric properties for a “pseudo” step function
+  - statement: The room-temperature experimental electrical conductivity of Cu is approximately 6 · 107
+      Ω-1 m-1.
+    reason: 'unit conversion refused: resistance: cannot convert 60000000.0 Ω-1 m-1 to ohm - Cannot convert
+      from ''1 / ohm / meter'' ([time] ** 3 * [current] ** 2 / [mass] / [length] ** 3) to ''ohm'' (['
+    quotes:
+    - given that no known metal exhibits a room-temperature electrical conductivity that significantly
+      exceeds ≈ 6 · 107 Ω−1 m−1
+    - experimental room-temperature electrical conductivity of Cu [99].
+    - Figure 6b illustrates this hypothetical scenario, for which we choose Σ0 = 6 · 107 Ω−1 m−1, corresponding
+      to the experimental room-temperature electrical conductivity of Cu [99].
+    - experimental room-temperature electrical conductivity of Cu
+  tokens:
+    input: 23012
+    output: 2526
+  fetched_chars: 72014

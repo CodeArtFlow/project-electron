@@ -1,0 +1,47 @@
+{
+  "arxiv_id": "2612.17137v1",
+  "claims": {
+    "CLM-ARCH-0351": {
+      "evidence_spans": [
+        "HBFetch therefore enables a single GPU to serve up to 5.8× larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21× over back-end prefetching, 1.17× over a naive copy engine and 7.96× over expert offloading over PCIe.",
+        "1.21× over back-end prefetching",
+        "We evaluate HBFetch on a simulated H200 with four HBM and two HBF stacks."
+      ],
+      "statement": "HBFetch achieves a geometric mean decode throughput improvement of 1.21x over back-end prefetching.",
+      "terms": []
+    },
+    "CLM-ARCH-0352": {
+      "evidence_spans": [
+        "HBFetch therefore enables a single GPU to serve up to 5.8× larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21× over back-end prefetching, 1.17× over a naive copy engine and 7.96× over expert offloading over PCIe.",
+        "1.17× over a naive copy engine",
+        "We evaluate HBFetch on a simulated H200 with four HBM and two HBF stacks."
+      ],
+      "statement": "HBFetch achieves a geometric mean decode throughput improvement of 1.17x over a naive copy engine.",
+      "terms": []
+    },
+    "CLM-ARCH-0353": {
+      "evidence_spans": [
+        "HBFetch therefore enables a single GPU to serve up to 5.8× larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21× over back-end prefetching, 1.17× over a naive copy engine and 7.96× over expert offloading over PCIe.",
+        "7.96× over expert offloading over PCIe.",
+        "We evaluate HBFetch on a simulated H200 with four HBM and two HBF stacks."
+      ],
+      "statement": "HBFetch achieves a geometric mean decode throughput improvement of 7.96x over expert offloading over PCIe.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "However, since flash reads sense pages through long, high-capacitance bitlines, often over multiple sensing iterations due to read-retry or multi-level cell (MLC) schemes, HBF incurs a read latency (𝑡R) of 3 𝜇s to 100 𝜇s [22, 45], with commodity SLC NAND flash incurring 20 𝜇s [22], in contrast to the tens of nanoseconds of DRAM.",
+    "Moreover, programming a flash page incurs a latency (𝑡PROG) of hundreds of microseconds [47], while each cell tolerates only a few thousand program/erase cycles before its data becomes unrecoverable [13]. As a result, HBF is poorly suited to write-intensive data structures such as the KV cache and, as in prior work [22, 43], is limited to read-only data such as model weights.",
+    "As a result, the advantage of middle-end approaches over back-end prefetching narrows as the batch size grows, with our design outperforming CE by 1.04× to 1.27× at every batch size. Therefore, back-end prefetching outperforms our design on GLM-4.7 and Qwen3.5-397B, which require the most migration, by 1.17× and 1.10× at a batch of 2 and by 1.42× and 1.28× at a batch of 4, respectively"
+  ],
+  "generated": "2026-12-13",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00572",
+  "text_chars": 80658,
+  "text_sha256": "5bbd3c0e519ca5de5f580864abec59751e1f55353c2b63c07cf1f43890495a35"
+}

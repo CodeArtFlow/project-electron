@@ -1,0 +1,87 @@
+id: SRC-00569
+title: A Ray-Tracing GPU Simulator Calibrated Through LLM Agents
+doi: null
+arxiv_id: 2612.17039v1
+url: https://arxiv.org/abs/2612.17039v1
+venue_id: arxiv_api
+authors:
+- name: Raul Taranco
+  affiliation: null
+  corresponding: null
+- name: Antonio González
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-13'
+access: full_text
+read_scope: Automated reading. The full PDF text (91,756 characters, 14 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.17039v1 on
+  2026-12-13. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Our evaluation shows that on LumiBench at 128 × 128, the resolution that its authors simulate,
+  Vulkan-Sim with this GPU’s public specifications predicts frame cycles with an average error of 270%,
+  compared to 16.5% for ArcoSim.”
+
+  “Vulkan-Sim with this GPU’s public specifications predicts frame cycles with an average error of 270%,
+  compared to 16.5% for ArcoSim.”
+
+  “At 256 × 256, its average error is 7.2% on 57 public glTF scenes from LumiBench, 3D model collections
+  and games, and 4.4% on an animated scene of 30 frames.”
+
+  “ArcoSim is 7.8× faster, which makes larger frames practical. At 256 × 256, its average error is 7.2%
+  on 57 public glTF scenes from LumiBench, 3D model collections and games, and 4.4% on an animated scene
+  of 30 frames.”
+
+  “Across the 57 glTF scenes at 256 × 256, ArcoSim has a MAPE of 7.2% and a 90th-percentile error of 15.6%
+  (Fig. 6).”'
+method_summary: '“As a case study, we calibrate the timing model against an NVIDIA RTX 3070 Ti Laptop
+  GPU, which we treat as a black box. Microbenchmarks vary its inputs one mechanism at a time, and the
+  outputs let us infer what happens inside.”
+
+  “We time the ray-tracing dispatch of a frame with the GPU’s timestamps, convert the time to SM cycles
+  and average it over three runs of the program.”'
+limitations: '“Later NVIDIA GPUs add RT hardware features that ArcoSim does not model, such as shader
+  execution reordering and opacity micromaps [68].”
+
+  “ArcoSim does not model power.”
+
+  “ArcoSim builds its own BVH nodes, because we could not decode how the GPU’s driver encodes them.”
+
+  “The private workloads are reused across candidates, and a validation set that is reused for many adaptive
+  choices can yield false discoveries [21].”
+
+  “All our workloads are path-traced, with 2 samples per pixel and up to 16 bounces.”
+
+  “We validated all scenes at up to 256 × 256 pixels and 44 of them at 512 × 512.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 30042
+    output: 3663
+  claims_accepted: 5
+  claims_rejected: 2
+  rejected:
+  - statement: ArcoSim's functional model traces rays with an average difference of 0.3% compared to the
+      GPU.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Its functional model follows the Vulkan specification, so it traces as many rays as the GPU, to
+      within 0.3% on average.
+    - ArcoSim simulates multi-frame animated graphics applications (e.g., games). Its functional model
+      follows the Vulkan specification, so it traces as many rays as the GPU, to within 0.3% on average.
+  - statement: ArcoSim has a mean absolute percentage error of 5.3% on held-out frames at 512 × 512 resolution.
+    reason: the statement contains the number 512, which none of its quotes contain
+    quotes:
+    - On these 44 frames, ArcoSim has a MAPE of 5.3%, compared to 6.2% on the same scenes at 256 × 256.
+    - The held-out frames at 512 × 512 test the model on frames that did not. On these 44 frames, ArcoSim
+      has a MAPE of 5.3%, compared to 6.2% on the same scenes at 256 × 256.
+corrections: []

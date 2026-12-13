@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-12.
+Topic code `ARCH`. Last reviewed 2026-12-13.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1249,6 +1249,53 @@ Topic code `ARCH`. Last reviewed 2026-12-12.
   - `CLM-ARCH-0342` · simulator BookSim2 · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00553
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ 75 percent** — For volumetric streaming, CONVA reduces access latency by up to 75% compared to DPDK/SPDK.
+  - `CLM-ARCH-0354` · workload volumetric streaming, baseline DPDK/SPDK · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00576
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 26 percent** — For MoE inference, CONVA reduces overall inference time by up to 26%.
+  - `CLM-ARCH-0355` · workload MoE inference · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00576
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **63.5 percent** — At 512 KiB NVMe read command size, CONVA reduces average read latency by 63.5 % compared to the DPDK baseline.
+  - `CLM-ARCH-0357` · command NVMe read, command_size 512 KiB, baseline DPDK baseline · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00576
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **270 percent** — Vulkan-Sim predicts frame cycles on LumiBench at 128 × 128 with an average error of 270%.
+  - `CLM-ARCH-0346` · simulator Vulkan-Sim, benchmark LumiBench, resolution 128 × 128 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00569
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **16.5 percent** — ArcoSim predicts frame cycles on LumiBench at 128 × 128 with an average error of 16.5%.
+  - `CLM-ARCH-0347` · simulator ArcoSim, benchmark LumiBench, resolution 128 × 128 · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00569
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0205 — see the open register
+- **7.2 percent** — ArcoSim achieves an average frame cycle error of 7.2% across 57 public glTF scenes at 256 × 256 resolution.
+  - `CLM-ARCH-0348` · resolution 256 × 256, workload_count 57 public glTF scenes · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00569
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **4.4 percent** — ArcoSim achieves an average frame cycle error of 4.4% on an animated scene over 30 frames.
+  - `CLM-ARCH-0349` · simulator ArcoSim, workload_type animated scene of 30 frames · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00569
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0205, CFL-0206 — see the open register
+- **15.6 percent** — ArcoSim achieves a 90th-percentile error of 15.6% across 57 glTF scenes at 256 × 256 resolution.
+  - `CLM-ARCH-0350` · simulator ArcoSim, resolution 256 × 256, workload_count 57 glTF scenes · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00569
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0206 — see the open register
+- **121 percent** — HBFetch achieves a geometric mean decode throughput improvement of 1.21x over back-end prefetching.
+  - `CLM-ARCH-0351` · baseline back-end prefetching · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00572
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **117 percent** — HBFetch achieves a geometric mean decode throughput improvement of 1.17x over a naive copy engine.
+  - `CLM-ARCH-0352` · baseline a naive copy engine · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00572
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **796 percent** — HBFetch achieves a geometric mean decode throughput improvement of 7.96x over expert offloading over PCIe.
+  - `CLM-ARCH-0353` · baseline expert offloading over PCIe · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00572
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### sensitivity advantage ratio
 
@@ -1274,6 +1321,10 @@ Topic code `ARCH`. Last reviewed 2026-12-12.
   - `CLM-ARCH-0280` · data_type metric packets · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00455
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **3.78e+14 wph** — At 512 KiB NVMe read command size, CONVA reaches a throughput of 105 Gbps.
+  - `CLM-ARCH-0356` · command NVMe read, command_size 512 KiB, device CONVA · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00576
+  - ⚙ automated extraction (gemini-3.6-flash; 7 quote(s) verified verbatim against the paper)
 
 ### time
 
@@ -1451,6 +1502,10 @@ Topic code `ARCH`. Last reviewed 2026-12-12.
   - `CLM-ARCH-0337` · task keypoint detection and tracking · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00549
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **1.117e+07 ns** — For 3DGS raw streaming of layer L3, CONVA achieves a latency of 11.17 ms.
+  - `CLM-ARCH-0358` · workload Raw 3DGS streaming, layer L3 · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00576
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1525,9 +1580,15 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0174` — energy: _unexamined; classification pending_
   - claims: CLM-ARCH-0285, CLM-ARCH-0286
   - missing data: `not yet named`
+- `CFL-0205` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-ARCH-0347, CLM-ARCH-0349
+  - missing data: `not yet named`
+- `CFL-0206` — relative_deviation: _unexamined; classification pending_
+  - claims: CLM-ARCH-0349, CLM-ARCH-0350
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 345
-- grades: {'B': 345}
-- distinct sources: 121
+- claims: 358
+- grades: {'B': 358}
+- distinct sources: 124

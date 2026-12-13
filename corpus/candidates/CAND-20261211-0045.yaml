@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.17102v1
 doi: null
-title: Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel
-  via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling
+title: Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse
+  Femtosecond Excitation and Neural Surrogate Modelling
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -22,6 +22,64 @@ id: CAND-20261211-0045
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-13'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The trained neural surrogate model achieves a coefficient of determination R2 greater than
+      0.9998 across both training and testing datasets.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''R2'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Evaluated across both the full design grid and the test partition, the trained neural surrogate
+      achieves high predictive accuracy across all eight physical quantities (R2>0.9998 across both training
+      and testing cases)
+    - the trained neural surrogate achieves high predictive accuracy across all eight physical quantities
+      (R2>0.9998 across both training and testing cases)
+  - statement: Index I1 achieves a distinct maximum at a laser wavelength of 259.8 nm and an interpulse
+      delay of 5.23 ps.
+    reason: the quote says the number is approximate but approximate is false
+    quotes:
+    - As illustrated in Fig. 3a, Index I1 exhibits its highest values across the ultraviolet-to-short-visible
+      spectrum (λL~248-400 nm) attaining a distinct maximum at λL=259.8 nm and Δτ=5.23 ps
+    - Index I1 exhibits its highest values across the ultraviolet-to-short-visible spectrum (λL~248-400
+      nm) attaining a distinct maximum at λL=259.8 nm and Δτ=5.23 ps
+    - attaining a distinct maximum at λL=259.8 nm and Δτ=5.23 ps
+  - statement: Index I2 reaches its peak at a laser wavelength of 605.6 nm and a pulse delay of 0.0 ps.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Index I2 exhibits a sharp, localized maximum in the visible spectrum at λL=605.6 nm and zero pulse
+      delay
+    - (b) I2= 𝑇𝑒 𝑚𝑎𝑥̂ |𝜀 𝑟 𝑚𝑖𝑛|/𝜀 𝑖 𝑚𝑖𝑛̂ , peak at (605.6 nm, 0.0 ps)
+  - statement: Index I3 exhibits a peak at a laser wavelength of 310.9 nm and an interpulse delay of 5.23
+      ps.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - reaching a maximum at 310.9 nm and Δτ = 5.23 ps
+    - (c) I3=(1−Δ𝐴̂) max (𝐴)̂ H(−𝜀 𝑟 𝑚𝑖𝑛−1), peak at (310.9 nm, 5.23 ps)
+    - 'Index I3 defines regimes that provide strong, pulse-delay-insensitive optical absorption strictly
+      within the metallic domain capable of supporting bound SPPs. As shown in Fig. 3c, this metric reflects
+      the broad λL-dependent profile of Fig. '
+  - statement: Index I4 peaks at a laser wavelength of 1030.0 nm and an interpulse delay of 9.50 ps.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Fig. 3d moves the maximum response into the near-infrared (λL= 1030 nm and Δτ = 9.50 ps)
+    - (d) I4= 𝑅𝑆𝑃𝑃̂ (1−Δ𝐴̂), peak at (1030.0 nm, 9.50 ps)
+  - statement: Index I5 peaks sharply at a laser wavelength of 314.8 nm and an interpulse delay of 0.00
+      ps.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Index I5 manifests peaks sharply at λL=314.8 nm and Δτ=0
+    - (e) I5= (1−𝛿𝑎𝑖𝑟̂ ) 𝑇𝑒 𝑚𝑎𝑥̂ , peak at (314.8 nm, 0.00 ps)
+  tokens:
+    input: 10883
+    output: 2694
+  fetched_chars: 31082

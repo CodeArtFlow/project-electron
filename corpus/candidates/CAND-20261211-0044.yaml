@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.17105v1
 doi: null
-title: Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated
-  by gold atomic wires on Si(775)
+title: Quasi-one-dimensional adsorbate-induced refaceting and plasmon evolution mediated by gold atomic
+  wires on Si(775)
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -23,6 +23,69 @@ id: CAND-20261211-0044
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-13'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: An ordered step train on Si(775) is observed after deposition of 0.32 ML of Au.
+    reason: 'unit conversion refused: transistor_density: cannot convert 0.32 ML to 1/m^2 - Cannot convert
+      from ''megaliter'' ([length] ** 3) to ''1 / meter ** 2'' (1 / [length] ** 2). A dimensional mis'
+    quotes:
+    - Indeed, a regularly ordered step train is observed after deposition of 0.32 ML of Au on Si(775)
+      and of 0.48 ML of Au on Si(553), as is obvious from the sharp and perfectly round spots marked as
+      a(1× 1) unit cell in Figs. 1(d,e).
+  - statement: An ordered step train on Si(553) is observed after deposition of 0.48 ML of Au.
+    reason: 'unit conversion refused: transistor_density: cannot convert 0.48 ML to 1/m^2 - Cannot convert
+      from ''megaliter'' ([length] ** 3) to ''1 / meter ** 2'' (1 / [length] ** 2). A dimensional mis'
+    quotes:
+    - Indeed, a regularly ordered step train is observed after deposition of 0.32 ML of Au on Si(775)
+      and of 0.48 ML of Au on Si(553), as is obvious from the sharp and perfectly round spots marked as
+      a(1× 1) unit cell in Figs. 1(d,e).
+  - statement: The average terrace width of the ordered step array on Si(775)-Au is 21.3 Å.
+    reason: the statement contains the number 775, which none of its quotes contain
+    quotes:
+    - The spot separation along the [112] direction at the indicated optimum wire coverages (OCWs) corresponds
+      to the expected regular step array with average terrace widths of 21.3 ˚A and 14.7 ˚A, respectively.
+  - statement: The average terrace width of the ordered step array on Si(553)-Au is 14.7 Å.
+    reason: the statement contains the number 553, which none of its quotes contain
+    quotes:
+    - The spot separation along the [112] direction at the indicated optimum wire coverages (OCWs) corresponds
+      to the expected regular step array with average terrace widths of 21.3 ˚A and 14.7 ˚A, respectively.
+  - statement: At non-dispersive losses perpendicular to the wires, the peak feature occurs at approximately
+      240 meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - In contrast, in the perpendicular direction only weak, non-dispersive losses at∼240 meV can be observed
+      (Figs. 3(d,f)).
+  - statement: The maximum normalized loss intensity for plasmon excitation on Si(775) is found close
+      to k∥ = 0.05 Å−1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The highest
+      excitation probability, 𝐼max, measured as the loss intensi'''
+    quotes:
+    - The highest excitation probability, 𝐼max, measured as the loss intensity normalized to the elastic
+      peak at a preset 𝑘∥, is always found close to𝑘∥ = 0.05 ˚A−1, irrespective of the quality of long-range
+      order in the layers.
+    - Intensities of the plasmon loss on Si(775) at different θAu, normalized to the elastic peak intensities
+      at the same value of 𝑘∥.
+  - statement: When (332) facets form at θAu = 0.48 ML, the momentum position kmax shifts to its minimum
+      value of 0.031 Å−1.
+    reason: 'unit conversion refused: length_device: could not parse 0.031 ''˚A −1'': ''−1'' is not defined
+      in the unit registry'
+    quotes:
+    - However, also the band structure may play a role, as indicated by the shift of 𝑘𝑚𝑎𝑥 to its minimum
+      value of 𝑘∥ = 0.031 ˚A −1 and the small width of the resonant peak when (332) facets are formed
+      atθAu = 0.48 ML.
+    - when (332) facets are formed atθAu = 0.48 ML.
+  tokens:
+    input: 16413
+    output: 2931
+  fetched_chars: 47707

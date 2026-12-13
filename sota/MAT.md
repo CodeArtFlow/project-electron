@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-12.
+Topic code `MAT`. Last reviewed 2026-12-13.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -433,6 +433,10 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - sources: SRC-00533
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0195, CFL-0196, CFL-0197 — see the open register
+- **3.33253e-06 fJ** — Photothermal-deflection spectroscopy of the quantum dot films yields an Urbach energy of 20.8 meV.
+  - `CLM-MAT-0572` · measurement_method photothermal-deflection spectroscopy · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00573
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### frequency
 
@@ -487,6 +491,10 @@ Topic code `MAT`. Last reviewed 2026-12-12.
 - **12 GHz** — An electric field applied to a prepoled domain at fixed strain shifts the ferron frequency by 12 GHz per 100 kVcm−1.
   - `CLM-MAT-0544` · target ferron · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00518
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **7e-06 GHz** — An AC bias at a frequency of 7 kHz is applied to the tip during KPFM imaging.
+  - `CLM-MAT-0576` · imaging_method KPFM · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00575
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### length device
@@ -862,6 +870,10 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - `CLM-MAT-0539` · barrier_layer PCBM, material (BuA)2FAPb2Br7 · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00515
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 0.0003 W** — The laser power used for Raman spectroscopy measurements is maintained below 0.3 mW.
+  - `CLM-MAT-0578` · measurement Raman spectroscopy · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00575
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### power density
 
@@ -1847,6 +1859,14 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - `CLM-MAT-0569` · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00565
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- CdSe/CdS core/shell quantum dots embedded in nanoparticle-on-mirror nanocavities show anti-Stokes photoluminescence at a pump wavelength of 785 nm with an anti-Stokes shift of 360 meV.
+  - `CLM-MAT-0570` · device NPoMs · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00573
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Photoluminescence excitation spectroscopy resolves a narrow excitation resonance detuned by 360 meV below the quantum dot exciton, with a linewidth of 14 meV.
+  - `CLM-MAT-0571` · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00573
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2393,6 +2413,14 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - `CLM-MAT-0553` · material Td-WTe2 · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00529
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.08 V** — The potential difference between two distinct surface-potential states in a representative bilayer 3R-MoS2 region is approximately 80 mV.
+  - `CLM-MAT-0574` · material 3R-MoS2, layer_count bilayer, measurement_method KPFM · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00575
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **2.5 V** — An AC bias of 2.5 V at a frequency of 7 kHz is applied to the tip for KPFM imaging.
+  - `CLM-MAT-0575` · imaging_method KPFM · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00575
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
 
@@ -2422,6 +2450,14 @@ Topic code `MAT`. Last reviewed 2026-12-12.
   - `CLM-MAT-0509` · material AcPNB, excitation_wavelength 355 nm, measurement emission centred · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00487
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.52 um** — Micro-photoluminescence measurements were excited using a laser diode with a wavelength of 520 nm.
+  - `CLM-MAT-0573` · source laser diode · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00574
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.532 um** — Raman spectroscopy measurements are performed using a 532 nm excitation laser.
+  - `CLM-MAT-0577` · instrument WITec Raman microscope · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00575
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -2685,6 +2721,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 569
-- grades: {'B': 569}
-- distinct sources: 198
+- claims: 578
+- grades: {'B': 578}
+- distinct sources: 201

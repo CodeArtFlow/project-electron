@@ -1,0 +1,114 @@
+id: SRC-00571
+title: All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite
+  Opto-Ionics
+doi: null
+arxiv_id: 2612.17082v1
+url: https://arxiv.org/abs/2612.17082v1
+venue_id: arxiv_api
+authors:
+- name: Philipp Kollenz
+  affiliation: null
+  corresponding: null
+- name: Lissy Phung
+  affiliation: null
+  corresponding: null
+- name: Moritz Lang
+  affiliation: null
+  corresponding: null
+- name: Felix Deschler
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-10'
+retrieved_date: '2026-12-13'
+access: full_text
+read_scope: Automated reading. The full PDF text (55,107 characters, 27 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.17082v1 on
+  2026-12-13. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The LED illuminates 330um x 330um at an optical power of 1.1 mW, resulting in an overall intensity
+  of 1.0 W/cm2”
+
+  “The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz”
+
+  “Repeating the experiment for bit rates from 10 Hz to 1MHz shows that memory depth remains consistent
+  across the entire range (Fig. 2F).”
+
+  “The optimized encoding reached a cross-validated accuracy of about 0.83”
+
+  “benchmarking it on the Free Spoken Digit Dataset (FSDD)”
+
+  “The second used the optimized encoding (16 channels, 10 time bins, g = 1, one burst per channel, Tr
+  = 162 µs, Tw = 79 µs).”
+
+  “The optimized encoding reached a cross-validated accuracy of about 0.83, compared with about 0.58 for
+  the linear spectrogram baseline, a margin of +0.25 (Fig. 5E).”
+
+  “With this baseline encoding, the reservoir reached a cross-validated accuracy of about 0.47”
+
+  “The first run used the baseline encoding (8 channels, 8 time bins, write grouping g = 4, bursts along
+  time, Tr = 50 µs, Tw = 20 µs).”
+
+  “With this baseline encoding, the reservoir reached a cross-validated accuracy of about 0.47, performing
+  worse than the linear baseline on the spectrogram (Fig. 5E).”'
+method_summary: '“Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect
+  screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude
+  in time”
+
+  “A custom PCB provides optical writing and readout of the perovskite composite through a single optical
+  channel, without electrical contacts to the sample.”
+
+  “The PL is collected through the same lens, transmitted through the dichroic mirror and a 495 nm longpass
+  filter, and focused onto a silicon photodiode.”'
+limitations: '“While the full timescale of the experiment and model reaches 60h (~ 105 s), the maximum
+  dwell time is 1000 s. Reversible processes can therefore be identified only up to this threshold.”
+
+  “While the shortest timescale included in the model was in the range of microseconds, this is mainly
+  a limitation of the driving electronics”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 16366
+    output: 2866
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: The NARMA2 task error is below 7x10^-2 between 1 - 1000 Hz.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - solves the NARMA2 task with an error below 7×10⁻² between 1 - 1000 Hz.
+    - Our system reaches a best-case NMSE of 4x10-2 at twrite ≈ 104 µs, tread ≈ 3x103 µs (Fig. 4F)
+  - statement: The system reaches a best-case NMSE of 4x10-2 on the NARMA2 task at a twrite of approximately
+      104 µs and a tread of approximately 3x103 µs.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - Our system reaches a best-case NMSE of 4x10-2 at twrite ≈ 104 µs, tread ≈ 3x103 µs (Fig. 4F)
+    - We demonstrate the capability of our system for reservoir computing across timescales using the
+      NARMA2 benchmark.
+    - at twrite ≈ 104 µs, tread ≈ 3x103 µs (Fig. 4F)
+  - statement: A global biexponential fit of the decay yields time constants τ₁ = 1.72 ns and τ₂ = 10.7
+      ns.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - A global nonlinear biexponential fit with constant offset yields τ₁ = 1.72 ns and τ₂ = 10.7 ns.
+    - To resolve the photophysical mechanism by which LED illumination history alters the PL state, we
+      performed time-resolved PL spectroscopy with a femtosecond pump laser for excitation and an ICCD
+      camera for detection
+    - yields τ₁ = 1.72 ns and τ₂ = 10.7 ns.
+  - statement: The parameter τ₂ switches between 9.5 and 11.9 ns along with the continuous-wave illumination.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - The parameter traces (Fig. 6D) against time show that τ₂ follows the illumination, switching between
+      9.5 and 11.9 ns together with CW illumination.
+    - To resolve the photophysical mechanism by which LED illumination history alters the PL state, we
+      performed time-resolved PL spectroscopy with a femtosecond pump laser for excitation and an ICCD
+      camera for detection
+    - switching between 9.5 and 11.9 ns together with CW illumination.
+    - while modulating the continuous-wave excitation with the RTN protocol used above
+corrections: []

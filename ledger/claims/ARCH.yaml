@@ -9659,3 +9659,464 @@ claims:
     verified_quotes: 3
   conditions:
     hardware: Blackhole silicon
+- id: CLM-ARCH-0346
+  topic: ARCH
+  statement: Vulkan-Sim predicts frame cycles on LumiBench at 128 × 128 with an average error of 270%.
+  sources:
+  - SRC-00569
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    simulator: Vulkan-Sim
+    benchmark: LumiBench
+    resolution: 128 × 128
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 270.0
+      unit: '%'
+    si_base:
+      value: 2.7
+      unit: dimensionless
+    display:
+      value: 270.0
+      unit: percent
+    conditions:
+      simulator: Vulkan-Sim
+      benchmark: LumiBench
+      resolution: 128 × 128
+- id: CLM-ARCH-0347
+  topic: ARCH
+  statement: ArcoSim predicts frame cycles on LumiBench at 128 × 128 with an average error of 16.5%.
+  sources:
+  - SRC-00569
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    simulator: ArcoSim
+    benchmark: LumiBench
+    resolution: 128 × 128
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 16.5
+      unit: '%'
+    si_base:
+      value: 0.165
+      unit: dimensionless
+    display:
+      value: 16.5
+      unit: percent
+    conditions:
+      simulator: ArcoSim
+      benchmark: LumiBench
+      resolution: 128 × 128
+- id: CLM-ARCH-0348
+  topic: ARCH
+  statement: ArcoSim achieves an average frame cycle error of 7.2% across 57 public glTF scenes at 256
+    × 256 resolution.
+  sources:
+  - SRC-00569
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    resolution: 256 × 256
+    workload_count: 57 public glTF scenes
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 7.2
+      unit: '%'
+    si_base:
+      value: 0.07200000000000001
+      unit: dimensionless
+    display:
+      value: 7.200000000000001
+      unit: percent
+    conditions:
+      resolution: 256 × 256
+      workload_count: 57 public glTF scenes
+- id: CLM-ARCH-0349
+  topic: ARCH
+  statement: ArcoSim achieves an average frame cycle error of 4.4% on an animated scene over 30 frames.
+  sources:
+  - SRC-00569
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    simulator: ArcoSim
+    workload_type: animated scene of 30 frames
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 4.4
+      unit: '%'
+    si_base:
+      value: 0.044000000000000004
+      unit: dimensionless
+    display:
+      value: 4.4
+      unit: percent
+    conditions:
+      simulator: ArcoSim
+      workload_type: animated scene of 30 frames
+- id: CLM-ARCH-0350
+  topic: ARCH
+  statement: ArcoSim achieves a 90th-percentile error of 15.6% across 57 glTF scenes at 256 × 256 resolution.
+  sources:
+  - SRC-00569
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    simulator: ArcoSim
+    resolution: 256 × 256
+    workload_count: 57 glTF scenes
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 15.6
+      unit: '%'
+    si_base:
+      value: 0.156
+      unit: dimensionless
+    display:
+      value: 15.6
+      unit: percent
+    conditions:
+      simulator: ArcoSim
+      resolution: 256 × 256
+      workload_count: 57 glTF scenes
+- id: CLM-ARCH-0351
+  topic: ARCH
+  statement: HBFetch achieves a geometric mean decode throughput improvement of 1.21x over back-end prefetching.
+  sources:
+  - SRC-00572
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline: back-end prefetching
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 1.21
+      unit: x
+    si_base:
+      value: 1.21
+      unit: dimensionless
+    display:
+      value: 121.0
+      unit: percent
+    conditions:
+      baseline: back-end prefetching
+- id: CLM-ARCH-0352
+  topic: ARCH
+  statement: HBFetch achieves a geometric mean decode throughput improvement of 1.17x over a naive copy
+    engine.
+  sources:
+  - SRC-00572
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline: a naive copy engine
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 1.17
+      unit: x
+    si_base:
+      value: 1.17
+      unit: dimensionless
+    display:
+      value: 117.0
+      unit: percent
+    conditions:
+      baseline: a naive copy engine
+- id: CLM-ARCH-0353
+  topic: ARCH
+  statement: HBFetch achieves a geometric mean decode throughput improvement of 7.96x over expert offloading
+    over PCIe.
+  sources:
+  - SRC-00572
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-10'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline: expert offloading over PCIe
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 7.96
+      unit: x
+    si_base:
+      value: 7.96
+      unit: dimensionless
+    display:
+      value: 796.0
+      unit: percent
+    conditions:
+      baseline: expert offloading over PCIe
+- id: CLM-ARCH-0354
+  topic: ARCH
+  statement: For volumetric streaming, CONVA reduces access latency by up to 75% compared to DPDK/SPDK.
+  sources:
+  - SRC-00576
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    workload: volumetric streaming
+    baseline: DPDK/SPDK
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 75.0
+      unit: '%'
+    si_base:
+      value: 0.75
+      unit: dimensionless
+    display:
+      value: 75.0
+      unit: percent
+    conditions:
+      workload: volumetric streaming
+      baseline: DPDK/SPDK
+- id: CLM-ARCH-0355
+  topic: ARCH
+  statement: For MoE inference, CONVA reduces overall inference time by up to 26%.
+  sources:
+  - SRC-00576
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    workload: MoE inference
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 26.0
+      unit: '%'
+    si_base:
+      value: 0.26
+      unit: dimensionless
+    display:
+      value: 26.0
+      unit: percent
+    conditions:
+      workload: MoE inference
+- id: CLM-ARCH-0356
+  topic: ARCH
+  statement: At 512 KiB NVMe read command size, CONVA reaches a throughput of 105 Gbps.
+  sources:
+  - SRC-00576
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 7
+  conditions:
+    command: NVMe read
+    command_size: 512 KiB
+    device: CONVA
+  quantity:
+    quantity: throughput_tool
+    bound: exact
+    approximate: false
+    as_published:
+      value: 105.0
+      unit: Gbps
+    si_base:
+      value: 105000000000.0
+      unit: 1/s
+    display:
+      value: 378000000000000.0
+      unit: wph
+    conditions:
+      command: NVMe read
+      command_size: 512 KiB
+      device: CONVA
+- id: CLM-ARCH-0357
+  topic: ARCH
+  statement: At 512 KiB NVMe read command size, CONVA reduces average read latency by 63.5 % compared
+    to the DPDK baseline.
+  sources:
+  - SRC-00576
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    command: NVMe read
+    command_size: 512 KiB
+    baseline: DPDK baseline
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 63.5
+      unit: '%'
+    si_base:
+      value: 0.635
+      unit: dimensionless
+    display:
+      value: 63.5
+      unit: percent
+    conditions:
+      command: NVMe read
+      command_size: 512 KiB
+      baseline: DPDK baseline
+- id: CLM-ARCH-0358
+  topic: ARCH
+  statement: For 3DGS raw streaming of layer L3, CONVA achieves a latency of 11.17 ms.
+  sources:
+  - SRC-00576
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-13'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    workload: Raw 3DGS streaming
+    layer: L3
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 11.17
+      unit: ms
+    si_base:
+      value: 0.01117
+      unit: s
+    display:
+      value: 11169999.999999998
+      unit: ns
+    conditions:
+      workload: Raw 3DGS streaming
+      layer: L3

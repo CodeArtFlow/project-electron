@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-12.
+Topic code `DEV`. Last reviewed 2026-12-13.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -182,6 +182,10 @@ Topic code `DEV`. Last reviewed 2026-12-12.
   - `CLM-DEV-0079` · structure long-base p+-n device, n_base_width 300 𝜇𝜇m, framework extended theory · grade B · credibility unknown · simulated · as of 2026-10-23
   - sources: SRC-00222
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.01 W/mm^2** — The overall intensity produced by the blue LED illuminating an area of 330um x 330um at an optical power of 1.1 mW is 1.0 W/cm2.
+  - `CLM-DEV-0180` · illuminated_area 330um x 330um, optical_power 1.1 mW · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00571
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### pressure
 
@@ -467,6 +471,38 @@ Topic code `DEV`. Last reviewed 2026-12-12.
   - `CLM-DEV-0174` · task NARMA-10 · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00568
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Linear regression of numerically simulated open-circuit voltage against the analytical calculation yields a slope of 1.0023.
+  - `CLM-DEV-0175` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00570
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- At a low-lifetime fraction of p = 0.2, the material quality loss is 47 mV.
+  - `CLM-DEV-0176` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00570
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- At a low-lifetime fraction of p = 0.2, the disorder-induced open-circuit voltage penalty is 107 mV.
+  - `CLM-DEV-0177` · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00570
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The numerical simulation of a phosphorus-doped Cd(Se,Te) doping distribution yields an open-circuit voltage loss of 15.9 mV.
+  - `CLM-DEV-0178` · material phosphorus-doped Cd(Se,Te) · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00570
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The numerical simulation of a phosphorus-doped Cd(Se,Te) device doping distribution yields an absolute efficiency loss of 0.48%.
+  - `CLM-DEV-0179` · material phosphorus-doped Cd(Se,Te) · grade B · credibility unknown · simulated · as of 2026-12-10
+  - sources: SRC-00570
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The reservoir system achieves 3.5 bits of transient memory from 10 Hz to 1 MHz.
+  - `CLM-DEV-0181` · frequency_min 10 Hz, frequency_max 1 MHz · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00571
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The optimized input encoding on spoken-digit recognition benchmark data achieves an accuracy of about 0.83.
+  - `CLM-DEV-0182` · dataset Free Spoken Digit Dataset (FSDD), encoding optimized encoding (16 channels, 10 time bins, g = 1, one burst per channel, Tr = 162 µs, Tw = 79 µs) · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00571
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The baseline input encoding achieves a cross-validated accuracy of about 0.47 on the spoken-digit recognition benchmark.
+  - `CLM-DEV-0183` · dataset Free Spoken Digit Dataset (FSDD), encoding baseline encoding (8 channels, 8 time bins, write grouping g = 4, bursts along time, Tr = 50 µs, Tw = 20 µs) · grade B · credibility unknown · measured · as of 2026-12-10
+  - sources: SRC-00571
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -827,6 +863,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 171
-- grades: {'B': 171}
-- distinct sources: 66
+- claims: 180
+- grades: {'B': 180}
+- distinct sources: 68

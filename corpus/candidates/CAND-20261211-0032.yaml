@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.17266v1
 doi: null
-title: Quasinormal modes, regularized quasinormal modes and quantum commutators from
-  ordinary FDTD simulations
+title: Quasinormal modes, regularized quasinormal modes and quantum commutators from ordinary FDTD simulations
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-10'
@@ -22,6 +21,73 @@ id: CAND-20261211-0032
 harvested_date: '2026-12-11'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-13'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For a photonic-crystal L3 cavity, the quasinormal mode commutator Sµµ is 1.0004.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - for a photonic-crystal L3 cavity (three missing holes), Sµµ = 1.0004
+    - photonic-crystal L3 cavity
+  - statement: For an L3 cavity, the quantized theory reproduces the classical Purcell factor to 0.4%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - For an L3 cavity, the quantized theory reproduces the classical Purcell factor to 0.4%, with no
+      adjustable parameters.
+    - For an L3 cavity
+  - statement: For a cavity coupled to an open W1 waveguide, the waveguide beta factor is 0.70.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For a cavity
+      coupled to an open W1 waveguide (one missing row of holes'''
+    quotes:
+    - For a cavity coupled to an open W1 waveguide (one missing row of holes), the regularized-QNM flux
+      splits into output channels and gives the waveguide β factor (0.70, versus 0.71 from the poles)
+      with no adjustable parameters.
+    - cavity coupled to an open W1 waveguide
+  - statement: For an L3 photonic-crystal cavity, the direct FDTD Purcell factor is reproduced to 0.4%
+      at position A.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - agree with the direct FDTD Purcell factor to 0.4% of the peak at the center (2 QNMs)
+    - at the center (2 QNMs)
+    - For the L3 cavity of Fig. 3
+  - statement: For the L3 photonic-crystal cavity, the direct FDTD Purcell factor is reproduced to 1.0%
+      at position B.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''1.0% at B
+      (5 QNMs)'''
+    quotes:
+    - 1.0% at B (5 QNMs)
+    - at B
+    - For the L3 cavity of Fig. 3
+  - statement: For the L3 photonic-crystal cavity, the direct FDTD Purcell factor is reproduced to 3.5%
+      at position C.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''3.5% at C
+      (8 QNMs)'''
+    quotes:
+    - 3.5% at C (8 QNMs)
+    - at C
+    - For the L3 cavity of Fig. 3
+  - statement: For the L3 cavity of Fig. 5 with seven rows and nine holes per side, the quality factor
+      Q is 4551.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - L3 cavity of Fig. 5, with seven rows and nine holes per side (Q = 4551)
+    - L3 cavity
+    - seven rows and nine holes per side
+  tokens:
+    input: 17149
+    output: 1941
+  fetched_chars: 43153
