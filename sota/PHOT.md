@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-13.
+Topic code `PHOT`. Last reviewed 2026-12-15.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -12,6 +12,14 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
   - `CLM-PHOT-0231` · component antenna-based convolution core · grade B · credibility unknown · measured · as of 2026-12-02
   - sources: SRC-00499
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **6.63e-06 mm^2** — At 3.7 μm pump wavelength, the effective area of the fundamental TE mode in the amorphous Sb2S3 phase is 6.63 μm2.
+  - `CLM-PHOT-0260` · pump_wavelength 3.7 μm, polarization TE · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00583
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **6.94e-06 mm^2** — At 3.7 μm pump wavelength, the effective area of the fundamental TE mode in the crystalline Sb2S3 phase is 6.94 μm2.
+  - `CLM-PHOT-0261` · pump_wavelength 3.7 μm, polarization TE · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00583
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### current
 
@@ -26,6 +34,10 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
 - **≈1e-05 mA** — Under an incident laser fluence of 0.1 µJ/cm2, dc currents around 10 nA were measured for both radial and azimuthal modes.
   - `CLM-PHOT-0210` · incident_laser_fluence 0.1 µJ/cm2, mode radial and azimuthal modes · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00476
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈1 mA** — Under 500 µW illumination at a bias voltage of 0.75 V, the experimental RTD circuit current increased by approximately 1 mA.
+  - `CLM-PHOT-0259` · optical_power 500 µW, vbias 0.75 V · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00582
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### energy
@@ -136,6 +148,14 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
   - `CLM-PHOT-0218` · material GaAs/AlAs · grade B · credibility unknown · simulated · as of 2026-12-02
   - sources: SRC-00495
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.02 GHz** — In experimental setup with 1 length of SMA cable added, the resonant frequency of the RTD circuit impulse response is approximately 20 MHz.
+  - `CLM-PHOT-0256` · vbias 0.696 V · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00582
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈0.005 GHz** — In the experimental setup with 4 lengths of SMA cable added, the resonant frequency of the RTD circuit impulse response is approximately 5 MHz.
+  - `CLM-PHOT-0257` · cable_lengths 4 lengths of SMA cable, vbias 0.718 V · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00582
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### length device
 
@@ -336,6 +356,10 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
   - `CLM-PHOT-0246` · laser_wavelength 1550.36 nm, sweep_direction upward · grade B · credibility unknown · measured · as of 2026-12-04
   - sources: SRC-00535
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **0.0005 W** — The average optical power landing on the photo-detecting RTD is set to 500 µW in the experimental setup.
+  - `CLM-PHOT-0255` · wavelength 1550 nm · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00582
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -771,6 +795,22 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
   - `CLM-PHOT-0249` · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00552
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The asymmetric CBG-FP microresonator achieves an on-chip comb power of 130 mW at a pump-to-comb conversion efficiency of 81.8%.
+  - `CLM-PHOT-0250` · on_chip_pump_power 159 mW · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00577
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At a higher pump power of 376 mW, the on-chip comb output power reaches 235 mW with a conversion efficiency of 62.5%.
+  - `CLM-PHOT-0251` · on_chip_pump_power 376 mW · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00577
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The device delivers 192 mW of on-chip comb output at a conversion efficiency of 71.6% with 268 mW of on-chip pump power.
+  - `CLM-PHOT-0252` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00577
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- In the reference microring, stimulated Raman oscillation initiates at an on-chip pump power of 1.8 mW.
+  - `CLM-PHOT-0253` · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00577
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -876,6 +916,10 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
   - `CLM-PHOT-0206` · target_type ten Haar-random 4 × 4 targets · grade B · credibility unknown · measured · as of 2026-11-25
   - sources: SRC-00468
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **80 percent** — The decoding accuracy using cosine-similarity comparison on the 25-channel RTD cochlea spike trains for the Heidelberg spoken-digit dataset is 80%.
+  - `CLM-PHOT-0254` · system simulated 25-channel RTD cochlea, dataset Heidelberg spoken-digit dataset · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00582
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### sensitivity advantage ratio
 
@@ -951,6 +995,10 @@ Topic code `PHOT`. Last reviewed 2026-12-13.
 - **6.8e+10 ns** — Stacking and transfer printing an eight-layer device takes 68 s.
   - `CLM-PHOT-0235` · structure eight-layer device · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00519
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈200 ns** — Each measured spike in the experimental RTD setup lasts approximately 200 ns.
+  - `CLM-PHOT-0258` · setup experimental setup · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00582
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
@@ -1105,6 +1153,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 249
-- grades: {'B': 242, 'A': 7}
-- distinct sources: 86
+- claims: 261
+- grades: {'B': 254, 'A': 7}
+- distinct sources: 89

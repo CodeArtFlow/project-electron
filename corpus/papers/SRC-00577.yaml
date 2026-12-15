@@ -1,0 +1,81 @@
+id: SRC-00577
+title: Unlocking thin-film silicon nitride for high-power, high-efficiency soliton microcombs
+doi: null
+arxiv_id: 2612.14997v1
+url: https://arxiv.org/abs/2612.14997v1
+venue_id: arxiv_api
+authors:
+- name: Haoyang Tan
+  affiliation: null
+  corresponding: null
+- name: Yi Zheng
+  affiliation: null
+  corresponding: null
+- name: Yang Liu
+  affiliation: null
+  corresponding: null
+- name: Kresten Yvind
+  affiliation: null
+  corresponding: null
+- name: Minhao Pu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-15'
+access: full_text
+read_scope: Automated reading. The full PDF text (76,514 characters, 18 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.14997v1 on
+  2026-12-15. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The peak CE is 81.8%, corresponding to 130 mW of comb output excluding the pump-frequency
+  line at approximately 159 mW of on-chip pump power.”
+
+  “approximately 159 mW of on-chip pump power”
+
+  “At a higher pump power of 376 mW, the pump-excluded comb output increases to 235 mW at a CE of 62.5%.”
+
+  “At a higher pump power of 376 mW”
+
+  “The representative single-DKS spectrum in Fig. 4(b) has an on-chip comb output of 192 mW at a CE of
+  71.6%, obtained with 268 mW of on-chip pump power.”
+
+  “In the reference microring, stimulated Raman oscillation begins at an on-chip pump power of 1.8 mW,
+  before Kerr-comb formation.”'
+method_summary: '“Figure 3(a) shows the experimental setup. An amplified CW pump is filtered and coupled
+  to the fundamental TE mode of the resonator.”
+
+  “The pump frequency is swept by an arbitrary waveform generator driving the laser piezoelectric actuator.”'
+limitations: '“The CBG reflection band confines high-Q FP feedback around the pump and excludes the targeted
+  silica Raman Stokes frequency, suppressing competing Raman oscillation while retaining cavity enhancement
+  for Kerr-comb generation.”
+
+  “Within the tested pump-power range below 139 mW or above 265 mW, no soliton steps are observed.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 26284
+    output: 1738
+  claims_accepted: 4
+  claims_rejected: 2
+  rejected:
+  - statement: The maximum non-pump comb line reaches an output power of 59.9 mW.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The strongest
+      non-pump comb line reaches 59.9 mW.'''
+    quotes:
+    - The strongest non-pump comb line reaches 59.9 mW.
+    - The representative single-DKS spectrum in Fig. 4(b)
+  - statement: The measured intrinsic Q-factor of the CBG-FP microresonator achieves a value of 10.2 ×
+      10^6.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - with a representative resonance fit yielding Qint = 10.2 × 106.
+    - fabricated in a 340-nm-thick SiN platform
+    - CBG–FP reflection spectrum
+corrections: []

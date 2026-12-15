@@ -16229,3 +16229,77 @@ claims:
       unit: W
     conditions:
       measurement: Raman spectroscopy
+- id: CLM-MAT-0579
+  topic: MAT
+  statement: Under query-conditioned discovery, SPADE's learned allocator improves the number of resolved
+    queries by up to 3.3x over round-robin allocation.
+  sources:
+  - SRC-00578
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    setting: query-conditioned discovery
+    baseline: round-robin allocation
+  quantity:
+    quantity: relative_deviation
+    bound: upper_bound
+    approximate: true
+    as_published:
+      value: 3.3
+      unit: x
+    si_base:
+      value: 3.3
+      unit: dimensionless
+    display:
+      value: 330.0
+      unit: percent
+    conditions:
+      setting: query-conditioned discovery
+      baseline: round-robin allocation
+- id: CLM-MAT-0580
+  topic: MAT
+  statement: On the prospective calibration pool Ucal, the static retrieval prior reaches the known self-match
+    in a median of 9.5 DFT calls.
+  sources:
+  - SRC-00578
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    pool: Ucal
+- id: CLM-MAT-0581
+  topic: MAT
+  statement: At a budget of B = 50, predicted-count greedy resolves 183.8 queries under shared-cache acquisition.
+  sources:
+  - SRC-00578
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    budget_b: '50'
+    policy: Predicted-count greedy

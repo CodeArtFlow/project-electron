@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-13.
+Topic code `MAT`. Last reviewed 2026-12-15.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1831,6 +1831,14 @@ Topic code `MAT`. Last reviewed 2026-12-13.
   - `CLM-MAT-0561` · reference DFT, model_weights 1:1 model · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00548
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- On the prospective calibration pool Ucal, the static retrieval prior reaches the known self-match in a median of 9.5 DFT calls.
+  - `CLM-MAT-0580` · pool Ucal · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00578
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At a budget of B = 50, predicted-count greedy resolves 183.8 queries under shared-cache acquisition.
+  - `CLM-MAT-0581` · budget_b 50, policy Predicted-count greedy · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00578
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 - The root-mean-square surface roughness Sq of the 5-nm-thick FeMn film capped with a MgO protection layer on MgO(111) is approximately 0.93 nm over a 5 x 5 µm² scan area.
   - `CLM-MAT-0562` · substrate MgO(111), capping_layer MgO protection layer, scan_area 5 × 5 μm² · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00560
@@ -2032,6 +2040,10 @@ Topic code `MAT`. Last reviewed 2026-12-13.
   - `CLM-MAT-0547` · operating_point reference point · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00523
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ ≈330 percent** — Under query-conditioned discovery, SPADE's learned allocator improves the number of resolved queries by up to 3.3x over round-robin allocation.
+  - `CLM-MAT-0579` · setting query-conditioned discovery, baseline round-robin allocation · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00578
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -2721,6 +2733,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 578
-- grades: {'B': 578}
-- distinct sources: 201
+- claims: 581
+- grades: {'B': 581}
+- distinct sources: 202

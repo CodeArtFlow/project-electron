@@ -10120,3 +10120,251 @@ claims:
     conditions:
       workload: Raw 3DGS streaming
       layer: L3
+- id: CLM-ARCH-0359
+  topic: ARCH
+  statement: Naively deepening GPU-HBF cp.async cuts read bandwidth by 36.4%.
+  sources:
+  - SRC-00579
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    device: A100
+    mechanism: naively deepening GPU–HBF cp.async
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 36.4
+      unit: '%'
+    si_base:
+      value: 0.364
+      unit: dimensionless
+    display:
+      value: 36.4
+      unit: percent
+    conditions:
+      device: A100
+      mechanism: naively deepening GPU–HBF cp.async
+- id: CLM-ARCH-0360
+  topic: ARCH
+  statement: Unpaced cross-operator prefetching slows active HBM attention by over 2x.
+  sources:
+  - SRC-00579
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    mechanism: unpaced cross-operator prefetching
+- id: CLM-ARCH-0361
+  topic: ARCH
+  statement: Subsequent readers re-fetching evicted pages from HBF slows 8-query grouped-query attention
+    (GQA) by up to 7.1x.
+  sources:
+  - SRC-00579
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    benchmark: 8-query grouped-query attention (GQA)
+    mechanism: re-fetch evicted pages from HBF
+- id: CLM-ARCH-0362
+  topic: ARCH
+  statement: Under millisecond erases, one locked bank slows a 128 MiB weight projection by up to 14.75x.
+  sources:
+  - SRC-00579
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0363
+  topic: ARCH
+  statement: Decoupled staging and versioned channels speed up wide attention up to 1.63x over CTA fusion.
+  sources:
+  - SRC-00579
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-ARCH-0364
+  topic: ARCH
+  statement: Deploying the optimization techniques across production LEM workloads demonstrates a 2.3x
+    performance improvement in step time.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    workload: Google-scale production LEM workloads
+- id: CLM-ARCH-0365
+  topic: ARCH
+  statement: For Model A, Latency-Hiding Scheduling reduces total step time from 50.3 ms to 30.4 ms.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline_step_time: 50.3 ms
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 30.4
+      unit: ms
+    si_base:
+      value: 0.0304
+      unit: s
+    display:
+      value: 30399999.999999996
+      unit: ns
+    conditions:
+      baseline_step_time: 50.3 ms
+- id: CLM-ARCH-0366
+  topic: ARCH
+  statement: For Model B, Latency-Hiding Scheduling reduces step time to 70.9 ms from a 102.1 ms serialized
+    baseline.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline_step_time: 102.1 ms
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 70.9
+      unit: ms
+    si_base:
+      value: 0.0709
+      unit: s
+    display:
+      value: 70900000.0
+      unit: ns
+    conditions:
+      baseline_step_time: 102.1 ms
+- id: CLM-ARCH-0367
+  topic: ARCH
+  statement: Dynamic window pipelining delivers a 1.64x overall geometric mean speedup compared to static
+    window pipelining across 45 production embedding tables.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    baseline: static-window double-buffering
+    benchmark_scope: 45 production embedding tables with feature widths ranging from 1 to 368
+- id: CLM-ARCH-0368
+  topic: ARCH
+  statement: Dynamic window pipelining achieves an average speedup of 1.74x for embedding tables with
+    feature widths between 1 and 4.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    feature_width_range: 1 to 4
+- id: CLM-ARCH-0369
+  topic: ARCH
+  statement: Dynamic window pipelining achieves an average speedup of 1.43x for feature widths up to 368.
+  sources:
+  - SRC-00581
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    feature_width_range: up to 368

@@ -3066,3 +3066,39 @@ claims:
       unit: ns
     conditions:
       phase: reduction checking
+- id: CLM-EDA-0110
+  topic: EDA
+  statement: Across 75 design sessions with Claude models in GENIE, 91% delivered an accelerator that
+    functions correctly on the FPGA.
+  sources:
+  - SRC-00580
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-09'
+  created: '2026-12-15'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    model_family: Claude models
+    total_sessions: '75'
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 91.0
+      unit: '%'
+    si_base:
+      value: 0.91
+      unit: dimensionless
+    display:
+      value: 91.0
+      unit: percent
+    conditions:
+      model_family: Claude models
+      total_sessions: '75'

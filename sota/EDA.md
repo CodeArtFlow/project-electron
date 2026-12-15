@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-13.
+Topic code `EDA`. Last reviewed 2026-12-15.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -376,6 +376,10 @@ Topic code `EDA`. Last reviewed 2026-12-13.
   - `CLM-EDA-0103` · benchmark four synthesized designs (Synth1–Synth4), llm_backbone DeepSeek-V4-Flash, process_node 7-nm ASAP7 process design kit (PDK) · grade B · credibility unknown · simulated · as of 2026-12-03
   - sources: SRC-00507
   - ⚙ automated extraction (gemini-3.6-flash; 6 quote(s) verified verbatim against the paper)
+- **91 percent** — Across 75 design sessions with Claude models in GENIE, 91% delivered an accelerator that functions correctly on the FPGA.
+  - `CLM-EDA-0110` · model_family Claude models, total_sessions 75 · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00580
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 - **99.4 percent** — Vigil resolves 338 of 340 benchmarks across the benchmark corpus.
   - `CLM-EDA-0105` · benchmark_set 340 SystemVerilog liveness benchmarks · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00557
@@ -557,6 +561,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 109
-- grades: {'B': 109}
-- distinct sources: 29
+- claims: 110
+- grades: {'B': 110}
+- distinct sources: 30

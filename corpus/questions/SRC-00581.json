@@ -1,0 +1,78 @@
+{
+  "arxiv_id": "2612.15081v1",
+  "claims": {
+    "CLM-ARCH-0364": {
+      "evidence_spans": [
+        "By deploying these techniques across a diverse set of Google-scale production LEM workloads, we demonstrate a 2.3x performance improvement in step time.",
+        "By deploying these techniques across a diverse set of Google-scale production LEM workloads, we demonstrate a 2.3x performance improvement in step time.",
+        "By deploying these techniques across a diverse set of Google-scale production LEM workloads, we demonstrate a 2.3x performance improvement in step time."
+      ],
+      "statement": "Deploying the optimization techniques across production LEM workloads demonstrates a 2.3x performance improvement in step time.",
+      "terms": []
+    },
+    "CLM-ARCH-0365": {
+      "evidence_spans": [
+        "For ICI-bound workloads, LHS successfully masks 84.3% of compute latency behind communication transfers, reducing total step time from 50.3 ms to 30.4 ms, within 3.7 ms of the theoretical lower bound (26.7 ms).",
+        "reducing total step time from 50.3 ms to 30.4 ms",
+        "Table 1: Performance impact of LEM-aware Latency Hiding Scheduling (LHS) across production model profiles."
+      ],
+      "statement": "For Model A, Latency-Hiding Scheduling reduces total step time from 50.3 ms to 30.4 ms.",
+      "terms": [
+        "Latency-Hiding"
+      ]
+    },
+    "CLM-ARCH-0366": {
+      "evidence_spans": [
+        "Similarly, for compute-heavy workloads with a 102.1 ms serialized baseline, the scheduler achieves 95.4% overlap efficiency, lowering step time to 70.9 ms against a 69.4 ms bound.",
+        "with a 102.1 ms serialized baseline",
+        "Table 1: Performance impact of LEM-aware Latency Hiding Scheduling (LHS) across production model profiles."
+      ],
+      "statement": "For Model B, Latency-Hiding Scheduling reduces step time to 70.9 ms from a 102.1 ms serialized baseline.",
+      "terms": [
+        "Latency-Hiding"
+      ]
+    },
+    "CLM-ARCH-0367": {
+      "evidence_spans": [
+        "DWP consistently outperforms static-window double-buffering across all categories, delivering a 1.64x overall geometric mean speedup (reducing latency by 38.8% on average).",
+        "DWP consistently outperforms static-window double-buffering across all categories, delivering a 1.64x overall geometric mean speedup (reducing latency by 38.8% on average).",
+        "We benchmarked DWP against an SWP baseline across 45 production embedding tables with feature widths ranging from 1 to 368.",
+        "We benchmarked DWP against an SWP baseline across 45 production embedding tables with feature widths ranging from 1 to 368."
+      ],
+      "statement": "Dynamic window pipelining delivers a 1.64x overall geometric mean speedup compared to static window pipelining across 45 production embedding tables.",
+      "terms": []
+    },
+    "CLM-ARCH-0368": {
+      "evidence_spans": [
+        "The performance gains are highest in narrow feature tables (achieving a 1.74x average speedup for feature widths 1 to 4), where static-window padding otherwise wastes substantial memory bandwidth, and remain significant even for large feature widths (1.43x average speedup for widths up to 368).",
+        "achieving a 1.74x average speedup for feature widths 1 to 4",
+        "We benchmarked DWP against an SWP baseline across 45 production embedding tables with feature widths ranging from 1 to 368."
+      ],
+      "statement": "Dynamic window pipelining achieves an average speedup of 1.74x for embedding tables with feature widths between 1 and 4.",
+      "terms": []
+    },
+    "CLM-ARCH-0369": {
+      "evidence_spans": [
+        "and remain significant even for large feature widths (1.43x average speedup for widths up to 368).",
+        "1.43x average speedup for widths up to 368",
+        "We benchmarked DWP against an SWP baseline across 45 production embedding tables with feature widths ranging from 1 to 368."
+      ],
+      "statement": "Dynamic window pipelining achieves an average speedup of 1.43x for feature widths up to 368.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "We provide a production-scale exploration of the emergent bottlenecks of sparse LEM workloads and a pragmatic synthesis of foundational compiler optimizations we implemented, tailored to the architecture of the Google TPU SparseCore.",
+    "Industry-scale performance evaluation of the aforementioned optimizations demonstrating their end-to-end impact on production models deployed on datacenter TPUs."
+  ],
+  "generated": "2026-12-15",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00581",
+  "text_chars": 56357,
+  "text_sha256": "62030d400b150fab9f427a4bad77c7967efee93a29fc1548a9537fde90e55183"
+}

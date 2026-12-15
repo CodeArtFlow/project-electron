@@ -1,0 +1,116 @@
+id: SRC-00580
+title: 'GENIE: Letting Coding Agents Out of the Bottle for Hardware Design'
+doi: null
+arxiv_id: 2612.15051v1
+url: https://arxiv.org/abs/2612.15051v1
+venue_id: arxiv_api
+authors:
+- name: Maximilian Jakob Heer
+  affiliation: null
+  corresponding: null
+- name: Andrei Girjoaba
+  affiliation: null
+  corresponding: null
+- name: Yongjun He
+  affiliation: null
+  corresponding: null
+- name: Luhao Liu
+  affiliation: null
+  corresponding: null
+- name: Benjamin Ramhorst
+  affiliation: null
+  corresponding: null
+- name: Gustavo Alonso
+  affiliation: null
+  corresponding: null
+- name: Jonas Dann
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-15'
+access: full_text
+read_scope: Automated reading. The full PDF text (100,247 characters, 18 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.15051v1 on
+  2026-12-15. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: “Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly
+  on the FPGA”
+method_summary: '“The built design is loaded by partial reconfiguration into a running Coyote v2 shell
+  on an AMD Alveo U55C, next to other tenants [95].”
+
+  “all results were validated by deployment on FPGAs.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 34442
+    output: 2399
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: Across 75 design sessions with Claude models in GENIE, 72% came within 10% of the target
+      throughput.
+    reason: '[qualifier_dropped] the statement is a bound but quantity.bound is ''exact''. Record the
+      qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).'
+    quotes:
+    - Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly
+      on the FPGA and 72% came within 10% of the throughput target
+    - Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly
+      on the FPGA
+    - 72% came within 10% of the throughput target
+  - statement: The deployability success rate across 37 design sessions with Claude Opus 5.5 was 95%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''95% with
+      Opus 5.5'''
+    quotes:
+    - 95% with Opus 5.5
+    - Opus (37)
+    - all results were validated by deployment on FPGAs.
+  - statement: Claude Sonnet 5.5 achieved an average throughput of 4.16 GB/s across AES RTL design sessions.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''7.60 7.61
+      7.61 7.61'''
+    quotes:
+    - 7.60 7.61 7.61 7.61
+    - 4.16 4.34 4.11 3.76
+    - measured on FPGA
+    - AES
+  - statement: Claude Opus 5.5 achieved an average throughput of 7.60 GB/s across AES HLS design sessions.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''7.60 7.61
+      7.61 7.61'''
+    quotes:
+    - 7.60 7.61 7.61 7.61
+    - measured on FPGA
+    - AES
+    - Opus
+  - statement: In the spectral pixel labeling task, Claude Opus 5.5 in RTL mode achieved an average throughput
+      of 4.49 GB/s.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''4.48 4.49
+      4.21 4.07'''
+    quotes:
+    - 4.48 4.49 4.21 4.07
+    - measured on FPGA
+    - Spectral pixel
+    - Opus
+  - statement: The Snappy decompression kernel designed targeting 250 MHz achieved 4.54 GB/s throughput
+      using GPT-6.2 Sol in mini-swe-agent.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''GPT-6.2 Sol'''
+    quotes:
+    - GPT-6.2 Sol
+    - mini-swe-agent
+    - '4.54'
+    - measured on FPGA
+  - statement: Out of 40 total design sessions with open-weight models, 26 delivered a deployable design.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''sessions'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - Of the 40 sessions, 26 delivered a deployable design
+    - all results were validated by deployment on FPGAs.
+    - two recent open-weight models, DeepSeek V4.1 Flash and Kimi K3.1 Pro
+corrections: []

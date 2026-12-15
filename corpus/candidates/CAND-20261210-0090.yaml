@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.14952v1
 doi: null
-title: Engineering Edge and Bulk Robustness in Quantum Spin Hall Insulators toward
-  Higher-Temperature Operation
+title: Engineering Edge and Bulk Robustness in Quantum Spin Hall Insulators toward Higher-Temperature
+  Operation
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-09'
@@ -37,6 +37,85 @@ id: CAND-20261210-0090
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-15'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: At 4.2 K, gate training increases the edge backscattering length of the SiO2/Si3N4 device
+      to a maximum of 5.2 µm.
+    reason: the statement contains the number 4.2, which none of its quotes contain
+    quotes:
+    - With successive training cycles, λ increases from (3.0 ± 0.4) to (5.2 ± 0.1) µm for SiO₂/Si₃N₄
+    - We measure local and nonlocal four-probe resistances at T = 4.2 K while progressively training the
+      devices by extending the gate-voltage sweeps to more negative minimum voltages Vg,min
+    - for SiO₂/Si₃N₄
+    - at 4.2 K.
+  - statement: At 4.2 K, gate training increases the edge backscattering length of the HfO2 device to
+      a maximum of 7.8 µm.
+    reason: the statement contains the number 4.2, which none of its quotes contain
+    quotes:
+    - and from (5.0 ± 0.9) to (7.8 ± 0.9) µm for HfO₂
+    - We measure local and nonlocal four-probe resistances at T = 4.2 K while progressively training the
+      devices by extending the gate-voltage sweeps to more negative minimum voltages Vg,min
+    - for HfO₂
+    - at 4.2 K.
+  - statement: The mean edge backscattering length in the down sweeps is 2.6 µm for the SiO2/Si3N4 device
+      at 4.2 K.
+    reason: the statement contains the number 4.2, which none of its quotes contain
+    quotes:
+    - In contrast, the mean down-sweep values remain approximately constant at (2.6 ± 0.2) and (4.4 ±
+      0.9) µm, respectively.
+    - We measure local and nonlocal four-probe resistances at T = 4.2 K while progressively training the
+      devices by extending the gate-voltage sweeps to more negative minimum voltages Vg,min
+    - Horizontal dotted and dashed lines indicate the maximum λ (5.2 µm in (a), 7.8 µm in (b)) and the
+      mean value obtained from the down sweeps (2.6 µm in (a), 4.4 µm in (b)), respectively.
+    - at 4.2 K.
+  - statement: The mean edge backscattering length in the down sweeps is 4.4 µm for the HfO2 device at
+      4.2 K.
+    reason: the statement contains the number 4.2, which none of its quotes contain
+    quotes:
+    - In contrast, the mean down-sweep values remain approximately constant at (2.6 ± 0.2) and (4.4 ±
+      0.9) µm, respectively.
+    - We measure local and nonlocal four-probe resistances at T = 4.2 K while progressively training the
+      devices by extending the gate-voltage sweeps to more negative minimum voltages Vg,min
+    - Horizontal dotted and dashed lines indicate the maximum λ (5.2 µm in (a), 7.8 µm in (b)) and the
+      mean value obtained from the down sweeps (2.6 µm in (a), 4.4 µm in (b)), respectively.
+    - at 4.2 K.
+  - statement: For the Hall bar 1 device with a SiO2/Si3N4 gate dielectric on wafer A, the maximum bulk
+      resistivity at 4.2 K and Vg,min = -5 V is 5.9 MΩ/□.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''A 30 Hall
+      bar 1 SiO2/Si3N4 5.9'''
+    quotes:
+    - A 30 Hall bar 1 SiO2/Si3N4 5.9
+    - For the Hall bars, ρb = 1/σb is deduced from the multiprobe analysis (Section S3).
+    - Hall bar 1
+    - SiO2/Si3N4
+  - statement: For the Hall bar 2 device with an HfO2 gate dielectric on wafer A, the maximum bulk resistivity
+      at 4.2 K and Vg,min = -5 V is 5.8 MΩ/□.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''A 30 Hall
+      bar 2 HfO2 5.8'''
+    quotes:
+    - A 30 Hall bar 2 HfO2 5.8
+    - For the Hall bars, ρb = 1/σb is deduced from the multiprobe analysis (Section S3).
+    - Hall bar 2
+    - HfO2
+  - statement: For the Corbino disk device with an HfO2 gate dielectric on wafer B, the maximum bulk resistivity
+      at 4.2 K and Vg,min = -5 V is 2.9 MΩ/□.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''B 39 Corbino
+      HfO2 2.9'''
+    quotes:
+    - B 39 Corbino HfO2 2.9
+    - For the Corbino disk, ρb,max is measured directly.
+    - Corbino
+    - HfO2
+  tokens:
+    input: 15842
+    output: 2898
+  fetched_chars: 47456

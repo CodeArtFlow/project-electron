@@ -24,6 +24,93 @@ id: CAND-20261210-0064
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-15'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: On the SHD dataset, Sharp-1 achieves a throughput of 688 samples per second for the dendritic
+      model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''On SHD, Sharp-1
+      processes 688 samples/s'''
+    quotes:
+    - On SHD, Sharp-1 processes 688 samples/s
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - Throughput and Energy Efficiency of the dendritic model
+  - statement: On the SHD dataset, Sharp-max achieves a throughput of 1294 samples per second for the
+      dendritic model.
+    reason: the statement contains the number 1294, which none of its quotes contain
+    quotes:
+    - it reaches 1,294 samples/s on SHD
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - 'Scaling to multiple compute units in Sharp-max further amplifies throughput across tasks: it reaches
+      1,294 samples/s on SHD'
+    - Throughput and Energy Efficiency of the dendritic model
+  - statement: On the SSC dataset, Sharp-1 achieves a throughput of 833 samples per second for the dendritic
+      model.
+    reason: 'unit conversion refused: throughput_tool: could not parse 833.0 ''samples/s'': ''samples''
+      is not defined in the unit registry'
+    quotes:
+    - On SSC, Sharp-1 processes 833 samples/s
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - Throughput and Energy Efficiency of the dendritic model
+  - statement: On the SSC dataset, Sharp-max achieves a throughput of 1725 samples per second for the
+      dendritic model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''1,725 samples/s
+      on SSC'''
+    quotes:
+    - 1,725 samples/s on SSC
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - 'Scaling to multiple compute units in Sharp-max further amplifies throughput across tasks: it reaches
+      1,294 samples/s on SHD, 1,725 samples/s on SSC'
+    - Throughput and Energy Efficiency of the dendritic model
+  - statement: On the SHD dataset, Sharp-1 reaches an energy efficiency of 25.0 samples per joule running
+      the dendritic model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''25.0'''
+    quotes:
+    - '25.0'
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - SHD
+    - Sharp-1
+  - statement: On the SSC dataset, Sharp-1 reaches an energy efficiency of 29.5 samples per joule running
+      the dendritic model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''29.5'''
+    quotes:
+    - '29.5'
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - SSC
+    - Sharp-1
+  - statement: On the TIMIT dataset, Sharp-1 achieves an energy efficiency of 16.1 samples per joule running
+      the dendritic model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''16.1'''
+    quotes:
+    - '16.1'
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - TIMIT
+    - Sharp-1
+  - statement: Sharp-max operates at a clock frequency of 207 MHz on the SHD dataset with the dendritic
+      model.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''207'''
+    quotes:
+    - '207'
+    - We run inference on an NVIDIA RTX 6000 Ada GPU, and AMD Radeon AI PRO R9700 GPU, and an AMD Alveo
+      U55C FPGA [3].
+    - SHD
+    - Sharp-max
+  tokens:
+    input: 23975
+    output: 2792
+  fetched_chars: 73181

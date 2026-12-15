@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.15011v1
 doi: null
-title: Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer
-  Interface Design
+title: Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-09'
@@ -28,6 +27,64 @@ id: CAND-20261210-0083
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-15'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The 0 nm ALD reference system exhibits an adhesion energy of 13.4 J/m2.
+    reason: 'unit conversion refused: energy: cannot convert 13.4 J/m2 to J - Cannot convert from ''joule
+      / meter ** 2'' ([mass] / [time] ** 2) to ''joule'' ([mass] * [length] ** 2 / [time] ** 2). A dim'
+    quotes:
+    - Adhesion energies were calculated as Γ0nm = 13.4 ± 3.1 J/m2
+    - Γ0nm = 13.4 ± 3.1 J/m2
+  - statement: The 1 nm ALD interlayer system exhibits an adhesion energy of 18.4 J/m2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Γ1nm = 18.4
+      ± 3.1 J/m2'''
+    quotes:
+    - Γ1nm = 18.4 ± 3.1 J/m2
+  - statement: The 25 nm ALD interlayer system exhibits an adhesion energy of 32.9 J/m2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Γ25nm = 32.9
+      ± 3.5 J/m2'''
+    quotes:
+    - Γ25nm = 32.9 ± 3.5 J/m2
+  - statement: The 10 nm ALD interlayer system exhibits an adhesion energy of 36.7 J/m2.
+    reason: 'unit conversion refused: energy: cannot convert 36.7 J/m2 to J - Cannot convert from ''joule
+      / meter ** 2'' ([mass] / [time] ** 2) to ''joule'' ([mass] * [length] ** 2 / [time] ** 2). A dim'
+    quotes:
+    - only the 10 nm system produced buckles suitable for adhesion energy calculation (Γ10nm = 36.7 ±
+      3.3 J/m2)
+    - Γ10nm = 36.7 ± 3.3 J/m2
+  - statement: The interfacial shear strength for the 0 nm ALD interlayer system is 42 MPa.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''τIFSS [MPa]
+      42 ± 14'''
+    quotes:
+    - τIFSS [MPa] 42 ± 14
+    - ALD IL thickness 0 nm
+  - statement: The interfacial shear strength for the 10 nm ALD interlayer system is 61 MPa.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''τIFSS [MPa]
+      61 ± 18'''
+    quotes:
+    - τIFSS [MPa] 61 ± 18
+    - 10 nm
+  - statement: The crack onset strain for the 0 nm ALD interlayer system is 1.66%.
+    reason: the statement contains the number 0, which none of its quotes contain
+    quotes:
+    - Crack onset strain COS [%] 1.66
+    - ALD IL thickness 0 nm
+  - statement: The crack onset strain for the 0.14 nm ALD interlayer system is 8.72%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Crack onset
+      strain COS [%] 8.72'''
+    quotes:
+    - Crack onset strain COS [%] 8.72
+    - 0.14 nm
+  tokens:
+    input: 30708
+    output: 2217
+  fetched_chars: 106536

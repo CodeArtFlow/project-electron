@@ -1,0 +1,103 @@
+id: SRC-00581
+title: Software Techniques to Accelerate Sparse Layers in Very Large Embedding Models
+doi: null
+arxiv_id: 2612.15081v1
+url: https://arxiv.org/abs/2612.15081v1
+venue_id: arxiv_api
+authors:
+- name: Ji Kim
+  affiliation: null
+  corresponding: null
+- name: Anlun Xu
+  affiliation: null
+  corresponding: null
+- name: Peitian Pan
+  affiliation: null
+  corresponding: null
+- name: Amanda Liu
+  affiliation: null
+  corresponding: null
+- name: Pankaj Kanwar
+  affiliation: null
+  corresponding: null
+- name: Josh Varty
+  affiliation: null
+  corresponding: null
+- name: Arpith Chacko Jacob
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-15'
+access: full_text
+read_scope: Automated reading. The full PDF text (56,357 characters, 13 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.15081v1 on
+  2026-12-15. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“By deploying these techniques across a diverse set of Google-scale production LEM workloads,
+  we demonstrate a 2.3x performance improvement in step time.”
+
+  “For ICI-bound workloads, LHS successfully masks 84.3% of compute latency behind communication transfers,
+  reducing total step time from 50.3 ms to 30.4 ms, within 3.7 ms of the theoretical lower bound (26.7
+  ms).”
+
+  “reducing total step time from 50.3 ms to 30.4 ms”
+
+  “Table 1: Performance impact of LEM-aware Latency Hiding Scheduling (LHS) across production model profiles.”
+
+  “Similarly, for compute-heavy workloads with a 102.1 ms serialized baseline, the scheduler achieves
+  95.4% overlap efficiency, lowering step time to 70.9 ms against a 69.4 ms bound.”
+
+  “with a 102.1 ms serialized baseline”
+
+  “DWP consistently outperforms static-window double-buffering across all categories, delivering a 1.64x
+  overall geometric mean speedup (reducing latency by 38.8% on average).”
+
+  “We benchmarked DWP against an SWP baseline across 45 production embedding tables with feature widths
+  ranging from 1 to 368.”
+
+  “The performance gains are highest in narrow feature tables (achieving a 1.74x average speedup for feature
+  widths 1 to 4), where static-window padding otherwise wastes substantial memory bandwidth, and remain
+  significant even for large feature widths (1.43x average speedup for widths up to 368).”
+
+  “achieving a 1.74x average speedup for feature widths 1 to 4”
+
+  “and remain significant even for large feature widths (1.43x average speedup for widths up to 368).”
+
+  “1.43x average speedup for widths up to 368”'
+method_summary: '“We provide a production-scale exploration of the emergent bottlenecks of sparse LEM
+  workloads and a pragmatic synthesis of foundational compiler optimizations we implemented, tailored
+  to the architecture of the Google TPU SparseCore.”
+
+  “Industry-scale performance evaluation of the aforementioned optimizations demonstrating their end-to-end
+  impact on production models deployed on datacenter TPUs.”'
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 17836
+    output: 2541
+  claims_accepted: 6
+  claims_rejected: 2
+  rejected:
+  - statement: Local ID deduplication on each SparseCore eliminates up to 90% of redundant Inter-Chip
+      Interconnect traffic.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''where local
+      ID deduplication on each SparseCore collapses duplicate re'''
+    quotes:
+    - where local ID deduplication on each SparseCore collapses duplicate requests prior to network dispatch,
+      eliminating up to 90% of redundant ICI traffic.
+  - statement: Replacing the static schedule with a dynamic work queue achieves up to a 1.8x throughput
+      improvement for highly skewed tables.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - As shown, highly skewed tables see a massive benefit, achieving up to a 1.8× throughput.
+    - Figure 19 illustrates the average and maximum table-level speedups achieved by replacing the static
+      schedule with a DWP work queue.
+corrections: []

@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-13.
+Topic code `ARCH`. Last reviewed 2026-12-15.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -906,6 +906,38 @@ Topic code `ARCH`. Last reviewed 2026-12-13.
   - `CLM-ARCH-0335` · comparison_baseline Radix · grade B · credibility unknown · simulated · as of 2026-12-07
   - sources: SRC-00540
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Unpaced cross-operator prefetching slows active HBM attention by over 2x.
+  - `CLM-ARCH-0360` · mechanism unpaced cross-operator prefetching · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00579
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Subsequent readers re-fetching evicted pages from HBF slows 8-query grouped-query attention (GQA) by up to 7.1x.
+  - `CLM-ARCH-0361` · benchmark 8-query grouped-query attention (GQA), mechanism re-fetch evicted pages from HBF · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00579
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Under millisecond erases, one locked bank slows a 128 MiB weight projection by up to 14.75x.
+  - `CLM-ARCH-0362` · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00579
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Decoupled staging and versioned channels speed up wide attention up to 1.63x over CTA fusion.
+  - `CLM-ARCH-0363` · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00579
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Deploying the optimization techniques across production LEM workloads demonstrates a 2.3x performance improvement in step time.
+  - `CLM-ARCH-0364` · workload Google-scale production LEM workloads · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Dynamic window pipelining delivers a 1.64x overall geometric mean speedup compared to static window pipelining across 45 production embedding tables.
+  - `CLM-ARCH-0367` · baseline static-window double-buffering, benchmark_scope 45 production embedding tables with feature widths ranging from 1 to 368 · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Dynamic window pipelining achieves an average speedup of 1.74x for embedding tables with feature widths between 1 and 4.
+  - `CLM-ARCH-0368` · feature_width_range 1 to 4 · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Dynamic window pipelining achieves an average speedup of 1.43x for feature widths up to 368.
+  - `CLM-ARCH-0369` · feature_width_range up to 368 · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 - All four model–target pairs scoring at least 95% on unassisted HAB pass 100% of unassisted GPU matrix tasks.
   - `CLM-ARCH-0343` · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00562
@@ -1261,6 +1293,10 @@ Topic code `ARCH`. Last reviewed 2026-12-13.
   - `CLM-ARCH-0357` · command NVMe read, command_size 512 KiB, baseline DPDK baseline · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00576
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **36.4 percent** — Naively deepening GPU-HBF cp.async cuts read bandwidth by 36.4%.
+  - `CLM-ARCH-0359` · device A100, mechanism naively deepening GPU–HBF cp.async · grade B · credibility unknown · simulated · as of 2026-12-09
+  - sources: SRC-00579
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 - **270 percent** — Vulkan-Sim predicts frame cycles on LumiBench at 128 × 128 with an average error of 270%.
   - `CLM-ARCH-0346` · simulator Vulkan-Sim, benchmark LumiBench, resolution 128 × 128 · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00569
@@ -1506,6 +1542,14 @@ Topic code `ARCH`. Last reviewed 2026-12-13.
   - `CLM-ARCH-0358` · workload Raw 3DGS streaming, layer L3 · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00576
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **3.04e+07 ns** — For Model A, Latency-Hiding Scheduling reduces total step time from 50.3 ms to 30.4 ms.
+  - `CLM-ARCH-0365` · baseline_step_time 50.3 ms · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **7.09e+07 ns** — For Model B, Latency-Hiding Scheduling reduces step time to 70.9 ms from a 102.1 ms serialized baseline.
+  - `CLM-ARCH-0366` · baseline_step_time 102.1 ms · grade B · credibility unknown · measured · as of 2026-12-09
+  - sources: SRC-00581
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -1589,6 +1633,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 358
-- grades: {'B': 358}
-- distinct sources: 124
+- claims: 369
+- grades: {'B': 369}
+- distinct sources: 126

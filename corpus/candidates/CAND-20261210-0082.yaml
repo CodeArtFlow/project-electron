@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.15024v1
 doi: null
-title: How much of a simulated obstacle strength is the simulation? Setup bias in
-  molecular dynamics of dislocation defect interactions in tungsten
+title: How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of
+  dislocation defect interactions in tungsten
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-09'
@@ -22,6 +22,48 @@ id: CAND-20261210-0082
 harvested_date: '2026-12-10'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-15'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For run A3 using Bonny EAM potential at a strain rate of 10⁸ s⁻¹, the mean peak stress
+      τc is 1547 MPa.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - A3 Bonny EAM 10⁸ 1 1547 ± 22 1763 63 1485 1.00
+  - statement: For run A3, the raw maximum stress is 1763 MPa.
+    reason: 'unit conversion refused: voltage: cannot convert 1763.0 MPa to V - Cannot convert from ''megapascal''
+      ([mass] / [length] / [time] ** 2) to ''volt'' ([mass] * [length] ** 2 / [time] ** 3 / ['
+    quotes:
+    - A3 Bonny EAM 10⁸ 1 1547 ± 22 1763 63 1485 1.00
+  - statement: For run M3 using Lee MEAM potential at a strain rate of 10⁸ s⁻¹, the obstacle stress Δτ
+      is 1147 MPa.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - M3 Lee MEAM 10⁸ 1 1400 ± 31 1582 252 1147 0.77
+  - statement: For run B3 with a 3 nm void using Bonny EAM at 10⁸ s⁻¹, the obstacle stress Δτ is 2035
+      MPa.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - B3 (3 nm) Bonny EAM 10⁸ 1 2098 ± 32 2317 63 2035 1.37
+  - statement: For run Z3 using Zhou EAM potential at a strain rate of 10⁸ s⁻¹, the friction stress τ0
+      is 136 MPa.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - Z3 Zhou EAM 10⁸ 1 1525 ± 25 1771 136 1389 0.94
+  - statement: For run A2 using Bonny EAM potential at a strain rate of 10⁷ s⁻¹, the friction stress τ0
+      is 8 MPa.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - A2 Bonny EAM 10⁷ 1 1507 ± 13 1683 8 1499 1.01
+  tokens:
+    input: 19693
+    output: 3065
+  fetched_chars: 57790

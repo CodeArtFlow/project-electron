@@ -1,0 +1,121 @@
+id: SRC-00579
+title: 'KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs'
+doi: null
+arxiv_id: 2612.15049v1
+url: https://arxiv.org/abs/2612.15049v1
+venue_id: arxiv_api
+authors:
+- name: Zhuoran Li
+  affiliation: null
+  corresponding: null
+- name: Wei Kong
+  affiliation: null
+  corresponding: null
+- name: Xuxiao Yang
+  affiliation: null
+  corresponding: null
+- name: Zhuohang Bian
+  affiliation: null
+  corresponding: null
+- name: Yibo Zhao
+  affiliation: null
+  corresponding: null
+- name: Ling Liang
+  affiliation: null
+  corresponding: null
+- name: Guangyu Sun
+  affiliation: null
+  corresponding: null
+- name: Teng Ma
+  affiliation: null
+  corresponding: null
+- name: Youwei Zhuo
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-15'
+access: full_text
+read_scope: Automated reading. The full PDF text (81,028 characters, 13 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.15049v1 on
+  2026-12-15. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“As §6 shows, naively deepening GPU–HBF cp.async saturates A100’s sub-1 MiB L2 miss status
+  holding registers (MSHRs) and cuts read bandwidth by 36.4%”
+
+  “A100’s sub-1 MiB L2 miss status holding registers (MSHRs)”
+
+  “naively deepening GPU–HBF cp.async”
+
+  “while unpaced cross-operator prefetching thrashes L2 and slows active HBM attention by over 2×.”
+
+  “unpaced cross-operator prefetching”
+
+  “As §6 shows, naively deepening GPU–HBF cp.async saturates A100’s sub-1 MiB L2 miss status holding registers
+  (MSHRs) and cuts read bandwidth by 36.4%, while unpaced cross-operator prefetching thrashes L2 and slows
+  active HBM attention by over 2×.”
+
+  “Subsequent readers must re-fetch evicted pages from HBF, which slows 8-query grouped-query attention
+  (GQA) by up to 7.1× unless offset by 8 MB/stack of base-die SRAM or occupancy-limiting cooperative thread
+  array (CTA) fusion [62].”
+
+  “8-query grouped-query attention (GQA)”
+
+  “re-fetch evicted pages from HBF”
+
+  “Under millisecond erases, one locked bank slows a 128 MiB weight projection by up to 14.75×”
+
+  “Decoupled staging and versioned channels speed up wide attention up to 1.63× over CTA fusion”
+
+  “Decoupled staging and versioned channels speed up wide attention up to 1.63× over CTA fusion and 8-query
+  GQA up to 7.1× over consume-once prefetching.”'
+method_summary: “We couple Accel-Sim [4, 24] with closed-loop HBF-Sim [30], modeling split L2 queues,
+  32 B MSHRs, page buffers, link credits, and ONFI P/E Suspend [36, 54].”
+limitations: “When large KV write bursts touch most banks, gating converges safely to sequential execution
+  (§6.5).”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 27917
+    output: 2689
+  claims_accepted: 5
+  claims_rejected: 3
+  rejected:
+  - statement: KFC retains 98.3% of write-free read throughput under erases.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - KFC retains 98.3% of write-free read throughput under erases
+    - Using physical A100 measurements with calibrated HBF and serving simulation, KFC retains 98.3% of
+      write-free read throughput under erases
+    - under erases
+    - write-free read throughput
+  - statement: In six-stack H100 serving of the 229 GB MiniMax-M2.5, KFC cuts p99 TPOT by up to 2.69x
+      over sequential execution.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - and in six-stack H100 serving of the 229 GB MiniMax-M2.5 it cuts p99 TPOT by up to 2.69× over sequential
+      execution
+    - Using physical A100 measurements with calibrated HBF and serving simulation, KFC retains 98.3% of
+      write-free read throughput under erases, and in six-stack H100 serving of the 229 GB MiniMax-M2.5
+      it cuts p99 TPOT by up to 2.69× over sequent
+    - six-stack H100
+    - 229 GB MiniMax-M2.5
+  - statement: In six-stack H100 serving of the 229 GB MiniMax-M2.5, KFC cuts p99 TTFT by up to 2.84x
+      over SlipStream.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - and p99 TTFT by up to 2.84× over SlipStream.
+    - Using physical A100 measurements with calibrated HBF and serving simulation, KFC retains 98.3% of
+      write-free read throughput under erases, and in six-stack H100 serving of the 229 GB MiniMax-M2.5
+      it cuts p99 TPOT by up to 2.69× over sequent
+    - six-stack H100 serving of the 229 GB MiniMax-M2.5
+    - 229 GB MiniMax-M2.5
+corrections: []

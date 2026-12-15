@@ -4,21 +4,32 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**53669 pair(s)** as of 2026-12-13.
+**54945 pair(s)** as of 2026-12-15.
 
-## `area_die` (44 pair(s))
+## `area_die` (76 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
 | `CLM-ARCH-0050` = 0.81 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=TSMC 16nm FinFET technology, component=core area | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0050` = 0.81 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | process=TSMC 16nm FinFET technology, component=core area | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0050` = 0.81 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | process=TSMC 16nm FinFET technology, component=core area | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0110` = 0.0003 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | component=Address Translation Module, location=RCD, process=TSMC 90nm, frequency=2.4GHz | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
 | `CLM-ARCH-0110` = 0.0003 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=Address Translation Module, location=RCD, process=TSMC 90nm, frequency=2.4GHz | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-ARCH-0111` = 0.151 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=Rank Chunk List, location=RCD, process=TSMC 90nm, frequency=2.4GHz | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0111` = 0.151 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=Rank Chunk List, location=RCD, process=TSMC 90nm, frequency=2.4GHz | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0111` = 0.151 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=Rank Chunk List, location=RCD, process=TSMC 90nm, frequency=2.4GHz | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0146` = 3.43 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=FIGFLEX, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0146` = 3.43 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=FIGFLEX, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0146` = 3.43 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=FIGFLEX, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0147` = 3.97 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=AxCore, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0147` = 3.97 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=AxCore, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0147` = 3.97 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=AxCore, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0148` = 4.68 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | component=FIGLUT, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0148` = 4.68 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=FIGLUT, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0148` = 4.68 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=FIGLUT, process=NanGate 15 nm technology, fclk=1 GHz, activation_format=FP16 | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0158` = 0.008701 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=45 nm, fclk=100 MHz, lanes=784-lane, precision=INT8 | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-ARCH-0281` = 0.000382 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Counter Logic | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
 | `CLM-ARCH-0281` = 0.000382 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Counter Logic | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
@@ -28,32 +39,21 @@ Pairs of claims that measure the same quantity in the same unit and disagree num
 | `CLM-ARCH-0284` = 0.000281 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
 | `CLM-ARCH-0284` = 0.000281 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-DEV-0071` = 8 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-DEV-0071` = 8 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-DEV-0071` = 8 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | component=antenna-based convolution core |
+| `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-PHOT-0231` = 0.2 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=antenna-based convolution core | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-PHOT-0231` = 0.2 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=antenna-based convolution core | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-ARCH-0283` = 0.00085 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-ARCH-0158` = 0.008701 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45 nm, fclk=100 MHz, lanes=784-lane, precision=INT8 | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-ARCH-0282` = 0.000233 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=LFSR + Comparator | component=antenna-based convolution core |
-| `CLM-ARCH-0284` = 0.000281 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] | component=antenna-based convolution core |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-ARCH-0282` = 0.000233 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=LFSR + Comparator |
-| `CLM-ARCH-0281` = 0.000382 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Counter Logic | component=antenna-based convolution core |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-ARCH-0284` = 0.000281 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-ARCH-0281` = 0.000382 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Counter Logic |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-ARCH-0283` = 0.00085 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] | component=antenna-based convolution core |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-ARCH-0283` = 0.00085 mm^2 | 99% | component=Row Migration Table, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-ARCH-0282` = 0.000233 mm^2 | 99% | component=PIM Chunk List, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=LFSR + Comparator |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-ARCH-0284` = 0.000281 mm^2 | 99% | component=PIM Chunk List, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-ARCH-0281` = 0.000382 mm^2 | 99% | component=PIM Chunk List, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Counter Logic |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 98% | component=Row Migration Table, location=DRAM chip | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-ARCH-0111` = 0.151 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 98% | component=Rank Chunk List, location=RCD, process=TSMC 90nm, frequency=2.4GHz | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-DEV-0071` = 8 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 98% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | component=antenna-based convolution core |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-ARCH-0283` = 0.00085 mm^2 | 97% | component=PIM Chunk List, location=DRAM chip | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] |
-| `CLM-ARCH-0158` = 0.008701 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 96% | process=45 nm, fclk=100 MHz, lanes=784-lane, precision=INT8 | component=antenna-based convolution core |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-ARCH-0158` = 0.008701 mm^2 | 94% | component=Row Migration Table, location=DRAM chip | process=45 nm, fclk=100 MHz, lanes=784-lane, precision=INT8 |
-| `CLM-ARCH-0050` = 0.81 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 90% | process=TSMC 16nm FinFET technology, component=core area | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
+| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
 
-_and 4 more_
+_and 36 more_
 
-## `current` (68 pair(s))
+## `current` (81 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -71,9 +71,11 @@ _and 4 more_
 | `CLM-EDA-0088` = 0.0473 mA | `CLM-PROC-0077` = 1400 mA | 100% | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | material=Ta₂O₅, chamber_temperature=160 °C, acceleration_voltage=250 V |
 | `CLM-MAT-0069` = 2e-06 mA | `CLM-PHOT-0149` = 90 mA | 100% | temperature=10 mK | device_variant=original LD |
 | `CLM-MAT-0069` = 2e-06 mA | `CLM-PHOT-0150` = 118 mA | 100% | temperature=10 mK | device_variant=RLD |
+| `CLM-MAT-0069` = 2e-06 mA | `CLM-PHOT-0259` = 1 mA | 100% | temperature=10 mK | optical_power=500 µW, vbias=0.75 V |
 | `CLM-MAT-0069` = 2e-06 mA | `CLM-PROC-0077` = 1400 mA | 100% | temperature=10 mK | material=Ta₂O₅, chamber_temperature=160 °C, acceleration_voltage=250 V |
 | `CLM-PHOT-0149` = 90 mA | `CLM-PHOT-0210` = 1e-05 mA | 100% | device_variant=original LD | incident_laser_fluence=0.1 µJ/cm2, mode=radial and azimuthal modes |
 | `CLM-PHOT-0150` = 118 mA | `CLM-PHOT-0210` = 1e-05 mA | 100% | device_variant=RLD | incident_laser_fluence=0.1 µJ/cm2, mode=radial and azimuthal modes |
+| `CLM-PHOT-0210` = 1e-05 mA | `CLM-PHOT-0259` = 1 mA | 100% | incident_laser_fluence=0.1 µJ/cm2, mode=radial and azimuthal modes | optical_power=500 µW, vbias=0.75 V |
 | `CLM-PHOT-0210` = 1e-05 mA | `CLM-PROC-0077` = 1400 mA | 100% | incident_laser_fluence=0.1 µJ/cm2, mode=radial and azimuthal modes | material=Ta₂O₅, chamber_temperature=160 °C, acceleration_voltage=250 V |
 | `CLM-EDA-0018` = 0.02 mA | `CLM-MAT-0069` = 2e-06 mA | 100% | circuit=BMR, corner=tt | temperature=10 mK |
 | `CLM-EDA-0018` = 0.02 mA | `CLM-PHOT-0149` = 90 mA | 100% | circuit=BMR, corner=tt | device_variant=original LD |
@@ -86,6 +88,7 @@ _and 4 more_
 | `CLM-EDA-0018` = 0.02 mA | `CLM-PHOT-0210` = 1e-05 mA | 100% | circuit=BMR, corner=tt | incident_laser_fluence=0.1 µJ/cm2, mode=radial and azimuthal modes |
 | `CLM-EDA-0088` = 0.0473 mA | `CLM-PHOT-0149` = 90 mA | 100% | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER | device_variant=original LD |
 | `CLM-DEV-0057` = 30 mA | `CLM-EDA-0018` = 0.02 mA | 100% | switching_regime=small switching current | circuit=BMR, corner=tt |
+| `CLM-PHOT-0259` = 1 mA | `CLM-PROC-0077` = 1400 mA | 100% | optical_power=500 µW, vbias=0.75 V | material=Ta₂O₅, chamber_temperature=160 °C, acceleration_voltage=250 V |
 | `CLM-DEV-0075` = 1.5 mA | `CLM-PROC-0077` = 1400 mA | 100% | sample=NbN/FePt, temperature=4.5 K, stripe_orientation_angle=90° | material=Ta₂O₅, chamber_temperature=160 °C, acceleration_voltage=250 V |
 | `CLM-DEV-0058` = 40 mA | `CLM-EDA-0088` = 0.0473 mA | 100% | switching_regime=large switching current | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
 | `CLM-DEV-0057` = 30 mA | `CLM-EDA-0088` = 0.0473 mA | 100% | switching_regime=small switching current | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
@@ -94,11 +97,8 @@ _and 4 more_
 | `CLM-DEV-0077` = 4 mA | `CLM-EDA-0018` = 0.02 mA | 100% | sample=NbN/AlN/FePt, temperature=4.5 K, stripe_orientation=θ = 90° | circuit=BMR, corner=tt |
 | `CLM-DEV-0028` = 0.6 mA | `CLM-PHOT-0150` = 118 mA | 99% | process_step=current ramp-down | device_variant=RLD |
 | `CLM-DEV-0036` = 0.558 mA | `CLM-PHOT-0149` = 90 mA | 99% | temperature=2 K, state=after light irradiation | device_variant=original LD |
-| `CLM-DEV-0028` = 0.6 mA | `CLM-PHOT-0149` = 90 mA | 99% | process_step=current ramp-down | device_variant=original LD |
-| `CLM-DEV-0077` = 4 mA | `CLM-EDA-0088` = 0.0473 mA | 99% | sample=NbN/AlN/FePt, temperature=4.5 K, stripe_orientation=θ = 90° | circuit=CMOS Voltage Ref., device_count=17, model=LOCAL TSUMIKI-27B -RL10, compiler=BASELINE COMPILER, corner=TYPICAL CORNER |
-| `CLM-DEV-0075` = 1.5 mA | `CLM-PHOT-0150` = 118 mA | 99% | sample=NbN/FePt, temperature=4.5 K, stripe_orientation_angle=90° | device_variant=RLD |
 
-_and 28 more_
+_and 41 more_
 
 ## `energy` (5273 pair(s))
 
@@ -171,7 +171,7 @@ _and 5233 more_
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 
-## `frequency` (2144 pair(s))
+## `frequency` (2280 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -216,7 +216,7 @@ _and 5233 more_
 | `CLM-MAT-0299` = -7240 GHz | `CLM-PROC-0032` = 7.9 GHz | 100% | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ | holder_type=two-channel holder, chip_type=Si/Si3N4 chip, metric=-3 dB bandwidth |
 | `CLM-DEV-0072` = 7 GHz | `CLM-MAT-0299` = -7240 GHz | 100% | measurement_method=BLS spectra | material=NbOI2, cell_type=4-atoms cell, mode=Peierls mode δ |
 
-_and 2104 more_
+_and 2240 more_
 
 ## `length_device` (11497 pair(s))
 
@@ -265,7 +265,7 @@ _and 2104 more_
 
 _and 11457 more_
 
-## `power` (797 pair(s))
+## `power` (838 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -310,7 +310,7 @@ _and 11457 more_
 | `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=added compute and buffer logic in HBM-PIM | operating_point=3 mW total trapping-beam power |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0236` = 0.00051 mW | 100% | component=added compute and buffer logic in HBM-PIM | regime=low-loss |
 
-_and 757 more_
+_and 798 more_
 
 ## `power_density` (5 pair(s))
 
@@ -329,7 +329,7 @@ _and 757 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (23255 pair(s))
+## `relative_deviation` (23903 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -374,7 +374,7 @@ _and 757 more_
 | `CLM-ARCH-0086` = 14 percent | `CLM-MAT-0481` = -17 percent | 182% | platform=Orin, application=Demand Layering, variant=DL+Opt | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-EDA-0103` = 73.7 percent | `CLM-MAT-0111` = -60 percent | 181% | benchmark=four synthesized designs (Synth1–Synth4), llm_backbone=DeepSeek-V4-Flash, process_node=7-nm ASAP7 process design kit (PDK) | sample=B1-1 |
 
-_and 23215 more_
+_and 23863 more_
 
 ## `resistance` (8 pair(s))
 
@@ -529,7 +529,7 @@ _and 38 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (8736 pair(s))
+## `time` (9142 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -554,6 +554,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0277` = 2.21e+09 ns | 100% | device_type=FTJ, architecture=Naive | model=Mini-Omni, mode=Half-duplex |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0302` = 8e+06 ns | 100% | device_type=FTJ, architecture=Naive | platform=RPi 4B |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0358` = 1.117e+07 ns | 100% | device_type=FTJ, architecture=Naive | workload=Raw 3DGS streaming, layer=L3 |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0365` = 3.04e+07 ns | 100% | device_type=FTJ, architecture=Naive | baseline_step_time=50.3 ms |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0366` = 7.09e+07 ns | 100% | device_type=FTJ, architecture=Naive | baseline_step_time=102.1 ms |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0066` = 6e+10 ns | 100% | device_type=FTJ, architecture=Naive | software=MATLAB Deep Learning Toolbox |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0089` = 0.007 ns | 100% | device_type=FTJ, architecture=Naive | sample=SESAM |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0111` = 4.16e+12 ns | 100% | device_type=FTJ, architecture=Naive | atom_count=10648 atoms, gpu=NVIDIA RTX 3090 Ti GPU (24 GB), system=Hg0.5Cd0.5Te cubic supercells |
@@ -571,10 +573,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0070` = 1.53e+11 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_case=mgc des perf 1 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0071` = 9.52e+11 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_case=mgc des perf 1 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0075` = 1.709e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0076` = 4.363e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0077` = 1.752e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 
-_and 8696 more_
+_and 9102 more_
 
 ## `voltage` (352 pair(s))
 

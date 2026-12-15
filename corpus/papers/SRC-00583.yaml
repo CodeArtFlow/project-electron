@@ -1,0 +1,154 @@
+id: SRC-00583
+title: Non-volatile on-chip mid-IR supercontinuum reconfiguration via low-loss phase-change material integration
+doi: null
+arxiv_id: 2612.15232v1
+url: https://arxiv.org/abs/2612.15232v1
+venue_id: arxiv_api
+authors:
+- name: Adam Bieganski
+  affiliation: null
+  corresponding: null
+- name: Alberto Della Torre
+  affiliation: null
+  corresponding: null
+- name: Remi Armand
+  affiliation: null
+  corresponding: null
+- name: Lamine Ferhat
+  affiliation: null
+  corresponding: null
+- name: Marko Perestjuk
+  affiliation: null
+  corresponding: null
+- name: Vincent Reboud
+  affiliation: null
+  corresponding: null
+- name: Jean-Michel Hartmann
+  affiliation: null
+  corresponding: null
+- name: Nicolas Bresson
+  affiliation: null
+  corresponding: null
+- name: Chirine Saadi
+  affiliation: null
+  corresponding: null
+- name: Thach Nguyen
+  affiliation: null
+  corresponding: null
+- name: Arnan Mitchell
+  affiliation: null
+  corresponding: null
+- name: Sebastien Cueff
+  affiliation: null
+  corresponding: null
+- name: Christelle Monat
+  affiliation: null
+  corresponding: null
+- name: Christian Grillet
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-09'
+retrieved_date: '2026-12-15'
+access: full_text
+read_scope: Automated reading. The full PDF text (45,720 characters, 15 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.15232v1 on
+  2026-12-15. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“amorphous 19 6.63 4.05 ∙ 10-18 1.29 0.37 1.01”
+
+  “at the pump wavelength of 3.7 μm”
+
+  “TE polarized fundamental mode”
+
+  “The optical properties of the designed waveguide were simulated using the finite difference eigenmode
+  solver of Ansys Lumerical Mode.”
+
+  “crystalline -20 6.94 4.10 ∙ 10-18 2.91 0.84 1.04”'
+method_summary: '“We performed Sb2S3 crystallization by heating the sample on a hot plate up to the temperature
+  of 270°C with a ramp of 10°C/min and total time of 3h.”
+
+  “To confirm the distinct SC generation dynamics and clarify the role of the Sb2S3 state, we simulated
+  pulse propagation through the nonlinear hybrid waveguides by solving the generalized nonlinear Schrödinger
+  equation (GNLSE) via the Split-Step Fourier Method (SSFM) algorithm.”'
+limitations: “Although the reverse Sb₂S₃ phase transition is not demonstrated here, this does not represent
+  a fundamental constraint of the proposed architecture.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15101
+    output: 2817
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: The linear propagation loss of the hybrid waveguide in the amorphous Sb2S3 phase is 4.1
+      dB/cm.
+    reason: 'unit conversion refused: resistance: cannot convert 4.1 dB/cm to ohm - Cannot convert from
+      ''decibel / centimeter'' to ''ohm'' - In source units, offset unit used in multiplicative context.'
+    quotes:
+    - we inferred the propagation loss in the amorphous phase to be 4.1 ± 0.5 dB/cm
+    - amorphous phase
+    - operating at a wavelength of 4.086 μm
+    - TE-polarized transmission spectrum
+  - statement: The linear propagation loss of the hybrid waveguide increases up to 6.3 dB/cm after Sb2S3
+      crystallization.
+    reason: 'unit conversion refused: resistance: cannot convert 6.3 dB/cm to ohm - Cannot convert from
+      ''decibel / centimeter'' to ''ohm'' - In source units, offset unit used in multiplicative context.'
+    quotes:
+    - The propagation loss increased up to 6.3 ± 0.7 dB/cm after Sb2S3 crystallization.
+    - after Sb2S3 crystallization
+    - operating at a wavelength of 4.086 μm
+    - TE-polarized transmission spectrum
+  - statement: The maximum dispersion of the fundamental TE mode in the amorphous Sb2S3 state is around
+      44 ps/nm/km.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''ps/nm/km'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - maximum dispersion value of around 44 ps/nm/km and 36 ps/nm/km in the amorphous and crystalline
+      state, respectively
+    - The optical properties of the designed waveguide were simulated using the finite difference eigenmode
+      solver of Ansys Lumerical Mode.
+    - in the amorphous
+    - fundamental TE mode
+  - statement: The maximum dispersion of the fundamental TE mode in the crystalline Sb2S3 state is around
+      36 ps/nm/km.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''ps/nm/km'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - maximum dispersion value of around 44 ps/nm/km and 36 ps/nm/km in the amorphous and crystalline
+      state, respectively
+    - The optical properties of the designed waveguide were simulated using the finite difference eigenmode
+      solver of Ansys Lumerical Mode.
+    - and crystalline state
+    - fundamental TE mode
+  - statement: At a pump wavelength of 3.7 μm, the fundamental TE mode dispersion in the amorphous Sb2S3
+      phase is 19 ps/nm/km.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''ps/nm/km'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - amorphous 19 6.63 4.05 ∙ 10-18 1.29 0.37 1.01
+    - The optical properties of the designed waveguide were simulated using the finite difference eigenmode
+      solver of Ansys Lumerical Mode.
+    - amorphous
+    - at the pump wavelength of 3.7 μm
+  - statement: At a pump wavelength of 3.7 μm, the fundamental TE mode dispersion in the crystalline Sb2S3
+      phase is -20 ps/nm/km.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''ps/nm/km'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide '
+    quotes:
+    - crystalline -20 6.94 4.10 ∙ 10-18 2.91 0.84 1.04
+    - The optical properties of the designed waveguide were simulated using the finite difference eigenmode
+      solver of Ansys Lumerical Mode.
+    - crystalline
+    - at the pump wavelength of 3.7 μm
+corrections: []
