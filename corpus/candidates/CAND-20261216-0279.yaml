@@ -28,6 +28,68 @@ id: CAND-20261216-0279
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: At 64 requests and 16 processed positions, including contention and synchronization, CoPI
+      achieves up to 14.0% speedup over GPU replay for linear blocks.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At 64 requests and 16 processed positions, including contention and synchro- nization, CoPI accelerates
+      linear blocks by up to 14.0% and verification kernels by up to 22.6% over GPU replay, with commit
+      included in both scopes.
+    - CoPI replaces GPU replay with simulated memory-side execution.
+  - statement: At 64 requests and 16 processed positions, including contention and synchronization, CoPI
+      achieves up to 22.6% speedup over GPU replay for verification kernels.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - At 64 requests and 16 processed positions, including contention and synchro- nization, CoPI accelerates
+      linear blocks by up to 14.0% and verification kernels by up to 22.6% over GPU replay, with commit
+      included in both scopes.
+    - CoPI replaces GPU replay with simulated memory-side execution.
+  - statement: The reference-leakage scenario power for Qwen is 30.18 W.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - Scenario power (W) 30.18 30.11 29.64
+    - DeepScaleTool [32] projects area and transition energy to 10 nm, with Pimba's 10x memory-process
+      area penalty.
+    - Reference-leakage scenario Qwen Kimi-Linear- 48B-A3B Olmo
+    - TABLE III PROJECTED AREA AND FIVE-STACK COSTS UNDER REFERENCE LEAKAGE.
+  - statement: Under reference leakage, the steady temperature rise for Qwen is 12.0 K.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Steady ∆T
+      (K) 12.0 11.9 11.7'''
+    quotes:
+    - Steady ∆T (K) 12.0 11.9 11.7
+    - HotSpot [33] models five equally loaded stacks with eight 8 x 8 mm dies each, 50 um silicon, 20
+      um bonds, and 70% placement utilization.
+    - Reference-leakage scenario Qwen Kimi-Linear- 48B-A3B Olmo
+    - TABLE III PROJECTED AREA AND FIVE-STACK COSTS UNDER REFERENCE LEAKAGE.
+  - statement: Under reference leakage, the energy per block invocation for Kimi-Linear-48B-A3B is 50.6
+      mJ.
+    reason: the statement contains the number 48, which none of its quotes contain
+    quotes:
+    - Energy (mJ/block invocation) 42.7 50.6 66.6
+    - DeepScaleTool [32] projects area and transition energy to 10 nm, with Pimba's 10x memory-process
+      area penalty.
+    - Reference-leakage scenario Qwen Kimi-Linear- 48B-A3B Olmo
+    - TABLE III PROJECTED AREA AND FIVE-STACK COSTS UNDER REFERENCE LEAKAGE.
+  - statement: The total projected area for five stacks of CoPI is 7.51 mm2.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Total area
+      10.55 7.51 28.9'''
+    quotes:
+    - Total area 10.55 7.51 28.9
+    - DeepScaleTool [32] projects area and transition energy to 10 nm, with Pimba's 10x memory-process
+      area penalty.
+    - Area (mm2/die) Parent-gated CoPI Saved (%)
+  tokens:
+    input: 11143
+    output: 2522
+  fetched_chars: 31738

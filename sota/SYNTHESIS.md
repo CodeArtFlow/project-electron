@@ -11,30 +11,30 @@ Generated 2026-12-16 from the claim ledger.
 | Materials (`MAT`) | 583 | yes |
 | Devices (`DEV`) | 182 | yes |
 | Lithography (`LITHO`) | 10 | yes |
-| Process (`PROC`) | 84 | yes |
+| Process (`PROC`) | 89 | yes |
 | Packaging (`PKG`) | 20 | yes |
 | Memory (`MEM`) | 66 | yes |
-| Architecture (`ARCH`) | 369 | yes |
+| Architecture (`ARCH`) | 374 | yes |
 | Photonics (`PHOT`) | 270 | yes |
 | EDA (`EDA`) | 110 | yes |
 | Economics (`ECON`) | 0 | **nothing yet** |
 
-9 of 10 layers have any claim at all. 588 source record(s) read; 4737 candidate(s) queued unread.
+9 of 10 layers have any claim at all. 590 source record(s) read; 4856 candidate(s) queued unread.
 
 ## Evidence quality
 
 | Grade | Claims |
 |---|---|
 | A | 7 |
-| B | 1690 |
+| B | 1700 |
 | C | 0 |
 | D | 0 |
 | E | 0 |
 
 | Evidence type | Claims |
 |---|---|
-| measured | 846 |
-| simulated | 835 |
+| measured | 855 |
+| simulated | 836 |
 | projected | 16 |
 
 ## Where the corpus disagrees with itself
@@ -45,6 +45,6 @@ Generated 2026-12-16 from the claim ledger.
 
 - Nothing about **Economics** — no claims extracted for those layers.
 
-- 4737 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
+- 4856 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
 
 - Nothing about any paper with no legal open-access copy. That exclusion is a property of our access policy, and it is tracked as `access-blocked`.

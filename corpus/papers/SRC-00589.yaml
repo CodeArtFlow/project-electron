@@ -1,0 +1,91 @@
+id: SRC-00589
+title: Machine-Learning-Assisted Rapid Raman Mapping for Stacking Evaluation in Trilayer Graphene
+doi: null
+arxiv_id: 2612.23727v1
+url: https://arxiv.org/abs/2612.23727v1
+venue_id: arxiv_api
+authors:
+- name: Ryuichi Itoh
+  affiliation: null
+  corresponding: null
+- name: Yusuke Oshima
+  affiliation: null
+  corresponding: null
+- name: Shunsuke Yashima
+  affiliation: null
+  corresponding: null
+- name: Kenji Watanabe
+  affiliation: null
+  corresponding: null
+- name: Takashi Taniguchi
+  affiliation: null
+  corresponding: null
+- name: Tomohiro Otsuka
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (45,708 characters, 21 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23727v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“At Racq = 10 (0.25 s × 3 accumulations), the MAE was 0.0141 ± 0.0019 for direct calculation
+  and 0.0100 ± 0.0015 for C1 (mean ± SD), corresponding to reductions of 28.9% in mean MAE and 20.8% in
+  SD.”
+
+  “Racq = 10 (0.25 s × 3 accumulations)”
+
+  “We validated the approach using independent short-acquisition measurements on bare trilayer graphene
+  and hBN-encapsulated trilayer graphene retained on polypropylene carbonate/polydimethylsiloxane stamps.”
+
+  “At Racq ≈ 10 (1.66 s × 3 accumulations), the MAE was 0.0148 ± 0.0026 (mean ± SD) for direct calculation
+  and 0.0097±0.0018 for C1, representing reductions of 34.4% in mean MAE and 30.8% in SD.”
+
+  “Racq ≈ 10 (1.66 s × 3 accumulations)”
+
+  “At Racq = 10 (0.25 s × 3 accumulations), the MAE decreased from 0.0100 ± 0.0015 for C1 to 0.0085 ±
+  0.0012 for C3 (mean ± SD), corresponding to reductions of 15.5% in mean MAE and 17.9% in SD.”
+
+  “At Racq ≈ 10, C3 reduced the mean MAE by 9.4% (from 0.0097 ± 0.0018 to 0.0088 ± 0.0014), with a 24.4%
+  reduction in SD and lower MAE in 9 of the 11 samples.”
+
+  “At a noise level of 15%, the MAE for bare TLG decreased from 0.0095 with C1 to 0.0077 with C3.”
+
+  “Evaluation using measured high-S/N spectra with added simulated Gaussian noise showed that incorporating
+  neighboring spectra improved estimation accuracy at moderate to high noise levels”'
+method_summary: “Raman spectra of the 2D band were acquired using a HORIBA LabRAM HR-800 Raman microscope
+  with 532 nm excitation, a 100× objective, and an 1800 grooves/mm grating at room temperature under ambient
+  conditions.”
+limitations: “At larger acquisition-time reduction factors, quantitative accuracy deteriorated, although
+  representative maps retained broad spatial features, suggesting potential utility for preliminary screening
+  of candidate regions.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14735
+    output: 2341
+  claims_accepted: 5
+  claims_rejected: 1
+  rejected:
+  - statement: Laser power was operated at approximately 2.6 mW during Raman measurements.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The laser was operated at the instrument’s 100% power setting without additional attenuation (approximately
+      2.6 mW, measured after the objective lens).
+    - Raman measurements were performed on bare TLG on SiO2/Si substrates and hBN/TLG/hBN stacks on PPC/PDMS
+      stamps.
+    - 100% power setting
+    - measured after the objective lens
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 4, simulated:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

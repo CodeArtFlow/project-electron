@@ -223,6 +223,26 @@ Topic code `PROC`. Last reviewed 2026-12-16.
   - `CLM-PROC-0079` · queue_size 154 reviewed microscopy cases · grade B · credibility unknown · measured · as of 2026-11-24
   - sources: SRC-00456
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At an acquisition-time reduction factor of 10, the central-spectrum CNN (C1) reduced mean absolute error by 28.9% compared to direct calculation for bare trilayer graphene.
+  - `CLM-PROC-0085` · acquisition_time_reduction_factor 10 · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00589
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At an acquisition-time reduction factor of approximately 10, C1 reduced mean absolute error by 34.4% compared to direct calculation for hBN/TLG/hBN on PPC/PDMS.
+  - `CLM-PROC-0086` · acquisition_time_reduction_factor 10 · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00589
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At Racq = 10, C3 reduced mean absolute error by 15.5% compared to C1 for bare trilayer graphene.
+  - `CLM-PROC-0087` · acquisition_time_reduction_factor 10 · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00589
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At Racq ≈ 10, C3 reduced mean absolute error by 9.4% compared to C1 for hBN/TLG/hBN on PPC/PDMS.
+  - `CLM-PROC-0088` · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00589
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- For bare TLG at a simulated noise level of 15%, C3 reduced MAE from 0.0095 with C1 to 0.0077.
+  - `CLM-PROC-0089` · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00589
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -479,6 +499,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 84
-- grades: {'B': 84}
-- distinct sources: 27
+- claims: 89
+- grades: {'B': 89}
+- distinct sources: 28

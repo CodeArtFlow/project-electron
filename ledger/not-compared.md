@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**55166 pair(s)** as of 2026-12-16.
+**55208 pair(s)** as of 2026-12-16.
 
 ## `area_die` (76 pair(s))
 
@@ -265,7 +265,7 @@ _and 2240 more_
 
 _and 11612 more_
 
-## `power` (838 pair(s))
+## `power` (880 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -301,6 +301,7 @@ _and 11612 more_
 | `CLM-ARCH-0037` = 787 mW | `CLM-PKG-0014` = 6.71e-09 mW | 100% | component=synthesized SRAM-PIM subsystem | circuit=inverter, vdd=5 V |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-ARCH-0166` = 0.027 mW | 100% | component=added compute and buffer logic in HBM-PIM | processor=TEXEL |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-ARCH-0209` = 0.3 mW | 100% | component=added compute and buffer logic in HBM-PIM | process=28 nm |
+| `CLM-ARCH-0038` = 9599 mW | `CLM-ARCH-0372` = 0.302 mW | 100% | component=added compute and buffer logic in HBM-PIM | signal_type=30-GBd DP-16QAM |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-EDA-0002` = 0.000106 mW | 100% | component=added compute and buffer logic in HBM-PIM | benchmark_circuit=BGR, framework=AgenticSizing |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0189` = 2e-10 mW | 100% | component=added compute and buffer logic in HBM-PIM | channel_material=(PEA)2PbI4, vds=5 V |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0190` = 5.6e-09 mW | 100% | component=added compute and buffer logic in HBM-PIM | channel_material=(PEA)2PbI4 |
@@ -308,9 +309,8 @@ _and 11612 more_
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0539` = 0.0181 mW | 100% | component=added compute and buffer logic in HBM-PIM | barrier_layer=PCBM, material=(BuA)2FAPb2Br7 |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0578` = 0.3 mW | 100% | component=added compute and buffer logic in HBM-PIM | measurement=Raman spectroscopy |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=added compute and buffer logic in HBM-PIM | operating_point=3 mW total trapping-beam power |
-| `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0236` = 0.00051 mW | 100% | component=added compute and buffer logic in HBM-PIM | regime=low-loss |
 
-_and 798 more_
+_and 840 more_
 
 ## `power_density` (5 pair(s))
 

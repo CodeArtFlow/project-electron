@@ -1,0 +1,72 @@
+id: SRC-00590
+title: Constrained Graph Learning of Receiver-DSP Dependencies in Hollow-Core Fiber Coherent Links
+doi: null
+arxiv_id: 2612.23776v1
+url: https://arxiv.org/abs/2612.23776v1
+venue_id: arxiv_api
+authors:
+- name: Lin Cheng
+  affiliation: null
+  corresponding: null
+- name: Haipeng Zhang
+  affiliation: null
+  corresponding: null
+- name: Irene Macaluso
+  affiliation: null
+  corresponding: null
+- name: Zhensheng Jia
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (14,775 characters, 3 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23776v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Both links recover essentially every condition, with median GMI of 3.990 (HCF) and 3.992 (SMF)
+  and 5th–95th percentiles of 3.85–4.00 and 3.89–4.00.”
+
+  “A fixed-frequency 30-GBd DP-16QAM signal was launched at −5.2 dBm into 30-km HCF or SMF [Fig. 1(a)]”
+
+  “A fixed-frequency 30-GBd DP-16QAM signal was launched at −5.2 dBm”
+
+  “HCF: NANF, 29.975 km, 0.079 dB/km at 1550 nm”
+
+  “To expose differences hidden by this ceiling, white Gaussian noise added to every recording (13 dB
+  SNR per received sample, drawn independently per evaluation) lowers recovered SNR from 17.9 to 14.3
+  dB in both links”
+
+  “white Gaussian noise added to every recording (13 dB SNR per received sample”'
+method_summary: '“A fixed-frequency 30-GBd DP-16QAM signal was launched at −5.2 dBm into 30-km HCF or
+  SMF [Fig. 1(a)], followed by a nominally 50-GHz optical filter detuned from −12 to +12 GHz relative
+  to the carrier (nine values).”
+
+  “Each link thus yields 2,835(settings)+2,518(repeats)=5,353 independent recordings.”
+
+  “We learn directed graphs with nonlinear DAGMA [6], adding an allowed-direction mask M, minimax-concave-penalty
+  (MCP) sparsity on edge norms [7], and an unequal-variance likelihood”'
+limitations: “These conclusions are specific to the tested links and receiver.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 6060
+    output: 1834
+  claims_accepted: 5
+  claims_rejected: 1
+  rejected:
+  - statement: The length of the HCF fiber used in the setup is 29.975 km.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - 'HCF: NANF, 29.975 km, 0.079 dB/km at 1550 nm'
+    - 'HCF: NANF, 29.975 km'
+corrections: []

@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.23749v1
 doi: null
-title: An Area-Efficient CIM-Based Ising Annealer with Folded Mapping and Cooling-Scheduled
-  Parallel Swaps Strategy for Large-Scale Traveling Salesman Problem
+title: An Area-Efficient CIM-Based Ising Annealer with Folded Mapping and Cooling-Scheduled Parallel Swaps
+  Strategy for Large-Scale Traveling Salesman Problem
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-15'
@@ -26,6 +26,80 @@ id: CAND-20261216-0276
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The proposed 2T1R CIM-based Ising annealer achieves an accuracy of 99.9% on the Bays29
+      benchmark.
+    reason: the statement contains the number 9, which none of its quotes contain
+    quotes:
+    - For Bays29, the proposed design achieves 99.9% accuracy with only 0.016 mm2 normalized area, 0.14
+      mW normalized power, and 0.48 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+    - This work
+  - statement: For the Bays29 benchmark, the proposed design achieves a normalized area of 0.016 mm2.
+    reason: the statement contains the number 9, which none of its quotes contain
+    quotes:
+    - For Bays29, the proposed design achieves 99.9% accuracy with only 0.016 mm2 normalized area, 0.14
+      mW normalized power, and 0.48 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+    - 40nm
+  - statement: The normalized power of the proposed design for the Bays29 benchmark is 0.14 mW.
+    reason: the statement contains the number 9, which none of its quotes contain
+    quotes:
+    - For Bays29, the proposed design achieves 99.9% accuracy with only 0.016 mm2 normalized area, 0.14
+      mW normalized power, and 0.48 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+    - 40nm
+  - statement: The time-to-solution for the Bays29 benchmark using the proposed design is 0.48 ms.
+    reason: the statement contains the number 9, which none of its quotes contain
+    quotes:
+    - For Bays29, the proposed design achieves 99.9% accuracy with only 0.016 mm2 normalized area, 0.14
+      mW normalized power, and 0.48 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+  - statement: For the KroA150 benchmark, the proposed design achieves an accuracy of 85.0%.
+    reason: the statement contains the number 50, which none of its quotes contain
+    quotes:
+    - For KroA150, it maintains 85.0% accuracy with 1.56 mm2 normalized area, 4.3 mW normalized power,
+      and 2.10 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+  - statement: The normalized area of the proposed design for the KroA150 benchmark is 1.56 mm2.
+    reason: the statement contains the number 50, which none of its quotes contain
+    quotes:
+    - For KroA150, it maintains 85.0% accuracy with 1.56 mm2 normalized area, 4.3 mW normalized power,
+      and 2.10 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+    - 40nm
+  - statement: The normalized power of the proposed design for the KroA150 benchmark is 4.3 mW.
+    reason: the statement contains the number 50, which none of its quotes contain
+    quotes:
+    - For KroA150, it maintains 85.0% accuracy with 1.56 mm2 normalized area, 4.3 mW normalized power,
+      and 2.10 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+    - 40nm
+  - statement: The time-to-solution for the KroA150 benchmark using the proposed design is 2.10 ms.
+    reason: the statement contains the number 50, which none of its quotes contain
+    quotes:
+    - For KroA150, it maintains 85.0% accuracy with 1.56 mm2 normalized area, 4.3 mW normalized power,
+      and 2.10 ms time-to-solution.
+    - The hardware metrics including chip area, latency, and power consumption, are extracted using a
+      customized simulator built upon NeuroSim [14] and MICSim [19].
+  tokens:
+    input: 11882
+    output: 2773
+  fetched_chars: 37358

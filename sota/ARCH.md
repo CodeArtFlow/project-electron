@@ -275,6 +275,10 @@ Topic code `ARCH`. Last reviewed 2026-12-16.
   - `CLM-ARCH-0270` · supply_voltage 3.7 V · grade B · credibility unknown · measured · as of 2026-11-20
   - sources: SRC-00433
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.000301995 W** — The launch power of the 30-GBd DP-16QAM signal is -5.2 dBm.
+  - `CLM-ARCH-0372` · signal_type 30-GBd DP-16QAM · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00590
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -949,6 +953,22 @@ Topic code `ARCH`. Last reviewed 2026-12-16.
 - Alloy's SFPU lowering achieves a maximum absolute error of 3.05 x 10^-7 on Blackhole silicon log_tile.
   - `CLM-ARCH-0345` · hardware Blackhole silicon · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00562
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The median GMI of the HCF link across all recordings is 3.990.
+  - `CLM-ARCH-0370` · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00590
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The median GMI of the SMF link across all recordings is 3.992.
+  - `CLM-ARCH-0371` · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00590
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The HCF fiber attenuation is 0.079 dB/km at a wavelength of 1550 nm.
+  - `CLM-ARCH-0373` · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00590
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Adding noise loading of 13 dB SNR per received sample lowers the recovered SNR from 17.9 dB to 14.3 dB in both links.
+  - `CLM-ARCH-0374` · noise_loading 13 dB SNR per received sample · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00590
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
@@ -1633,6 +1653,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 369
-- grades: {'B': 369}
-- distinct sources: 126
+- claims: 374
+- grades: {'B': 374}
+- distinct sources: 127
