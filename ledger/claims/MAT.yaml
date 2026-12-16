@@ -16303,3 +16303,75 @@ claims:
   conditions:
     budget_b: '50'
     policy: Predicted-count greedy
+- id: CLM-MAT-0582
+  topic: MAT
+  statement: DeepH-RI predicts a superconducting critical temperature Tc of 38.9 K for hole-doped graphene
+    at 16% biaxial tensile strain.
+  sources:
+  - SRC-00587
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    model: DeepH-RI
+    strain: 16%
+  quantity:
+    quantity: temperature
+    bound: exact
+    approximate: false
+    as_published:
+      value: 38.9
+      unit: K
+    si_base:
+      value: 38.9
+      unit: K
+    display:
+      value: -234.24999999999997
+      unit: degC
+    conditions:
+      model: DeepH-RI
+      strain: 16%
+- id: CLM-MAT-0583
+  topic: MAT
+  statement: DFT reference yields a superconducting critical temperature Tc of 38.4 K for hole-doped graphene
+    at 16% biaxial tensile strain.
+  sources:
+  - SRC-00587
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    method: DFT reference
+    strain: 16%
+  quantity:
+    quantity: temperature
+    bound: exact
+    approximate: false
+    as_published:
+      value: 38.4
+      unit: K
+    si_base:
+      value: 38.4
+      unit: K
+    display:
+      value: -234.74999999999997
+      unit: degC
+    conditions:
+      method: DFT reference
+      strain: 16%

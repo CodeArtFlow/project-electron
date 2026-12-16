@@ -7222,3 +7222,190 @@ claims:
     conditions:
       pump_wavelength: 3.7 μm
       polarization: TE
+- id: CLM-PHOT-0262
+  topic: PHOT
+  statement: A complete IDEA assessment takes 3.1% to 4.5% of the time required for one training epoch.
+  sources:
+  - SRC-00584
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    baseline_operation: one training epoch
+- id: CLM-PHOT-0263
+  topic: PHOT
+  statement: Raising the importance threshold γ from 0 to 40% changes the mean classification accuracy
+    from approximately 90.97% to 89.98% for the Iris classifier.
+  sources:
+  - SRC-00584
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    task: Iris classification
+    importance_threshold_gamma_initial: '0'
+    importance_threshold_gamma_final: 40%
+- id: CLM-PHOT-0264
+  topic: PHOT
+  statement: For the MNIST classifier, Fisher-guided pruning changes the mean accuracy from approximately
+    93.73% before pruning to 89.17% at a 3% pruning ratio.
+  sources:
+  - SRC-00584
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    task: MNIST
+    pruning_ratio: 3%
+- id: CLM-PHOT-0265
+  topic: PHOT
+  statement: For the MNIST classifier, Fisher-guided pruning reduces mean accuracy to 76.03% at a 5% pruning
+    ratio.
+  sources:
+  - SRC-00584
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    task: MNIST
+    pruning_ratio: 5%
+- id: CLM-PHOT-0266
+  topic: PHOT
+  statement: The thermal-tuning balanced Mach-Zehnder FTS chip contains spiral waveguides of 3 cm length
+    in each arm.
+  sources:
+  - SRC-00586
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-15'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    component: spiral waveguides in each arm
+    device_type: balanced Mach-Zehnder interferometer
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 3.0
+      unit: cm
+    si_base:
+      value: 0.03
+      unit: m
+    display:
+      value: 29999999.999999996
+      unit: nm
+    conditions:
+      component: spiral waveguides in each arm
+      device_type: balanced Mach-Zehnder interferometer
+- id: CLM-PHOT-0267
+  topic: PHOT
+  statement: MOVS achieved an experimental video-based action recognition accuracy of 94.5% on the Weizmann
+    dataset.
+  sources:
+  - SRC-00588
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-14'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    dataset: Weizmann dataset
+    architecture: MOVS
+- id: CLM-PHOT-0268
+  topic: PHOT
+  statement: MOVS achieves an estimated energy efficiency of up to 4.32 TOPS/W.
+  sources:
+  - SRC-00588
+  grade: B
+  credibility: unknown
+  evidence_type: projected
+  status: active
+  as_of: '2026-12-14'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    architecture: MOVS
+- id: CLM-PHOT-0269
+  topic: PHOT
+  statement: MOVS requires 0.83 s per epoch for training on the CPU.
+  sources:
+  - SRC-00588
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-14'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-PHOT-0270
+  topic: PHOT
+  statement: MOVS requires 0.037 kJ per epoch for training energy consumption on the CPU.
+  sources:
+  - SRC-00588
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-14'
+  created: '2026-12-16'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    architecture: MOVS

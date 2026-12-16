@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.23559v1
 doi: null
-title: 'Differential Architecture: A Workload Characterization-Driven Approach to
-  GPU Product Differentiation'
+title: 'Differential Architecture: A Workload Characterization-Driven Approach to GPU Product Differentiation'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-15'
@@ -24,6 +23,77 @@ id: CAND-20261216-0070
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The analytical performance model predictions agree with AccelSim simulation runtimes within
+      a mean absolute deviation of 5.7% across four non-Decode workloads.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): "The model''s
+      prediction agrees with the simulator''s within 5.7% mean ab"'
+    quotes:
+    - The model's prediction agrees with the simulator's within 5.7% mean absolute deviation on the four
+      non-Decode workloads
+    - four non-Decode workloads
+  - statement: The runtime deviation between the analytical model and AccelSim simulation for the Decode
+      workload shows a 26% gap due to different microarchitectural assumptio
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): "while the
+      Decode curve''s 26% gap reflects different underlying archite"'
+    quotes:
+    - while the Decode curve's 26% gap reflects different underlying architecture assumptions described
+      in Section IV-B (not a model error).
+    - Decode curve's 26% gap
+  - statement: Under a high defect density of 2 cm^-2, a naive floor plan allows only 45% of devices to
+      meet FLOPS requirements for workload A.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - If we want to start manufacturing earlier on a process node with high defect density (e.g. 2 defects
+      per cm2 as in Table III(a)), the percentage of satisfactory devices decreases to 45% and 14% for
+      workload A and B respectively
+    - 2 defects per cm2
+    - Naïve Device Distribution
+    - workload A
+  - statement: A Differential Architecture floor plan with 42 cores increases the yield of devices meeting
+      workload A FLOPS requirements to 96% under a defect density of 2 cm^
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Table III(b)
+      shows the distribution of floor planning 42 cores (which '''
+    quotes:
+    - Table III(b) shows the distribution of floor planning 42 cores (which only adds an estimated 16
+      mm2 die area at 7nm). When manufacturing during high defect ramp up production, 96% of devices now
+      meet workload A's requirements.
+    - floor planning 42 cores
+    - defect density = 2 cm2
+    - workload A's requirements
+  - statement: Adding cores to form the Differential Architecture floor plan increases the die area by
+      an estimated 16 mm^2 at a 7nm process node.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Table III(b) shows the distribution of floor planning 42 cores (which only adds an estimated 16
+      mm2 die area at 7nm).
+    - 7nm
+    - floor planning 42 cores
+  - statement: The best attainable FFT runtime under the constrained LLM-throttled design space is 32%
+      slower than the unconstrained optimal design.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The constrained optimal, labeled Const. Optimal, sits at 40% CacheBW, 14% Compute and 68% MemBW,
+      with the best attainable FFT runtime 32% slower than the unconstrained optimum.
+    - TTFT · TBT > 2 sec2
+    - FFT runtime 32% slower
+  tokens:
+    input: 18673
+    output: 2054
+  fetched_chars: 61954

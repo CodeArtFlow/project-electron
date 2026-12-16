@@ -26,6 +26,51 @@ id: CAND-20261216-0078
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: In monolayer Mn2WS4, the near-edge flat-band width WFB is 0.04 eV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across the series, the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15
+      eV in Mn2WSe4 and 0.27 eV in Mn2WTe4, providing a systematic measure of the progressive loss of
+      flat-direction character.
+    - Mn2WS4
+    - the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15 eV in Mn2WSe4 and 0.27
+      eV in Mn2WTe4
+  - statement: In monolayer Mn2WSe4, the near-edge flat-band width WFB is 0.15 eV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across the series, the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15
+      eV in Mn2WSe4 and 0.27 eV in Mn2WTe4, providing a systematic measure of the progressive loss of
+      flat-direction character.
+    - Mn2WSe4
+    - the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15 eV in Mn2WSe4 and 0.27
+      eV in Mn2WTe4
+  - statement: In monolayer Mn2WTe4, the near-edge flat-band width WFB is 0.27 eV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Across the series, the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15
+      eV in Mn2WSe4 and 0.27 eV in Mn2WTe4, providing a systematic measure of the progressive loss of
+      flat-direction character.
+    - Mn2WTe4
+    - the near-edge flat-band width increases from WFB = 0.04 eV in Mn2WS4 to 0.15 eV in Mn2WSe4 and 0.27
+      eV in Mn2WTe4
+  tokens:
+    input: 11922
+    output: 1765
+  fetched_chars: 33693

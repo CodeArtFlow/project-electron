@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-15.
+Topic code `PHOT`. Last reviewed 2026-12-16.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -307,6 +307,10 @@ Topic code `PHOT`. Last reviewed 2026-12-15.
 - **500 nm** — The square-lattice dielectric slab has a refractive index of 3.55.
   - `CLM-PHOT-0247` · lattice_constant 500 nm, thickness 0.34a (170 nm) · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00551
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **3e+07 nm** — The thermal-tuning balanced Mach-Zehnder FTS chip contains spiral waveguides of 3 cm length in each arm.
+  - `CLM-PHOT-0266` · component spiral waveguides in each arm, device_type balanced Mach-Zehnder interferometer · grade B · credibility unknown · measured · as of 2026-12-15
+  - sources: SRC-00586
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### length die
@@ -811,6 +815,38 @@ Topic code `PHOT`. Last reviewed 2026-12-15.
   - `CLM-PHOT-0253` · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00577
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- MOVS achieved an experimental video-based action recognition accuracy of 94.5% on the Weizmann dataset.
+  - `CLM-PHOT-0267` · dataset Weizmann dataset, architecture MOVS · grade B · credibility unknown · measured · as of 2026-12-14
+  - sources: SRC-00588
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- MOVS achieves an estimated energy efficiency of up to 4.32 TOPS/W.
+  - `CLM-PHOT-0268` · architecture MOVS · grade B · credibility unknown · projected · as of 2026-12-14
+  - sources: SRC-00588
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- MOVS requires 0.83 s per epoch for training on the CPU.
+  - `CLM-PHOT-0269` · grade B · credibility unknown · measured · as of 2026-12-14
+  - sources: SRC-00588
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- MOVS requires 0.037 kJ per epoch for training energy consumption on the CPU.
+  - `CLM-PHOT-0270` · architecture MOVS · grade B · credibility unknown · measured · as of 2026-12-14
+  - sources: SRC-00588
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- A complete IDEA assessment takes 3.1% to 4.5% of the time required for one training epoch.
+  - `CLM-PHOT-0262` · baseline_operation one training epoch · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00584
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Raising the importance threshold γ from 0 to 40% changes the mean classification accuracy from approximately 90.97% to 89.98% for the Iris classifier.
+  - `CLM-PHOT-0263` · task Iris classification, importance_threshold_gamma_initial 0, importance_threshold_gamma_final 40% · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00584
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- For the MNIST classifier, Fisher-guided pruning changes the mean accuracy from approximately 93.73% before pruning to 89.17% at a 3% pruning ratio.
+  - `CLM-PHOT-0264` · task MNIST, pruning_ratio 3% · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00584
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- For the MNIST classifier, Fisher-guided pruning reduces mean accuracy to 76.03% at a 5% pruning ratio.
+  - `CLM-PHOT-0265` · task MNIST, pruning_ratio 5% · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00584
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -1153,6 +1189,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 261
-- grades: {'B': 254, 'A': 7}
-- distinct sources: 89
+- claims: 270
+- grades: {'B': 263, 'A': 7}
+- distinct sources: 92

@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-15.
+Topic code `MAT`. Last reviewed 2026-12-16.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -2180,6 +2180,14 @@ Topic code `MAT`. Last reviewed 2026-12-15.
   - `CLM-MAT-0536` · sample Sample B, metric Tmid · grade B · credibility unknown · measured · as of 2026-12-03
   - sources: SRC-00513
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **-234.25 degC** — DeepH-RI predicts a superconducting critical temperature Tc of 38.9 K for hole-doped graphene at 16% biaxial tensile strain.
+  - `CLM-MAT-0582` · model DeepH-RI, strain 16% · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00587
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **-234.75 degC** — DFT reference yields a superconducting critical temperature Tc of 38.4 K for hole-doped graphene at 16% biaxial tensile strain.
+  - `CLM-MAT-0583` · method DFT reference, strain 16% · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00587
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### temperature delta
 
@@ -2733,6 +2741,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 581
-- grades: {'B': 581}
-- distinct sources: 202
+- claims: 583
+- grades: {'B': 583}
+- distinct sources: 203

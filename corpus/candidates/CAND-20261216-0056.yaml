@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.23670v1
 doi: null
-title: 'LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage,
-  and Tool-Noise Floors'
+title: 'LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise
+  Floors'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-15'
@@ -22,6 +22,83 @@ id: CAND-20261216-0056
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Under a random five-fold split of a 3,818-sample CircuitNet-N14 subset, a 1-nearest-neighbor
+      memorizer reaches a structural similarity of 0.921 to the true cong
+    reason: the statement contains the number 4, which none of its quotes contain
+    quotes:
+    - A 3,818-sample CircuitNet-N14 subset contains only 1,484 distinct inputs, so a random five-fold
+      split puts an exact duplicate of the test input in training for 87.5% of samples. A nearest-neighbor
+      memorizer reaches a congestion structural s
+    - Under a random five-fold split of a 3,818-sample subset of CircuitNet-N14 [1], [2], [3], this 1-nearest-neighbor
+      (1-NN) memorizer reaches a structural similarity (SSIM) of 0.921 to the true congestion map
+    - 3,818-sample CircuitNet-N14 subset
+    - A nearest-neighbor memorizer
+  - statement: When duplicates are kept together, the 1-nearest-neighbor memorizer reaches a congestion
+      structural similarity of 0.378.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - A nearest-neighbor memorizer reaches a congestion structural similarity of 0.921, against 0.378
+      when duplicates are kept together.
+    - Once samples with identical inputs are kept in one fold, it scores 0.378 and 0.595.
+    - 3,818-sample CircuitNet-N14 subset
+    - nearest-neighbor memorizer
+  - statement: Inclusion of one global-route metric increases the leave-one-design-out R2 of a pre-route
+      wirelength predictor from 0.595 to 0.947.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''One global-route
+      metric raises the leave-one-design-out R2 of a “pre-r'''
+    quotes:
+    - One global-route metric raises the leave-one-design-out R2 of a “pre-route” wirelength predictor
+      from 0.595 to 0.947.
+    - We fit a linear predictor of the change of final rWL relative to the design’s base run, on the 141
+      non-base runs with leave-one-design-out evaluation.
+    - “pre-route” wirelength predictor
+    - One global-route metric
+  - statement: Out of 69 single-run quality-of-results changes of 1–3% resulting from real knob changes,
+      39 cannot be distinguished at the 5% level from a ±0.5% clock-period j
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''changes'' is not one
+      of [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a'
+    quotes:
+    - Of 69 single- run quality-of-results changes of 1–3% from real knob changes, 39 cannot be distinguished,
+      at the 5% level, from a ±0.5% clock-period jitter (30 on sky130hd); 33 remain so against the conservative
+      detrended floor (24 on sky130
+    - We ran ORFS [37] at commit eda8e55 with OpenROAD 26Q4-518-gbc739caf43 [27] and Yosys 0.68+ on Ubuntu
+      24.04 under WSL2
+    - 69 single- run quality-of-results changes of 1–3%
+    - 5% level
+  - statement: On sky130hd designs, 30 out of 38 single-run quality-of-results changes of 1–3% cannot
+      be distinguished at the 5% level from a ±0.5% clock-period jitter.
+    reason: the statement contains the number 38, which none of its quotes contain
+    quotes:
+    - Of 69 single- run quality-of-results changes of 1–3% from real knob changes, 39 cannot be distinguished,
+      at the 5% level, from a ±0.5% clock-period jitter (30 on sky130hd); 33 remain so against the conservative
+      detrended floor (24 on sky130
+    - We ran ORFS [37] at commit eda8e55 with OpenROAD 26Q4-518-gbc739caf43 [27] and Yosys 0.68+ on Ubuntu
+      24.04 under WSL2
+    - sky130hd
+    - 30 of 38 on sky130hd
+  - statement: On sky130hd designs, 23 of the 38 quality-of-results changes fall below both clock-jitter
+      and placement-density jitter noise floors.
+    reason: the statement contains the number 30, which none of its quotes contain
+    quotes:
+    - A placement- density jitter gives same-order floors on both sky130hd designs; 23 of the 38 sky130hd
+      changes fall below both floors.
+    - We ran ORFS [37] at commit eda8e55 with OpenROAD 26Q4-518-gbc739caf43 [27] and Yosys 0.68+ on Ubuntu
+      24.04 under WSL2
+    - sky130hd
+    - 38 sky130hd changes
+  tokens:
+    input: 28661
+    output: 2850
+  fetched_chars: 82419

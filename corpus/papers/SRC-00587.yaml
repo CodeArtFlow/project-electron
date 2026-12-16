@@ -1,0 +1,130 @@
+id: SRC-00587
+title: A compact physical representation for learning the Kohn-Sham potential
+doi: null
+arxiv_id: 2612.23659v1
+url: https://arxiv.org/abs/2612.23659v1
+venue_id: arxiv_api
+authors:
+- name: Jialin Li
+  affiliation: null
+  corresponding: null
+- name: Zechen Tang
+  affiliation: null
+  corresponding: null
+- name: Yang Li
+  affiliation: null
+  corresponding: null
+- name: Yuxiang Wang
+  affiliation: null
+  corresponding: null
+- name: Boheng Zhao
+  affiliation: null
+  corresponding: null
+- name: Honggeng Tao
+  affiliation: null
+  corresponding: null
+- name: Zixu Wang
+  affiliation: null
+  corresponding: null
+- name: Ruijie Xue
+  affiliation: null
+  corresponding: null
+- name: Qiyu Zeng
+  affiliation: null
+  corresponding: null
+- name: Baochun Wu
+  affiliation: null
+  corresponding: null
+- name: Chen Si
+  affiliation: null
+  corresponding: null
+- name: Wenhui Duan
+  affiliation: null
+  corresponding: null
+- name: Yong Xu
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (28,171 characters, 6 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23659v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“DeepH-RI accurately reproduces the strong strain dependence of the superconducting critical
+  temperature Tc across the entire strain range (Fig. 3(b)), including its rapid increase to 38.9 K at
+  16% strain, in close agreement with the DFT reference of 38.4 K (McMillan-Allen-Dynes formula [31],
+  µ∗ = 0.1).”
+
+  “including its rapid increase to 38.9 K at 16% strain, in close agreement with the DFT reference of
+  38.4 K (McMillan-Allen-Dynes formula [31], µ∗ = 0.1).”
+
+  “The calculations were performed at National Supercomputer Center in Tianjin using the Tianhe new generation
+  supercomputer.”
+
+  “in close agreement with the DFT reference of 38.4 K (McMillan-Allen-Dynes formula [31], µ∗ = 0.1).”'
+method_summary: “Here we introduce a compact physical representation of the Kohn-Sham potential based
+  on the resolution-of-identity (RI) method, reducing the data size by two orders of magnitude with negligible
+  loss of accuracy. By integrating this representation with the deep-learning density functional theory
+  Hamiltonian (DeepH) framework, we develop DeepH-RI and demonstrate highly accurate, efficient, and transferable
+  electronic-structure learning for both density functional theory and density functional perturbation
+  theory.”
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 9816
+    output: 2216
+  claims_accepted: 2
+  claims_rejected: 3
+  rejected:
+  - statement: DeepH-RI achieves a Hamiltonian mean absolute error of 0.18 meV on a dataset spanning more
+      than 20 elements.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''meV'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a uni'
+    quotes:
+    - Remarkably, DeepH-RI achieves state-of-the-art prediction accuracy on a chemically diverse dataset
+      comprising tens of thousands of structures spanning more than 20 elements, yielding a Hamiltonian
+      mean absolute error of only 0.18 meV.
+    - The calculations were performed at National Supercomputer Center in Tianjin using the Tianhe new
+      generation supercomputer.
+    - DeepH-RI achieves state-of-the-art prediction accuracy on a chemically diverse dataset comprising
+      tens of thousands of structures spanning more than 20 elements, yielding a Hamiltonian mean absolute
+      error of only 0.18 meV.
+    - yielding a Hamiltonian mean absolute error of only 0.18 meV.
+  - statement: DeepH-RI achieves a Hamiltonian MAE of 0.22 meV on the Samara Carbon Allotrope Database
+      test set.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''meV'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a uni'
+    quotes:
+    - DeepH-RI achieves a Hamiltonian MAE of 0.22 meV, approximately fivefold lower than that obtained
+      with explicit RI coefficient regression (Fig. 2(c)).
+    - The calculations were performed at National Supercomputer Center in Tianjin using the Tianhe new
+      generation supercomputer.
+    - We consider the Samara Carbon Allotrope Database (SACADA) [27], which encompasses diverse carbon
+      bonding configurations and electronic structures ranging from metallic to insulating.
+  - statement: DeepH-RI achieves an average band MAE of 23.4 meV across the test set for universal materials
+      modeling.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''meV'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a uni'
+    quotes:
+    - The accuracy is also reflected in other physical properties, with an average band MAE of 23.4 meV
+      across the test set (Fig. 4(a)) and a total-energy MAE of 6.52 meV/atom (Supplemental Fig. S7) [15].
+    - The calculations were performed at National Supercomputer Center in Tianjin using the Tianhe new
+      generation supercomputer.
+    - Finally, we assess DeepH-RI on the challenging task of universal materials modeling, which aims
+      to describe electronic structures across diverse chemical compositions and crystal structures within
+      a unified framework.
+    - with an average band MAE of 23.4 meV across the test set (Fig. 4(a)) and a total-energy MAE of 6.52
+      meV/atom (Supplemental Fig. S7) [15].
+corrections: []

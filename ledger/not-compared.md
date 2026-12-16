@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**54945 pair(s)** as of 2026-12-15.
+**55166 pair(s)** as of 2026-12-16.
 
 ## `area_die` (76 pair(s))
 
@@ -218,7 +218,7 @@ _and 5233 more_
 
 _and 2240 more_
 
-## `length_device` (11497 pair(s))
+## `length_device` (11652 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -263,7 +263,7 @@ _and 2240 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0134` = 0.558 nm | 100% | component=fiber delay line | method=LDA-relaxed |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0135` = 0.013 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 11457 more_
+_and 11612 more_
 
 ## `power` (838 pair(s))
 
@@ -400,7 +400,7 @@ _and 23863 more_
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0017` = 13.5 dimensionless | 63% | scope=across all three attention mechanisms and batch sizes | target_gas=NO2, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0016` = 12.2 dimensionless | 59% | scope=across all three attention mechanisms and batch sizes | target_gas=CH4, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 
-## `temperature` (715 pair(s))
+## `temperature` (781 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -435,6 +435,8 @@ _and 23863 more_
 | `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0101` = -155.1 degC | 153% | time_after_cooling_onset=10 s | material=bulk FePS3 crystal, magnetic_field=0.5 T |
 | `CLM-DEV-0035` = -204.1 degC | `CLM-MAT-0279` = 106.9 degC | 152% | relaxation_temperature=TLIESST | sample_layer=IrMn3(10 nm)/Py bilayer |
 | `CLM-MAT-0091` = 160 K | `CLM-MAT-0102` = -81 K | 151% | pressure=ambient pressure, magnetic_field=0.05 T | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region |
+| `CLM-MAT-0102` = -81 K | `CLM-MAT-0582` = 38.9 K | 148% | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region | model=DeepH-RI, strain=16% |
+| `CLM-MAT-0102` = -81 K | `CLM-MAT-0583` = 38.4 K | 147% | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region | method=DFT reference, strain=16% |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-DEV-0035` = -204.1 degC | 142% | time_after_cooling_onset=10 s | relaxation_temperature=TLIESST |
 | `CLM-DEV-0076` = -257.6 degC | `CLM-MAT-0279` = 106.9 degC | 141% | sample=NbN/I/FePt | sample_layer=IrMn3(10 nm)/Py bilayer |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0356` = -33.15 degC | 140% | time_after_cooling_onset=10 s | material=Pr1−xCaxMnO3 (PCMO) |
@@ -442,10 +444,8 @@ _and 23863 more_
 | `CLM-MAT-0102` = -81 K | `CLM-MAT-0293` = 200 K | 140% | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region | mn_content=0.1, compensation_degree=Kmax |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-DEV-0035` = -204.1 degC | 140% | time_after_cooling_onset=10 s | relaxation_temperature=TLIESST |
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0342` = -213.1 degC | 140% | time_after_cooling_onset=10 s | measurement_method=angle resolved photoemission spectroscopy (ARPES) |
-| `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0279` = 106.9 degC | 139% | device=QHARS device | sample_layer=IrMn3(10 nm)/Py bilayer |
-| `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0356` = -33.15 degC | 139% | time_after_cooling_onset=10 s | material=Pr1−xCaxMnO3 (PCMO) |
 
-_and 675 more_
+_and 741 more_
 
 ## `temperature_delta` (78 pair(s))
 

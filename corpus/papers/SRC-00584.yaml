@@ -1,0 +1,109 @@
+id: SRC-00584
+title: Information geometry for training-free screening and retraining-free pruning of optical neural
+  networks
+doi: null
+arxiv_id: 2612.23576v1
+url: https://arxiv.org/abs/2612.23576v1
+venue_id: arxiv_api
+authors:
+- name: Jingkai Song
+  affiliation: null
+  corresponding: null
+- name: Yichi Zhang
+  affiliation: null
+  corresponding: null
+- name: Qisheng Yang
+  affiliation: null
+  corresponding: null
+- name: Guochang Lin
+  affiliation: null
+  corresponding: null
+- name: Xiaoxuan Wu
+  affiliation: null
+  corresponding: null
+- name: Mingyuan Li
+  affiliation: null
+  corresponding: null
+- name: Qianqian Zhang
+  affiliation: null
+  corresponding: null
+- name: Yang Xu
+  affiliation: null
+  corresponding: null
+- name: Yi Yang
+  affiliation: null
+  corresponding: null
+- name: Tian-Ling Ren
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (49,035 characters, 25 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23576v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across all evaluated parameter counts, a complete assessment takes only 3.1%–4.5% of the time
+  required for one training epoch [right axis in Fig. 3(d)], and an even smaller fraction of a full training
+  run, which spans many epochs.”
+
+  “To quantify the cost of screening, we compare the runtime of a complete IDEA assessment for one configuration
+  with that of a single ONN training epoch [Fig. 3(d)].”
+
+  “raising the importance threshold γ from 0 to 40%, for example, changes the mean accuracy only from
+  approximately 90.97% to 89.98%.”
+
+  “Figures 4(a)–4(d) present the pruning results for Iris classification.”
+
+  “The pruned networks are evaluated by forward simulation without retraining, with all retained parameters
+  held fixed.”
+
+  “under Fisher-guided pruning, the mean accuracy decreases from approximately 93.73% before pruning to
+  89.17% and 76.03% at importance-based pruning ratios of 3% and 5%, respectively.”
+
+  “We next apply the method to the MNIST network.”'
+method_summary: '“Effective dimension condenses the contributions of these response directions into a
+  single number.”
+
+  “Physical pruning is implemented by replacing selected Si pixels with the SiO2 background material,
+  in an order set directly by the Fisher importance scores.”'
+limitations: '“First, effective dimension is evaluated locally, at untrained parameter states and under
+  a specified input ensemble, readout scheme, and assessment resolution; it is therefore designed to rank
+  configurations rather than to predict absolute accuracy.”
+
+  “Second, the pixel-level importance score relies on a local quadratic approximation and on the diagonal
+  Fisher entries, which neglect the coupling between pixels captured by the off-diagonal terms; its reliability
+  accordingly decreases at large pruning ratios, as observed for the MNIST network.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14189
+    output: 1897
+  claims_accepted: 4
+  claims_rejected: 2
+  rejected:
+  - statement: At a 30% pruning ratio, Fisher-guided pruning retains 90% Iris classification accuracy,
+      compared with 55% for random pruning.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At a 30%
+      pruning ratio, Fisher-guided pruning retains 90% Iris classif'''
+    quotes:
+    - At a 30% pruning ratio, Fisher-guided pruning retains 90% Iris classification accuracy, compared
+      with 55% for random pruning [Fig. 4(c)].
+    - The pruned networks are evaluated by forward simulation without retraining, with all retained parameters
+      held fixed.
+  - statement: A complete assessment of effective dimension takes less than 5% of the runtime of one training
+      epoch.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At less than
+      5% of the runtime of one training epoch.'''
+    quotes:
+    - At less than 5% of the runtime of one training epoch.
+    - To quantify the cost of screening, we compare the runtime of a complete IDEA assessment for one
+      configuration with that of a single ONN training epoch [Fig. 3(d)].
+corrections: []

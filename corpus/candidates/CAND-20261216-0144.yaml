@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.22245v1
 doi: null
-title: Growth-temperature control of phonon transport in scandium nitride thin films
-  beyond finite-size effects
+title: Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size
+  effects
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-14'
@@ -39,6 +39,105 @@ id: CAND-20261216-0144
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: For ScN thin films grown at 1000°C on Al2O3(0001) substrates, the room-temperature cross-plane
+      thermal conductivity increases from 13.8 to 24.6 W m^-1 K^-1 as f
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For films
+      grown at 1000◦C, room-temperature cross-plane thermal conduc'''
+    quotes:
+    - For films grown at 1000◦C, room-temperature cross-plane thermal conductivity increases from 13.8
+      to 24.6 Wm−1 K−1 as thickness increases from 200 to 500 nm.
+    - At room temperature, 𝜅 decreases from 24.6 W m−1 K−1 for the 500 nm film to 13.8 W m−1 K−1 for the
+      200 nm film.
+    - ScN thin films
+    - For films grown at 1000◦C
+  - statement: For ScN thin films grown at 1000°C with a thickness of 200 nm, the measured room-temperature
+      cross-plane thermal conductivity is 13.8 W m^-1 K^-1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For films
+      grown at 1000◦C, room-temperature cross-plane thermal conduc'''
+    quotes:
+    - For films grown at 1000◦C, room-temperature cross-plane thermal conductivity increases from 13.8
+      to 24.6 Wm−1 K−1 as thickness increases from 200 to 500 nm.
+    - At room temperature, 𝜅 decreases from 24.6 W m−1 K−1 for the 500 nm film to 13.8 W m−1 K−1 for the
+      200 nm film.
+    - ScN thin films
+    - For films grown at 1000◦C
+  - statement: For ScN thin films grown at 200°C, the room-temperature cross-plane thermal conductivity
+      is 1.5 W m^-1 K^-1.
+    reason: the quote says the number is approximate but approximate is false
+    quotes:
+    - Lowering the growth temperature to 200◦C reduces thermal conductivity nearly sevenfold to 1.5 Wm−1
+      K−1 despite increasing film thickness.
+    - the room-temperature cross-plane thermal conductivity increases systematically with growth temperature,
+      from 1.5 W m−1 K−1 (bounds 1.2–1.7 W m−1 K−1) for the film grown at 200 ◦C to 10.3 W m−1 K−1 (9.2–11.4
+      W m−1 K−1) at 1000 ◦C
+    - ScN thin films
+    - Lowering the growth temperature to 200◦C
+  - statement: For the ScN film grown at 1000°C in the growth-temperature series, the room-temperature
+      cross-plane thermal conductivity is 10.3 W m^-1 K^-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 10.3 ''W m−1 K−1'': ''m−1''
+      is not defined in the unit registry'
+    quotes:
+    - the room-temperature cross-plane thermal conductivity increases systematically with growth temperature,
+      from 1.5 W m−1 K−1 (bounds 1.2–1.7 W m−1 K−1) for the film grown at 200 ◦C to 10.3 W m−1 K−1 (9.2–11.4
+      W m−1 K−1) at 1000 ◦C
+    - ScN growth-temperature series
+    - at 1000 ◦C
+    - room-temperature cross-plane thermal conductivity
+  - statement: For structurally perfect 200 nm ScN films at 300 K, calculations yield a cross-plane thermal
+      conductivity of 22.8 W m^-1 K^-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 22.8 ''Wm−1 K−1'': ''Wm−1''
+      is not defined in the unit registry'
+    quotes:
+    - Calculations for structurally perfect films, which differ from bulk ScN only through the thickness
+      suppression of Eq. (11), yield 22.8 and 25.7 Wm−1 K−1 at 300 K for 200 and 500 nm, respectively
+      (Figure S1).
+    - structurally perfect films
+    - for 200 and 500 nm, respectively
+    - at 300 K
+  - statement: For structurally perfect 500 nm ScN films at 300 K, calculations yield a cross-plane thermal
+      conductivity of 25.7 W m^-1 K^-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 25.7 ''Wm−1 K−1'': ''Wm−1''
+      is not defined in the unit registry'
+    quotes:
+    - Calculations for structurally perfect films, which differ from bulk ScN only through the thickness
+      suppression of Eq. (11), yield 22.8 and 25.7 Wm−1 K−1 at 300 K for 200 and 500 nm, respectively
+      (Figure S1).
+    - structurally perfect films
+    - for 200 and 500 nm, respectively
+    - at 300 K
+  - statement: Calculations for bulk ScN with three- and four-phonon scattering at 300 K yield a thermal
+      conductivity of 28.8 W m^-1 K^-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 28.8 ''Wm−1 K−1'': ''Wm−1''
+      is not defined in the unit registry'
+    quotes:
+    - At 300K, bulk ScN reaches 28.8Wm−1 K−1, compared with 33.8Wm−1 K−1 with three-phonon scattering
+      only, and four-phonon scattering lowers the bulk value by 2.5, 15 and 24% at 100, 300 and 500K.
+    - Figure S1 shows the calculated thermal conductivity of bulk ScN and the cross-plane thermal conductivity
+      of 500 and 200nm ScN films, obtained from the full iterative solution of the phonon Boltzmann transport
+      equation with three- and four-p
+    - bulk ScN reaches 28.8Wm−1 K−1
+    - At 300K
+  - statement: At room temperature, the measured thermal conductivity of the 85 nm PAMBE ScN film grown
+      at 1000°C is 12.3 W m^-1 K^-1.
+    reason: 'unit conversion refused: thermal_conductivity: could not parse 12.3 ''Wm−1 K−1'': ''Wm−1''
+      is not defined in the unit registry'
+    quotes:
+    - This work PAMBE Al2O3(0001) 1000 85 12.3
+    - the 85 nm film was measured at room temperature only.
+    - 'Table S1: Comparison of reported room-temperature thermal conductivity values for ScN films and
+      bulk-like ScN references.'
+  tokens:
+    input: 25481
+    output: 3756
+  fetched_chars: 78189

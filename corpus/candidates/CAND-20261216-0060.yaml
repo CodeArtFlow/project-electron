@@ -28,6 +28,32 @@ id: CAND-20261216-0060
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 1 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The critical disorder strength w0 is 1.758 for the time photonic crystal model at m = m0
+      = 1.025.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''By configuring
+      the parameters of ݐ̅ = 1 fs, ݊ଵ = 2 and ݊ଶ = 2.05 with '''
+    quotes:
+    - By configuring the parameters of ݐ̅ = 1 fs, ݊ଵ = 2 and ݊ଶ = 2.05 with ݉= ݉଴ = 1.025, we design a
+      pristine chiral-symmetric TPC that exhibits a trivial topological phase [see Fig. 1(b)].
+    - As illustrated in Fig. 1(f), for our TPC model with ݉= ݉଴ , the corresponding ߉ (see purple-dashed
+      line) diverges at a critical disorder strength of ݓ଴ = 1.758 (see green-dashed line), implying a
+      topological phase transition appearing at ݓ଴
+    - Our calculation of the phase diagram clearly reflects the appearance of band inversion of momentum
+      bandgap when the disorder is sufficiently strong relative to the refractive index contrast of the
+      TPC.
+    - ݉= ݉଴ = 1.025
+  tokens:
+    input: 11954
+    output: 715
+  fetched_chars: 31067

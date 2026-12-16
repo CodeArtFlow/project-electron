@@ -1,0 +1,113 @@
+id: SRC-00588
+title: A versatile meta-optical vision sensor for efficient perception
+doi: null
+arxiv_id: 2612.22124v1
+url: https://arxiv.org/abs/2612.22124v1
+venue_id: arxiv_api
+authors:
+- name: Danlin Xu
+  affiliation: null
+  corresponding: null
+- name: Yuchen Ma
+  affiliation: null
+  corresponding: null
+- name: Haoyu Yue
+  affiliation: null
+  corresponding: null
+- name: Wenyang Hu
+  affiliation: null
+  corresponding: null
+- name: Guangzhou Geng
+  affiliation: null
+  corresponding: null
+- name: Baogang Quan
+  affiliation: null
+  corresponding: null
+- name: Yunhui Gao
+  affiliation: null
+  corresponding: null
+- name: Liangcai Cao
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-14'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (56,061 characters, 23 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.22124v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“MOVS achieves action recognition accuracies of 96.4% in simulation and 94.5% experimentally.”
+
+  “evaluated on 1,000 test sequences of the Weizmann dataset.”
+
+  “MOVS achieves action recognition accuracies”
+
+  “MOVS achieves an energy efficiency of up to 4.32 TOPS/W”
+
+  “MOVS achieves an energy efficiency”
+
+  “MOVS requires 0.83 s and 0.037 kJ per epoch”
+
+  “we compare the training time and energy consumption of MOVS with those of two task-optimized optical
+  convolution methods on the CPU”'
+method_summary: '“The metasurface was fabricated on a 500-µm-thick silicon dioxide substrate. First, a
+  600-nm-thick silicon layer was deposited on the substrate by plasma-enhanced chemical vapor deposition
+  (PECVD). Then, a 400-nm-thick layer of polymethyl methacrylate (PMMA) electron-beam resist was spin-coated
+  onto the silicon layer, followed by a layer of AR-PC 5092.02 conductive resist.”
+
+  “Model training and testing were performed on a computing platform equipped with an Intel Core i7-14650HX
+  processor.”'
+limitations: “In cascaded metasurface architectures, using separate layers for imaging and kernel encoding
+  requires precise interlayer alignment and spacing control [41, 42]. In single-metasurface designs, encoding
+  signed kernels in separate positive and negative channels requires careful channel matching and electronic
+  subtraction of the corresponding outputs [43, 44].”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15177
+    output: 1994
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: MOVS achieved an experimental classification accuracy of 97.1% on the MNIST dataset.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''demonstrate
+      experimental classification accuracies of 97.1% for the MN'''
+    quotes:
+    - demonstrate experimental classification accuracies of 97.1% for the MNIST dataset
+    - 97.1% for the MNIST dataset
+    - MOVS-based classification of MNIST
+  - statement: MOVS achieved an experimental classification accuracy of 86.25% on the Fashion-MNIST dataset.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''86.25% for
+      the Fashion-MNIST dataset.'''
+    quotes:
+    - 86.25% for the Fashion-MNIST dataset.
+    - MOVS-based classification
+  - statement: MOVS reduces CPU inference latency by a factor of approximately 1,237x relative to a fully
+      digital implementation per image for target classification.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Offloading
+      feature extraction to the metasurface there-fore reduces bo'''
+    quotes:
+    - Offloading feature extraction to the metasurface there-fore reduces both inference latency and energy
+      consumption by approximately 1,237× and 2,234×, respectively.
+    - During inference on the CPU, the MOVS electronic backend processes each image in 0.06 ms and consumes
+      1.45 mJ.
+    - MNIST classification accuracy
+    - During inference on the CPU
+  - statement: MOVS achieves an estimated computing speed of 20.69 TOPS.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The estimated
+      computing speed and energy efficiency reach 20.69 tera-o'''
+    quotes:
+    - The estimated computing speed and energy efficiency reach 20.69 tera-operations per sec-ond (TOPS)
+      and 4.32 tera-operations per second per watt (TOPS/W), respectively
+    - reaches 20.69 TOPS for the classification task.
+    - The computing speed of MOVS
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 3, projected:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

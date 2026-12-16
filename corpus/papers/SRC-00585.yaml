@@ -1,0 +1,72 @@
+id: SRC-00585
+title: Control of Dirac electron beam width by a triangular magnetic insulator
+doi: null
+arxiv_id: 2612.23583v1
+url: https://arxiv.org/abs/2612.23583v1
+venue_id: arxiv_api
+authors:
+- name: Can Yesilyurt
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (12,659 characters, 3 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23583v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“In R+ the mean magnetization is 0.895𝑀𝑠 at 136.37◦ from +𝑥, nearly along the hypotenuse (136.27◦).”
+
+  “In R+ the mean magnetization is 0.895𝑀𝑠”
+
+  “We minimize the exchange, demagnetizing, and Zeeman energies17 by conjugate gradients in OOMMF2.1a0.18”
+
+  “In time-dependent Dirac simulations, the ratio of the larger to the smaller rms beam width at a fixed
+  detector increases from 1.36 to 2.10 as the carrier energy decreases.”'
+method_summary: '“We minimize the exchange, demagnetizing, and Zeeman energies17 by conjugate gradients
+  in OOMMF2.1a0.18”
+
+  “We test Eq. (4) by propagating wave packets in two equally populated valleys 𝜉 = ±1”'
+limitations: “Predicting conductance requires a reservoir injection model. A specific device would also
+  require measured film parameters and an assessment of disorder, proximity exchange, and thermal stability.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 6875
+    output: 1420
+  claims_accepted: 2
+  claims_rejected: 3
+  rejected:
+  - statement: At a reference energy of 25 meV, the rms detector width for R+ is 152 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''(a) R+ ·
+      152 nm'''
+    quotes:
+    - Propagation at the reference energy 𝐸0 = 25 meV.
+    - (a) R+ · 152 nm
+    - We test Eq. (4) by propagating wave packets in two equally populated valleys 𝜉 = ±1
+    - 𝐸0 = 25 meV
+  - statement: At a reference energy of 25 meV, the rms detector width for zero magnetic field is 230
+      nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''(b) Bz =
+      0 · 230 nm'''
+    quotes:
+    - Propagation at the reference energy 𝐸0 = 25 meV.
+    - (b) Bz = 0 · 230 nm
+    - We test Eq. (4) by propagating wave packets in two equally populated valleys 𝜉 = ±1
+    - 𝐸0 = 25 meV
+  - statement: At a reference energy of 25 meV, the rms detector width for R- is 293 nm.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''(c) R− ·
+      293 nm'''
+    quotes:
+    - Propagation at the reference energy 𝐸0 = 25 meV.
+    - (c) R− · 293 nm
+    - We test Eq. (4) by propagating wave packets in two equally populated valleys 𝜉 = ±1
+    - 𝐸0 = 25 meV
+corrections: []

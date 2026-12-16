@@ -1,0 +1,60 @@
+id: SRC-00586
+title: Overcoming the single-mode throughput limit in chip-based spectrometers
+doi: null
+arxiv_id: 2612.23600v1
+url: https://arxiv.org/abs/2612.23600v1
+venue_id: arxiv_api
+authors:
+- name: Karl Johnson
+  affiliation: null
+  corresponding: null
+- name: Noah A. Rubin
+  affiliation: null
+  corresponding: null
+- name: Yeshaiahu Fainman
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-15'
+retrieved_date: '2026-12-16'
+access: full_text
+read_scope: Automated reading. The full PDF text (36,100 characters, 8 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.23600v1 on
+  2026-12-16. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The FTS consists of a balanced Mach-Zehnder interferometer with 3 cm long spiral waveguides
+  in each arm that can be separately tuned using integrated heaters.”
+
+  “spiral waveguides in each arm”
+
+  “balanced Mach-Zehnder interferometer”'
+method_summary: “For the experimental demonstrations here, we use a thermally tuned silicon photonic Fourier
+  transform spectrometer (FTS) to modulate the broadband light emitted by a superluminescent diode (SLD;
+  Thorlabs S5FC1005S).”
+limitations: “there are also notable exceptions which are either nonlinear (e.g., fluorescence and Raman
+  scattering) or non-scalar (e.g., polarization-dependent processes). Consequently, the results obtained
+  with source modulation and detector modulation in those cases are fundamentally different.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 10673
+    output: 981
+  claims_accepted: 1
+  claims_rejected: 1
+  rejected:
+  - statement: For a dataset of 1106 images at 450 × 450 pixel resolution, the reconstruction runtime
+      is between 10 and 30 seconds on an AMD Ryzen 3 3200G desktop computer CPU
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - For a dataset of 1106 images with a 450 × 450 pixel resolution, the runtime of the reconstruction
+      is approximately 10–30 seconds on a standard desktop computer CPU (AMD Ryzen 3 3200G).
+    - (AMD Ryzen 3 3200G)
+    - 450 × 450 pixel resolution
+    - dataset of 1106 images
+corrections: []

@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-15.
+Topic code `DEV`. Last reviewed 2026-12-16.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -503,6 +503,14 @@ Topic code `DEV`. Last reviewed 2026-12-15.
   - `CLM-DEV-0183` · dataset Free Spoken Digit Dataset (FSDD), encoding baseline encoding (8 channels, 8 time bins, write grouping g = 4, bursts along time, Tr = 50 µs, Tw = 20 µs) · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00571
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- In R+ remanent state, the mean magnetization is 0.895 Ms.
+  - `CLM-DEV-0184` · remanent_state R+ · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00585
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- In time-dependent Dirac simulations, the ratio of the larger to the smaller rms beam width at a fixed detector increases from 1.36 to 2.10 as carrier energy decreases.
+  - `CLM-DEV-0185` · grade B · credibility unknown · simulated · as of 2026-12-15
+  - sources: SRC-00585
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -863,6 +871,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 180
-- grades: {'B': 180}
-- distinct sources: 68
+- claims: 182
+- grades: {'B': 182}
+- distinct sources: 69

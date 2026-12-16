@@ -24,6 +24,76 @@ id: CAND-20261216-0151
 harvested_date: '2026-12-16'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-16'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The FUSED foundation model achieves a mean band MAE of 1.53 meV on the equilibrium bilayer
+      frames evaluated by 1S-NSCF.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''meV'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a uni'
+    quotes:
+    - On the equilibrium frames, the predicted densities yield a band MAE of 1.53 meV (median 0.86 meV)
+      within a 6 eV window centered at the Fermi level, and a total-energy error of 0.60 meV/atom (median
+      0.14 meV/atom).
+    - On the equilibrium frames, the predicted densities yield a band MAE of 1.53 meV
+    - Both are evaluated by 1S-NSCF from ninj
+  - statement: Across 1442 moiré supercells, the FUSED foundation model achieves a mean band MAE of 1.85
+      meV compared to the self-consistent reference.
+    reason: the statement contains the number 1442, which none of its quotes contain
+    quotes:
+    - The median band MAE is 1.23 meV and the mean is 1.85 meV (Table I).
+    - This gives 1442 moir´e supercells of 444 materials (Methods), for which we compare the 1S-sparse
+      bands with the self-consistent solution, using the 80 bands nearest the gap (Methods). The median
+      band MAE is 1.23 meV and the mean is 1.85 meV
+    - This gives 1442 moir´e supercells of 444 materials (Methods)
+    - for which we compare the 1S-sparse bands with the self-consistent solution
+  - statement: The model training set compresses the electron density to approximately 6 kB per atom.
+    reason: 'unit conversion refused: transistor_density: cannot convert 6.0 kB to 1/m^2 - Cannot convert
+      from ''kilobyte'' (dimensionless) to ''1 / meter ** 2'' (1 / [length] ** 2). A dimensional misma'
+    quotes:
+    - This basis compresses the density to approximately 6 kB per atom, so that the training set of 67k
+      fully relativistic bilayer unit cells occupies 4.6 GB.
+    - This basis compresses the density to approximately 6 kB per atom
+  - statement: For a 632-atom PbSe/MoTe2 misfit cell, the SCF-warm calculation converges in 16 iterations.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''For a 632-atom
+      PbSe/MoTe2 misfit cell, with the same input, hardware ('''
+    quotes:
+    - For a 632-atom PbSe/MoTe2 misfit cell, with the same input, hardware (512 CPU cores) and threshold
+      (u < 10−6), SCF-warm converges in 16 iterations, while SCF-cold remains unconverged even after 100
+      iterations (Fig. 4a).
+    - For a 632-atom PbSe/MoTe2 misfit cell, with the same input, hardware (512 CPU cores) and threshold
+      (u < 10−6), SCF-warm converges in 16 iterations
+    - For a 632-atom PbSe/MoTe2 misfit cell
+    - SCF-warm converges in 16 iterations
+  - statement: One self-consistent iteration for twisted MoTe2 with 1626 atoms takes 911 seconds on a
+      single NVIDIA H100 GPU.
+    reason: the statement contains the number 00, which none of its quotes contain
+    quotes:
+    - For twisted MoTe2 with 1626 atoms, one self-consistent step takes 3346 s on 512 CPU cores and 911
+      s on one NVIDIA H100 GPU.
+    - For twisted MoTe2 with 1626 atoms
+    - one NVIDIA H100 GPU
+  - statement: Evaluating the eigenvalue near the Fermi level for a 182 880-atom nanoribbon using 1S-sparse
+      takes 1317 seconds on 4608 cores.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - With a distributed solver on 4608 cores, the same computation takes 1317 s, and a system of 304
+      800 atoms (12.8 million basis functions) takes 2371 s.
+    - For a nanoribbon of 182 880 atoms (7.7 million basis functions), computing the eigenvalue near the
+      Fermi level takes 6936 s on 128 cores, with a peak memory of 2.1 TiB. With a distributed solver
+      on 4608 cores, the same computation takes 131
+    - For a nanoribbon of 182 880 atoms
+    - With a distributed solver on 4608 cores
+  tokens:
+    input: 16825
+    output: 2618
+  fetched_chars: 49031
