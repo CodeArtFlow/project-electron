@@ -24,6 +24,60 @@ id: CAND-20261217-0125
 harvested_date: '2026-12-17'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-17'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The SEED-evolved Design 1 (Stride + Triangel L2) achieves a geometric mean IPC speedup
+      of 9.23% over its initial SOTA prefetching system design on SPEC CPU2006.
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 1 Stride Triangel L2 ✓ ✓ +9.23% +0.48% +7.76% +5.80%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  - statement: The SEED-evolved Design 2 (Berti + NoPF L1D) achieves a geometric mean IPC speedup of 16.58%
+      over its initial SOTA prefetching system design on SPEC CPU2006.
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 2 Berti NoPF L1D ✓ ✓ ✓ ✓ +16.58% +9.80% +16.88% +14.41%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  - statement: The SEED-evolved Design 3 (BertiGO + NoPF L1D) achieves a geometric mean IPC speedup of
+      19.87% over its initial SOTA prefetching system design on SPEC CPU2006.
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 3 BertiGO NoPF L1D ✓ ✓ ✓ ✓ +19.87% +13.98% +16.58% +16.75%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  - statement: The SEED-evolved Design 4 (BertiGO + Pythia L1D) achieves a geometric mean IPC speedup
+      of 12.46% over its initial SOTA prefetching system design on SPEC CPU2006
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 4 BertiGO Pythia L1D ✓ ✓ ✓ ✓ +12.46% +6.56% +3.65% +7.36%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  - statement: The SEED-evolved Design 5 (Alecto + Triangel L2) achieves a geometric mean IPC speedup
+      of 7.74% over its initial SOTA prefetching system design on SPEC CPU2006.
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 5 Alecto Triangel L2 ✓ ✓ ✓ ✓ +7.74% +3.52% +1.52% +4.15%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  - statement: 'The SEED-evolved Design 6 (Alecto + Triangel L2 -> L1D) achieves a geometric mean IPC
+      speedup of 11.05% over its initial SOTA prefetching system design on SPEC '
+    reason: the statement contains the number 006, which none of its quotes contain
+    quotes:
+    - 6 Alecto Triangel L2 → L1D ✓ ✓ ✓ ✓ +11.05% +5.39% +1.08% +5.65%
+    - We use gem5 [23] to evaluate the initial and evolved prefetcher designs.
+    - SPEC06 SPEC17 GAP Geomean
+  tokens:
+    input: 14779
+    output: 3171
+  fetched_chars: 46290

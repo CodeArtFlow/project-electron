@@ -1,0 +1,132 @@
+id: SRC-00598
+title: 'Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public
+  Leaderboard'
+doi: null
+arxiv_id: 2612.26400v1
+url: https://arxiv.org/abs/2612.26400v1
+venue_id: arxiv_api
+authors:
+- name: Deepak Panigrahy
+  affiliation: null
+  corresponding: null
+- name: Sirisha Kota
+  affiliation: null
+  corresponding: null
+- name: Alex Flesher
+  affiliation: null
+  corresponding: null
+- name: Aakash Tyagi
+  affiliation: null
+  corresponding: null
+- name: David Kebo Houngninou
+  affiliation: null
+  corresponding: null
+- name: Rabi Mahapatra
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-16'
+retrieved_date: '2026-12-17'
+access: full_text
+read_scope: Automated reading. The full PDF text (54,674 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.26400v1 on
+  2026-12-17. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Qwen3 30B A3B FP8 had the lowest single-call package EpSG (760 J)”
+
+  “Qwen3 30B A3B 2507 FP8 46 / 46 46 / 42 28 / 28 18 / 20 654 / 4,114 654 / 4,506 760 / 3,523 1,100 /
+  5,100”
+
+  “All rows use vLLM unless marked SGLang.”
+
+  “Our measurements of 1,655 AI goals on the GN100 show why these questions matter.”'
+method_summary: '“We developed the Agentic LLM Energy Measurement System (A-LEMS), which records all fifteen
+  over every attempt at an AI goal, and used it to build GB10Bench: 1,655 goals on one GB10 system, including
+  a main campaign of 1,361 goals spanning 57 tasks and 6 models, run as single calls and as agents on
+  two serving engines.”
+
+  “All experiments ran on one Acer Veriton GN100, a GB10 system with 128 GB of shared memory.”
+
+  “We use four cumulative energy counters for the package, GPU and two CPU clusters, and sample ten power
+  rails about every 100 ms. NVIDIA’s Data Center GPU Manager (DCGM) supplies a separate cumulative GPU
+  energy reading”'
+limitations: '“For 7 tasks, a configuration fault gave the agents no tools; their 83 agent goals in the
+  main campaign are kept and flagged.”
+
+  “The coefficients in Eq. (4) were fitted to measurements on this system and have yet to be evaluated
+  on other GB10 systems.”
+
+  “Agreement between readings weakens on windows shorter than a second”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18862
+    output: 2742
+  claims_accepted: 1
+  claims_rejected: 6
+  rejected:
+  - statement: The median difference between the energy from the SOC PKG rail and the package counter
+      fell to 0.06% for attempt durations of 16 s or longer.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The median
+      difference fell from 7.2% for attempts shorter than half a '''
+    quotes:
+    - The median difference between the chip rail and the package counter fell from 7.2% for attempts
+      shorter than half a second to 0.06% for attempts lasting at least 16 s.
+    - The median difference fell from 7.2% for attempts shorter than half a second to 1.7% at 1 to 2 s,
+      0.42% at 4 to 8 s, and 0.06% at 16 s or longer (Fig. 4B).
+    - Our measurements of 1,655 AI goals on the GN100 show why these questions matter.
+    - attempts lasting at least 16 s
+  - statement: On Goal 1645, DCGM reported 3,063 J of energy for the GPU.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''GPU through
+      DCGM 3,063 J'''
+    quotes:
+    - For one goal, reported energy ranged from 3,063 J for the GPU, as measured by NVIDIA’s DCGM, to
+      9,757 J at the board input.
+    - GPU through DCGM 3,063 J
+    - Our measurements of 1,655 AI goals on the GN100 show why these questions matter.
+    - Goal 1645
+  - statement: On Goal 1645, reported energy reached 9,757 J at the internal board input.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Internal
+      board input 9,757 J'''
+    quotes:
+    - For one goal, reported energy ranged from 3,063 J for the GPU, as measured by NVIDIA’s DCGM, to
+      9,757 J at the board input.
+    - Internal board input 9,757 J
+    - Our measurements of 1,655 AI goals on the GN100 show why these questions matter.
+    - Goal 1645
+  - statement: Across tested configurations, NVIDIA's DCGM reported between 78.5% and 80.2% of the energy
+      recorded by the firmware GPU counter.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - Even for the GPU alone, NVIDIA’s Data Center GPU Manager (DCGM) reported 78.5 to 80.2% of the energy
+      recorded by the firmware GPU counter across configurations.
+    - 78.5–80.2% of GPU counter energy
+    - Our measurements of 1,655 AI goals on the GN100 show why these questions matter.
+    - DCGM reported 78.5 to 80.2% of the energy recorded by the firmware GPU counter
+  - statement: Under steady load, the firmware GPU counter registered a mean power of 55.9 W.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Load 55.9 42.1 13.7 0.754 1.000
+    - we ran a steady 60 s GPU load after the campaign and read DCGM 4.7.1 (field 156, updated every 100
+      ms), NVIDIA’s NVML energy counter and the firmware counter at the same instants.
+    - Load
+    - Counter
+  - statement: Under steady load, NVML registered a mean power of 42.1 W.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Load 55.9 42.1 13.7 0.754 1.000
+    - we ran a steady 60 s GPU load after the campaign and read DCGM 4.7.1 (field 156, updated every 100
+      ms), NVIDIA’s NVML energy counter and the firmware counter at the same instants.
+    - Load
+    - NVML
+corrections: []

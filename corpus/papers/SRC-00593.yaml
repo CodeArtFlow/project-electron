@@ -1,0 +1,101 @@
+id: SRC-00593
+title: Multidimensional and Anharmonic Effects on Carrier Capture Rates at Point Defects
+doi: null
+arxiv_id: 2612.25929v1
+url: https://arxiv.org/abs/2612.25929v1
+venue_id: arxiv_api
+authors:
+- name: Akilan Sankaran
+  affiliation: null
+  corresponding: null
+- name: Normand A. Modine
+  affiliation: null
+  corresponding: null
+- name: Stephen R. Lee
+  affiliation: null
+  corresponding: null
+- name: William R. Wampler
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-16'
+retrieved_date: '2026-12-17'
+access: full_text
+read_scope: Automated reading. The full PDF text (95,417 characters, 24 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.25929v1 on
+  2026-12-17. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The straight path to the ground state crosses at 0.538 eV, while Q∗ lies on the path connecting
+  the C3v-minimum to the bipolaron at 47 meV, a reduction of 0.49 eV (Fig. 4).”
+
+  “CdTe:VCd on the plane of the straight paths of Ref. [36] to the Te dimer (Q∥) and the bipolaron (Q⊥).”
+
+  “The DFT energies from Ref. [36] along each path then lie on the axes of this plane; we interpolate
+  the surfaces between them (Supplemental Material [44]).”'
+method_summary: '“First-principles treatments of Cp harnessing density functional theory (DFT) are now
+  in widespread use [13, 27, 32, 33].”
+
+  “The DFT energies from Ref. [36] along each path then lie on the axes of this plane; we interpolate
+  the surfaces between them (Supplemental Material [44]).”'
+limitations: “This method compromises accuracy in fits above T = 3000 K due to numerical instability in
+  the interpolants; the approach of Sec. S2, which is free of interpolation, is more stable for such regimes.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 36747
+    output: 2721
+  claims_accepted: 2
+  claims_rejected: 4
+  rejected:
+  - statement: The energy barrier reduction of 0.49 eV for CdTe:VCd increases the hole-capture rate by
+      a factor of 1.8 * 10^8 at 300 K.
+    reason: the statement contains the number 0.49, which none of its quotes contain
+    quotes:
+    - At 300 K, this reduction raises the rate by e∆EB/kBT = 1.8 · 108, partly offset by the coupling
+      g·(Q∗−Q0) at Q∗, so that the rate exceeds that of the straight path by 2.4·107, and by over 105
+      throughout 100–400 K; Eq. (8) reproduces these e
+    - The DFT energies from Ref. [36] along each path then lie on the axes of this plane; we interpolate
+      the surfaces between them (Supplemental Material [44]).
+    - 'Application to CdTe : VCd.'
+  - statement: Including electron-phonon coupling offsets, the carrier capture rate for CdTe:VCd exceeds
+      that of the straight path by 2.4 * 10^7 at 300 K.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - At 300 K, this reduction raises the rate by e∆EB/kBT = 1.8 · 108, partly offset by the coupling
+      g·(Q∗−Q0) at Q∗, so that the rate exceeds that of the straight path by 2.4·107, and by over 105
+      throughout 100–400 K; Eq. (8) reproduces these e
+    - The DFT energies from Ref. [36] along each path then lie on the axes of this plane; we interpolate
+      the surfaces between them (Supplemental Material [44]).
+    - 'Application to CdTe : VCd.'
+  - statement: The angle theta between the displacements towards the dimer and bipolaron paths for CdTe:VCd
+      is 89.7 degrees across all C3v-symmetries.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''cos θ = ∆QD
+      · ∆QB |∆QD||∆QB| = ∑a ma uD a · uB a |∆QD||∆QB| , (19) whi'''
+    quotes:
+    - cos θ = ∆QD · ∆QB |∆QD||∆QB| = ∑a ma uD a · uB a |∆QD||∆QB| , (19) which gives θ = 89.7◦ across
+      all C3v-symmetries, since the two products relax largely disjoint sets of atoms.
+    - The DFT energies from Ref. [36] along each path then lie on the axes of this plane; we interpolate
+      the surfaces between them (Supplemental Material [44]).
+    - 'Application to CdTe : VCd.'
+    - which gives θ = 89.7◦ across all C3v-symmetries, since the two products relax largely disjoint sets
+      of atoms.
+  - statement: The metastable C2v bipolaron in CdTe:VCd converts thermally to the Te-dimer ground state
+      over an energy barrier of at most 0.30 eV.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Ref. [36]
+      treats each process as a separate one-dimensional straight-l'''
+    quotes:
+    - Ref. [36] treats each process as a separate one-dimensional straight-line path under hybrid-functional
+      DFT; since the bipolaron converts thermally to the dimer over a barrier of at most 0.30 eV, the
+      bipolaron route sets the hole-capture rat
+    - Ref. [36] treats each process as a separate one-dimensional straight-line path under hybrid-functional
+      DFT
+    - 'Application to CdTe : VCd.'
+    - since the bipolaron converts thermally to the dimer over a barrier of at most 0.30 eV, the bipolaron
+      route sets the hole-capture rate sequentially.
+corrections: []

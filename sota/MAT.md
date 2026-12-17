@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-16.
+Topic code `MAT`. Last reviewed 2026-12-17.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -437,6 +437,43 @@ Topic code `MAT`. Last reviewed 2026-12-16.
   - `CLM-MAT-0572` · measurement_method photothermal-deflection spectroscopy · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00573
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **-0.000161019 fJ** — Relative to MgO, the RS-ZnO center shifts by -1.005 eV at the explicit MgO/alloy interface in the SQS-BGC calculation.
+  - `CLM-MAT-0584` · material RS-ZnO relative to MgO, interface_type explicit interface · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0207, CFL-0208 — see the open register
+- **-8.49154e-06 fJ** — The shift of the RS-ZnO center relative to MgO in the coherent bulk core-reference model is -0.053 eV.
+  - `CLM-MAT-0585` · model coherent bulk core-reference model · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **-0.000152527 fJ** — The difference between the explicit interface and the coherent bulk core-reference center shift identifies an effective interface lineup of -0.952 eV.
+  - `CLM-MAT-0586` · lineup_type effective interface lineup · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.000232316 fJ** — With empirical rocksalt gaps, the coherent MgO/RS-ZnO interface yields a valence-band offset of +1.45 eV.
+  - `CLM-MAT-0587` · material RS-ZnO relative to MgO · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0207, CFL-0209 — see the open register
+- **-0.000554353 fJ** — With empirical rocksalt gaps, the coherent MgO/RS-ZnO interface yields a conduction-band offset of -3.46 eV.
+  - `CLM-MAT-0588` · band_edge conduction-band offset, material RS-ZnO relative to MgO · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0208, CFL-0209 — see the open register
+- **-2.85187e-05 fJ** — Independently relaxed bulk models using branch-point reference give a center shift of -0.178 eV at RS-ZnO relative to MgO.
+  - `CLM-MAT-0589` · reference branch-point reference · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00591
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **7.53023e-06 fJ** — The minimum-crossing point on the multidimensional potential energy surface for CdTe:VCd reduces the energy barrier to 47 meV compared to 0.538 eV on the straight path.
+  - `CLM-MAT-0590` · material CdTe:VCd · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00593
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0210 — see the open register
+- **8.61971e-05 fJ** — On the straight path to the ground state for CdTe:VCd, the potential energy surface crossing occurs at 0.538 eV.
+  - `CLM-MAT-0591` · material CdTe:VCd, path straight path to the ground state · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00593
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0210 — see the open register
 
 ### frequency
 
@@ -1875,6 +1912,22 @@ Topic code `MAT`. Last reviewed 2026-12-16.
   - `CLM-MAT-0571` · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00573
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The calculated energy difference between the lowest dipole-allowed direct transition and the fundamental band gap for CeNbN3 is 84.39 meV.
+  - `CLM-MAT-0592` · material CeNbN3 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00594
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The calculated energy difference between the lowest dipole-allowed direct transition and the fundamental band gap for LaWN3 is 283.14 meV.
+  - `CLM-MAT-0593` · material LaWN3 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00594
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- CeTaN3 is calculated to have a CBM of −6.16 eV relative to the vacuum level.
+  - `CLM-MAT-0594` · material CeTaN3 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00594
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- CeTaN3 is calculated to have a VBM of −7.30 eV relative to the vacuum level.
+  - `CLM-MAT-0595` · material CeTaN3 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00594
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2478,6 +2531,14 @@ Topic code `MAT`. Last reviewed 2026-12-16.
   - `CLM-MAT-0577` · instrument WITec Raman microscope · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00575
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.83 um** — DFT screening found that BeCu in space group Pm-3m achieves a maximum FOMLSP of 9.94 at a wavelength of 0.83 µm.
+  - `CLM-MAT-0596` · material BeCu, max_fom_lsp 9.94 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00596
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **12.92 um** — First-principles evaluation identifies TeAs in space group Fm-3m with a maximum FOMSPP of 5953.59 at 12.92 µm wavelength.
+  - `CLM-MAT-0597` · material TeAs, max_fom_spp 5953.59 · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00596
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ## Live contradictions in this layer
 
@@ -2738,9 +2799,21 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0197` — energy: _unexamined; classification pending_
   - claims: CLM-MAT-0556, CLM-MAT-0559
   - missing data: `not yet named`
+- `CFL-0207` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0584, CLM-MAT-0587
+  - missing data: `not yet named`
+- `CFL-0208` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0584, CLM-MAT-0588
+  - missing data: `not yet named`
+- `CFL-0209` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0587, CLM-MAT-0588
+  - missing data: `not yet named`
+- `CFL-0210` — energy: _unexamined; classification pending_
+  - claims: CLM-MAT-0590, CLM-MAT-0591
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 583
-- grades: {'B': 583}
-- distinct sources: 203
+- claims: 597
+- grades: {'B': 597}
+- distinct sources: 207

@@ -32,6 +32,45 @@ id: CAND-20261217-0122
 harvested_date: '2026-12-17'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-17'
+  reason: the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: An air-side topological phase transition occurs near DC = 0.553 along M = 0.10 where four
+      C points merge at Γ.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''DC'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Along M = 0.10, increasing DC crosses the air-side boundary from (+1,−1) to (−1,−1) as four − 1
+      2 C points merge at Γ near DC = 0.553 [Fig. 2(e)].
+    - Simulated topological phase map versus duty cycle DC and taper M.
+  - statement: Along DC = 0.50, an air-side phase transition occurs near M = -0.071.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''M'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - Along DC = 0.50, increasing M crosses the air- and substrate-side boundaries sequentially, first
+      via a + 1 2 air-side quartet near M = −0.071 and then via the substrate-side quartet tracked in
+      Fig. 2(f) near M = 0.0059.
+    - Simulated topological phase map versus duty cycle DC and taper M.
+  - statement: Along DC = 0.50, a substrate-side phase transition occurs near M = 0.0059.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''M'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - Along DC = 0.50, increasing M crosses the air- and substrate-side boundaries sequentially, first
+      via a + 1 2 air-side quartet near M = −0.071 and then via the substrate-side quartet tracked in
+      Fig. 2(f) near M = 0.0059.
+    - Simulated topological phase map versus duty cycle DC and taper M.
+  tokens:
+    input: 10869
+    output: 1652
+  fetched_chars: 28943

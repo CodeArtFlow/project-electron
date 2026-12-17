@@ -1,0 +1,120 @@
+id: SRC-00597
+title: Anti-dissipation by inter-magnet pumping
+doi: null
+arxiv_id: 2612.26373v1
+url: https://arxiv.org/abs/2612.26373v1
+venue_id: arxiv_api
+authors:
+- name: Kai Zhang
+  affiliation: null
+  corresponding: null
+- name: Y. X. Niu
+  affiliation: null
+  corresponding: null
+- name: Peng-Lu Zhao
+  affiliation: null
+  corresponding: null
+- name: Tianxu Zhang
+  affiliation: null
+  corresponding: null
+- name: Yang Meng
+  affiliation: null
+  corresponding: null
+- name: L. Chen
+  affiliation: null
+  corresponding: null
+- name: Hong-Wu Zhao
+  affiliation: null
+  corresponding: null
+- name: C. H. Back
+  affiliation: null
+  corresponding: null
+- name: Arne Brataas
+  affiliation: null
+  corresponding: null
+- name: Qian Niu
+  affiliation: null
+  corresponding: null
+- name: J. Li
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-16'
+retrieved_date: '2026-12-17'
+access: full_text
+read_scope: Automated reading. The full PDF text (50,837 characters, 18 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.26373v1 on
+  2026-12-17. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The larger slope corresponds to a larger 𝛼 of FiM/Cu/Pt (𝛼FiM/Cu/Pt = 0.043), compared to
+  the smaller 𝛼FiM/Cu = 0.035 of FiM/Cu.”
+
+  “Figure 2a shows the FMR spectra of FiM/Cu/Pt and FiM/Cu samples at T = 150 K (Py-aligned phase).”
+
+  “Figure 2a shows the FMR spectra of FiM/Cu/Pt and FiM/Cu samples at T = 150 K (Py-aligned phase). By
+  fitting the spectra using a derivative of a Lorentzian lineshape, we extract the FMR linewidth ∆𝐻 (Methods).”
+
+  “compared to the smaller 𝛼FiM/Cu = 0.035 of FiM/Cu.”
+
+  “𝑔eff ↑↓ is 13.8 ± 0.3 nm-2 at T = 150 K, which coincides with the reported values24,25.”
+
+  “As shown in Fig. 3b, the effective spin-mixing conductance 𝑔eff ↑↓ can be obtained by calculating 𝑉̃SP
+  (Methods).”
+
+  “In contrast, we find a significantly enhanced 𝑔eff ↑↓ of 85.8 ± 1.7 nm-2 at T = 20 K.”
+
+  “The calculations using Eqs. 7 and 8 yield the consistent 𝜆sd (𝜆sd = 8.1 ± 0.3 nm for T = 150 K and
+  𝜆sd = 10.4 ± 1.1 nm for T = 20 K).”
+
+  “As shown in Figs. 3a and 3b, the 𝑡Pt -dependent ∆𝛼 and 𝑉̃SP can be effectively described by Eqs. 7
+  and 8, which include the effect of spin backflow.”
+
+  “(𝜆sd = 8.1 ± 0.3 nm for T = 150 K and 𝜆sd = 10.4 ± 1.1 nm for T = 20 K).”'
+method_summary: '“In-plane and out-of-plane FMR measurements were carried out with a transmission coplanar
+  waveguide (CPW) and a lock-in amplifier.”
+
+  “By fitting the spectra using a derivative of a Lorentzian lineshape, we extract the FMR linewidth ∆𝐻
+  (Methods).”
+
+  “As shown in Fig. 2e, the linear FMR frequency (f) dependence of ∆𝐻 is fitted by ∆𝐻 = ∆𝐻0 + 2𝜋𝑓𝛼 𝛾eff⁄
+  to extract the damping parameter 𝛼21.”'
+limitations: '“The complete interpretation of the enhanced 𝑔eff ↑↓ requires a quantum scattering theory
+  of spin pumping, inter-magnet pumping, and transport equations for the angular momentum flow carried
+  via electrons and phonons. This is beyond the scope of this work (Supplementary Section 4)28.”
+
+  “It is noteworthy that the above interpretation is based on the hypothesis that ∆𝛼Py correlates with
+  𝛼inter . Further theoretical studies and numerical calculations are necessary to clarify the microscopic
+  mechanisms underlying this hypothesis.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18127
+    output: 2624
+  claims_accepted: 6
+  claims_rejected: 2
+  rejected:
+  - statement: At T = 150 K, the damping parameter change delta alpha between FiM/Cu/Pt and FiM/Cu is
+      0.008.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - The change in 𝛼 (∆𝛼 = 𝛼FiM/Cu/Pt − 𝛼FiM/Cu = 0.008) quantifies the spin pumping from the FiM into
+      the Pt layer.
+    - Figure 2a shows the FMR spectra of FiM/Cu/Pt and FiM/Cu samples at T = 150 K (Py-aligned phase).
+      By fitting the spectra using a derivative of a Lorentzian lineshape, we extract the FMR linewidth
+      ∆𝐻 (Methods).
+    - Figure 2a shows the FMR spectra of FiM/Cu/Pt and FiM/Cu samples at T = 150 K (Py-aligned phase).
+  - statement: At T = 20 K, the damping parameter change delta alpha is -0.019.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'measured')
+    quotes:
+    - As shown in Fig. 2f, the linear fitting yields a smaller 𝛼FiM/Cu/Pt than 𝛼FiM/Cu at T = 20 K (i.e.
+      a negative ∆𝛼 = 𝛼FiM/Cu/Pt − 𝛼FiM/Cu = −0.019).
+    - An abnormal result is observed in the FMR spectra at T = 20 K (Gd-aligned phase).
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 4, simulated:
+  2). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

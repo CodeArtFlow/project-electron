@@ -27,6 +27,78 @@ id: CAND-20261217-0116
 harvested_date: '2026-12-17'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-17'
+  reason: the verifier rejected all 6 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The neutral exciton of uncapped MoSe2 grown by MBE on hBN has a photon energy of 1657.3
+      meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - There are well defined excitonic lines of charge and neutral excitons of uncapped MoSe2 grown on
+      hBN, with energy positions of 1626.5 meV and 1657.3 meV, respectively.
+    - Low temperature photoluminescence spectrum of such a sample is shown in Figure 1.
+    - MoSe2
+    - neutral excitons
+  - statement: The charged exciton of uncapped MoSe2 grown by MBE on hBN has a photon energy of 1626.5
+      meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - There are well defined excitonic lines of charge and neutral excitons of uncapped MoSe2 grown on
+      hBN, with energy positions of 1626.5 meV and 1657.3 meV, respectively.
+    - Low temperature photoluminescence spectrum of such a sample is shown in Figure 1.
+    - MoSe2
+    - charge
+  - statement: The neutral exciton of uncapped MoSe2 on hBN exhibits a FWHM of 6.7 meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - E(X0)=1657.3 meV FWHM=6.7 meV
+    - Low temperature photoluminescence spectrum of such a sample is shown in Figure 1.
+    - MoSe2
+    - X0
+  - statement: The charged exciton CX of uncapped MoSe2 on hBN exhibits a FWHM of 6.4 meV.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - E(CX)=1626.5 meV FWHM=6.4mev
+    - Low temperature photoluminescence spectrum of such a sample is shown in Figure 1.
+    - MoSe2
+    - CX
+  - statement: The mean Raman shift of the E1A line for uncapped MoSe2 is 241.6 cm−1.
+    reason: 'unit conversion refused: frequency: could not parse 241.6 ''cm−1'': ''cm−1'' is not defined
+      in the unit registry'
+    quotes:
+    - The mean Raman shift of E1A for bare and capped MoSe2 is calculated to be 241.6 cm−1 and 241.34
+      cm−1, respectively.
+    - We perform multiple Raman measurements in different spots on the MoSe2 samples to calculate the
+      mean Raman shift in both samples.
+    - MoSe2
+    - bare
+  - statement: The mean Raman shift of the E1A line for MgSe/ZnSe capped MoSe2 is 241.34 cm−1.
+    reason: 'unit conversion refused: frequency: could not parse 241.34 ''cm−1'': ''cm−1'' is not defined
+      in the unit registry'
+    quotes:
+    - The mean Raman shift of E1A for bare and capped MoSe2 is calculated to be 241.6 cm−1 and 241.34
+      cm−1, respectively.
+    - We perform multiple Raman measurements in different spots on the MoSe2 samples to calculate the
+      mean Raman shift in both samples.
+    - MoSe2
+    - capped MoSe2
+  tokens:
+    input: 17457
+    output: 2068
+  fetched_chars: 49846

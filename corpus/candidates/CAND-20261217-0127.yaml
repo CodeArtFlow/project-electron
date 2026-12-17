@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.26028v1
 doi: null
-title: Direct current generation from near-field thermal radiation via photon-assisted
-  tunneling
+title: Direct current generation from near-field thermal radiation via photon-assisted tunneling
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-16'
@@ -28,6 +27,40 @@ id: CAND-20261217-0127
 harvested_date: '2026-12-17'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-17'
+  reason: the verifier rejected all 2 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: When a SiC emitter is used instead of a TiO2 emitter at a vacuum gap of 10 nm, the generated
+      short-circuit current density increases by approximately 7 times.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''As shown
+      in Fig. 7(a), the SiC emitter produced a short-circuit curren'''
+    quotes:
+    - As shown in Fig. 7(a), the SiC emitter produced a short-circuit current density approximately 7
+      times greater than that obtained with the TiO2 emitter at a vacuum gap of 10 nm, and the difference
+      decreased with increasing gap and became sma
+    - the SiC emitter produced a short-circuit current density approximately 7 times greater than that
+      obtained with the TiO2 emitter at a vacuum gap of 10 nm
+    - at a vacuum gap of 10 nm
+  - statement: The frequency-integrated power absorbed in the TiO2 tunnel layer is approximately 1.4 times
+      larger for the SiC emitter than for the TiO2 emitter.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''times'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a u'
+    quotes:
+    - Note that the frequency-integrated power absorbed in the tunnel layer is approximately 1.4 times
+      larger for the SiC emitter than for the TiO2 emitter, although it is smaller below approximately
+      1.3 × 1014 rad.s−1 (Fig. 7(c)).
+    - power absorbed in the TiO2 tunnel layer
+    - larger for the SiC emitter than for the TiO2 emitter
+  tokens:
+    input: 19846
+    output: 1160
+  fetched_chars: 59452

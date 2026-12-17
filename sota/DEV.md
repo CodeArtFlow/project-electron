@@ -1,6 +1,6 @@
 # Devices — state of the art
 
-Topic code `DEV`. Last reviewed 2026-12-16.
+Topic code `DEV`. Last reviewed 2026-12-17.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -159,6 +159,10 @@ Topic code `DEV`. Last reviewed 2026-12-16.
 - **500 nm** — For the drift-diffusion simulations of Figure 1, the perovskite layer thickness is 500 nm.
   - `CLM-DEV-0167` · simulation_type simplified drift-diffusion simulations of Figure 1 · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00567
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.393 nm** — The optimized in-plane lattice constant of the V2Se2O–Cr2Se2O superlattice is 3.93 Å.
+  - `CLM-DEV-0186` · parameter optimized in-plane lattice constant · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00592
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### power
@@ -511,6 +515,34 @@ Topic code `DEV`. Last reviewed 2026-12-16.
   - `CLM-DEV-0185` · grade B · credibility unknown · simulated · as of 2026-12-15
   - sources: SRC-00585
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The model parameter count fell from 10,148 to 1,510 after automated KAN modeling.
+  - `CLM-DEV-0187` · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00595
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- At T = 150 K, the extracted damping parameter alpha for the FiM/Cu/Pt sample is 0.043.
+  - `CLM-DEV-0191` · temperature 150 K, sample FiM/Cu/Pt · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- At T = 150 K, the extracted damping parameter alpha for the reference FiM/Cu sample is 0.035.
+  - `CLM-DEV-0192` · temperature 150 K, sample FiM/Cu · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- At T = 150 K, the effective spin-mixing conductance is 13.8 ± 0.3 nm-2.
+  - `CLM-DEV-0193` · temperature 150 K · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At T = 20 K, the effective spin-mixing conductance is 85.8 ± 1.7 nm-2.
+  - `CLM-DEV-0194` · temperature 20 K · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At T = 150 K, the spin diffusion length of Pt is 8.1 ± 0.3 nm.
+  - `CLM-DEV-0195` · temperature 150 K · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- At T = 20 K, the spin diffusion length of Pt is 10.4 ± 1.1 nm.
+  - `CLM-DEV-0196` · temperature 20 K · grade B · credibility unknown · simulated · as of 2026-12-16
+  - sources: SRC-00597
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -757,6 +789,18 @@ Topic code `DEV`. Last reviewed 2026-12-16.
   - `CLM-DEV-0168` · measurement_step between consecutive Vpre steps · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00567
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **9e+12 ns** — The SHARP workflow completed the compact modeling task in 2.5 h.
+  - `CLM-DEV-0188` · workflow SHARP workflow · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00595
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **5.76e+12 ns** — SHARP completed literature review, experiment planning, and data analysis for the defect extraction study in 1.6 h.
+  - `CLM-DEV-0189` · task literature review, experiment planning, and data analysis · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00595
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **2.88e+12 ns** — Literature review, planning, modeling, and analysis for the PBTI study took 0.8 h with SHARP.
+  - `CLM-DEV-0190` · task Literature review, planning, modeling, and analysis · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00595
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -871,6 +915,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 182
-- grades: {'B': 182}
-- distinct sources: 69
+- claims: 193
+- grades: {'B': 193}
+- distinct sources: 72

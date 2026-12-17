@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**55208 pair(s)** as of 2026-12-16.
+**56681 pair(s)** as of 2026-12-17.
 
 ## `area_die` (76 pair(s))
 
@@ -100,14 +100,18 @@ _and 36 more_
 
 _and 41 more_
 
-## `energy` (5273 pair(s))
+## `energy` (6115 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
 | `CLM-MAT-0328` = 1000 meV | `CLM-MAT-0413` = -1000 meV | 200% | kekule_distortion_strength=0.2 | system=square lattice |
 | `CLM-MAT-0275` = 995 meV | `CLM-MAT-0413` = -1000 meV | 200% | desorption_state=molecular | system=square lattice |
+| `CLM-MAT-0328` = 1000 meV | `CLM-MAT-0584` = -1005 meV | 200% | kekule_distortion_strength=0.2 | material=RS-ZnO relative to MgO, interface_type=explicit interface |
 | `CLM-MAT-0409` = -91.5 meV | `CLM-PROC-0031` = 91 meV | 199% | direction=In-plane | error_metric=root-mean-square deviation per formula unit |
+| `CLM-MAT-0085` = 53.3 meV | `CLM-MAT-0585` = -53 meV | 199% | material=CrSiCN4, method=PBE+SOC | model=coherent bulk core-reference model |
 | `CLM-MAT-0086` = 52.4 meV | `CLM-MAT-0405` = -51.9 meV | 199% | material=CrGeCN4, method=PBE+SOC | direction=In-plane |
+| `CLM-MAT-0275` = 995 meV | `CLM-MAT-0584` = -1005 meV | 199% | desorption_state=molecular | material=RS-ZnO relative to MgO, interface_type=explicit interface |
+| `CLM-MAT-0086` = 52.4 meV | `CLM-MAT-0585` = -53 meV | 199% | material=CrGeCN4, method=PBE+SOC | model=coherent bulk core-reference model |
 | `CLM-MAT-0472` = 135 meV | `CLM-MAT-0486` = -137 meV | 199% | excitation=lowest-energy bright exciton | heterostructure_type=Cr2O3/Fe2O3/Cr2O3 |
 | `CLM-MAT-0113` = 15.9 meV | `CLM-MAT-0408` = -15.65 meV | 198% | method=three-band nearest-neighbor exciton-geometric calculation | direction=Out-of-plane |
 | `CLM-MAT-0306` = 89.9 meV | `CLM-MAT-0409` = -91.5 meV | 198% | polarization_state=P↑ | direction=In-plane |
@@ -120,32 +124,28 @@ _and 41 more_
 | `CLM-MAT-0078` = 4810 meV | `CLM-MAT-0453` = -4640 meV | 196% | defect_complex=VAl(ON)3, model=DFT | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0291` = 2800 meV | `CLM-MAT-0414` = -2700 meV | 196% | trap_type=isolated bi-Ed | system=graphene |
 | `CLM-MAT-0405` = -51.9 meV | `CLM-MAT-0559` = 50 meV | 196% | direction=In-plane | material=GeS |
+| `CLM-MAT-0048` = 185 meV | `CLM-MAT-0589` = -178 meV | 196% | material=LiFePO4 | reference=branch-point reference |
 | `CLM-MAT-0408` = -15.65 meV | `CLM-MAT-0471` = 15 meV | 196% | direction=Out-of-plane | orbital=Nb p orbitals |
+| `CLM-MAT-0275` = 995 meV | `CLM-MAT-0586` = -952 meV | 196% | desorption_state=molecular | lineup_type=effective interface lineup |
+| `CLM-MAT-0328` = 1000 meV | `CLM-MAT-0586` = -952 meV | 195% | kekule_distortion_strength=0.2 | lineup_type=effective interface lineup |
 | `CLM-MAT-0413` = -1000 meV | `CLM-MAT-0488` = 1053 meV | 195% | system=square lattice | material=CrN, defect_type=mixed VCr-VN pairs, location=bulk |
 | `CLM-MAT-0313` = 130 meV | `CLM-MAT-0486` = -137 meV | 195% | material=SmNiO3 | heterostructure_type=Cr2O3/Fe2O3/Cr2O3 |
 | `CLM-MAT-0405` = -51.9 meV | `CLM-MAT-0548` = 49.08 meV | 195% | direction=In-plane | model=full saturation equation |
 | `CLM-MAT-0078` = 4810 meV | `CLM-MAT-0172` = -5090 meV | 194% | defect_complex=VAl(ON)3, model=DFT | material=MLBP |
+| `CLM-MAT-0559` = 50 meV | `CLM-MAT-0585` = -53 meV | 194% | material=GeS | model=coherent bulk core-reference model |
 | `CLM-MAT-0201` = 370 meV | `CLM-MAT-0490` = -346 meV | 194% | band=2.3 eV emission, impurity_content=<0.1 ppm | material=TiN, defect_type=compact 2VTi + 2VN cluster, location=surface |
 | `CLM-MAT-0077` = 4330 meV | `CLM-MAT-0453` = -4640 meV | 193% | defect_complex=VAl(ON)3 | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections |
 | `CLM-MAT-0410` = -20.27 meV | `CLM-MAT-0533` = 21.9 meV | 193% | direction=Out-of-plane | material=MoS2, state=1s-1s BX |
 | `CLM-MAT-0456` = 195 meV | `CLM-MEM-0040` = -180 meV | 192% | ligand_class=halogen-free phosphonate ligands, transition=alkyl to alkenyl, evaluation_method=MLIP-calculated | method=DFT |
 | `CLM-MAT-0410` = -20.27 meV | `CLM-MAT-0531` = 18.6 meV | 192% | direction=Out-of-plane | material=WS2, state=1s-1s BX |
+| `CLM-MAT-0456` = 195 meV | `CLM-MAT-0589` = -178 meV | 191% | ligand_class=halogen-free phosphonate ligands, transition=alkyl to alkenyl, evaluation_method=MLIP-calculated | reference=branch-point reference |
 | `CLM-MAT-0001` = 59.8 meV | `CLM-MAT-0407` = -65.9 meV | 191% | mechanism=surface polar phonon, substrate=SiO2 | direction=In-plane |
+| `CLM-MAT-0405` = -51.9 meV | `CLM-MAT-0590` = 47 meV | 191% | direction=In-plane | material=CdTe:VCd |
 | `CLM-MAT-0172` = -5090 meV | `CLM-MAT-0331` = 5630 meV | 190% | material=MLBP | phase=m-phase, temperature=300 K |
+| `CLM-MAT-0488` = 1053 meV | `CLM-MAT-0586` = -952 meV | 190% | material=CrN, defect_type=mixed VCr-VN pairs, location=bulk | lineup_type=effective interface lineup |
 | `CLM-MAT-0276` = 2994 meV | `CLM-MAT-0414` = -2700 meV | 190% | desorption_state=molecular | system=graphene |
-| `CLM-MAT-0002` = 200 meV | `CLM-MEM-0040` = -180 meV | 190% | mechanism=optical phonon | method=DFT |
-| `CLM-MAT-0200` = 200 meV | `CLM-MEM-0040` = -180 meV | 190% | band=2.3 eV emission, impurity_content=<0.1 ppm | method=DFT |
-| `CLM-MAT-0290` = 3000 meV | `CLM-MAT-0414` = -2700 meV | 190% | trap_type=isolated bi-Si3 | system=graphene |
-| `CLM-MAT-0409` = -91.5 meV | `CLM-MAT-0444` = 101.9 meV | 190% | direction=In-plane | parameter=intrinsic (bare) ZO-phonon energy E0 |
-| `CLM-MAT-0050` = 102 meV | `CLM-MAT-0409` = -91.5 meV | 190% | material=Li6PS5Cl | direction=In-plane |
-| `CLM-MAT-0294` = 1120 meV | `CLM-MAT-0413` = -1000 meV | 189% | fit_function=Eq. ( 13), experimental_data_source=Ref. [ 6] | system=square lattice |
-| `CLM-MAT-0410` = -20.27 meV | `CLM-PHOT-0171` = 18 meV | 189% | direction=Out-of-plane | doping_duration=1.5 min |
-| `CLM-MAT-0453` = -4640 meV | `CLM-MAT-0460` = 5240 meV | 189% | metric=mean campaign-best binding energy, evaluation_method=pretrained MLIP with dispersion corrections | contact_metal=Pd |
-| `CLM-MAT-0408` = -15.65 meV | `CLM-PHOT-0171` = 18 meV | 187% | direction=Out-of-plane | doping_duration=1.5 min |
-| `CLM-MAT-0001` = 59.8 meV | `CLM-MAT-0405` = -51.9 meV | 187% | mechanism=surface polar phonon, substrate=SiO2 | direction=In-plane |
-| `CLM-MAT-0290` = 3000 meV | `CLM-MAT-0455` = -3460 meV | 187% | trap_type=isolated bi-Si3 | modification=Opening the cyclohexane ring of cyclohexanesulfonic acid, evaluation_method=pretrained MLIP with dispersion corrections |
 
-_and 5233 more_
+_and 6075 more_
 
 ## `energy_advantage_ratio` (19 pair(s))
 
@@ -218,7 +218,7 @@ _and 5233 more_
 
 _and 2240 more_
 
-## `length_device` (11652 pair(s))
+## `length_device` (11804 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -236,6 +236,7 @@ _and 2240 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0151` = 1.3e+05 nm | 100% | component=fiber delay line | material=graphene nanoribbon |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0166` = 8.29 nm | 100% | component=fiber delay line | reflection=VO2 (011) |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0167` = 500 nm | 100% | component=fiber delay line | simulation_type=simplified drift-diffusion simulations of Figure 1 |
+| `CLM-ARCH-0291` = 5e+12 nm | `CLM-DEV-0186` = 0.393 nm | 100% | component=fiber delay line | parameter=optimized in-plane lattice constant |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0001` = 500 nm | 100% | component=fiber delay line | material=crystalline silicon membrane |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0005` = 3e+06 nm | 100% | component=fiber delay line | beam_profile=Gaussian |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-LITHO-0009` = 0.64 nm | 100% | component=fiber delay line | sample=S9 |
@@ -261,9 +262,8 @@ _and 2240 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0132` = 800 nm | 100% | component=fiber delay line | sample_alias=CoB/Pt, imaging_mode=Fresnel imaging, sample_tilt=25 o |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0133` = 41 nm | 100% | component=fiber delay line | sample_alias=CoB/Pt, imaging_mode=DPC |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0134` = 0.558 nm | 100% | component=fiber delay line | method=LDA-relaxed |
-| `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0135` = 0.013 nm | 100% | component=fiber delay line | superlattice_layer_n=3, superlattice_layer_m=5 |
 
-_and 11612 more_
+_and 11764 more_
 
 ## `power` (880 pair(s))
 
@@ -529,7 +529,7 @@ _and 38 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (9142 pair(s))
+## `time` (9562 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -567,14 +567,14 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0154` = 0.002 ns | 100% | device_type=FTJ, architecture=Naive | material=graphene |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0165` = 1.733e+08 ns | 100% | device_type=FTJ, architecture=Naive | v_pulse=-2.5 V |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0168` = 1e+10 ns | 100% | device_type=FTJ, architecture=Naive | measurement_step=between consecutive Vpre steps |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0188` = 9e+12 ns | 100% | device_type=FTJ, architecture=Naive | workflow=SHARP workflow |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0189` = 5.76e+12 ns | 100% | device_type=FTJ, architecture=Naive | task=literature review, experiment planning, and data analysis |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0190` = 2.88e+12 ns | 100% | device_type=FTJ, architecture=Naive | task=Literature review, planning, modeling, and analysis |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0011` = 1.35e+08 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=cache coherence module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0070` = 1.53e+11 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_case=mgc des perf 1 |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0071` = 9.52e+11 ns | 100% | device_type=FTJ, architecture=Naive | benchmark_case=mgc des perf 1 |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0075` = 1.709e+10 ns | 100% | device_type=FTJ, architecture=Naive | method=CycleWalker |
 
-_and 9102 more_
+_and 9522 more_
 
 ## `voltage` (352 pair(s))
 
@@ -623,7 +623,7 @@ _and 9102 more_
 
 _and 312 more_
 
-## `wavelength` (645 pair(s))
+## `wavelength` (704 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -635,6 +635,7 @@ _and 312 more_
 | `CLM-MAT-0166` = 0.679 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=MoS₂, excitation_wavelength=532 nm | mo_coupling_coefficient=0 |
 | `CLM-MAT-0167` = 0.318 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=MoS₂, substrate=sapphire, thickness=1.05 nm, angle=63.9° | mo_coupling_coefficient=0 |
 | `CLM-MAT-0195` = 0.0035 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=(PEA)2PbI4 | mo_coupling_coefficient=0 |
+| `CLM-MAT-0357` = 0.0001541 um | `CLM-MAT-0597` = 12.92 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | material=TeAs, max_fom_spp=5953.59 |
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0011` = 3.26 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | target_gas=CH4, method=TMM/FDTD inverse design (MOPSO) |
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0012` = 6.3 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | target_gas=NO2, method=TMM/FDTD inverse design (MOPSO) |
 | `CLM-MAT-0357` = 0.0001541 um | `CLM-PHOT-0013` = 3.26 um | 100% | source=Cu-Anode, equipment=Bruker D8 equipped with a monochromator | target_gas=CH4, structure=fabricated aperiodic Si/SiO2 multilayer on 100 nm TiN, 10 cm diameter |
@@ -643,6 +644,10 @@ _and 312 more_
 | `CLM-MAT-0509` = 0.578 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=AcPNB, excitation_wavelength=355 nm, measurement=emission centred | mo_coupling_coefficient=0 |
 | `CLM-MAT-0573` = 0.52 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | source=laser diode | mo_coupling_coefficient=0 |
 | `CLM-MAT-0577` = 0.532 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | instrument=WITec Raman microscope | mo_coupling_coefficient=0 |
+| `CLM-MAT-0596` = 0.83 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=BeCu, max_fom_lsp=9.94 | mo_coupling_coefficient=0 |
+| `CLM-MAT-0597` = 12.92 um | `CLM-PHOT-0157` = 5e-05 um | 100% | material=TeAs, max_fom_spp=5953.59 | device=fabricated chip |
+| `CLM-MAT-0597` = 12.92 um | `CLM-PHOT-0173` = 0.0001 um | 100% | material=TeAs, max_fom_spp=5953.59 | footprint=250-μm, configuration=serpentine configuration |
+| `CLM-MAT-0597` = 12.92 um | `CLM-PROC-0039` = 0.000388 um | 100% | material=TeAs, max_fom_spp=5953.59 | landing_energy=10 eV |
 | `CLM-PHOT-0011` = 3.26 um | `CLM-PHOT-0157` = 5e-05 um | 100% | target_gas=CH4, method=TMM/FDTD inverse design (MOPSO) | device=fabricated chip |
 | `CLM-PHOT-0011` = 3.26 um | `CLM-PHOT-0173` = 0.0001 um | 100% | target_gas=CH4, method=TMM/FDTD inverse design (MOPSO) | footprint=250-μm, configuration=serpentine configuration |
 | `CLM-PHOT-0012` = 6.3 um | `CLM-PHOT-0157` = 5e-05 um | 100% | target_gas=NO2, method=TMM/FDTD inverse design (MOPSO) | device=fabricated chip |
@@ -662,10 +667,5 @@ _and 312 more_
 | `CLM-PHOT-0087` = 0.7757 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | fundamental_pump_wavelength=1551.42 nm | mo_coupling_coefficient=0 |
 | `CLM-PHOT-0090` = 0.5191 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | device=microdisk, pump_wavelength=1559.40 nm, pump_power=12.4 mW | mo_coupling_coefficient=0 |
 | `CLM-PHOT-0098` = 0.298 um | `CLM-PHOT-0099` = 2.03e+04 um | 100% | material=silicon nitride, radial_periodicity=229 nm, mode=out-of-plane mode | mo_coupling_coefficient=0 |
-| `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0157` = 5e-05 um | 100% | mo_coupling_coefficient=0 | device=fabricated chip |
-| `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0170` = 0.5413 um | 100% | mo_coupling_coefficient=0 | doping_duration=1.5 min, doping_gas=HCl |
-| `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0172` = 0.0076 um | 100% | mo_coupling_coefficient=0 | doping_duration=3 min |
-| `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0173` = 0.0001 um | 100% | mo_coupling_coefficient=0 | footprint=250-μm, configuration=serpentine configuration |
-| `CLM-PHOT-0099` = 2.03e+04 um | `CLM-PHOT-0209` = 0.8 um | 100% | mo_coupling_coefficient=0 | excitation_mode=resonant continuous-wave excitation |
 
-_and 605 more_
+_and 664 more_

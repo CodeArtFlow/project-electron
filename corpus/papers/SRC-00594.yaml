@@ -1,0 +1,98 @@
+id: SRC-00594
+title: First-principles investigation of exciton binding energies, photovoltaic performance, and band
+  alignment of nitride perovskites
+doi: null
+arxiv_id: 2612.26076v1
+url: https://arxiv.org/abs/2612.26076v1
+venue_id: arxiv_api
+authors:
+- name: Xian Zi
+  affiliation: null
+  corresponding: null
+- name: Gang Tang
+  affiliation: null
+  corresponding: null
+- name: Jiawang Hong
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-16'
+retrieved_date: '2026-12-17'
+access: full_text
+read_scope: Automated reading. The full PDF text (37,546 characters, 23 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.26076v1 on
+  2026-12-17. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“the energy difference between the lowest dipole-allowed direct transition and the fundamental
+  band gap (Δ𝐸=𝐸89#−𝐸8) is considerably smaller for CeNbN3 (84.39 meV) than for LaWN3 (283.14 meV).”
+
+  “We use first-principles calculations to assess exciton binding, photovoltaic efficiency, and band alignment
+  in eight polar nitride perovskites as candidate lead-free absorbers.”
+
+  “CeTaN3 exhibits distinctly different band alignment characteristics, with a CBM of −6.16 eV and a VBM
+  of −7.30 eV, lying at least 1.50 and 0.73 eV below the corresponding band edges of the other nitride
+  perovskites, respectively.”'
+method_summary: '“First-principles calculations were performed within the framework of density functional
+  theory (DFT) using the Vienna Ab initio Simulation Package (VASP) [19,20].”
+
+  “The electronic structures and band gaps were calculated using the HSE06 hybrid functional [24].”
+
+  “The electron and hole effective masses were obtained from the interpolated HSE06 band dispersions near
+  the conduction-band minimum and valence-band maximum using the AMSET package [25], with an interpolation
+  factor of 20.”
+
+  “Owing to computational resource constraints, the electronic and ionic dielectric responses were evaluated
+  at the PBEsol level using density functional perturbation theory (DFPT) [26].”
+
+  “The resulting absorption coefficients were used as input to the spectroscopic limited maximum efficiency
+  (SLME) calculations [16, 29–33], which evaluated the theoretical photovoltaic conversion efficiencies
+  as a function of absorber thickness at 300 K under the standard AM1.5G solar spectrum.”'
+limitations: '“This combination of HSE06 effective masses and PBEsol dielectric screening is an approximation,
+  and its quantitative effect on the estimated binding energies has not been evaluated.”
+
+  “Due to cost feasibility, the isotropic Wannier–Mott estimates obtained by the PBEsol method used in
+  this work should be regarded as qualitative results, not quantitatively equivalent to GW–BSE results
+  [14].”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 12841
+    output: 2729
+  claims_accepted: 4
+  claims_rejected: 3
+  rejected:
+  - statement: CeTaN3 is calculated to have an SLME of 32.7% at an absorber thickness of 1 μm.
+    reason: 'unit conversion refused: efficiency_compute: cannot convert 32.7 % to 1/J - Cannot convert
+      from ''percent'' (dimensionless) to ''1 / joule'' ([time] ** 2 / [mass] / [length] ** 2). A dimens'
+    quotes:
+    - CeTaN3 combines a dipole-allowed direct band gap of 1.14 eV with the highest calculated spectroscopic
+      limited maximum efficiency (SLME), 32.7% at an absorber thickness of 1 μm.
+    - We use first-principles calculations to assess exciton binding, photovoltaic efficiency, and band
+      alignment in eight polar nitride perovskites as candidate lead-free absorbers.
+  - statement: CeNbN3 is calculated to have an SLME of 26.6% at an absorber thickness of 1 μm.
+    reason: 'unit conversion refused: efficiency_compute: cannot convert 26.6 % to 1/J - Cannot convert
+      from ''percent'' (dimensionless) to ''1 / joule'' ([time] ** 2 / [mass] / [length] ** 2). A dimens'
+    quotes:
+    - Among the seven indirect-gap compounds, CeNbN3 has the highest SLME (26.6% at the same thickness),
+      consistent with the small separation between its fundamental gap and lowest dipole-allowed direct
+      transition.
+    - We use first-principles calculations to assess exciton binding, photovoltaic efficiency, and band
+      alignment in eight polar nitride perovskites as candidate lead-free absorbers.
+    - CeTaN3 combines a dipole-allowed direct band gap of 1.14 eV with the highest calculated spectroscopic
+      limited maximum efficiency (SLME), 32.7% at an absorber thickness of 1 μm.
+  - statement: The calculated HSE06 band gap for CeTaN3 is 1.14 eV.
+    reason: the statement contains the number 6, which none of its quotes contain
+    quotes:
+    - CeTaN3 combines a dipole-allowed direct band gap of 1.14 eV with the highest calculated spectroscopic
+      limited maximum efficiency (SLME), 32.7% at an absorber thickness of 1 μm.
+    - We use first-principles calculations to assess exciton binding, photovoltaic efficiency, and band
+      alignment in eight polar nitride perovskites as candidate lead-free absorbers.
+    - Table 1. Calculated lattice parameters, electron and hole effective masses (in units of m0), and
+      band gaps obtained using the PBEsol and HSE06 functionals for the eight nitride perovskites.
+corrections: []

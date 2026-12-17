@@ -10468,3 +10468,37 @@ claims:
     verified_quotes: 3
   conditions:
     noise_loading: 13 dB SNR per received sample
+- id: CLM-ARCH-0375
+  topic: ARCH
+  statement: For single-call goals running Qwen3 30B A3B FP8 on vLLM, the chip energy per successful goal
+    was 760 J.
+  sources:
+  - SRC-00598
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-16'
+  created: '2026-12-17'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    serving_engine: vLLM
+  quantity:
+    quantity: energy
+    bound: exact
+    approximate: false
+    as_published:
+      value: 760.0
+      unit: J
+    si_base:
+      value: 760.0
+      unit: J
+    display:
+      value: 7.599999999999999e+17
+      unit: fJ
+    conditions:
+      serving_engine: vLLM

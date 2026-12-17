@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-16.
+Topic code `ARCH`. Last reviewed 2026-12-17.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -85,6 +85,10 @@ Topic code `ARCH`. Last reviewed 2026-12-16.
   - sources: SRC-00457
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0174 — see the open register
+- **7.6e+17 fJ** — For single-call goals running Qwen3 30B A3B FP8 on vLLM, the chip energy per successful goal was 760 J.
+  - `CLM-ARCH-0375` · serving_engine vLLM · grade B · credibility unknown · measured · as of 2026-12-16
+  - sources: SRC-00598
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### energy advantage ratio
 
@@ -1653,6 +1657,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 374
-- grades: {'B': 374}
-- distinct sources: 127
+- claims: 375
+- grades: {'B': 375}
+- distinct sources: 128

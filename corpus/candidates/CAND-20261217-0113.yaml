@@ -24,6 +24,51 @@ id: CAND-20261217-0113
 harvested_date: '2026-12-17'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-17'
+  reason: the verifier rejected all 4 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: When MTm/Kph equals 10 h/k2 B and T2/T1 is 0.01, the optimal transport window shrinks to
+      about 76% of the window obtained from linear theories.
+    reason: '[compound_statement] statement appears to join two falsifiable assertions - split it'
+    quotes:
+    - For T2/T1 = 0.01, the discrepancy is remarkable; For example, the optimal transport window shrinks
+      to about 76% of the ones obtained from linear theories when MTm/Kph = 10h/k2 B.
+    - T2/T1 = 0.01
+    - MTm/Kph = 10h/k2 B
+  - statement: The optimal transport window position parameter x0 approaches approximately 1.145 in the
+      limit of infinitely large phonon conduction.
+    reason: 'unit conversion refused: energy: could not parse 1.145 ''kBT1'': ''kBT1'' is not defined
+      in the unit registry'
+    quotes:
+    - This equation is the equation for ϵ0 in the Jph → +∞ limit. Its numerical solution is x0 = ϵ0 −
+      µ1 kBT1 ≈ 1.145.
+    - in the Jph → +∞ limit
+  - statement: For a thermoelectric generator with T2/T1 = 0.6 and MTm/Kph = 10 h/k2 B, the optimal efficiency
+      is about 20%.
+    reason: 'unit conversion refused: efficiency_compute: cannot convert 20.0 % to 1/J - Cannot convert
+      from ''percent'' (dimensionless) to ''1 / joule'' ([time] ** 2 / [mass] / [length] ** 2). A dimens'
+    quotes:
+    - For MTm/Kph = 10h/k2 B, the optimal efficiency is about 20% when T2/T1 = 0.6;
+    - MTm/Kph = 10h/k2 B
+    - T2/T1 = 0.6
+    - thermoelectric generator
+  - statement: For a thermoelectric generator with MTm/Kph = 10 h/k2 B and T2/T1 = 0.3, the optimal efficiency
+      increases to 38%.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - using the same N/Kph under T2/T1 = 0.3, the optimal efficiency increases to 38%,
+    - MTm/Kph = 10h/k2 B
+    - T2/T1 = 0.3
+    - thermoelectric generator
+  tokens:
+    input: 19890
+    output: 1614
+  fetched_chars: 53416

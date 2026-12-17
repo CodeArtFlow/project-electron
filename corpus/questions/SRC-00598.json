@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.26400v1",
+  "claims": {
+    "CLM-ARCH-0375": {
+      "evidence_spans": [
+        "Qwen3 30B A3B FP8 had the lowest single-call package EpSG (760 J)",
+        "Qwen3 30B A3B 2507 FP8 46 / 46 46 / 42 28 / 28 18 / 20 654 / 4,114 654 / 4,506 760 / 3,523 1,100 / 5,100",
+        "All rows use vLLM unless marked SGLang.",
+        "Our measurements of 1,655 AI goals on the GN100 show why these questions matter."
+      ],
+      "statement": "For single-call goals running Qwen3 30B A3B FP8 on vLLM, the chip energy per successful goal was 760 J.",
+      "terms": []
+    }
+  },
+  "extra_quotes": [
+    "We developed the Agentic LLM Energy Measurement System (A-LEMS), which records all fifteen over every attempt at an AI goal, and used it to build GB10Bench: 1,655 goals on one GB10 system, including a main campaign of 1,361 goals spanning 57 tasks and 6 models, run as single calls and as agents on two serving engines.",
+    "All experiments ran on one Acer Veriton GN100, a GB10 system with 128 GB of shared memory.",
+    "We use four cumulative energy counters for the package, GPU and two CPU clusters, and sample ten power rails about every 100 ms. NVIDIA’s Data Center GPU Manager (DCGM) supplies a separate cumulative GPU energy reading",
+    "For 7 tasks, a configuration fault gave the agents no tools; their 83 agent goals in the main campaign are kept and flagged.",
+    "The coefficients in Eq. (4) were fitted to measurements on this system and have yet to be evaluated on other GB10 systems.",
+    "Agreement between readings weakens on windows shorter than a second"
+  ],
+  "generated": "2026-12-17",
+  "packet_version": "paper-packet-v2",
+  "reader": {
+    "model": "gemini-3.6-flash",
+    "prompt_version": "reader-v5"
+  },
+  "rubric_version": "paper-rubric-v2",
+  "source": "SRC-00598",
+  "text_chars": 54674,
+  "text_sha256": "1a3e5ffddd7eff400ca5d809ca4a6b6bc57fb11f66529360a30ff802113e343a"
+}

@@ -1,0 +1,138 @@
+id: SRC-00595
+title: 'Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis'
+doi: null
+arxiv_id: 2612.26161v1
+url: https://arxiv.org/abs/2612.26161v1
+venue_id: arxiv_api
+authors:
+- name: Liankai Zheng
+  affiliation: null
+  corresponding: null
+- name: Haowen Zhang
+  affiliation: null
+  corresponding: null
+- name: Gangping Yan
+  affiliation: null
+  corresponding: null
+- name: Zikang Mei
+  affiliation: null
+  corresponding: null
+- name: Yu Huang
+  affiliation: null
+  corresponding: null
+- name: Yaoxu Meng
+  affiliation: null
+  corresponding: null
+- name: Kai Jiang
+  affiliation: null
+  corresponding: null
+- name: Haoran Zhao
+  affiliation: null
+  corresponding: null
+- name: Zhiyu Lin
+  affiliation: null
+  corresponding: null
+- name: Xiuyan Li
+  affiliation: null
+  corresponding: null
+- name: Xueli Ma
+  affiliation: null
+  corresponding: null
+- name: Guilei Wang
+  affiliation: null
+  corresponding: null
+- name: Hao Meng
+  affiliation: null
+  corresponding: null
+- name: Xiaojun Guo
+  affiliation: null
+  corresponding: null
+- name: Mengwei Si
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-16'
+retrieved_date: '2026-12-17'
+access: full_text
+read_scope: Automated reading. The full PDF text (71,408 characters, 39 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.26161v1 on
+  2026-12-17. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The model parameter count fell from 10,148 to 1,510, an 85% reduction (Fig. 2h).”
+
+  “The SHARP workflow completed the modeling task in 2.5 h, compared with 8 h for the manual workflow
+  (Fig. 2i).”
+
+  “The SHARP workflow completed the modeling task”
+
+  “SHARP execution times were directly recorded by the system.”
+
+  “Across the two studies, the estimated time for literature review, experiment planning, and data analysis
+  decreased from 51 h for the manual workflow to 1.6 h with SHARP, a 97% reduction (Fig. 3j).”
+
+  “time for literature review, experiment planning, and data analysis”
+
+  “Literature review, planning, modeling, and analysis took 0.8 h with SHARP, compared with 48 h for the
+  manual workflow, a 98% reduction (Fig. 4i).”
+
+  “Literature review, planning, modeling, and analysis”'
+method_summary: “Electrical measurements were performed on a probe station (Cindbest CGO-4). A Keysight
+  B2201A switching matrix connected the device terminals to the instruments required for each measurement.
+  The SMU of a Keysight B1500A semiconductor parameter analyzer recorded the DC transfer and output characteristics.
+  Its WGFMU generated voltage pulses and acquired transient currents for SPCP and MSM experiments. A Keysight
+  E4980A LCR meter measured C-V characteristics at multiple frequencies.”
+limitations: No limitation statement was found in the text read.
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 24274
+    output: 2531
+  claims_accepted: 4
+  claims_rejected: 4
+  rejected:
+  - statement: Automated modeling using KAN reduced the root-mean-square error to 0.065 for I-V curves
+      relative to the baseline error normalized to 1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Relative
+      to the respective baseline errors, each normalized to 1, auto'''
+    quotes:
+    - Relative to the respective baseline errors, each normalized to 1, automated modeling reduced the
+      root-mean-square error (RMSE) to 0.065 for I-V and 0.163 for C-V curves.
+    - 0.065 for I-V
+    - automated modeling
+  - statement: Automated modeling using KAN reduced the root-mean-square error to 0.163 for C-V curves
+      relative to the baseline error normalized to 1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Relative
+      to the respective baseline errors, each normalized to 1, auto'''
+    quotes:
+    - Relative to the respective baseline errors, each normalized to 1, automated modeling reduced the
+      root-mean-square error (RMSE) to 0.065 for I-V and 0.163 for C-V curves.
+    - 0.163 for C-V curves
+    - automated modeling
+  - statement: The channel defect density near the conduction-band edge reached approximately 1.2 × 1013
+      cm-2 eV-1 in the plasma-treated device.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The plasma-treated
+      device exhibited a larger trapping-current peak and'''
+    quotes:
+    - The plasma-treated device exhibited a larger trapping-current peak and a higher defect density near
+      the conduction-band edge, reaching approximately 1.2 × 1013 cm-2 eV-1 compared with 5.6 × 1012 cm-2
+      eV-1 in the untreated device (Fig. 3g).
+    - plasma-treated device
+    - near the conduction-band edge
+  - statement: The channel defect density near the conduction-band edge in the untreated IGZO device was
+      5.6 × 1012 cm-2 eV-1.
+    reason: 'unit conversion refused: defect_density: cannot convert 5600000000000.0 cm-2 eV-1 to 1/m^2
+      - Cannot convert from ''1 / centimeter ** 2 / electron_volt'' ([time] ** 2 / [length] ** 4 / [ma'
+    quotes:
+    - reaching approximately 1.2 × 1013 cm-2 eV-1 compared with 5.6 × 1012 cm-2 eV-1 in the untreated
+      device (Fig. 3g).
+    - untreated device
+    - near the conduction-band edge
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 3, simulated:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'
