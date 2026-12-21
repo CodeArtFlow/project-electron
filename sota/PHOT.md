@@ -1,6 +1,6 @@
 # Photonics — state of the art
 
-Topic code `PHOT`. Last reviewed 2026-12-17.
+Topic code `PHOT`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -956,6 +956,10 @@ Topic code `PHOT`. Last reviewed 2026-12-17.
   - `CLM-PHOT-0254` · system simulated 25-channel RTD cochlea, dataset Heidelberg spoken-digit dataset · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00582
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈4 percent** — Simulated relative excess polarisability peak-based error reaches a minimum of approximately 4% at a transit duration around 5 ms for an SNR of 30.
+  - `CLM-PHOT-0272` · snr 30, transit_duration 5 ms, feature_method shift peak · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00601
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### sensitivity advantage ratio
 
@@ -1035,6 +1039,10 @@ Topic code `PHOT`. Last reviewed 2026-12-17.
 - **≈200 ns** — Each measured spike in the experimental RTD setup lasts approximately 200 ns.
   - `CLM-PHOT-0258` · setup experimental setup · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00582
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **800 ns** — The deconvolved mode protein rise time for catalase is 800 ns.
+  - `CLM-PHOT-0271` · protein catalase · grade B · credibility unknown · measured · as of 2026-12-18
+  - sources: SRC-00601
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### wavelength
@@ -1189,6 +1197,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 270
-- grades: {'B': 263, 'A': 7}
-- distinct sources: 92
+- claims: 272
+- grades: {'B': 265, 'A': 7}
+- distinct sources: 93

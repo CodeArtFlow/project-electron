@@ -25,6 +25,86 @@ id: CAND-20261221-0102
 harvested_date: '2026-12-21'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-21'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Compilers generated in one autonomous run on Gemmini execute ResNet-18 1.40 times faster
+      on average than directly agent-written code.
+    reason: the value 1.4 does not appear in any of the claim's quotes
+    quotes:
+    - Compilers generated in a single autonomous agent run execute ResNet-18 on average 1.40× faster than
+      directly agent-written code
+    - All cycle counts come from RTL simulations.
+    - execute ResNet-18
+    - than directly agent-written code
+  - statement: On Trainium2, an expert-guided compiler runs Llama-3.1-8B and Qwen3-8B at 0.90x to 1.13x
+      the speed of the vendor-library.
+    reason: the value 0.9 does not appear in any of the claim's quotes
+    quotes:
+    - On Trainium2, an expert-guided compiler built for 14 kernels compiles all 28 new shapes without
+      tuning and runs Llama-3.1-8B and Qwen3-8B at 0.90–1.13× vendor-library speed.
+    - measure latency on the device
+    - On Trainium2
+    - runs Llama-3.1-8B and Qwen3-8B
+  - statement: Accelerators co-designed with AGEN-Compiler are 1.4x faster on average than those with
+      agent-written mapping under an area budget of 0.8 mm2.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''×'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - by a geometric mean of 1.4× and 1.9× at budgets of 0.8 and 1.6 mm2.
+    - All cycle counts come from RTL simulations.
+    - budgets of 0.8 and 1.6 mm2
+    - than those with agent-written mapping
+  - statement: Accelerators co-designed with AGEN-Compiler are 1.9x faster on average than those with
+      agent-written mapping under an area budget of 1.6 mm2.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''×'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - by a geometric mean of 1.4× and 1.9× at budgets of 0.8 and 1.6 mm2.
+    - All cycle counts come from RTL simulations.
+    - budgets of 0.8 and 1.6 mm2
+    - than those with agent-written mapping
+  - statement: On the 14 NKIBench kernels, the performance model latency estimates have a mean relative
+      error of 8.2%.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''On the 14
+      NKIBench kernels, its latency estimates have a mean relative'''
+    quotes:
+    - On the 14 NKIBench kernels, its latency estimates have a mean relative error of 8.2% and a mean
+      absolute error of 0.44 ms.
+    - measure latency on the device
+    - 'Trainium2: modeling execution through a closed compiler.'
+    - On the 14 NKIBench kernels
+  - statement: On the 14 NKIBench kernels, the performance model latency estimates have a mean absolute
+      error of 0.44 ms.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''On the 14
+      NKIBench kernels, its latency estimates have a mean relative'''
+    quotes:
+    - On the 14 NKIBench kernels, its latency estimates have a mean relative error of 8.2% and a mean
+      absolute error of 0.44 ms.
+    - measure latency on the device
+    - 'Trainium2: modeling execution through a closed compiler.'
+    - On the 14 NKIBench kernels
+  - statement: ALPhA-Vision detects faces in under 5 mW.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - ALPhA-Vision [1] detects faces at 60 frames per second in under 5 mW.
+    - On a test implementation of the published architectural features, the emitted configuration records
+      reproduce the reported YOLOv5 kernel latency [1].
+    - ALPhA-Vision
+    - detects faces
+  tokens:
+    input: 32909
+    output: 2283
+  fetched_chars: 109059

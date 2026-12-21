@@ -16799,3 +16799,159 @@ claims:
     conditions:
       material: TeAs
       max_fom_spp: '5953.59'
+- id: CLM-MAT-0598
+  topic: MAT
+  statement: Fine-tuning DPA-4 with nine thermal-snapshot configurations reduces the mean absolute error
+    of mode Grüneisen parameters of AgI from 1.4967 to 0.0442.
+  sources:
+  - SRC-00599
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    material: AgI
+    model: DPA-4 fine-tuned on thermal snapshots
+    baseline: DFT
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.0442
+      unit: dimensionless
+    si_base:
+      value: 0.0442
+      unit: dimensionless
+    display:
+      value: 4.42
+      unit: percent
+    conditions:
+      material: AgI
+      model: DPA-4 fine-tuned on thermal snapshots
+      baseline: DFT
+- id: CLM-MAT-0599
+  topic: MAT
+  statement: Across 96 spatial queries at the 3,200-atom target cell size, Crystal Society achieved a
+    98.2% F1 score.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    representation: Crystal Society
+    query_count: '96'
+    target_cell_size: 3,200 atoms
+- id: CLM-MAT-0600
+  topic: MAT
+  statement: The model achieved 65.1% accuracy in identifying element-specific changes in coordination
+    shells when given the target atom's own observation text.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    eval_sites: 48 rearranged atoms with unchanged first-shell coordination
+- id: CLM-MAT-0601
+  topic: MAT
+  statement: The model achieved 44.6% accuracy in identifying element-specific changes in coordination
+    shells when given another rearranged atom's observation from the same material.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    eval_sites: 48 rearranged atoms with unchanged first-shell coordination
+- id: CLM-MAT-0602
+  topic: MAT
+  statement: Restoring physical neighbors to the label counts changed boundary macro F1 from 42.3% to
+    72.2%.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    central_observation: held fixed
+    updates_and_hops: three updates and three hops
+- id: CLM-MAT-0603
+  topic: MAT
+  statement: Fine-tuning with deterministic Crystal Society reduced force prediction RMSE on held-out
+    defect configurations in eight of ten materials.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    evaluation_target: predicted forces on held-out defect configurations
+- id: CLM-MAT-0604
+  topic: MAT
+  statement: Fine-tuning with LLM-assisted Crystal Society reduced force prediction RMSE on held-out defect
+    configurations in seven of ten materials.
+  sources:
+  - SRC-00605
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    method: LLM-assisted Crystal Society
+    evaluation_target: predicted forces on held-out defect configurations

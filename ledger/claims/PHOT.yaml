@@ -7409,3 +7409,74 @@ claims:
     verified_quotes: 3
   conditions:
     architecture: MOVS
+- id: CLM-PHOT-0271
+  topic: PHOT
+  statement: The deconvolved mode protein rise time for catalase is 800 ns.
+  sources:
+  - SRC-00601
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    protein: catalase
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 800.0
+      unit: ns
+    si_base:
+      value: 8.000000000000001e-07
+      unit: s
+    display:
+      value: 800.0
+      unit: ns
+    conditions:
+      protein: catalase
+- id: CLM-PHOT-0272
+  topic: PHOT
+  statement: Simulated relative excess polarisability peak-based error reaches a minimum of approximately
+    4% at a transit duration around 5 ms for an SNR of 30.
+  sources:
+  - SRC-00601
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    snr: '30'
+    transit_duration: 5 ms
+    feature_method: shift peak
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: true
+    as_published:
+      value: 4.0
+      unit: '%'
+    si_base:
+      value: 0.04
+      unit: dimensionless
+    display:
+      value: 4.0
+      unit: percent
+    conditions:
+      snr: '30'
+      transit_duration: 5 ms
+      feature_method: shift peak

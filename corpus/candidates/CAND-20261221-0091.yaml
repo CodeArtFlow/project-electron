@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.30052v1
 doi: null
-title: Extreme Ultraviolet Time-Domain Brillouin Scattering Enhanced by Intrinsic
-  Nanostructuring
+title: Extreme Ultraviolet Time-Domain Brillouin Scattering Enhanced by Intrinsic Nanostructuring
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-18'
@@ -37,6 +36,50 @@ id: CAND-20261221-0091
 harvested_date: '2026-12-21'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-21'
+  reason: the verifier rejected all 3 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The longitudinal acoustic wave velocity extracted by fitting the analytical Brillouin frequency
+      equation to the experimental dispersion is 2263 m/s.
+    reason: 'unit conversion refused: current_drive: cannot convert 2263.0 m/s to A/m - Cannot convert
+      from ''meter / second'' ([length] / [time]) to ''ampere / meter'' ([current] / [length]). A dimensi'
+    quotes:
+    - Figure 2C compares the Brillouin frequency predicted using Eq. 3 in a uniform film of VO2 to the
+      experimental data on the nanostructured VO2 film at the two experimental incidence angles, with
+      𝑘𝑧 ′ calculated from tabulated refractive indic
+    - The VO2 film measured in this work was fabricated by pulsed laser deposition on a c-axis sapphire
+      substrate.
+    - with 𝑘𝑧 ′ calculated from tabulated refractive indices [24] and 𝑣 = 2263 m/s, which was fit to the
+      experimental dispersion, as shown by the dashed lines in Figure 1C.
+  - statement: AFM measurements of the VO2 thin film reveal nanostructures with an area-weighted average
+      equivalent square side length of 137 nm ± 40 nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - AFM measurements confirmed the nanoscale topography apparent in the STEM images, revealing features
+      with an area-weighted average size of 137 nm ± 40 nm and an average height of 58.3 nm ± 8.8 nm.
+    - The VO2 thin film was grown on a c-plane Al2O3 (0001) single-crystal substrate using pulsed laser
+      deposition (PLD).
+  - statement: AFM measurements show that the VO2 film nanostructures have an area-weighted average height
+      of 58.3 nm ± 8.8 nm.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - AFM measurements confirmed the nanoscale topography apparent in the STEM images, revealing features
+      with an area-weighted average size of 137 nm ± 40 nm and an average height of 58.3 nm ± 8.8 nm.
+    - The VO2 thin film was grown on a c-plane Al2O3 (0001) single-crystal substrate using pulsed laser
+      deposition (PLD).
+  tokens:
+    input: 27508
+    output: 1609
+  fetched_chars: 92885

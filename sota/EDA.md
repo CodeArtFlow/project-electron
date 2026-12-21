@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-17.
+Topic code `EDA`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -228,6 +228,14 @@ Topic code `EDA`. Last reviewed 2026-12-17.
 - In Task 1, removing the testplan component reduces the mutation kill rate to 3%.
   - `CLM-EDA-0104` · grade B · credibility unknown · simulated · as of 2026-12-08
   - sources: SRC-00547
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- The proposed SDC generation flow from netlist generates 977 SDCs across five designs, with all 977 passing both sanity check and specification consistency.
+  - `CLM-EDA-0111` · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00604
+  - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- Only 5 of 50 SDCs generated from RTL pass both sanity and specification checks.
+  - `CLM-EDA-0112` · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00604
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
 
 ### relative deviation
@@ -561,6 +569,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 110
-- grades: {'B': 110}
-- distinct sources: 30
+- claims: 112
+- grades: {'B': 112}
+- distinct sources: 31

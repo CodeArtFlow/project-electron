@@ -1,0 +1,78 @@
+id: SRC-00604
+title: Post-Synthesis Clock-Constraint Repair Using an LLM Agent
+doi: null
+arxiv_id: 2612.30219v1
+url: https://arxiv.org/abs/2612.30219v1
+venue_id: arxiv_api
+authors:
+- name: Geuna Chang
+  affiliation: null
+  corresponding: null
+- name: Sohee Son
+  affiliation: null
+  corresponding: null
+- name: Min Kim
+  affiliation: null
+  corresponding: null
+- name: Youngsoo Shin
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-18'
+retrieved_date: '2026-12-21'
+access: full_text
+read_scope: Automated reading. The full PDF text (32,962 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.30219v1 on
+  2026-12-21. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“In contrast, a single run of the proposed flow generates 1–729 SDCs per design, and all 977
+  SDCs pass both checks.”
+
+  “Only 5 of 50 SDCs generated from RTL pass both checks (Table V);”'
+method_summary: “We evaluate the agent on five designs from a held-out open-source SoC [16] (Table III),
+  with its documents merged into a single specification.”
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 10975
+    output: 1576
+  claims_accepted: 2
+  claims_rejected: 4
+  rejected:
+  - statement: Across 99 defective SDCs, the proposed agent powered by Qwen3-8B with SFT and RL repairs
+      84 SDCs to pass the SDC sanity check.
+    reason: the statement contains the number 8, which none of its quotes contain
+    quotes:
+    - Across 99 defective SDCs, the agent repairs 84 to pass the SDC sanity check and 72 to also satisfy
+      the specification.
+    - Qwen3-8B + SFT/RL
+    - Across 99 defective SDCs
+  - statement: Across 99 defective SDCs, the proposed agent powered by Qwen3-8B with SFT and RL repairs
+      72 SDCs to pass both the sanity check and satisfy the specification.
+    reason: the statement contains the number 8, which none of its quotes contain
+    quotes:
+    - Across 99 defective SDCs, the agent repairs 84 to pass the SDC sanity check and 72 to also satisfy
+      the specification.
+    - Qwen3-8B + SFT/RL
+    - Across 99 defective SDCs
+  - statement: The average LLM inference time per SDC for the agent with Qwen3-8B with SFT and RL is 71
+      s.
+    reason: the statement contains the number 8, which none of its quotes contain
+    quotes:
+    - This exceeds GPT-5.4 (65), which generated its SFT repair histories, and approaches Claude Sonnet
+      5 (80) at less than half its runtime (71 s vs. 177 s).
+    - Qwen3-8B + SFT/RL
+  - statement: The average LLM inference time per SDC for the agent driven by Claude Sonnet 5 is 177 s.
+    reason: the quote says 'up to'/'within'/'at most' before the number but bound is not upper_bound
+    quotes:
+    - This exceeds GPT-5.4 (65), which generated its SFT repair histories, and approaches Claude Sonnet
+      5 (80) at less than half its runtime (71 s vs. 177 s).
+    - Claude Sonnet 5
+corrections: []

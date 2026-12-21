@@ -1,0 +1,136 @@
+id: SRC-00599
+title: 'PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force
+  Fields'
+doi: null
+arxiv_id: 2612.30066v1
+url: https://arxiv.org/abs/2612.30066v1
+venue_id: arxiv_api
+authors:
+- name: Shuang Hu
+  affiliation: null
+  corresponding: null
+- name: Ruoyu Wang
+  affiliation: null
+  corresponding: null
+- name: Yuxiang Gao
+  affiliation: null
+  corresponding: null
+- name: Hongyu Wu
+  affiliation: null
+  corresponding: null
+- name: Fengyu Xie
+  affiliation: null
+  corresponding: null
+- name: Zhicheng Zhong
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-18'
+retrieved_date: '2026-12-21'
+access: full_text
+read_scope: Automated reading. The full PDF text (44,232 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.30066v1 on
+  2026-12-21. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“To evaluate this capability, we calculate the mode Grüneisen parameters (γ) of AgI, for which
+  fine-tuning reduces the MAE from 1.4967 to 0.0442 (Fig. 2(b,c)).”
+
+  “mode Grüneisen parameters (γ) of AgI”
+
+  “DPA-4 fine-tuned on thermal snapshots”
+
+  “Comparison of mode Grüneisen parameters (γ) from DFT”
+
+  “(b,c) Comparison of mode Grüneisen parameters (γ) from DFT with those predicted by (b) pretrained DPA-4
+  and (c) DPA-4 fine-tuned on thermal snapshots.”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: “For each material, the crystal structure and volume are kept fixed across all temperatures,
+  thus neglecting thermal expansion and temperature-induced phase transitions, because our objective is
+  to assess the accuracy of MLFF-based calculations against DFT rather than to reproduce experimental
+  measurements.”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 14083
+    output: 3482
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: Fine-tuning DPA-4 with nine thermal-snapshot configurations reduces the mean absolute error
+      in phonon frequencies of bulk AgI at equilibrium volume to 0.00639 T
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''THz'' is not one of
+      [''%'', ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would
+      hide a uni'
+    quotes:
+    - Fine-tuning reduces the mean absolute error (MAE) in phonon frequencies from 0.1502 to 0.00639 THz
+      (Fig. 2(a)).
+    - The MAEs are evaluated against DFT at the corresponding volumes.
+    - benchmark PhononAgent on bulk AgI
+    - Harmonic lattice dynamics of AgI at equilibrium (V0)
+  - statement: For bulk AgI at 0.9V0, fine-tuning DPA-4 with nine thermal-snapshot configurations reduces
+      the phonon frequency MAE against DFT from 0.1582 to 0.07878 THz.
+    reason: the statement contains the number 0.9, which none of its quotes contain
+    quotes:
+    - Compared with the pretrained MLFF, the fine-tuned model reduces the MAE in phonon frequencies from
+      0.1582 to 0.07878 THz at the compressed volume
+    - (a,d,e) Phonon dispersions at V0, 0.9V0, and 1.1V0, respectively, calculated using DFT, pretrained
+      DPA-4, and DPA-4 fine-tuned with nine thermal-snapshot configurations
+    - Phonon dispersions at V0, 0.9V0, and 1.1V0
+    - 0.9V0
+  - statement: For bulk AgI at 1.1V0, fine-tuning DPA-4 with nine thermal-snapshot configurations reduces
+      the phonon frequency MAE against DFT from 0.1371 to 0.02218 THz.
+    reason: the statement contains the number 1.1, which none of its quotes contain
+    quotes:
+    - and from 0.1371 to 0.02218 THz at the expanded volume (Fig. 2(d,e)).
+    - (a,d,e) Phonon dispersions at V0, 0.9V0, and 1.1V0, respectively, calculated using DFT, pretrained
+      DPA-4, and DPA-4 fine-tuned with nine thermal-snapshot configurations
+    - Phonon dispersions at V0, 0.9V0, and 1.1V0
+    - 1.1V0
+  - statement: At 300 K in AgI at V0, fine-tuning DPA-4 with nine thermal snapshots reduces the MAE of
+      the real part of the phonon self-energy to 0.00282 THz relative to DFT.
+    reason: the statement contains the number 4, which none of its quotes contain
+    quotes:
+    - At 300 K, fine-tuning reduces the MAE of ∆ from 0.12934 to 0.00282 THz
+    - (a) Real part of the phonon self-energy (∆) at 300 K, evaluated at the harmonic frequencies and
+      compared with DFT for 921 phonon modes.
+    - Anharmonic lattice dynamics and lattice thermal conductivity of AgI.
+    - At 300 K
+  - statement: Fine-tuning DPA-4 with nine thermal snapshots reduces the MAPE of lattice thermal conductivity
+      in AgI over 100–1000 K from 71.76% to 5.61%.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - Over thetemperaturerangeof100–1000K,fine-tuningreduces the MAPE in lattice thermal conductivity
+      from 71.76% to 5.61% (Fig. 3(e)).
+    - (e) Direction-averaged lattice thermal conductivity (¯κ = Tr(κ)/3), calculated using DFT, pretrained
+      DPA-4, and DPA-4 fine-tuned with nine thermal-snapshot configurations
+    - Anharmonic lattice dynamics and lattice thermal conductivity of AgI.
+    - Over thetemperaturerangeof100–1000K
+  - statement: The MLFF-based workflow achieves an estimated 139-fold speedup over DFT for evaluating
+      force constants in AgI lattice thermal conductivity calculations.
+    reason: 'unit conversion refused: time: could not parse 139.0 ''x'': ''x'' is not defined in the unit
+      registry'
+    quotes:
+    - This corresponds to an estimated 139-fold reduction in the computational cost while maintaining
+      comparable prediction accuracy.
+    - TABLE I.Estimated computational cost of force constant evaluation for lattice thermal conductivity
+      calculations in AgI.
+    - force constant evaluation for lattice thermal conductivity calculations in AgI.
+    - in AgI.
+  - statement: Fine-tuning DPA-4 on nine thermal-snapshot configurations in reconstructed Si9 reduces
+      the phonon-frequency MAE against DFT from 0.1721 to 0.0281 THz.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Fine-tuning
+      DPA-4 on only nine DFT-labeled configurations reduces the '''
+    quotes:
+    - Fine-tuning DPA-4 on only nine DFT-labeled configurations reduces the phonon-frequency MAE from
+      0.1721 to 0.0281 THz
+    - (c) Phonon dispersions along the Y–Γ–Z path in the frequency range of 6–12 THz, calculated using
+      DFT, pretrained DPA-4, and DPA-4 fine-tuned with nine thermal-snapshot configurations.
+    - Local bonding and lattice dynamics of reconstructed Si9.
+    - DPA-4 fine-tuned with nine thermal-snapshot configurations
+corrections: []

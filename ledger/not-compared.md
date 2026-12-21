@@ -4,9 +4,9 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**56681 pair(s)** as of 2026-12-17.
+**57572 pair(s)** as of 2026-12-21.
 
-## `area_die` (76 pair(s))
+## `area_die` (97 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -38,20 +38,20 @@ Pairs of claims that measure the same quantity in the same unit and disagree num
 | `CLM-ARCH-0283` = 0.00085 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-ARCH-0284` = 0.000281 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
 | `CLM-ARCH-0284` = 0.000281 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol (FSM-based) [37] | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0376` = 0.2455 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={3, 1, 3, 1} | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0376` = 0.2455 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={3, 1, 3, 1} | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0376` = 0.2455 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={3, 1, 3, 1} | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0378` = 0.6904 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={5, 2, 4, 2} | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0378` = 0.6904 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={5, 2, 4, 2} | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0378` = 0.6904 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={5, 2, 4, 2} | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0379` = 0.8247 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={7, 4, 6, 3} | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
+| `CLM-ARCH-0379` = 0.8247 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={7, 4, 6, 3} | pump_wavelength=3.7 μm, polarization=TE |
+| `CLM-ARCH-0379` = 0.8247 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | process=GF 22 nm, fclk=500 MHz, configuration={7, 4, 6, 3} | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-DEV-0071` = 8 mm^2 | `CLM-MAT-0418` = 4.841e-13 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 |
 | `CLM-DEV-0071` = 8 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | pump_wavelength=3.7 μm, polarization=TE |
 | `CLM-DEV-0071` = 8 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0231` = 0.2 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | component=antenna-based convolution core |
-| `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-MAT-0418` = 4.841e-13 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | grain_boundary_plane=Σ5(310)[001], material=SrTiO3 | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-PHOT-0231` = 0.2 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=antenna-based convolution core | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-PHOT-0231` = 0.2 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=antenna-based convolution core | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-ARCH-0113` = 0.134 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=Row Migration Table, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-ARCH-0283` = 0.00085 mm^2 | `CLM-DEV-0071` = 8 mm^2 | 100% | process=45nm FreePDK, precision=8-bit, converter_type=Sobol + Comparator [13] | device_stack=ITO (150 nm) / ZnMgO (300 nm) / Se (500 nm) / MoO 3 (20 nm) / Au (80 nm) |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-PHOT-0260` = 6.63e-06 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
-| `CLM-ARCH-0112` = 0.032 mm^2 | `CLM-PHOT-0261` = 6.94e-06 mm^2 | 100% | component=PIM Chunk List, location=DRAM chip | pump_wavelength=3.7 μm, polarization=TE |
 
-_and 36 more_
+_and 57 more_
 
 ## `current` (81 pair(s))
 
@@ -218,7 +218,7 @@ _and 6075 more_
 
 _and 2240 more_
 
-## `length_device` (11804 pair(s))
+## `length_device` (11845 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -263,9 +263,9 @@ _and 2240 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0133` = 41 nm | 100% | component=fiber delay line | sample_alias=CoB/Pt, imaging_mode=DPC |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0134` = 0.558 nm | 100% | component=fiber delay line | method=LDA-relaxed |
 
-_and 11764 more_
+_and 11805 more_
 
-## `power` (880 pair(s))
+## `power` (953 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -310,7 +310,7 @@ _and 11764 more_
 | `CLM-ARCH-0038` = 9599 mW | `CLM-MAT-0578` = 0.3 mW | 100% | component=added compute and buffer logic in HBM-PIM | measurement=Raman spectroscopy |
 | `CLM-ARCH-0038` = 9599 mW | `CLM-PHOT-0068` = 0.00024 mW | 100% | component=added compute and buffer logic in HBM-PIM | operating_point=3 mW total trapping-beam power |
 
-_and 840 more_
+_and 913 more_
 
 ## `power_density` (5 pair(s))
 
@@ -329,7 +329,7 @@ _and 840 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (23903 pair(s))
+## `relative_deviation` (24480 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -374,7 +374,7 @@ _and 840 more_
 | `CLM-ARCH-0086` = 14 percent | `CLM-MAT-0481` = -17 percent | 182% | platform=Orin, application=Demand Layering, variant=DL+Opt | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-EDA-0103` = 73.7 percent | `CLM-MAT-0111` = -60 percent | 181% | benchmark=four synthesized designs (Synth1–Synth4), llm_backbone=DeepSeek-V4-Flash, process_node=7-nm ASAP7 process design kit (PDK) | sample=B1-1 |
 
-_and 23863 more_
+_and 24440 more_
 
 ## `resistance` (8 pair(s))
 
@@ -400,7 +400,7 @@ _and 23863 more_
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0017` = 13.5 dimensionless | 63% | scope=across all three attention mechanisms and batch sizes | target_gas=NO2, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 | `CLM-ARCH-0212` = 4.95 dimensionless | `CLM-PHOT-0016` = 12.2 dimensionless | 59% | scope=across all three attention mechanisms and batch sizes | target_gas=CH4, comparison=dual-narrowband thermal emitter vs conventional blackbody source |
 
-## `temperature` (781 pair(s))
+## `temperature` (819 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -427,6 +427,7 @@ _and 23863 more_
 | `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0292` = -133.1 degC | 164% | time_after_cooling_onset=10 s | mn_content=0.03, acceptor_binding_energy_e0=96.9 meV |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-MAT-0507` = 171 degC | 163% | device=QHARS device | transition_type=melting transition, measurement_method=DSC |
 | `CLM-DEV-0076` = -257.6 degC | `CLM-PROC-0075` = 160 degC | 162% | sample=NbN/I/FePt | material=Ta₂O₅, acceleration_voltage=250 V |
+| `CLM-MEM-0069` = -259.1 degC | `CLM-PROC-0075` = 160 degC | 162% | anomaly_type=spin canting | material=Ta₂O₅, acceleration_voltage=250 V |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-MAT-0292` = -133.1 degC | 161% | time_after_cooling_onset=10 s | mn_content=0.03, acceptor_binding_energy_e0=96.9 meV |
 | `CLM-DEV-0117` = -271.6 degC | `CLM-PROC-0075` = 160 degC | 159% | device=QHARS device | material=Ta₂O₅, acceleration_voltage=250 V |
 | `CLM-MAT-0102` = -81 K | `CLM-MAT-0292` = 140 K | 158% | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region | mn_content=0.03, acceptor_binding_energy_e0=96.9 meV |
@@ -443,9 +444,8 @@ _and 23863 more_
 | `CLM-MAT-0004` = 200 K | `CLM-MAT-0102` = -81 K | 140% | calculation=optical phonon and surface polar phonon scattering | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region |
 | `CLM-MAT-0102` = -81 K | `CLM-MAT-0293` = 200 K | 140% | material=bulk FePS3 crystal, paramagnetic_region=paramagnetic region | mn_content=0.1, compensation_degree=Kmax |
 | `CLM-DEV-0032` = 81.85 degC | `CLM-DEV-0035` = -204.1 degC | 140% | time_after_cooling_onset=10 s | relaxation_temperature=TLIESST |
-| `CLM-DEV-0033` = 84.85 degC | `CLM-MAT-0342` = -213.1 degC | 140% | time_after_cooling_onset=10 s | measurement_method=angle resolved photoemission spectroscopy (ARPES) |
 
-_and 741 more_
+_and 779 more_
 
 ## `temperature_delta` (78 pair(s))
 
@@ -529,7 +529,7 @@ _and 38 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (9562 pair(s))
+## `time` (9703 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -574,7 +574,7 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
 
-_and 9522 more_
+_and 9663 more_
 
 ## `voltage` (352 pair(s))
 

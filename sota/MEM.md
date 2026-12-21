@@ -1,6 +1,6 @@
 # Memory — state of the art
 
-Topic code `MEM`. Last reviewed 2026-12-17.
+Topic code `MEM`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -61,6 +61,10 @@ Topic code `MEM`. Last reviewed 2026-12-17.
   - `CLM-MEM-0047` · material_stack CoFeB/Pt, analysis_method Conventional ST-FMR analysis · grade B · credibility unknown · measured · as of 2026-10-29
   - sources: SRC-00264
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≥ ≈1 nm** — In Co/vacuum/Co junctions, the TMR ratio saturates once the Co–Co separation exceeds about 10 Å.
+  - `CLM-MEM-0067` · junction_type Co/vacuum/Co · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00602
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -254,6 +258,10 @@ Topic code `MEM`. Last reviewed 2026-12-17.
   - `CLM-MEM-0066` · model ViT-Base · grade B · credibility unknown · simulated · as of 2026-12-10
   - sources: SRC-00558
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.4 percent** — The unit cell dimensions shrink by 0.4 % upon cooling from 100 K to 40 K.
+  - `CLM-MEM-0068` · material MnTe2, temperature_start 100 K, temperature_end 40 K · grade B · credibility unknown · measured · as of 2026-12-18
+  - sources: SRC-00603
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -271,6 +279,10 @@ Topic code `MEM`. Last reviewed 2026-12-17.
 - **≈801.85 degC** — Self-consistent Hartree-Fock calculation yields a critical Curie temperature of approximately 1075 K at filling number N = 3.8.
   - `CLM-MEM-0020` · method Hartree-Fock approximation · grade B · credibility unknown · simulated · as of 2026-10-14
   - sources: SRC-00148
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≈-259.15 degC** — A spin canting transition occurs at a temperature of approximately 14 K.
+  - `CLM-MEM-0069` · anomaly_type spin canting · grade B · credibility unknown · measured · as of 2026-12-18
+  - sources: SRC-00603
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### time
@@ -327,6 +339,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 66
-- grades: {'B': 66}
-- distinct sources: 28
+- claims: 69
+- grades: {'B': 69}
+- distinct sources: 30

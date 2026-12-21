@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-17.
+Topic code `MAT`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -1928,6 +1928,30 @@ Topic code `MAT`. Last reviewed 2026-12-17.
   - `CLM-MAT-0595` · material CeTaN3 · grade B · credibility unknown · simulated · as of 2026-12-16
   - sources: SRC-00594
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Across 96 spatial queries at the 3,200-atom target cell size, Crystal Society achieved a 98.2% F1 score.
+  - `CLM-MAT-0599` · representation Crystal Society, query_count 96, target_cell_size 3,200 atoms · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The model achieved 65.1% accuracy in identifying element-specific changes in coordination shells when given the target atom's own observation text.
+  - `CLM-MAT-0600` · eval_sites 48 rearranged atoms with unchanged first-shell coordination · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The model achieved 44.6% accuracy in identifying element-specific changes in coordination shells when given another rearranged atom's observation from the same material.
+  - `CLM-MAT-0601` · eval_sites 48 rearranged atoms with unchanged first-shell coordination · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Restoring physical neighbors to the label counts changed boundary macro F1 from 42.3% to 72.2%.
+  - `CLM-MAT-0602` · central_observation held fixed, updates_and_hops three updates and three hops · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Fine-tuning with deterministic Crystal Society reduced force prediction RMSE on held-out defect configurations in eight of ten materials.
+  - `CLM-MAT-0603` · evaluation_target predicted forces on held-out defect configurations · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- Fine-tuning with LLM-assisted Crystal Society reduced force prediction RMSE on held-out defect configurations in seven of ten materials.
+  - `CLM-MAT-0604` · method LLM-assisted Crystal Society, evaluation_target predicted forces on held-out defect configurations · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00605
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2097,6 +2121,10 @@ Topic code `MAT`. Last reviewed 2026-12-17.
   - `CLM-MAT-0579` · setting query-conditioned discovery, baseline round-robin allocation · grade B · credibility unknown · simulated · as of 2026-12-09
   - sources: SRC-00578
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **4.42 percent** — Fine-tuning DPA-4 with nine thermal-snapshot configurations reduces the mean absolute error of mode Grüneisen parameters of AgI from 1.4967 to 0.0442.
+  - `CLM-MAT-0598` · material AgI, model DPA-4 fine-tuned on thermal snapshots, baseline DFT · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00599
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### resistance
 
@@ -2814,6 +2842,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 597
-- grades: {'B': 597}
-- distinct sources: 207
+- claims: 604
+- grades: {'B': 604}
+- distinct sources: 209

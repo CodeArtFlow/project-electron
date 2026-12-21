@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-17.
+Topic code `ARCH`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -59,6 +59,18 @@ Topic code `ARCH`. Last reviewed 2026-12-17.
 - **0.000281 mm^2** — The FSM-based Sobol design occupies an area of 281 µm2.
   - `CLM-ARCH-0284` · process 45nm FreePDK, precision 8-bit, converter_type Sobol (FSM-based) [37] · grade B · credibility unknown · simulated · as of 2026-11-25
   - sources: SRC-00457
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.2455 mm^2** — The LLM-Codec hardware IP synthesized in GF 22 nm technology at 500 MHz with configuration {MP, MR, CP, CR} = {3, 1, 3, 1} consumes 0.2455 mm² area.
+  - `CLM-ARCH-0376` · process GF 22 nm, fclk 500 MHz, configuration {3, 1, 3, 1} · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00600
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.6904 mm^2** — The LLM-Codec hardware IP synthesized in GF 22 nm technology at 500 MHz with configuration {MP, MR, CP, CR} = {5, 2, 4, 2} achieves an area of 0.6904 mm².
+  - `CLM-ARCH-0378` · process GF 22 nm, fclk 500 MHz, configuration {5, 2, 4, 2} · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00600
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.8247 mm^2** — The LLM-Codec hardware IP synthesized in GF 22 nm technology at 500 MHz with configuration {MP, MR, CP, CR} = {7, 4, 6, 3} achieves an area of 0.8247 mm².
+  - `CLM-ARCH-0379` · process GF 22 nm, fclk 500 MHz, configuration {7, 4, 6, 3} · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00600
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### energy
@@ -283,6 +295,14 @@ Topic code `ARCH`. Last reviewed 2026-12-17.
   - `CLM-ARCH-0372` · signal_type 30-GBd DP-16QAM · grade B · credibility unknown · measured · as of 2026-12-15
   - sources: SRC-00590
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.11536 W** — The LLM-Codec hardware IP synthesized in GF 22 nm technology at 500 MHz with configuration {MP, MR, CP, CR} = {3, 1, 3, 1} consumes 115.36 mW of power.
+  - `CLM-ARCH-0377` · process GF 22 nm, fclk 500 MHz, configuration {3, 1, 3, 1} · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00600
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **0.19776 W** — The LLM-Codec hardware IP synthesized in GF 22 nm technology at 500 MHz with configuration {MP, MR, CP, CR} = {7, 4, 6, 3} consumes 197.76 mW of power.
+  - `CLM-ARCH-0380` · process GF 22 nm, fclk 500 MHz, configuration {7, 4, 6, 3} · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00600
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### qualitative
 
@@ -1657,6 +1677,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 375
-- grades: {'B': 375}
-- distinct sources: 128
+- claims: 380
+- grades: {'B': 380}
+- distinct sources: 129

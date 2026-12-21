@@ -1,0 +1,132 @@
+id: SRC-00601
+title: Quantitative single-protein profiling with optical nanocavities
+doi: null
+arxiv_id: 2612.30123v1
+url: https://arxiv.org/abs/2612.30123v1
+venue_id: arxiv_api
+authors:
+- name: Heehun Sung
+  affiliation: null
+  corresponding: null
+- name: Sam C Scholten
+  affiliation: null
+  corresponding: null
+- name: Pavlina Sasheva
+  affiliation: null
+  corresponding: null
+- name: Igor Marinkovic
+  affiliation: null
+  corresponding: null
+- name: Warwick P Bowen
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-18'
+retrieved_date: '2026-12-21'
+access: full_text
+read_scope: Automated reading. The full PDF text (73,441 characters, 34 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.30123v1 on
+  2026-12-21. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The model shows good agreement with the measured distribution (black curve, Fig. 2c) and yields
+  a mode protein rise time of 800 ± 100 ns, deconvolved from the instrument response.”
+
+  “Histogram of the measured rise times for catalase events, with a fit to a first hitting time model
+  (dashed line).”
+
+  “At SNR 30, for ex- ample, we find that the relative error reaches a mini- mum of approximately 4% at
+  a trace duration of around 5 ms.”
+
+  “at a trace duration of around 5 ms.”
+
+  “The shift peak error is smallest at intermediate dura- tions”
+
+  “To quantify how transit duration T and noise limit single-protein profiling, we simulate extended transits
+  in which the molecule continuously samples the opti- cal mode while confined within a chamber.”'
+method_summary: '“We perform measurements with the cavity immersed in a droplet of clean solution (Fig.
+  1b), using an intermediate NaCl solution (7-12 mM) to facilitate protein entry into the slot and avoid
+  signal suppression at higher concentrations [1, 18].”
+
+  “To determine the shift amplitude consistently, we fit each entry event to a sigmoid function.”
+
+  “We model a square chamber with a side length of 400 nm and a point “molecule” undergoing two-dimensional
+  Brownian motion within it (Supplementary Section III.A).”'
+limitations: '“Monomeric BSA is expected to be below our detection limit in these measurements (4000 ˚A3
+  or 90 kDa), and all detected transits are instead consistent with dimeric BSA (Supplementary Section
+  I.F).”
+
+  “The estimate of α assumes the molecule visits the highest-field region during the transit, but the
+  molecule may not reach this region during shorter transits.”'
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 22194
+    output: 2818
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: Experimental cavity mode volume is approximately 0.04 (λ/n)^3.
+    reason: 'unit conversion refused: area_die: could not parse 0.04 ''(λ/n)3'': Unit expression cannot
+      have a scaling factor.'
+    quotes:
+    - Devices were engineered to strongly confine the optical field, with a mode volume of V ≈ 0.04 (λ/n)3,
+      where λ is the cavity resonance wavelength and n is the refractive index of the solution.
+  - statement: The overall classification accuracy achieved across three protein classes using combined
+      peak and spread features with a support vector machine is 87%.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - Using the spread- and peak-based estimates of α and D together increases the mean classification
+      accuracy to 87% (Supplementary Section II.B).
+    - We achieve eighty-seven per- cent classification accuracy for three proteins that differ in hydrodynamic
+      radius by approximately one nanome- tre.
+  - statement: The 1/e decay time of the transit duration distribution for catalase is 0.30 ms.
+    reason: the value 0.3 does not appear in any of the claim's quotes
+    quotes:
+    - The resulting 1/e decay time is 0.30 ± 0.06 ms, which is more than two orders of magnitude longer
+      than the decay time previously reported for free transit through plasmonic evanescent fields at
+      comparable motional bandwidths [2], due to our
+    - Figure 2e shows the transit duration distribution for cata- lase.
+  - statement: In simulated transits with SNR of 30, the spread-based diffusivity error reaches 1.5% at
+      a one-second duration.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''and one-second
+      errors of 15%, 41%, and 71% for the peak method and 1.5'''
+    quotes:
+    - and one-second errors of 15%, 41%, and 71% for the peak method and 1.5%, 1.7%, and 3.2% for the
+      spread method (Sup- plementary Section III.C).
+    - To quantify how transit duration T and noise limit single-protein profiling, we simulate extended
+      transits in which the molecule continuously samples the opti- cal mode while confined within a chamber.
+    - The two estimates cross near 12 ms when the SNR=30 and near 5 ms under SNR 10 and 5, with one- second
+      errors of 15%, 41%, and 71% for the peak method and 1.5%, 1.7%, and 3.2% for the spread method (Sup-
+      plementary Section III.C).
+    - with one- second errors of 15%, 41%, and 71% for the peak method and 1.5%, 1.7%, and 3.2% for the
+      spread method
+  - statement: The average excess polarisability measured for catalase is 12300 Å^3.
+    reason: 'unit conversion refused: capacitance_per_length: could not parse 12300.0 ''˚A 3'': Unit expression
+      cannot have a scaling factor.'
+    quotes:
+    - The mean values are α = {25000 ± 1000 ˚A 3 , 12300 ± 500 ˚A 3 , 7400 ± 400 ˚A 3 }, where the uncertainty
+      represents the standard error, while the expected values are {29500 ˚A3, 11200 ˚A3, 6000 ˚A3} for
+      fer- ritin, catalase, and dimeric BSA
+    - Based on 155, 134, and 46 single-molecule events for ferritin, catalase, and BSA, respectively,
+      we estimate α using Eq. (1).
+    - for fer- ritin, catalase, and dimeric BSA (132 kDa), respectively
+  - statement: The optical power provided from the laser during single-protein detection measurements
+      was 5 mW.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - As in previous experiments, an optical field with a power of 5 mW was generated on the red detuned
+      side of the cavity resonance using a tunable laser source (TSL- 770, Santec).
+    - using a tunable laser source (TSL- 770, Santec).
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 1, simulated:
+  1). This field records the majority (measured); trust each claim''s own evidence_type over this one.'

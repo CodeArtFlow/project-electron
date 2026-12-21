@@ -1849,3 +1849,107 @@ claims:
       unit: percent
     conditions:
       model: ViT-Base
+- id: CLM-MEM-0067
+  topic: MEM
+  statement: In Co/vacuum/Co junctions, the TMR ratio saturates once the Co–Co separation exceeds about
+    10 Å.
+  sources:
+  - SRC-00602
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    junction_type: Co/vacuum/Co
+  quantity:
+    quantity: length_device
+    bound: lower_bound
+    approximate: true
+    as_published:
+      value: 10.0
+      unit: ˚A
+    si_base:
+      value: 1.0e-09
+      unit: m
+    display:
+      value: 0.9999999999999999
+      unit: nm
+    conditions:
+      junction_type: Co/vacuum/Co
+- id: CLM-MEM-0068
+  topic: MEM
+  statement: The unit cell dimensions shrink by 0.4 % upon cooling from 100 K to 40 K.
+  sources:
+  - SRC-00603
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    material: MnTe2
+    temperature_start: 100 K
+    temperature_end: 40 K
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.4
+      unit: '%'
+    si_base:
+      value: 0.004
+      unit: dimensionless
+    display:
+      value: 0.4
+      unit: percent
+    conditions:
+      material: MnTe2
+      temperature_start: 100 K
+      temperature_end: 40 K
+- id: CLM-MEM-0069
+  topic: MEM
+  statement: A spin canting transition occurs at a temperature of approximately 14 K.
+  sources:
+  - SRC-00603
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    anomaly_type: spin canting
+  quantity:
+    quantity: temperature
+    bound: exact
+    approximate: true
+    as_published:
+      value: 14.0
+      unit: K
+    si_base:
+      value: 14.0
+      unit: K
+    display:
+      value: -259.15
+      unit: degC
+    conditions:
+      anomaly_type: spin canting

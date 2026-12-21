@@ -1,0 +1,91 @@
+id: SRC-00603
+title: Bistable Memory Effect in Noncoplanar Antiferromagnet MnTe$_2$
+doi: null
+arxiv_id: 2612.30200v1
+url: https://arxiv.org/abs/2612.30200v1
+venue_id: arxiv_api
+authors:
+- name: Michael Anthony Quintero
+  affiliation: null
+  corresponding: null
+- name: Yuta Ishii
+  affiliation: null
+  corresponding: null
+- name: Norisama Sasabe
+  affiliation: null
+  corresponding: null
+- name: Yuichi Yamasaki
+  affiliation: null
+  corresponding: null
+- name: Nhu-Quynh T. Phan
+  affiliation: null
+  corresponding: null
+- name: Kim-Khuong Huynh
+  affiliation: null
+  corresponding: null
+- name: Bo Brummerstedt Iversen
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-18'
+retrieved_date: '2026-12-21'
+access: full_text
+read_scope: Automated reading. The full PDF text (40,757 characters, 27 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.30200v1 on
+  2026-12-21. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“the dimensions of the unit cell shrink barely by 0.4 % upon cooling from 100 K to 40 K (Table
+  S1).”
+
+  “Structure solution from SCXRD data confirmed that our MnTe2 samples crystallized in the reported pyrite
+  structure.”
+
+  “The kink at 𝑇𝑇cant ≈ 14 K suggests the occurrence a spin canting.”'
+method_summary: '“High-quality MnTe2 single crystals obtained from self-flux synthesis were used in this
+  study”
+
+  “Synchrotron single-crystal X-ray diffraction (SCXRD) data were collected with (sin𝜃𝜃/𝜆𝜆)max = 0.705
+  Å−1 and more than 13000 reflections (160 unique).”
+
+  “The magnetic moment of the sample was measured as a function of temperature and magnetic fields by
+  the built-in Vibrating Sample Magnetometry module of the MPMS.”'
+limitations: “The frustrated magnetism in MnTe2 from which the presented memory effect stems from remains
+  rather uninvestigated.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15196
+    output: 2122
+  claims_accepted: 2
+  claims_rejected: 3
+  rejected:
+  - statement: The Néel temperature of long-range antiferromagnetic order in MnTe2 is approximately 90
+      K.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''The compound
+      exhibits a long-range antiferromagnetic (AFM) order at th'''
+    quotes:
+    - The compound exhibits a long-range antiferromagnetic (AFM) order at the Néel temperature 𝑇𝑇𝑁𝑁 ≈
+      90 K, which is experimentally well-established with the spins of the Mn2+ atoms arranged into 4
+      distinct magnetic sublattices as shown in Fig. 1
+  - statement: The residual-resistivity ratio ρ(400 K)/ρ(5 K) of the MnTe2 crystal is approximately 7.86
+      x 10^4.
+    reason: the statement contains the number 10, which none of its quotes contain
+    quotes:
+    - electrical resistivity exhibits a residual-resistivity ratio of 𝜌𝜌(400 K)/𝜌𝜌(5 K) ≈ 7.86 × 104 (Figure
+      S2).
+    - These measurements establish the exceptional structural and chemical quality of the crystals and
+      strongly constrain explanations based on compositional inhomogeneity, crystallographic disorder,
+      secondary phases, or a bulk structural transit
+  - statement: Below TN, the exchange bias displacement HEB at 10 K shifts to approximately 90 Oe.
+    reason: 'unit conversion refused: voltage: cannot convert 90.0 Oe to V - Cannot convert from ''oersted''
+      ([mass] ** 0.5 / [length] ** 0.5 / [time]) to ''volt'' ([mass] * [length] ** 2 / [time] ** 3 '
+    quotes:
+    - The curve measured at 10 K shifts clearly to 𝐻𝐻EB ≈ 90 Oe.
+    - Magnetic phase diagram of MnTe2.
+corrections: []

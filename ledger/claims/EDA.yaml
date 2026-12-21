@@ -3102,3 +3102,36 @@ claims:
     conditions:
       model_family: Claude models
       total_sessions: '75'
+- id: CLM-EDA-0111
+  topic: EDA
+  statement: The proposed SDC generation flow from netlist generates 977 SDCs across five designs, with
+    all 977 passing both sanity check and specification consistency.
+  sources:
+  - SRC-00604
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2
+- id: CLM-EDA-0112
+  topic: EDA
+  statement: Only 5 of 50 SDCs generated from RTL pass both sanity and specification checks.
+  sources:
+  - SRC-00604
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-18'
+  created: '2026-12-21'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 2

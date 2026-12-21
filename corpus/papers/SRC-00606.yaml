@@ -1,0 +1,78 @@
+id: SRC-00606
+title: 'ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron
+  backscatter diffraction pattern restoration and crystallographic indexing'
+doi: null
+arxiv_id: 2612.30273v1
+url: https://arxiv.org/abs/2612.30273v1
+venue_id: arxiv_api
+authors:
+- name: Hoang Hai Nam Nguyen
+  affiliation: null
+  corresponding: null
+- name: Chihun Lee
+  affiliation: null
+  corresponding: null
+- name: Jaimyun Jung
+  affiliation: null
+  corresponding: null
+- name: Eun Young Kim
+  affiliation: null
+  corresponding: null
+- name: Kyung Song
+  affiliation: null
+  corresponding: null
+- name: Sang-Won Lee
+  affiliation: null
+  corresponding: null
+- name: Seong-Hoon Kang
+  affiliation: null
+  corresponding: null
+- name: Ho Won Lee
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-18'
+retrieved_date: '2026-12-21'
+access: full_text
+read_scope: Automated reading. The full PDF text (57,446 characters, 33 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.30273v1 on
+  2026-12-21. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On the out-of-distribution Ti-6Al-4V scan, it raises the indexing success rate from 73.4%
+  for the defective input to 96.1% and reduces the mean misorientation from 33.6 to 1.10 degrees.”
+
+  “The restored patterns are then re-indexed with the PyEBSDIndex pipeline (Rowenhorst et al., 2024),
+  which is described in Appendix A.”
+
+  “For the EBSD_Ti64ELI dataset, EBSD patterns of a commercial α+β Ti-6Al-4V ELI alloy were collected.”
+
+  “The best baseline reaches 94.9% and 1.76 degrees.”
+
+  “On EBSD_Ni, ReFract ranks first on all four reconstruction settings, achieving the highest ID PSNR
+  (30.51dB), ID SSIM (0.942), OOD PSNR (26.04dB), and OOD SSIM (0.856).”
+
+  “intermediate feature maps X ∈ RB×C×H×W are projected into the Radon domain using Nθ = 32 learnable
+  angles {θk}Nθ k=1.”'
+method_summary: '“The restored patterns are then re-indexed with the PyEBSDIndex pipeline (Rowenhorst
+  et al., 2024), which is described in Appendix A.”
+
+  “At inference the clean pattern is unavailable, so the reverse process starts from pure noise, xT ∼
+  N (0, I), and follows the deterministic DDIM trajectory (Song et al., 2021).”'
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18604
+    output: 3853
+  claims_accepted: 8
+  claims_rejected: 0
+  rejected: []
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, simulated:
+  6). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

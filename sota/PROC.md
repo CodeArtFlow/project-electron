@@ -1,6 +1,6 @@
 # Process — state of the art
 
-Topic code `PROC`. Last reviewed 2026-12-17.
+Topic code `PROC`. Last reviewed 2026-12-21.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -243,6 +243,38 @@ Topic code `PROC`. Last reviewed 2026-12-17.
   - `CLM-PROC-0089` · grade B · credibility unknown · simulated · as of 2026-12-15
   - sources: SRC-00589
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- On the out-of-distribution Ti-6Al-4V test scan, ReFract raises the indexing success rate to 96.1%.
+  - `CLM-PROC-0090` · material Ti-6Al-4V, scan_condition out-of-distribution · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- On the out-of-distribution Ti-6Al-4V scan, defective input has an indexing success rate of 73.4%.
+  - `CLM-PROC-0091` · material Ti-6Al-4V, input_state defective input, scan_condition out-of-distribution · grade B · credibility unknown · measured · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- On the out-of-distribution Ti-6Al-4V scan, ReFract achieves a mean misorientation of 1.10 degrees.
+  - `CLM-PROC-0092` · material Ti-6Al-4V, scan_condition out-of-distribution · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- On the out-of-distribution Ti-6Al-4V scan, defective input has a mean misorientation of 33.6 degrees.
+  - `CLM-PROC-0093` · material Ti-6Al-4V, input_state defective input, scan_condition out-of-distribution · grade B · credibility unknown · measured · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The best baseline reaches an indexing success rate of 94.9% on the out-of-distribution Ti-6Al-4V scan.
+  - `CLM-PROC-0094` · baseline_type best baseline, material Ti-6Al-4V, scan_condition out-of-distribution · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- The best baseline achieves a mean misorientation of 1.76 degrees on the out-of-distribution Ti-6Al-4V scan.
+  - `CLM-PROC-0095` · baseline_type best baseline, material Ti-6Al-4V, scan_condition out-of-distribution · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- ReFract achieves an in-distribution PSNR of 30.51 dB on the EBSD_Ni dataset.
+  - `CLM-PROC-0096` · dataset EBSD_Ni, model ReFract, evaluation_setting ID · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- ReFract achieves an out-of-distribution PSNR of 26.04 dB on the EBSD_Ni dataset.
+  - `CLM-PROC-0097` · dataset EBSD_Ni, model ReFract, evaluation_setting OOD · grade B · credibility unknown · simulated · as of 2026-12-18
+  - sources: SRC-00606
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -499,6 +531,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 89
-- grades: {'B': 89}
-- distinct sources: 28
+- claims: 97
+- grades: {'B': 97}
+- distinct sources: 29
