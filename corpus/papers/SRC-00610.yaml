@@ -1,0 +1,127 @@
+id: SRC-00610
+title: Charge Density Wave Order Enhances Ising Superconductivity in Bilayer NbSe$_2$
+doi: null
+arxiv_id: 2612.34474v1
+url: https://arxiv.org/abs/2612.34474v1
+venue_id: arxiv_api
+authors:
+- name: Alessandro Orsini
+  affiliation: null
+  corresponding: null
+- name: Adolfo O. Fumega
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (39,921 characters, 9 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34474v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The splitting reaches 0.75 eV at Γ, where the band has dz2 character, whereas t⊥ vanishes
+  at K by symmetry (SM Figs. S2 and S5).”
+
+  “The splitting reaches 0.75 eV at Γ”
+
+  “As for the monolayer, we construct Wannier Hamiltonians for both bilayers, which now include the hoppings
+  between the layers.”'
+method_summary: '“We relax the undistorted structure without CDW, which we refer to as the normal state
+  (NS), and the two CDW structures in a 3×3 cell with density-functional theory (DFT; Sec. S1 of the Supplemental
+  Material, SM).”
+
+  “For each cell, we construct maximally localized Wannier functions from the DFT bands without SOC [63–65],
+  one per formula unit, which span the half-filled Nb d band.”
+
+  “To analyze superconductivity in an in-plane field, we add to H0 the Zeeman coupling to a field B along
+  x and an attractive on-site interaction (U < 0)”'
+limitations: “This residual is consistent with the orbital effect of the in-plane field, which our 2D
+  model omits and which grows with the thickness of the film [10, 70–72].”
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 16230
+    output: 3158
+  claims_accepted: 1
+  claims_rejected: 7
+  rejected:
+  - statement: Density-functional theory calculations indicate that the F-CDW structure lowers the energy
+      of the normal state monolayer NbSe2 by 4.0 meV per formula unit.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Both CDWs
+      lower the energy of the NS, by 4.0 (F-CDW) and 4.6 meV per f'''
+    quotes:
+    - Both CDWs lower the energy of the NS, by 4.0 (F-CDW) and 4.6 meV per formula unit (H-CDW), through
+      small Nb displacements, below 0.09 ˚A, that contract the shortest Nb–Nb bonds by 3–4%.
+    - We relax the undistorted structure without CDW, which we refer to as the normal state (NS), and
+      the two CDW structures in a 3×3 cell with density-functional theory (DFT; Sec. S1 of the Supplemental
+      Material, SM).
+    - We start from the monolayer as the representative case for an odd number of layers of NbSe2
+    - 4.0 (F-CDW)
+  - statement: Density-functional theory calculations show that the H-CDW structure lowers the energy
+      of the normal state monolayer NbSe2 by 4.6 meV per formula unit.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Both CDWs
+      lower the energy of the NS, by 4.0 (F-CDW) and 4.6 meV per f'''
+    quotes:
+    - Both CDWs lower the energy of the NS, by 4.0 (F-CDW) and 4.6 meV per formula unit (H-CDW), through
+      small Nb displacements, below 0.09 ˚A, that contract the shortest Nb–Nb bonds by 3–4%.
+    - We relax the undistorted structure without CDW, which we refer to as the normal state (NS), and
+      the two CDW structures in a 3×3 cell with density-functional theory (DFT; Sec. S1 of the Supplemental
+      Material, SM).
+    - We start from the monolayer as the representative case for an odd number of layers of NbSe2
+    - 4.6 meV per formula unit (H-CDW)
+  - statement: Density-functional theory calculations show that spin-orbit coupling splits the Nb d band
+      by 154 meV at K in monolayer NbSe2.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - SOC therefore splits the band into branches of opposite ⟨Sz⟩, by 2β = 154 meV at K (SM Fig. S4(a))
+      but only weakly on the Γ pocket.
+    - We start from the monolayer as the representative case for an odd number of layers of NbSe2
+    - 154 meV at K
+  - statement: The ab initio derived model for monolayer NbSe2 shows a 7% decrease in the density of states
+      at the Fermi level for the F-CDW phase compared to the normal state
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The density of states (DOS) at EF decreases by 7% in the F-CDW and by 39% in the H-CDW (Fig. 2(d),(h)).
+    - Figure 2 shows this reshaping. ... The density of states (DOS) at EF decreases by 7% in the F-CDW
+      and by 39% in the H-CDW (Fig. 2(d),(h)).
+    - Figure 2 shows this reshaping.
+    - decreases by 7% in the F-CDW
+  - statement: The ab initio derived model for monolayer NbSe2 shows a 39% decrease in the density of
+      states at the Fermi level for the H-CDW phase compared to the normal stat
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The density of states (DOS) at EF decreases by 7% in the F-CDW and by 39% in the H-CDW (Fig. 2(d),(h)).
+    - Figure 2 shows this reshaping. ... The density of states (DOS) at EF decreases by 7% in the F-CDW
+      and by 39% in the H-CDW (Fig. 2(d),(h)).
+    - Figure 2 shows this reshaping.
+    - by 39% in the H-CDW
+  - statement: First-principles calculations show that the relaxed charge density wave structure lowers
+      the energy of the normal state bilayer NbSe2 by 3.1 meV per formula uni
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - This CDW lowers the energy of the NS bilayer by 3.1 meV per formula unit and leaves the interlayer
+      Nb–Nb distance almost unchanged (6.18 vs 6.17 ˚A).
+    - To find the CDW of the bilayer, we relax a 3 × 3 bilayer starting from random Nb displacements (SM
+      Sec. S1).
+    - This CDW lowers the energy of the NS bilayer
+    - energy of the NS bilayer
+  - statement: The Wannier model of bilayer NbSe2 shows a 12% decrease in the density of states at the
+      Fermi level due to the CDW compared to the normal state.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - As in the monolayer, the CDW also gaps parts of the Fermi surface and lowers the DOS at EF , by
+      12% (Fig. 4(d),(h)), which by itself would weaken superconductivity.
+    - Figure 4 shows the electronic structure of bilayer NbSe2 from the Wannier models with Ising SOC.
+    - Electronic structure of bilayer NbSe2 from the Wannier models with Ising SOC.
+    - lowers the DOS at EF , by 12%
+corrections: []

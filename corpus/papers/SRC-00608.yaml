@@ -1,0 +1,95 @@
+id: SRC-00608
+title: 'ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back'
+doi: null
+arxiv_id: 2612.34404v1
+url: https://arxiv.org/abs/2612.34404v1
+venue_id: arxiv_api
+authors:
+- name: Chanyoung Moon
+  affiliation: null
+  corresponding: null
+- name: Jinwoo Jeong
+  affiliation: null
+  corresponding: null
+- name: Jeongseob Ahn
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (56,206 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34404v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Recomputing 1K prompt tokens takes 270 ms of forward time in our setup, 60× longer than loading
+  their KV from host memory (4.5 ms).”
+
+  “Recomputing 1K prompt tokens takes 270 ms of forward time in our setup”'
+method_summary: No method quote was verified. The method is not established by this record.
+limitations: “In our runs, only 0.01–0.11% of the stored blocks do not fit their slot, and ZipBack keeps
+  the data of these blocks uncompressed in a small spare pool.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 18692
+    output: 2870
+  claims_accepted: 2
+  claims_rejected: 6
+  rejected:
+  - statement: At 24 concurrent sessions, the write-through default policy needs 100 GiB of host memory
+      to meet the latency SLO, which is 2.9 times the 35 GiB host memory need
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At 24 sessions,
+      write-through needs 100 GiB, twice the 50 GiB that wri'''
+    quotes:
+    - At 24 sessions, write-through needs 100 GiB, twice the 50 GiB that write-back needs.
+    - ZipBack meets the SLO with 2–2.9× less host memory than write-through
+    - Fig. 1. Minimum host memory with which 95% of requests meet the SLO (30 s TTFT and 100 ms TPOT,
+      from Mooncake [9]).
+    - We evaluate ZipBack with Qwen3-14B on two RTX A5000 GPUs, replaying the agentic SWE-bench trace
+      with 8 to 40 concurrent sessions and 18 to 100 GiB of host memory.
+  - statement: ZipBack enables the host tier to store 1.4 times as many tokens using fixed-size slots.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''×'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit '
+    quotes:
+    - its fixed-size slots let the host tier hold 1.4× as many tokens.
+    - We evaluate ZipBack with Qwen3-14B on two RTX A5000 GPUs, replaying the agentic SWE-bench trace
+      with 8 to 40 concurrent sessions and 18 to 100 GiB of host memory.
+  - statement: Under Qwen3-14B, the Shannon entropy of BF16 keys' 8 exponent bits is 2.86 bits.
+    reason: the statement contains the number 14, which none of its quotes contain
+    quotes:
+    - The 8 exponent bits have an entropy of only 2.86 bits in keys and 3.42 bits in values, whereas the
+      7 mantissa bits have 6.97 bits.
+    - To quantify this redundancy per bit field, we collect the BF16 KV of Qwen3-14B from 64 SWE-bench
+      sessions, count how often each exponent value and each mantissa value occurs, and compute the Shannon
+      entropy of each distribution [32].
+    - we collect the BF16 KV of Qwen3-14B from 64 SWE-bench sessions
+    - The 8 exponent bits have an entropy of only 2.86 bits in keys
+  - statement: ZipBack stores 20,480 tokens in 66 ms on one RTX A5000 GPU.
+    reason: the statement contains the number 20, which none of its quotes contain
+    quotes:
+    - ZipBack stores them in 66 ms, of which compression takes 21 ms and the copy of the compressed bytes
+      46 ms.
+    - Figure 10a shows the time to store and load 20,480 tokens, a typical size in our runs, on one A5000.
+  - statement: ZipBack loads 20,480 tokens in 59 ms on one RTX A5000 GPU.
+    reason: the statement contains the number 000, which none of its quotes contain
+    quotes:
+    - Figure 10a shows that ZipBack loads the 20,480 tokens in 59 ms, against 67 ms for the native load.
+    - Figure 10a shows the time to store and load 20,480 tokens, a typical size in our runs, on one A5000.
+  - statement: With a persistent bounded grid of up to 256 thread blocks, ZipBack delays a concurrent
+      synthetic forward pass by 2.8 ms.
+    reason: the statement contains the number 256, which none of its quotes contain
+    quotes:
+    - When we run it alongside a synthetic forward pass that reads memory like a decode step, the bounded
+      grid delays the pass by only 2.8 ms, against 57 ms for the full grid and 5.6 ms for the SGLang copy
+      kernel.
+    - the bounded grid delays the pass by only 2.8 ms
+    - alongside a synthetic forward pass that reads memory like a decode step
+corrections: []

@@ -1,0 +1,83 @@
+id: SRC-00613
+title: A Nonlocal Dirac Solver for Scattering from Arbitrarily Shaped Graphene Nanostructures
+doi: null
+arxiv_id: 2612.34749v1
+url: https://arxiv.org/abs/2612.34749v1
+venue_id: arxiv_api
+authors:
+- name: Yuval Arad
+  affiliation: null
+  corresponding: null
+- name: Gregory Slepyan
+  affiliation: null
+  corresponding: null
+- name: Vitaliy Lomakin
+  affiliation: null
+  corresponding: null
+- name: Amir Boag
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (44,323 characters, 10 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34749v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“The error peaks at the rim of the disk, where it is 2.847%, which shows good agreement between
+  the two.”
+
+  “with a chemical potential µc = 0.4 eV”
+
+  “All scattering results for the disk are evaluated at f = 41.36 THz.”
+
+  “Fig. 4(b)–(d) shows the magnitude of the scattered field 5 nm above the disk of radius R = 40 nm”
+
+  “We then compare the solution at the highest resolution (interior grid spacing of 1 nm and 1200 boundary
+  points) with the results of the Dirac+RPA formulation of Christensen et al. [9].”
+
+  “For the 40 nm disk, the mode enumeration took approximately 10 h on eight cores and required 10 GB
+  of memory, and the modes occupied about 400 MB of storage.”'
+method_summary: “The Dirac eigenmodes of the terminated sheet are computed from a boundary integral equation
+  using the method of moments (MoM), combined with a contour-integral eigenvalue search and a procedure
+  for rejecting spurious modes. These modes define a nonlocal current response to an electric field, which
+  is inserted into an electromagnetic integral equation for the scattered vector potential. This equation
+  is also solved with a MoM discretization that regularizes the singular kernels.”
+limitations: '“First, the continuum Dirac model is valid at low energies, where the dispersion is linear,
+  and for structures that are large compared with the lattice constant.”
+
+  “Second, the computational cost is currently dominated by the mode enumeration and by the assembly of
+  the dense system for the induced current, which required hours in the present implementation.”
+
+  “Third, the sheet is assumed to be suspended in vacuum, so substrates, gates, and neighboring structures
+  are not yet included.”
+
+  “Fourth, the mode sums are truncated to a finite energy window.”
+
+  “Finally, no direct benchmark against local-conductivity or TB calculations is presented.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 15636
+    output: 1678
+  claims_accepted: 2
+  claims_rejected: 1
+  rejected:
+  - statement: For a zigzag-terminated disk of radius 40 nm, the solution of the current took approximately
+      10 hours on a single core.
+    reason: '[qualifier_dropped] the statement says the value is approximate but quantity.approximate
+      is false. Record the qualifier the source used - UnitEngine.record(..., bound=..., approximate=...).'
+    quotes:
+    - The solution of the current took a further 10 h on a single core.
+    - The validation is performed for a zigzag-terminated disk of radius R = 40 nm
+    - For the 40 nm disk, the mode enumeration took approximately 10 h on eight cores and required 10
+      GB of memory, and the modes occupied about 400 MB of storage.
+    - on a single core
+corrections: []

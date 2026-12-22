@@ -1,6 +1,6 @@
 # EDA — state of the art
 
-Topic code `EDA`. Last reviewed 2026-12-21.
+Topic code `EDA`. Last reviewed 2026-12-22.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -237,6 +237,22 @@ Topic code `EDA`. Last reviewed 2026-12-21.
   - `CLM-EDA-0112` · grade B · credibility unknown · simulated · as of 2026-12-18
   - sources: SRC-00604
   - ⚙ automated extraction (gemini-3.6-flash; 2 quote(s) verified verbatim against the paper)
+- BEADS achieves a geometric mean speedup of 10.27x for error rate over the fastest of four exact baselines per query across six EPFL circuits.
+  - `CLM-EDA-0113` · baseline fastest of four exact baselines per query · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00609
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- BEADS achieves a geometric mean speedup of 5.55x for normalized mean Hamming distance over the fastest of four exact baselines per query across six EPFL circuits.
+  - `CLM-EDA-0114` · metric normalized mean Hamming distance, baseline fastest of four exact baselines per query · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00609
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- BEADS achieves a geometric mean speedup of 4.09x for normalized mean error distance over the fastest of four exact baselines per query across six EPFL circuits.
+  - `CLM-EDA-0115` · metric normalized mean error distance, baseline fastest of four exact baselines per query · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00609
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- BEADS achieves a geometric mean speedup of 8.62x over CPM for full-sample scoring of feasible LACs at 1% ER when pruning is off.
+  - `CLM-EDA-0116` · budget 1% ER, baseline CPM · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00609
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -569,6 +585,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 112
-- grades: {'B': 112}
-- distinct sources: 31
+- claims: 116
+- grades: {'B': 116}
+- distinct sources: 32

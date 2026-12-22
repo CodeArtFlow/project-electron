@@ -1,8 +1,8 @@
 source: arxiv
 arxiv_id: 2612.34441v1
 doi: null
-title: Polarization switching kinetics and domain wall motion dynamics in new sliding
-  ferroelectric material CdI2
+title: Polarization switching kinetics and domain wall motion dynamics in new sliding ferroelectric material
+  CdI2
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-21'
@@ -24,6 +24,96 @@ id: CAND-20261222-0135
 harvested_date: '2026-12-22'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-22'
+  reason: the verifier rejected all 7 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: The overall interlayer sliding energy barrier of the CdI2 bilayer switching vertical polarization
+      between AB and BA stacking across the intermediate state is 26
+    reason: 'unit conversion refused: energy: could not parse 26.0 ''meV/f.u.'': unknown operator ''.'''
+    quotes:
+    - Switching vertical polarization between bilayer structures in AB and BA stacking can be realized
+      via interlayer sliding across the intermediate state (IS), encountering an overall interlayer sliding
+      energy barrier of 26 meV/f.u.
+    - The PES is obtained by recording the variation of system energy when the bottom monolayer of AA′-stacked
+      CdI2 bilayer is sliding among the crystallographic (001) plane and the top monolayer remains stationary.
+    - CdI2 bilayer
+    - Switching vertical polarization between bilayer structures in AB and BA stacking can be realized
+      via interlayer sliding across the intermediate state (IS)
+  - statement: The soft phonon mode of the IS phase of the CdI2 bilayer exhibits an imaginary frequency
+      of -20.5 cm-1.
+    reason: 'unit conversion refused: frequency: could not parse -20.5 ''cm−1'': ''cm−1'' is not defined
+      in the unit registry'
+    quotes:
+    - Clearly, the IS phase exhibits a soft phonon mode with imaginary frequency (ω = −20.5 cm−1), corresponding
+      to a structural instability associated with interlayer sliding along [110] crystallographic direction.
+    - Figure 1(c) shows the simulated phonon spectra for AB-, BA-stacked structures and IS configurations
+      of CdI2 bilayer.
+    - CdI2 bilayer
+    - IS phase
+  - statement: The FE-CdI2 bilayer has a polarization magnitude P of 0.023 µC/cm2.
+    reason: 'unit conversion refused: power_density: cannot convert 0.023 µC/cm2 to W/m^2 - Cannot convert
+      from ''microcoulomb / centimeter ** 2'' ([current] * [time] / [length] ** 2) to ''watt / meter'
+    quotes:
+    - Overall, the FE-CdI2 bilayer has an experimentally detectable P of 0.023 µC/cm2, comparable to that
+      of the sliding ferroelectric WTe2 bilayer (P ≈ 0.03 µC/cm2) [13].
+    - Moreover, by integrating the plane-averaged screening charge ∆ρ (the planar-averaged charge difference
+      between the FE and PE states, shown in the bottom panel of Fig. 2(a)) along the out-of-plane direction,
+      the polarization magnitude P of t
+    - FE-CdI2 bilayer
+  - statement: The Σ0-type domain wall of the CdI2 bilayer has a domain wall width w of approximately
+      3 nm.
+    reason: this claim's own evidence_type was not established by a verifiable quote (got 'simulated')
+    quotes:
+    - The Σ0-type DW of the CdI2 bilayer is predicted to have a DW width w about 3 nm, which is narrower
+      than that of other hexagonal sliding ferroelectrics (e.g., w ≈ 10 nm for h-BN bilayer [23, 33]).
+    - After performing structural optimizations on DW supercells with the DP model, Σ0-DW configuration
+      free of out-of-plane buckling around DW region is determined to be the most energetically favorable
+      (Fig. ??(b)).
+    - CdI2 bilayer
+    - Σ0-type DW
+  - statement: The highest domain wall velocity achieved for the CdI2 bilayer under a vertical electric
+      field Ez of 0.35 V/nm around 100 K is approximately 1500 m/s.
+    reason: 'unit conversion refused: throughput_tool: cannot convert 1500.0 m/s to 1/s - Cannot convert
+      from ''meter / second'' ([length] / [time]) to ''1 / second'' (1 / [time]). A dimensional mismatc'
+    quotes:
+    - The highest DW velocity about 1500 m/s is achieved when CdI2 bilayer is under Ez = 0.35 V/nm around
+      100 K.
+    - All vs data obtained from DPMD simulations under different Ez and temperatures T can be well fitted
+      by Eq. (4) with θ = 1, confirming the superlubric nature of DW motion in CdI2 bilayer.
+    - CdI2 bilayer
+    - Ez = 0.35 V/nm
+  - statement: The maximal group velocity of the transverse acoustic phonon mode along the Γ–K path for
+      the CdI2 bilayer is approximately 1650 m/s.
+    reason: 'unit conversion refused: throughput_tool: cannot convert 1650.0 m/s to 1/s - Cannot convert
+      from ''meter / second'' ([length] / [time]) to ''1 / second'' (1 / [time]). A dimensional mismatc'
+    quotes:
+    - The TA mode reaches the maximal group velocity vc ≈ 1650 m/s along the Γ–K reciprocal path at a
+      frequency around 1.02 THz.
+    - Fig. 4(e) displays the simulated group velocities for three acoustic phonon branches of the CdI2
+      bilayer.
+    - CdI2 bilayer
+    - TA mode
+  - statement: The TA mode reaches its maximal group velocity along the Γ–K reciprocal path at a frequency
+      of approximately 1.02 THz.
+    reason: a claim with a number needs at least one verified condition saying what it is a value of (component,
+      variant, configuration, material, mechanism, calculation, benchmark); none was given, or none had
+      its own quote containing its value
+    quotes:
+    - The TA mode reaches the maximal group velocity vc ≈ 1650 m/s along the Γ–K reciprocal path at a
+      frequency around 1.02 THz.
+    - Fig. 4(e) displays the simulated group velocities for three acoustic phonon branches of the CdI2
+      bilayer.
+    - CdI2 bilayer
+    - TA mode
+  tokens:
+    input: 14571
+    output: 2433
+  fetched_chars: 44377

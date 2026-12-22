@@ -1,0 +1,81 @@
+id: SRC-00614
+title: Mapping Nanodomains with Weak Reflections in Low-Dose 4D-SCED of Organic Solar-Cell Blends by Energy
+  Filtering and Noise-Normalized Methods
+doi: null
+arxiv_id: 2612.34810v1
+url: https://arxiv.org/abs/2612.34810v1
+venue_id: arxiv_api
+authors:
+- name: Mingjian Wu
+  affiliation: null
+  corresponding: null
+- name: Irene Kraus
+  affiliation: null
+  corresponding: null
+- name: Konstantin Dengel
+  affiliation: null
+  corresponding: null
+- name: Philipp Pelz
+  affiliation: null
+  corresponding: null
+- name: Erdmann Spiecker
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (115,260 characters, 36 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34810v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“In polythiophene:fullerene films at equal dose, energy filtering raised detections of weak
+  higher-order and as-cast lamellar reflections 1.5–2.3-fold;”
+
+  “All data were acquired on a Thermo Fisher Scientific Spectra 200 operated at 200 kV.”
+
+  “The likelihood-ratio test detected 20–40% more and, for narrow arcs like the measured ones, needed
+  about a third less dose.”
+
+  “Its two-pair extension found a second crystallite within about 17 nm in a fifth of the annealed-film
+  detections.”'
+method_summary: '“All data were acquired on a Thermo Fisher Scientific Spectra 200 operated at 200 kV.
+  The Gatan Continuum spectrometer of the instrument was replaced by a CEOS Energy Filtering and Imaging
+  Device (CEFID; Kahl et al., 2019). Two detectors are mounted at the exit of the filter (Fig. 1A): a
+  DECTRIS ELA hybrid-pixel detector and a DECTRIS ARINA hybrid-pixel detector (192 × 192 pixels of 100
+  µm, 450 µm Si sensor) for fast 4D-STEM, so that every diffraction pattern of a scan passes the energy-selecting
+  slit before detection.”'
+limitations: “Detection fractions from 4D-SCED maps must not be equated with crystalline volume fractions.
+  The lamellar and π–π order of these films fades at doses of a few to about 15 e− Å−2 (Wu et al., 2023;
+  Kraus et al., 2026), and the oversampled scans accumulate a substantial fraction of this dose, so the
+  reflections weaken already during the exposure that records them; the square-root conversion of signal
+  amplitudes into dose factors assumes that they do not. Only crystallites whose lattice planes lie nearly
+  parallel to the beam diffract into the recorded reflections, and small or thin domains stay below the
+  threshold of any method.”
+evidence_type: measured
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 40807
+    output: 2043
+  claims_accepted: 4
+  claims_rejected: 2
+  rejected:
+  - statement: In the annealed film, filtered and unfiltered scans were recorded at a specimen step of
+      3.076 nm and 2.6 e- A-2 dose.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - annealed P3HT_TA10min F 3.076 2.6 11.0 4.77
+    - annealed P3HT_TA10min_0001 U 3.076 2.6 16.6 4.65
+    - All data were acquired on a Thermo Fisher Scientific Spectra 200 operated at 200 kV.
+  - statement: The thickness of the P3HT:PC71BM film is approximately 45 nm.
+    reason: the statement contains the number 1, which none of its quotes contain
+    quotes:
+    - With λin ≈ 113 nm for polystyrene at 200 kV (Chou & Libera, 2003), the films are about 45 nm thick.
+    - All data were acquired on a Thermo Fisher Scientific Spectra 200 operated at 200 kV.
+corrections: []

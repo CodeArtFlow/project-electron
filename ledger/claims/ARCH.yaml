@@ -10692,3 +10692,250 @@ claims:
       process: GF 22 nm
       fclk: 500 MHz
       configuration: '{7, 4, 6, 3}'
+- id: CLM-ARCH-0381
+  topic: ARCH
+  statement: H4 achieves a nominal combined interconnect energy of 4.53 μJ under the evaluated model.
+  sources:
+  - SRC-00607
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    interconnect_architecture: H4
+    process_node: 45-nm
+    energy_model: DSENT
+  quantity:
+    quantity: energy
+    bound: exact
+    approximate: false
+    as_published:
+      value: 4.53
+      unit: 𝜇J
+    si_base:
+      value: 4.53e-06
+      unit: J
+    display:
+      value: 4529999999.999999
+      unit: fJ
+    conditions:
+      interconnect_architecture: H4
+      process_node: 45-nm
+      energy_model: DSENT
+- id: CLM-ARCH-0382
+  topic: ARCH
+  statement: Recomputing 1K prompt tokens takes 270 ms of forward time in the measured setup.
+  sources:
+  - SRC-00608
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    prompt_token_count: 1K
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 270.0
+      unit: ms
+    si_base:
+      value: 0.27
+      unit: s
+    display:
+      value: 270000000.0
+      unit: ns
+    conditions:
+      prompt_token_count: 1K
+- id: CLM-ARCH-0383
+  topic: ARCH
+  statement: Loading 1K prompt tokens' KV from host memory takes 4.5 ms in the measured setup.
+  sources:
+  - SRC-00608
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    prompt_token_count: 1K
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: false
+    as_published:
+      value: 4.5
+      unit: ms
+    si_base:
+      value: 0.0045000000000000005
+      unit: s
+    display:
+      value: 4500000.0
+      unit: ns
+    conditions:
+      prompt_token_count: 1K
+- id: CLM-ARCH-0384
+  topic: ARCH
+  statement: On the open-source Ara2 vector processor across 80–99% recall, the proposed multi-stage top-k
+    design runs up to 30x faster than exact top-k.
+  sources:
+  - SRC-00612
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    device: Ara2
+    recall_range: 80–99%
+  quantity:
+    quantity: energy_advantage_ratio
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 30.0
+      unit: x
+    si_base:
+      value: 30.0
+      unit: dimensionless
+    display:
+      value: 30.0
+      unit: dimensionless
+    conditions:
+      device: Ara2
+      recall_range: 80–99%
+- id: CLM-ARCH-0385
+  topic: ARCH
+  statement: On the Ara2 vector processor across 80–99% recall, the multi-stage design achieves up to
+    a 6.1x speedup compared to two-stage approximate top-k.
+  sources:
+  - SRC-00612
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    device: Ara2
+    baseline: two-stage approximate top-k
+    recall_range: 80–99%
+  quantity:
+    quantity: energy_advantage_ratio
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 6.1
+      unit: x
+    si_base:
+      value: 6.1
+      unit: dimensionless
+    display:
+      value: 6.1
+      unit: dimensionless
+    conditions:
+      device: Ara2
+      baseline: two-stage approximate top-k
+      recall_range: 80–99%
+- id: CLM-ARCH-0386
+  topic: ARCH
+  statement: On the Google TPU v6e at 90% recall, the multi-stage method runs up to 125x faster than exact
+    top-k.
+  sources:
+  - SRC-00612
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    target_recall: 90%
+  quantity:
+    quantity: energy_advantage_ratio
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 125.0
+      unit: x
+    si_base:
+      value: 125.0
+      unit: dimensionless
+    display:
+      value: 125.0
+      unit: dimensionless
+    conditions:
+      target_recall: 90%
+- id: CLM-ARCH-0387
+  topic: ARCH
+  statement: On the Google TPU v6e at 90% recall, the multi-stage method achieves up to an 8.8x speedup
+    compared to two-stage approximate top-k.
+  sources:
+  - SRC-00612
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    baseline: two-stage approximate top-k
+    target_recall: 90%
+  quantity:
+    quantity: energy_advantage_ratio
+    bound: upper_bound
+    approximate: false
+    as_published:
+      value: 8.8
+      unit: x
+    si_base:
+      value: 8.8
+      unit: dimensionless
+    display:
+      value: 8.8
+      unit: dimensionless
+    conditions:
+      baseline: two-stage approximate top-k
+      target_recall: 90%

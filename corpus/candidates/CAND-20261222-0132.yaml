@@ -1,8 +1,7 @@
 source: arxiv
 arxiv_id: 2612.34487v1
 doi: null
-title: 'Sub-Sample Delay Estimation in THz-TDS: Noise, Reflections, and Thickness
-  Sensitivity'
+title: 'Sub-Sample Delay Estimation in THz-TDS: Noise, Reflections, and Thickness Sensitivity'
 venue_id: arxiv_api
 venue_name: arXiv
 published_date: '2026-12-21'
@@ -24,6 +23,89 @@ id: CAND-20261222-0132
 harvested_date: '2026-12-22'
 status: unread
 access: metadata_only
-_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no
-  `reported`, `method_summary` or `limitations`. The `harvest` skill reads it and
-  writes corpus/papers/SRC-nnnnn.yaml. Do not cite this file.
+_note: CANDIDATE, not a source record. Nothing has read this yet, so it carries no `reported`, `method_summary`
+  or `limitations`. The `harvest` skill reads it and writes corpus/papers/SRC-nnnnn.yaml. Do not cite
+  this file.
+read_decision:
+  decision: no_claims
+  date: '2026-12-22'
+  reason: the verifier rejected all 8 claim(s) the model proposed; a stronger model or a human reader
+    may do better
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  rejected:
+  - statement: Under combined 2% additive and multiplicative noise standard deviations and 5 fs pointwise
+      timing jitter, interpolated cross-correlation achieves a 95th-percent
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''fs'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - With 2% additive and multiplicative noise standard deviations and 5 fs timing jitter, cross-correlation
+      achieves a 95th-percentile absolute delay error of 7.07 fs, versus 15.84 fs for phase-slope fitting.
+    - cross-correlation achieves a 95th-percentile absolute delay error of 7.07 fs
+    - 2% additive and multiplicative noise standard deviations
+    - 5 fs timing jitter
+  - statement: Under combined 2% additive and multiplicative noise standard deviations and 5 fs timing
+      jitter, weighted phase-slope fitting achieves a 95th-percentile absolute
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''fs'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - With 2% additive and multiplicative noise standard deviations and 5 fs timing jitter, cross-correlation
+      achieves a 95th-percentile absolute delay error of 7.07 fs, versus 15.84 fs for phase-slope fitting.
+    - versus 15.84 fs for phase-slope fitting
+    - 2% additive and multiplicative noise standard deviations
+    - 5 fs timing jitter
+  - statement: The maximum thickness RMSE of cross-correlation increases from 2.129 µm to 4.601 µm when
+      internal reflections are added to the direct-pass slab model.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''µm'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Its maximum thickness RMSE increases from 2.129 to 4.601 µm when internal reflections are included.
+    - Its maximum thickness RMSE increases from 2.129 to 4.601 µm
+    - when internal reflections are included
+    - increases from 2.129 to 4.601 µm
+  - statement: At combined stress s = 0.02, sample-peak detection yields a delay RMSE of 36.55 fs.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Sample peak
+      36.55 70.33'''
+    quotes:
+    - Sample peak 36.55 70.33
+    - COMBINED-NOISE DELAY ERRORS AT s = 0.02.
+    - Estimator RMSE (fs) Q95(|e|) (fs)
+  - statement: At combined stress s = 0.02, parabolic peak fitting yields a delay RMSE of 23.85 fs.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Parabolic
+      peak 23.85 45.23'''
+    quotes:
+    - Parabolic peak 23.85 45.23
+    - COMBINED-NOISE DELAY ERRORS AT s = 0.02.
+    - Estimator RMSE (fs) Q95(|e|) (fs)
+  - statement: At combined stress s = 0.02, cross-correlation achieves a delay RMSE of 3.56 fs.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''fs'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - Cross-correlation 3.56 7.07
+    - COMBINED-NOISE DELAY ERRORS AT s = 0.02.
+    - Estimator RMSE (fs) Q95(|e|) (fs)
+  - statement: At combined stress s = 0.02, phase-slope fitting achieves a delay RMSE of 8.15 fs.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Phase slope
+      8.15 15.84'''
+    quotes:
+    - Phase slope 8.15 15.84
+    - COMBINED-NOISE DELAY ERRORS AT s = 0.02.
+    - Estimator RMSE (fs) Q95(|e|) (fs)
+  - statement: In a sweep over individual templates with no added noise, the maximum absolute cross-correlation
+      delay error is 0.082 fs.
+    reason: 'unit conversion refused: relative_deviation is dimensionless; unit ''fs'' is not one of [''%'',
+      ''dimensionless'', ''fraction'', ''percent'', ''x'']. Recording it as a bare number would hide a
+      unit'
+    quotes:
+    - The maximum absolute cross-correlation error across individual templates is 0.082 fs, and phase-slope
+      fitting is effectively exact at the reported precision.
+    - The maximum absolute cross-correlation error across individual templates is 0.082 fs
+    - The no-added-noise sweep in Fig. 5(a) isolates interpolation bias.
+  tokens:
+    input: 8614
+    output: 3005
+  fetched_chars: 22653

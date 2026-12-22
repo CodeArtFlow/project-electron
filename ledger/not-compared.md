@@ -4,7 +4,7 @@
 
 Pairs of claims that measure the same quantity in the same unit and disagree numerically, but share **no subject context**: no condition, named on both with an equal value, that says what was measured (operating points such as temperature do not count; see `reference/comparability.yaml`). They were not compared, so no conflict was opened. They are listed so that is visible. A pair here is a reason to look at the two claims' conditions, not a finding.
 
-**57572 pair(s)** as of 2026-12-21.
+**58672 pair(s)** as of 2026-12-22.
 
 ## `area_die` (97 pair(s))
 
@@ -100,7 +100,7 @@ _and 57 more_
 
 _and 41 more_
 
-## `energy` (6115 pair(s))
+## `energy` (6427 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -145,9 +145,9 @@ _and 41 more_
 | `CLM-MAT-0488` = 1053 meV | `CLM-MAT-0586` = -952 meV | 190% | material=CrN, defect_type=mixed VCr-VN pairs, location=bulk | lineup_type=effective interface lineup |
 | `CLM-MAT-0276` = 2994 meV | `CLM-MAT-0414` = -2700 meV | 190% | desorption_state=molecular | system=graphene |
 
-_and 6075 more_
+_and 6387 more_
 
-## `energy_advantage_ratio` (19 pair(s))
+## `energy_advantage_ratio` (30 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -158,18 +158,29 @@ _and 6075 more_
 | `CLM-ARCH-0004` = 3.83 x | `CLM-PROC-0062` = 417 x | 99% | process=TSMC 16nm FinFET, comparison=single-gate PFAL vs static CMOS, power_clock=trapezoidal, operating_point=minimum-energy points of the parameter sweep (Table 2) | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0002` = 5 x | `CLM-PROC-0062` = 417 x | 99% | process=TSMC 16nm FinFET, comparison=PFAL vs static CMOS, operating_point=most favorable operating point, vclk=1 V, fclk=100 MHz | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0006` = 5.3 x | `CLM-PROC-0062` = 417 x | 99% | process=TSMC 16nm FinFET, comparison=4-bit Brent-Kung CLA adder vs architecture-matched static CMOS estimate, power_clock=triangular | surrogate_model=deterministic U-Net |
+| `CLM-ARCH-0385` = 6.1 x | `CLM-PROC-0062` = 417 x | 99% | device=Ara2, baseline=two-stage approximate top-k, recall_range=80–99% | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0016` = 1.22 x | `CLM-PROC-0058` = 73 x | 98% | device=B200, benchmark=GroupGEMM | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 | `CLM-ARCH-0005` = 1.32 x | `CLM-PROC-0058` = 73 x | 98% | process=TSMC 16nm FinFET, comparison=sinusoidal vs trapezoidal power-clock, gate_at_maximum=XOR/XNOR, vclk_at_maximum=0.5 V, fclk_at_maximum=384 MHz | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0387` = 8.8 x | `CLM-PROC-0062` = 417 x | 98% | baseline=two-stage approximate top-k, target_recall=90% | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0004` = 3.83 x | `CLM-ARCH-0022` = 169.1 x | 98% | process=TSMC 16nm FinFET, comparison=single-gate PFAL vs static CMOS, power_clock=trapezoidal, operating_point=minimum-energy points of the parameter sweep (Table 2) | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch |
 | `CLM-ARCH-0002` = 5 x | `CLM-ARCH-0022` = 169.1 x | 97% | process=TSMC 16nm FinFET, comparison=PFAL vs static CMOS, operating_point=most favorable operating point, vclk=1 V, fclk=100 MHz | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch |
 | `CLM-ARCH-0006` = 5.3 x | `CLM-ARCH-0022` = 169.1 x | 97% | process=TSMC 16nm FinFET, comparison=4-bit Brent-Kung CLA adder vs architecture-matched static CMOS estimate, power_clock=triangular | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch |
+| `CLM-ARCH-0022` = 169.1 x | `CLM-ARCH-0385` = 6.1 x | 96% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | device=Ara2, baseline=two-stage approximate top-k, recall_range=80–99% |
+| `CLM-ARCH-0022` = 169.1 x | `CLM-ARCH-0387` = 8.8 x | 95% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | baseline=two-stage approximate top-k, target_recall=90% |
 | `CLM-ARCH-0004` = 3.83 x | `CLM-PROC-0058` = 73 x | 95% | process=TSMC 16nm FinFET, comparison=single-gate PFAL vs static CMOS, power_clock=trapezoidal, operating_point=minimum-energy points of the parameter sweep (Table 2) | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 | `CLM-ARCH-0002` = 5 x | `CLM-PROC-0058` = 73 x | 93% | process=TSMC 16nm FinFET, comparison=PFAL vs static CMOS, operating_point=most favorable operating point, vclk=1 V, fclk=100 MHz | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0384` = 30 x | `CLM-PROC-0062` = 417 x | 93% | device=Ara2, recall_range=80–99% | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0006` = 5.3 x | `CLM-PROC-0058` = 73 x | 93% | process=TSMC 16nm FinFET, comparison=4-bit Brent-Kung CLA adder vs architecture-matched static CMOS estimate, power_clock=triangular | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0385` = 6.1 x | `CLM-PROC-0058` = 73 x | 92% | device=Ara2, baseline=two-stage approximate top-k, recall_range=80–99% | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0387` = 8.8 x | `CLM-PROC-0058` = 73 x | 88% | baseline=two-stage approximate top-k, target_recall=90% | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0022` = 169.1 x | `CLM-ARCH-0384` = 30 x | 82% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | device=Ara2, recall_range=80–99% |
+| `CLM-ARCH-0386` = 125 x | `CLM-PROC-0062` = 417 x | 70% | target_recall=90% | surrogate_model=deterministic U-Net |
 | `CLM-ARCH-0016` = 1.22 x | `CLM-MEM-0025` = 3.7 x | 67% | device=B200, benchmark=GroupGEMM | baseline=SoA mappings |
 | `CLM-ARCH-0005` = 1.32 x | `CLM-MEM-0025` = 3.7 x | 64% | process=TSMC 16nm FinFET, comparison=sinusoidal vs trapezoidal power-clock, gate_at_maximum=XOR/XNOR, vclk_at_maximum=0.5 V, fclk_at_maximum=384 MHz | baseline=SoA mappings |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0062` = 417 x | 59% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=deterministic U-Net |
+| `CLM-ARCH-0384` = 30 x | `CLM-PROC-0058` = 73 x | 59% | device=Ara2, recall_range=80–99% | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
 | `CLM-ARCH-0022` = 169.1 x | `CLM-PROC-0058` = 73 x | 57% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | surrogate_model=VP-DDBM, baseline_model=phase-field solver |
+| `CLM-ARCH-0022` = 169.1 x | `CLM-ARCH-0386` = 125 x | 26% | platform=projected IMAX configuration, metric_scope=modeled end-to-end energy per batch | target_recall=90% |
 
 ## `frequency` (2280 pair(s))
 
@@ -218,7 +229,7 @@ _and 6075 more_
 
 _and 2240 more_
 
-## `length_device` (11845 pair(s))
+## `length_device` (11970 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -263,7 +274,7 @@ _and 2240 more_
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0133` = 41 nm | 100% | component=fiber delay line | sample_alias=CoB/Pt, imaging_mode=DPC |
 | `CLM-ARCH-0291` = 5e+12 nm | `CLM-MAT-0134` = 0.558 nm | 100% | component=fiber delay line | method=LDA-relaxed |
 
-_and 11805 more_
+_and 11930 more_
 
 ## `power` (953 pair(s))
 
@@ -329,7 +340,7 @@ _and 913 more_
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0296` = 3.75e+04 torr | 100% | temperature=room temperature | measurement=Tensile testing |
 | `CLM-DEV-0064` = 6e-06 torr | `CLM-MAT-0465` = 1.5e+07 torr | 100% | temperature=room temperature | material=PbSe, functional=r2SCAN |
 
-## `relative_deviation` (24480 pair(s))
+## `relative_deviation` (24701 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -374,7 +385,7 @@ _and 913 more_
 | `CLM-ARCH-0086` = 14 percent | `CLM-MAT-0481` = -17 percent | 182% | platform=Orin, application=Demand Layering, variant=DL+Opt | excitation_energy=2.33 eV, phonon_mode=G, material_stack=t(2+1)LG |
 | `CLM-EDA-0103` = 73.7 percent | `CLM-MAT-0111` = -60 percent | 181% | benchmark=four synthesized designs (Synth1–Synth4), llm_backbone=DeepSeek-V4-Flash, process_node=7-nm ASAP7 process design kit (PDK) | sample=B1-1 |
 
-_and 24440 more_
+_and 24661 more_
 
 ## `resistance` (8 pair(s))
 
@@ -529,7 +540,7 @@ _and 38 more_
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0016` = 1.161e+15 wph | 29% | core_type=single computing core | system=ASU, replication=without replication, access_pattern=sequential write |
 | `CLM-PHOT-0216` = 1.627e+15 wph | `CLM-PKG-0015` = 1.187e+15 wph | 27% | core_type=single computing core | system=ASU, access_pattern=sequential read |
 
-## `time` (9703 pair(s))
+## `time` (10134 pair(s))
 
 | Claim A | Claim B | Gap | A's conditions | B's conditions |
 |---|---|---|---|---|
@@ -556,6 +567,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0358` = 1.117e+07 ns | 100% | device_type=FTJ, architecture=Naive | workload=Raw 3DGS streaming, layer=L3 |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0365` = 3.04e+07 ns | 100% | device_type=FTJ, architecture=Naive | baseline_step_time=50.3 ms |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0366` = 7.09e+07 ns | 100% | device_type=FTJ, architecture=Naive | baseline_step_time=102.1 ms |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0382` = 2.7e+08 ns | 100% | device_type=FTJ, architecture=Naive | prompt_token_count=1K |
+| `CLM-ARCH-0012` = 153.5 ns | `CLM-ARCH-0383` = 4.5e+06 ns | 100% | device_type=FTJ, architecture=Naive | prompt_token_count=1K |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0066` = 6e+10 ns | 100% | device_type=FTJ, architecture=Naive | software=MATLAB Deep Learning Toolbox |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0089` = 0.007 ns | 100% | device_type=FTJ, architecture=Naive | sample=SESAM |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0111` = 4.16e+12 ns | 100% | device_type=FTJ, architecture=Naive | atom_count=10648 atoms, gpu=NVIDIA RTX 3090 Ti GPU (24 GB), system=Hg0.5Cd0.5Te cubic supercells |
@@ -571,10 +584,8 @@ _and 38 more_
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0189` = 5.76e+12 ns | 100% | device_type=FTJ, architecture=Naive | task=literature review, experiment planning, and data analysis |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-DEV-0190` = 2.88e+12 ns | 100% | device_type=FTJ, architecture=Naive | task=Literature review, planning, modeling, and analysis |
 | `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0011` = 1.35e+08 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=cache coherence module |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0012` = 1.273e+09 ns | 100% | device_type=FTJ, architecture=Naive | tool=JasperGold, module=L1 Bus Interface module |
-| `CLM-ARCH-0012` = 153.5 ns | `CLM-EDA-0059` = 1.423e+11 ns | 100% | device_type=FTJ, architecture=Naive | agent_model=Claude Opus 5.5, method=CRAFT |
 
-_and 9663 more_
+_and 10094 more_
 
 ## `voltage` (352 pair(s))
 

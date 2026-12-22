@@ -1,6 +1,6 @@
 # Architecture — state of the art
 
-Topic code `ARCH`. Last reviewed 2026-12-21.
+Topic code `ARCH`. Last reviewed 2026-12-22.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -101,6 +101,10 @@ Topic code `ARCH`. Last reviewed 2026-12-21.
   - `CLM-ARCH-0375` · serving_engine vLLM · grade B · credibility unknown · measured · as of 2026-12-16
   - sources: SRC-00598
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **4.53e+09 fJ** — H4 achieves a nominal combined interconnect energy of 4.53 μJ under the evaluated model.
+  - `CLM-ARCH-0381` · interconnect_architecture H4, process_node 45-nm, energy_model DSENT · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00607
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### energy advantage ratio
 
@@ -123,6 +127,22 @@ Topic code `ARCH`. Last reviewed 2026-12-21.
 - **169.1 ×** — The projected IMAX configuration achieves a 169.1x smaller modeled end-to-end energy per batch compared to the RTX 4090 baseline.
   - `CLM-ARCH-0022` · platform projected IMAX configuration, metric_scope modeled end-to-end energy per batch · grade B · credibility unknown · projected · as of 2026-09-23
   - sources: SRC-00030
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 30 ×** — On the open-source Ara2 vector processor across 80–99% recall, the proposed multi-stage top-k design runs up to 30x faster than exact top-k.
+  - `CLM-ARCH-0384` · device Ara2, recall_range 80–99% · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00612
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≤ 6.1 ×** — On the Ara2 vector processor across 80–99% recall, the multi-stage design achieves up to a 6.1x speedup compared to two-stage approximate top-k.
+  - `CLM-ARCH-0385` · device Ara2, baseline two-stage approximate top-k, recall_range 80–99% · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00612
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **≤ 125 ×** — On the Google TPU v6e at 90% recall, the multi-stage method runs up to 125x faster than exact top-k.
+  - `CLM-ARCH-0386` · target_recall 90% · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00612
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **≤ 8.8 ×** — On the Google TPU v6e at 90% recall, the multi-stage method achieves up to an 8.8x speedup compared to two-stage approximate top-k.
+  - `CLM-ARCH-0387` · baseline two-stage approximate top-k, target_recall 90% · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00612
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### energy delay product
@@ -1594,6 +1614,16 @@ Topic code `ARCH`. Last reviewed 2026-12-21.
   - `CLM-ARCH-0366` · baseline_step_time 102.1 ms · grade B · credibility unknown · measured · as of 2026-12-09
   - sources: SRC-00581
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **2.7e+08 ns** — Recomputing 1K prompt tokens takes 270 ms of forward time in the measured setup.
+  - `CLM-ARCH-0382` · prompt_token_count 1K · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00608
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0211 — see the open register
+- **4.5e+06 ns** — Loading 1K prompt tokens' KV from host memory takes 4.5 ms in the measured setup.
+  - `CLM-ARCH-0383` · prompt_token_count 1K · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00608
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+  - **live contradiction:** CFL-0211 — see the open register
 
 ## Live contradictions in this layer
 
@@ -1674,9 +1704,12 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 - `CFL-0206` — relative_deviation: _unexamined; classification pending_
   - claims: CLM-ARCH-0349, CLM-ARCH-0350
   - missing data: `not yet named`
+- `CFL-0211` — time: _unexamined; classification pending_
+  - claims: CLM-ARCH-0382, CLM-ARCH-0383
+  - missing data: `not yet named`
 
 ## Evidence base
 
-- claims: 380
-- grades: {'B': 380}
-- distinct sources: 129
+- claims: 387
+- grades: {'B': 387}
+- distinct sources: 132

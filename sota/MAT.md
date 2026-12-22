@@ -1,6 +1,6 @@
 # Materials — state of the art
 
-Topic code `MAT`. Last reviewed 2026-12-21.
+Topic code `MAT`. Last reviewed 2026-12-22.
 
 > Derived from the claim ledger. Every statement traces to a claim; nothing here is composed freehand.
 
@@ -474,6 +474,14 @@ Topic code `MAT`. Last reviewed 2026-12-21.
   - sources: SRC-00593
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
   - **live contradiction:** CFL-0210 — see the open register
+- **0.000120163 fJ** — In the Wannier model of the normal state NbSe2 bilayer, interlayer hopping splits the half-filled band by 0.75 eV at Γ.
+  - `CLM-MAT-0605` · k_point Γ · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00610
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.000276856 fJ** — The room-temperature photoluminescence spectrum of c-BAs shows a main emission feature at 1.728 eV.
+  - `CLM-MAT-0606` · material c-BAs, temperature room temperature, excitation_wavelength 532 nm · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00611
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### frequency
 
@@ -878,6 +886,10 @@ Topic code `MAT`. Last reviewed 2026-12-21.
   - `CLM-MAT-0563` · model Lu-Shen framework · grade B · credibility unknown · measured · as of 2026-12-10
   - sources: SRC-00563
   - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- **0.277 nm** — The lattice spacing assigned to the (111) plane of c-BAs in HRTEM is 0.277 nm.
+  - `CLM-MAT-0607` · material c-BAs, plane (111) · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00611
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### power
 
@@ -1952,6 +1964,22 @@ Topic code `MAT`. Last reviewed 2026-12-21.
   - `CLM-MAT-0604` · method LLM-assisted Crystal Society, evaluation_target predicted forces on held-out defect configurations · grade B · credibility unknown · simulated · as of 2026-12-18
   - sources: SRC-00605
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- Energy filtering increased detections of weak higher-order and as-cast lamellar reflections by 1.5 to 2.3-fold at equal dose in polythiophene:fullerene films.
+  - `CLM-MAT-0610` · specimen_type polythiophene:fullerene films, comparison equal dose · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00614
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- The generalized likelihood-ratio test detected 20 to 40% more crystallite reflections.
+  - `CLM-MAT-0611` · analysis_method likelihood-ratio test · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00614
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The GLRT needed approximately one third less dose for narrow arcs.
+  - `CLM-MAT-0612` · arc_type narrow arcs · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00614
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
+- The two-pair extension of the likelihood-ratio test found a second crystallite within approximately 17 nm in a fifth of the annealed-film detections.
+  - `CLM-MAT-0613` · specimen_condition annealed-film, analysis_method two-pair extension · grade B · credibility unknown · measured · as of 2026-12-21
+  - sources: SRC-00614
+  - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
 
 ### relative deviation
 
@@ -2124,6 +2152,10 @@ Topic code `MAT`. Last reviewed 2026-12-21.
 - **4.42 percent** — Fine-tuning DPA-4 with nine thermal-snapshot configurations reduces the mean absolute error of mode Grüneisen parameters of AgI from 1.4967 to 0.0442.
   - `CLM-MAT-0598` · material AgI, model DPA-4 fine-tuned on thermal snapshots, baseline DFT · grade B · credibility unknown · simulated · as of 2026-12-18
   - sources: SRC-00599
+  - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
+- **2.847 percent** — The maximum normalized error of the scattered field between the present solver and the Dirac+RPA formulation peaks at the rim of a 40 nm radius disk, where it is 2.847%.
+  - `CLM-MAT-0608` · chemical_potential 0.4 eV, frequency 41.36 THz, height_above_disk 5 nm · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00613
   - ⚙ automated extraction (gemini-3.6-flash; 5 quote(s) verified verbatim against the paper)
 
 ### resistance
@@ -2449,6 +2481,10 @@ Topic code `MAT`. Last reviewed 2026-12-21.
   - `CLM-MAT-0506` · material AcSA, lifetime_type delayed lifetime · grade B · credibility unknown · measured · as of 2026-11-27
   - sources: SRC-00487
   - ⚙ automated extraction (gemini-3.6-flash; 4 quote(s) verified verbatim against the paper)
+- **≈3.6e+13 ns** — For a zigzag-terminated disk of radius 40 nm, the mode enumeration required approximately 10 hours on eight cores.
+  - `CLM-MAT-0609` · radius 40 nm · grade B · credibility unknown · simulated · as of 2026-12-21
+  - sources: SRC-00613
+  - ⚙ automated extraction (gemini-3.6-flash; 3 quote(s) verified verbatim against the paper)
 
 ### voltage
 
@@ -2842,6 +2878,6 @@ Shown here, not in an appendix: a reader of this page must see the disagreement 
 
 ## Evidence base
 
-- claims: 604
-- grades: {'B': 604}
-- distinct sources: 209
+- claims: 613
+- grades: {'B': 613}
+- distinct sources: 213

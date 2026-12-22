@@ -16955,3 +16955,258 @@ claims:
   conditions:
     method: LLM-assisted Crystal Society
     evaluation_target: predicted forces on held-out defect configurations
+- id: CLM-MAT-0605
+  topic: MAT
+  statement: In the Wannier model of the normal state NbSe2 bilayer, interlayer hopping splits the half-filled
+    band by 0.75 eV at Γ.
+  sources:
+  - SRC-00610
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    k_point: Γ
+  quantity:
+    quantity: energy
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.75
+      unit: eV
+    si_base:
+      value: 1.2016324754999999e-19
+      unit: J
+    display:
+      value: 0.00012016324754999997
+      unit: fJ
+    conditions:
+      k_point: Γ
+- id: CLM-MAT-0606
+  topic: MAT
+  statement: The room-temperature photoluminescence spectrum of c-BAs shows a main emission feature at
+    1.728 eV.
+  sources:
+  - SRC-00611
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    material: c-BAs
+    temperature: room temperature
+    excitation_wavelength: 532 nm
+  quantity:
+    quantity: energy
+    bound: exact
+    approximate: false
+    as_published:
+      value: 1.728
+      unit: eV
+    si_base:
+      value: 2.768561223552e-19
+      unit: J
+    display:
+      value: 0.00027685612235519994
+      unit: fJ
+    conditions:
+      material: c-BAs
+      temperature: room temperature
+      excitation_wavelength: 532 nm
+- id: CLM-MAT-0607
+  topic: MAT
+  statement: The lattice spacing assigned to the (111) plane of c-BAs in HRTEM is 0.277 nm.
+  sources:
+  - SRC-00611
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    material: c-BAs
+    plane: (111)
+  quantity:
+    quantity: length_device
+    bound: exact
+    approximate: false
+    as_published:
+      value: 0.277
+      unit: nm
+    si_base:
+      value: 2.77e-10
+      unit: m
+    display:
+      value: 0.27699999999999997
+      unit: nm
+    conditions:
+      material: c-BAs
+      plane: (111)
+- id: CLM-MAT-0608
+  topic: MAT
+  statement: The maximum normalized error of the scattered field between the present solver and the Dirac+RPA
+    formulation peaks at the rim of a 40 nm radius disk, where it is 2.847%.
+  sources:
+  - SRC-00613
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 5
+  conditions:
+    chemical_potential: 0.4 eV
+    frequency: 41.36 THz
+    height_above_disk: 5 nm
+  quantity:
+    quantity: relative_deviation
+    bound: exact
+    approximate: false
+    as_published:
+      value: 2.847
+      unit: '%'
+    si_base:
+      value: 0.02847
+      unit: dimensionless
+    display:
+      value: 2.847
+      unit: percent
+    conditions:
+      chemical_potential: 0.4 eV
+      frequency: 41.36 THz
+      height_above_disk: 5 nm
+- id: CLM-MAT-0609
+  topic: MAT
+  statement: For a zigzag-terminated disk of radius 40 nm, the mode enumeration required approximately
+    10 hours on eight cores.
+  sources:
+  - SRC-00613
+  grade: B
+  credibility: unknown
+  evidence_type: simulated
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    radius: 40 nm
+  quantity:
+    quantity: time
+    bound: exact
+    approximate: true
+    as_published:
+      value: 10.0
+      unit: h
+    si_base:
+      value: 36000.0
+      unit: s
+    display:
+      value: 35999999999999.99
+      unit: ns
+    conditions:
+      radius: 40 nm
+- id: CLM-MAT-0610
+  topic: MAT
+  statement: Energy filtering increased detections of weak higher-order and as-cast lamellar reflections
+    by 1.5 to 2.3-fold at equal dose in polythiophene:fullerene films.
+  sources:
+  - SRC-00614
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    specimen_type: polythiophene:fullerene films
+    comparison: equal dose
+- id: CLM-MAT-0611
+  topic: MAT
+  statement: The generalized likelihood-ratio test detected 20 to 40% more crystallite reflections.
+  sources:
+  - SRC-00614
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    analysis_method: likelihood-ratio test
+- id: CLM-MAT-0612
+  topic: MAT
+  statement: The GLRT needed approximately one third less dose for narrow arcs.
+  sources:
+  - SRC-00614
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 3
+  conditions:
+    arc_type: narrow arcs
+- id: CLM-MAT-0613
+  topic: MAT
+  statement: The two-pair extension of the likelihood-ratio test found a second crystallite within approximately
+    17 nm in a fifth of the annealed-film detections.
+  sources:
+  - SRC-00614
+  grade: B
+  credibility: unknown
+  evidence_type: measured
+  status: active
+  as_of: '2026-12-21'
+  created: '2026-12-22'
+  extraction:
+    method: automated-extractive
+    model: gemini-3.6-flash
+    prompt_version: reader-v5
+    verified_quotes: 4
+  conditions:
+    specimen_condition: annealed-film
+    analysis_method: two-pair extension

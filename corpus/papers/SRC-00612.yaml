@@ -1,0 +1,58 @@
+id: SRC-00612
+title: Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors
+doi: null
+arxiv_id: 2612.34744v1
+url: https://arxiv.org/abs/2612.34744v1
+venue_id: arxiv_api
+authors:
+- name: Simon Haepers
+  affiliation: null
+  corresponding: null
+- name: Robin Geens
+  affiliation: null
+  corresponding: null
+- name: Chao Fang
+  affiliation: null
+  corresponding: null
+- name: Marian Verhelst
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (62,712 characters, 11 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34744v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“On the open-source Ara2 vector processor, our design runs 2.4–30× faster than exact and 1.1–6.1×
+  faster than two-stage approximate top-k across 80–99% recall.”
+
+  “Every reported RTL cycle count is derived from simulating our custom RVV kernel on the RTL implementations
+  of Ara2 and Ocelot3.”
+
+  “On the TPU v6e at 90% recall, it runs 8.1–125× faster than exact and 2.7–8.8× faster than two-stage
+  approximate top-k.”
+
+  “We further evaluate it on a commercial Google TPU v6e, where our multi-stage method runs 8.1–125× faster
+  than exact top-k and 2.7–8.8× faster than two-stage selection at 90% recall.”'
+method_summary: “We further evaluate it on a commercial Google TPU v6e, where our multi-stage method runs
+  8.1–125× faster than exact top-k and 2.7–8.8× faster than two-stage selection at 90% recall.”
+limitations: No limitation statement was found in the text read.
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 21215
+    output: 2316
+  claims_accepted: 4
+  claims_rejected: 0
+  rejected: []
+corrections: []
+evidence_type_note: 'This paper''s accepted claims are not all one evidence type (measured: 2, simulated:
+  2). This field records the majority (simulated); trust each claim''s own evidence_type over this one.'

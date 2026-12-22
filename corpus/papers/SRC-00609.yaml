@@ -1,0 +1,67 @@
+id: SRC-00609
+title: Accelerating Batch Error Estimation for Greedy Approximate Logic Synthesis via Deductive Fault
+  Simulation
+doi: null
+arxiv_id: 2612.34427v1
+url: https://arxiv.org/abs/2612.34427v1
+venue_id: arxiv_api
+authors:
+- name: Bin Sun
+  affiliation: null
+  corresponding: null
+- name: Jiaping Tang
+  affiliation: null
+  corresponding: null
+- name: Jing Ye
+  affiliation: null
+  corresponding: null
+- name: Huawei Li
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (59,004 characters, 12 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34427v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“Across six EPFL circuits, BEADS achieves geometric mean speedups of 10.27× for error rate,
+  5.55× for normalized mean Hamming distance, and 4.09× for normalized mean error distance over the fastest
+  of four exact baselines per query.”
+
+  “over the fastest of four exact baselines per query”
+
+  “5.55× for normalized mean Hamming distance”
+
+  “4.09× for normalized mean error distance”
+
+  “BEADS is faster on each of the five circuits in Table V. The speedups range from 4.65× to 19.98×, with
+  a geometric mean of 8.62×.”
+
+  “FULL-SAMPLE SCORING OF FEASIBLE LACS AT 1% ER.”
+
+  “Geometric mean speedup over CPM 8.62×”'
+method_summary: '“All five estimators use a common C++20 implementation of the netlist and the same inputs,
+  candidate order and integer budget.”
+
+  “We use one thread per query and AVX-512 on an Intel Xeon Platinum 8358P.”'
+limitations: '“A single early screening pass can miss infeasible local approximate changes (LACs) that
+  exceed the error budget later in the sample.”
+
+  “Reserving all 128 mask slots can thus cost more space than CPM for ER.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 21228
+    output: 1591
+  claims_accepted: 4
+  claims_rejected: 0
+  rejected: []
+corrections: []

@@ -1,0 +1,96 @@
+id: SRC-00607
+title: A System-Level Typed-Graph Environment for Traceable Cycle-Level Co-Design of Heterogeneous AI
+  Accelerators
+doi: null
+arxiv_id: 2612.34402v1
+url: https://arxiv.org/abs/2612.34402v1
+venue_id: arxiv_api
+authors:
+- name: Zhen Wu
+  affiliation: null
+  corresponding: null
+- name: Yue Jiet Chong
+  affiliation: null
+  corresponding: null
+- name: Xuanyao Fong
+  affiliation: null
+  corresponding: null
+authors_note: 'Names from the arXiv listing. Affiliations and the corresponding author were not read,
+  so they are not recorded: assess-source fills them from the paper.'
+published_date: '2026-12-21'
+retrieved_date: '2026-12-22'
+access: full_text
+read_scope: Automated reading. The full PDF text (42,943 characters, 7 pages) was fetched from arxiv.org
+  and ALL of it was given to the model; no figure or table image was seen. Every quote below was verified
+  to appear verbatim in that text.
+oa_evidence: 'arXiv preprint. The PDF was retrieved in full from https://arxiv.org/pdf/2612.34402v1 on
+  2026-12-22. arXiv is an open repository (registry: arxiv_api, verified).'
+reported: '“E128 has the lowest nominal combined energy at 0.85 𝜇J, while H4 is the lowest nominal non-electrical
+  design at 4.53 𝜇J.”
+
+  “The electrical energy analysis applies one DSENT 45-nm action model [19] to their activity, clock,
+  and leakage.”'
+method_summary: “It then executes compute units, memories, electrical and optical links, and converters
+  together under a common cycle-level model.”
+limitations: '“The present evaluation assumes one clock domain and asynchronous crossings are outside
+  its scope.”
+
+  “The simulator measures latency, traffic, contention, and energy across the complete path rather than
+  treating each domain in isolation.”'
+evidence_type: simulated
+grade: B
+extraction:
+  method: automated-extractive
+  model: gemini-3.6-flash
+  prompt_version: reader-v5
+  tokens:
+    input: 13695
+    output: 2935
+  claims_accepted: 1
+  claims_rejected: 6
+  rejected:
+  - statement: STAGE matches Timeloop MAC and compute-cycle counts for 47 configurations across six workload
+      families.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''Across six
+      workload families, STAGE matches Timeloop’s MAC and compute'''
+    quotes:
+    - Across six workload families, STAGE matches Timeloop’s MAC and compute-cycle counts for all 47 configurations
+      and all 188 hierarchy-access values.
+  - statement: Under a 45-nm DSENT model, E128 achieves a nominal combined interconnect energy of 0.85
+      μJ.
+    reason: the statement contains the number 28, which none of its quotes contain
+    quotes:
+    - E128 has the lowest nominal combined energy at 0.85 𝜇J, while H4 is the lowest nominal non-electrical
+      design at 4.53 𝜇J.
+    - The electrical energy analysis applies one DSENT 45-nm action model [19] to their activity, clock,
+      and leakage.
+  - statement: For the Attention QK benchmark at scale 2, E128 completes interconnect execution in 66
+      cycles.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - E128 completes in 66 cycles, while H4 is the fastest non-electrical design at 356 cycles and the
+      pure-optical designs require 490–731 cycles.
+    - The representative Attention QK case in Fig. 5(b) makes the absolute gap visible.
+    - (b) Attention QK, scale 2
+  - statement: For the Attention QK benchmark at scale 2, H4 completes interconnect execution in 356 cycles.
+    reason: the statement contains the number 2, which none of its quotes contain
+    quotes:
+    - E128 completes in 66 cycles, while H4 is the fastest non-electrical design at 356 cycles and the
+      pure-optical designs require 490–731 cycles.
+    - The representative Attention QK case in Fig. 5(b) makes the absolute gap visible.
+    - (b) Attention QK, scale 2
+  - statement: For GEMM 256^3, explicit memory and network service increase total execution to 2,883,589
+      cycles.
+    reason: the statement contains the number 256, which none of its quotes contain
+    quotes:
+    - For GEMM 2563, the matched compute schedule takes 1,048,576 cycles, while explicit memory and network
+      service raise STAGE’s total to 2,883,589 cycles.
+  - statement: In a 1-mm route comparison, O4 reduces Attention route service from 3,257 to 1,988 cycles
+      compared to O1.
+    reason: 'anchor quote not found verbatim in the paper (or shorter than 25 characters): ''At 1 mm,
+      O4 reduces Attention route service from 3,257 to 1,988 cycles'''
+    quotes:
+    - At 1 mm, O4 reduces Attention route service from 3,257 to 1,988 cycles (39.0%) and MNIST service
+      from 1,355 to 833 cycles (38.5%).
+    - Figure 5(d) compares the evaluated O1 and O4 routes as physical length changes.
+corrections: []
