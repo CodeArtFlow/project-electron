@@ -1,6 +1,6 @@
 # The field, as our corpus knows it
 
-Generated 2026-12-25 from the claim ledger.
+Generated 2026-12-26 from the claim ledger.
 
 > **Read this as a description of our corpus, not of the field.** Every number below counts what we have read and extracted. A layer with no claims means we have not read anything for it — never that nothing is happening there.
 
@@ -19,7 +19,7 @@ Generated 2026-12-25 from the claim ledger.
 | EDA (`EDA`) | 116 | yes |
 | Economics (`ECON`) | 0 | **nothing yet** |
 
-9 of 10 layers have any claim at all. 614 source record(s) read; 5677 candidate(s) queued unread.
+9 of 10 layers have any claim at all. 614 source record(s) read; 5687 candidate(s) queued unread.
 
 ## Evidence quality
 
@@ -45,6 +45,6 @@ Generated 2026-12-25 from the claim ledger.
 
 - Nothing about **Economics** — no claims extracted for those layers.
 
-- 5677 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
+- 5687 candidate(s) sit unread. Until they are read, absence of a claim here is absence of reading, not absence of evidence.
 
 - Nothing about any paper with no legal open-access copy. That exclusion is a property of our access policy, and it is tracked as `access-blocked`.
